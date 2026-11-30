@@ -1,0 +1,151 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Toddler Learning — First Words for Kids 1–2",
+    "description": "SonicSnap turns your 1–2 year old's curiosity into first words: real sounds, real video clips and a clear friendly voice in 24 languages. 100% ad-free, no subscription, one-time unlock."
+  },
+  "nav": {
+    "inside": "Inside",
+    "pricing": "Pricing",
+    "questions": "Questions",
+    "download": "Get the app"
+  },
+  "hero": {
+    "standfirst": "A screen-time app your toddler will love and you will actually trust.",
+    "title_a": "First words",
+    "title_b": "in 24 languages"
+  },
+  "intro": {
+    "slogan_a": "A little screen.",
+    "slogan_b": "A lot of first words.",
+    "word": "1–2",
+    "photoAlt": "A puppy, one of the animals your toddler can hear and name",
+    "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It works offline, it is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
+  },
+  "features": {
+    "heading": "Made for tiny hands",
+    "rows": [
+      {
+        "title": "Real sounds, real clips",
+        "lines": [
+          "Every animal, vehicle and instrument plays its real sound",
+          "Short clips show it moving, honking, roaring or playing",
+          "A clear, friendly voice says the name",
+          "Tap to hear it again as many times as you like"
+        ],
+        "alt": "A soccer ball, one of the things that plays a real sound in the app"
+      },
+      {
+        "title": "Ten categories of the everyday world",
+        "lines": [
+          "Pets, farm animals and wild animals",
+          "Vehicles, sea animals and sport",
+          "Instruments, places and everyday items",
+          "137 things to discover, new ones keep coming"
+        ],
+        "alt": "A dolphin, one of the sea animals in the app"
+      },
+      {
+        "title": "In your own language",
+        "lines": [
+          "Names, sounds and narration follow your child's device language",
+          "The whole app speaks the same 24 languages",
+          "Great for two-home families, and for kids who are learning a second language"
+        ],
+        "alt": "A lion, one of the wild animals in the app"
+      },
+      {
+        "title": "Works without any connection",
+        "lines": [
+          "Sounds and clips are downloaded for you",
+          "A flight, a train or a quiet afternoon — no Wi-Fi needed",
+          "The app keeps working wherever you go"
+        ],
+        "alt": "A boat, one of the vehicles in the app"
+      }
+    ]
+  },
+  "showcase": {
+    "stageAlt": "What your toddler sees in the app",
+    "note": "This is the real app, with real content."
+  },
+  "pricing": {
+    "heading": "One payment. Yours forever.",
+    "intro": "There is one payment in this app, and you make it only when you want to. Everything else is as simple as it gets:",
+    "freeTitle": "Free to start",
+    "freeLines": [
+      "The Pets category is free, always",
+      "A few items from every other category, free",
+      "No account, no ads, no pop-ups",
+      "Safe on their own or while you supervise"
+    ],
+    "unlockTitle": "Full Version",
+    "unlockPriceNote": "one-time purchase",
+    "unlockLines": [
+      "Every category and all 137 items unlocked",
+      "New content as it is added — included, forever",
+      "Family Sharing: the whole family, one purchase",
+      "Purchases are guarded by a simple adult-only check"
+    ],
+    "after": "No subscription. No in-app ads. No hidden paywalls later."
+  },
+  "proof": {
+    "caption": "The app speaks all of these languages, and its words keep coming."
+  },
+  "faq": {
+    "heading": "Questions parents ask",
+    "items": [
+      {
+        "q": "My toddler is one. Is this too early?",
+        "a": "No. SonicSnap is designed for 1–2 year olds, with big pictures, one thing per screen and no menus to navigate. It is Made for Kids on the App Store, and the whole app is built around a child this age."
+      },
+      {
+        "q": "Is there a subscription?",
+        "a": "No. You pay once for the Full Version and own it forever. There is no subscription and no monthly fee, and you can share it with the whole family through Family Sharing."
+      },
+      {
+        "q": "Is it really ad-free?",
+        "a": "Yes — 100% ad-free. No ads, no in-app purchases hiding behind the content, no third-party data collection. Analytics are privacy-friendly and never identify your child."
+      },
+      {
+        "q": "What does it cost?",
+        "a": "The app is free to download and the Pets category is free forever. The Full Version is a single one-time payment on the App Store; the exact price depends on your country. No subscription, ever."
+      },
+      {
+        "q": "How many languages are there?",
+        "a": "24 languages, across the whole app: the names, the sounds and the narration all follow your child's device language. It is rare at this price point in the toddler segment."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "Yes. Sounds and clips are cached on the device, so it works on a plane, a train or anywhere without a connection."
+      },
+      {
+        "q": "Is my child's data safe?",
+        "a": "SonicSnap is Made for Kids. There is no account, no personal data and no tracking that follows your child. What happens on the screen stays on the screen."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Their first words",
+    "heading_b": "start here.",
+    "sub": "Free to download. Pets is free, always. One payment unlocks everything.",
+    "store": "Download on the App Store",
+    "age": "Made for Kids · Ages 1–2 · 100% ad-free",
+    "alt": "The SonicSnap app icon: a friendly fox on teal"
+  },
+  "footer": {
+    "statement": "SonicSnap is made by 12F, for families.",
+    "legal": "Made for Kids · 100% ad-free · No account needed",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Inside",
+      "Pricing",
+      "Questions"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Get the app",
+    "rights": "© 2026 12F APS · SonicSnap"
+  }
+}
