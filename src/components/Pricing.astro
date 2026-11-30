@@ -1,0 +1,93 @@
+---
+interface Props {
+  t: Record<string, any>;
+  base: string;
+}
+const { t, base } = Astro.props;
+---
+<section class="pricing chapter-cream" id="pricing">
+  <div class="wrap">
+    <header class="pricing-head">
+      <h2>{t.pricing.heading}</h2>
+      <p class="pricing-intro">{t.pricing.intro}</p>
+    </header>
+    <div class="pricing-board">
+      <div class="price-card card-free" data-rise style="--i:0">
+        <h3 class="price-title">{t.pricing.freeTitle}</h3>
+        <ul class="price-lines">
+          {t.pricing.freeLines.map((l: string) => (
+            <li>{l}</li>
+          ))}
+        </ul>
+      </div>
+      <div class="price-card card-full" data-rise style="--i:1">
+        <h3 class="price-title">{t.pricing.unlockTitle}</h3>
+        <p class="price-note">{t.pricing.unlockPriceNote}</p>
+        <ul class="price-lines">
+          {t.pricing.unlockLines.map((l: string) => (
+            <li>{l}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+    <p class="pricing-after">{t.pricing.after}</p>
+  </div>
+</section>
+
+<style>
+  .pricing-head { max-width: 46ch; }
+  .pricing-head h2 {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4rem);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+  }
+  .pricing-intro { margin-top: 1rem; font-size: var(--step-lead); line-height: 1.4; color: var(--muted); }
+  .pricing-board {
+    margin-top: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: clamp(1rem, 3vw, 2rem);
+    align-items: stretch;
+  }
+  .price-card {
+    border-radius: var(--radius);
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .card-free { background: var(--surface); color: var(--ink); }
+  .card-full { background: #0B3B38; color: var(--bg); }
+  .price-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+  .price-note { font-size: var(--step-body); font-weight: 700; color: var(--bg); margin-top: -0.6rem; }
+  .price-lines li {
+    font-size: var(--step-body);
+    line-height: 1.5;
+    padding-block: 0.5rem;
+    border-bottom: 2px solid color-mix(in srgb, currentColor 18%, transparent);
+  }
+  .price-lines li:last-child { border-bottom: 0; }
+  .pricing-after {
+    margin-top: 2.4rem;
+    margin-inline: auto;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1.2rem, 1rem + 1.4vw, 1.8rem);
+    letter-spacing: -0.02em;
+    max-width: 44ch;
+    text-align: center;
+    padding-bottom: 1rem;
+  }
+  .pricing { padding-bottom: calc(var(--section) * 1.1); }
+  @media (max-width: 44em) {
+    .pricing-board { grid-template-columns: 1fr; }
+  }
+</style>

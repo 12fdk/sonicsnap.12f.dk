@@ -1,0 +1,166 @@
+---
+import { APP_STORE_URL } from '../data/content';
+interface Props {
+  t: Record<string, any>;
+  base: string;
+}
+const { t, base } = Astro.props;
+---
+<section class="hero" data-reveal>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="hero-standfirst" data-rise style="--i:0">{t.hero.standfirst}</p>
+      <h1 class="hero-title">
+        <span class="line" data-rise style="--i:1">{t.hero.title_a}</span>
+        <span class="line accent-line" data-rise style="--i:2">{t.hero.title_b}</span>
+      </h1>
+      <div class="hero-actions" data-rise style="--i:3">
+        <a class="button hero-cta" href={APP_STORE_URL}>
+          <img src={`${base}/img/icon.png`} alt="" width="26" height="26" loading="eager" />
+          {t.cta.store}
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual" data-rise style="--i:1">
+      <div class="hero-phone" data-ui>
+        <div class="hero-film">
+          <video class="hero-film-video" autoplay muted loop playsinline poster={`${base}/img/poster.jpg`} preload="metadata">
+            <source src={`${base}/launch/LaunchFilm.mp4`} type="video/mp4" />
+          </video>
+          <img class="hero-film-poster" src={`${base}/img/poster.jpg`} alt="" width="300" height="300" loading="eager" />
+        </div>
+        <div class="hero-samples">
+          <figure>
+            <img src={`${base}/img/items/dog.png`} alt={t.intro.photoAlt} width="400" height="400" loading="eager" />
+            <figcaption>{t.showcaseItems.dog}</figcaption>
+          </figure>
+          <figure>
+            <img src={`${base}/img/items/lion.png`} alt={t.features.rows[2].alt} width="400" height="400" loading="lazy" />
+            <figcaption>{t.showcaseItems.lion}</figcaption>
+          </figure>
+          <figure>
+            <img src={`${base}/img/items/ambulance.png`} alt={t.showcase.note} width="400" height="400" loading="lazy" />
+            <figcaption>{t.showcaseItems.ambulance}</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero { background: var(--bg); padding-block: calc(var(--section) * 0.5); }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: stretch;
+  }
+  .hero-visual { display: flex; }
+  .hero-phone { flex: 1; justify-content: center; }
+  .hero-standfirst {
+    font-size: var(--step-lead);
+    line-height: 1.3;
+    max-width: 28ch;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .hero-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: var(--step-display);
+    line-height: 0.96;
+    letter-spacing: -0.035em;
+    margin-top: 0.9rem;
+    white-space: pre-line;
+  }
+  .hero-title .line { display: block; }
+  .accent-line { color: var(--accent); }
+  .hero-actions {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    align-items: flex-start;
+  }
+  .hero-cta { min-height: 3.4rem; padding: 0 1.6rem; font-size: 1.05rem; }
+  .hero-visual { min-width: 0; }
+  .hero-phone {
+    background: #156F6A;
+    border-radius: calc(var(--radius) * 1.6);
+    padding: clamp(1.2rem, 2.8vw, 2rem);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1.2rem;
+    color: var(--cream-on-teal);
+  }
+  .hero-phone > * { width: 100%; }
+  .hero-app-icon {
+    width: clamp(96px, 16vw, 168px);
+    height: auto;
+    border-radius: 24%;
+  }
+  .hero-film {
+    width: 100%;
+    max-width: 220px;
+    margin-inline: auto;
+    aspect-ratio: 1;
+    border-radius: 18%;
+    overflow: hidden;
+    background: var(--teal-dark);
+    flex: 0 0 auto;
+  }
+  .hero-film-video,
+  .hero-film-poster {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-film { position: relative; }
+  .hero-film-poster { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-film-video { display: none; }
+    .hero-film-poster { display: block; }
+  }
+  .hero-samples {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(8px, 1.6vw, 14px);
+    width: 100%;
+    flex: 1;
+  }
+  .hero-samples figure { margin: 0; min-width: 0; }
+  .hero-samples img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 14px;
+    background: var(--bg);
+  }
+  .hero-samples figcaption {
+    margin-top: 0.4rem;
+    text-align: center;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--cream-on-teal);
+    
+  }
+  .hero-visual-note {
+    font-size: var(--step-small);
+    font-weight: 600;
+    text-align: center;
+    max-width: 26ch;
+    color: #CFE7E4;
+    
+  }
+  @media (max-width: 48em) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-visual { order: -1; }
+    .hero-standfirst { max-width: none; }
+    .hero { padding-bottom: calc(var(--section) * 0.9); }
+  }
+</style>

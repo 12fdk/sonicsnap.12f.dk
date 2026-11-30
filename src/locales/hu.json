@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Kutya",
+    "cat": "Macskák",
+    "canary": "Kanária",
+    "bunny": "Nyúl",
+    "bear": "Medve",
+    "bees-sea": "Majomok",
+    "lion": "Ország",
+    "ants": "Kutyák",
+    "dolphin": "Delfin",
+    "jellyfish": "Máj",
+    "crab": "Rák",
+    "ambulance": "Mentő",
+    "bike": "Bicikli",
+    "boat": "Csónak",
+    "banjo": "Banco",
+    "cello": "Cello",
+    "clarinet": "Klarinét",
+    "soccer": "Labdarúgás",
+    "badminton": "Badminton",
+    "basketball": "Kosárlabda",
+    "beach": "Part",
+    "circus": "Cirkusz",
+    "city": "Város",
+    "dragon": "Sárkány",
+    "unicorn": "Egyszarvú",
+    "Phoenix": "Fenyi"
+  },
+  "lang": "hu",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Kisgyerek Tanulás — Első szavak 1–2 éveseknek",
+    "description": "A SonicSnap a 1–2 éves gyermek kíváncsiságát alakítja át első szavakká: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang 24 nyelven. 100% reklámentes, előfizetés nélkül, egyszeri feloldás."
+  },
+  "nav": {
+    "inside": "Belül",
+    "pricing": "Árak",
+    "questions": "Kérdések",
+    "download": "Töltsd le az alkalmazást",
+    "aria": "Fő navigáció"
+  },
+  "hero": {
+    "standfirst": "Képernyőidő-alkalmazás, amelyet a csecsemőd szeretni fog, és amelyben valóban megbízhatsz — hirdetésmentes, előfizetés nélkül",
+    "title_a": "Első szavak\n",
+    "title_b": "24 nyelven"
+  },
+  "intro": {
+    "slogan_a": "Egy kis képernyő.",
+    "slogan_b": "Sok első szó.",
+    "word": "1–2",
+    "photoAlt": "Egy kiskutya, az egyik állat, amelyet a kisgyereked hallhat és elnevezhet",
+    "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Offline is működik, kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
+  },
+  "features": {
+    "heading": "Kicsi kezekre készült",
+    "rows": [
+      {
+        "title": "Valódi hangok, valódi klippek",
+        "lines": [
+          "Minden állat, jármű és hangszár valódi hangját szólaltatja meg",
+          "A rövid klipek mozgásban, füttyögve, dühöngve vagy játszadozva mutatják",
+          "Egy tiszta, barátságos hang kimondja a nevet",
+          "Nyomd meg, hogy újra hallgasd, akárhányszor is akarod"
+        ],
+        "alt": "Egy focilabda, az egyik dolog, amely valódi hangot szólaltat meg az alkalmazásban"
+      },
+      {
+        "title": "Tíz hétköznapi világ kategóriája",
+        "lines": [
+          "Háziállatok, mezőgazdasági állatok és vadon élő állatok",
+          "Járművek, tengeri állatok és sport",
+          "Hangszerek, helyek és hétköznapi tárgyak",
+          "137 dolog a felfedezéshez, újak folyamatosan érkeznek"
+        ],
+        "alt": "Egy delfin, az egyik tengeri állat az alkalmazásban"
+      },
+      {
+        "title": "A saját nyelveden",
+        "lines": [
+          "A nevek, a hangok és a narráció követik a gyermeked eszközének nyelvét",
+          "Az egész alkalmazás ugyanazt a 24 nyelvet beszéli",
+          "Kitűnő két házas családoknak, és másodnyelvet tanuló gyerekeknek"
+        ],
+        "alt": "Egy oroszlán, az egyik vadon élő állat az alkalmazásban"
+      },
+      {
+        "title": "Csatlakozás nélkül is működik",
+        "lines": [
+          "A hangok és a klipek magukért letöltenek",
+          "Egy repülőút, egy vonathúzás vagy egy csendes délután – nincs szükség Wi-Fire",
+          "Az alkalmazás bárhová mész, ott folytatja a működést"
+        ],
+        "alt": "Egy hajó, az egyik jármű az alkalmazásban"
+      }
+    ],
+    "closer": "Így a csemete képernyyőideje jól eltöltött idő lesz."
+  },
+  "showcase": {
+    "stageAlt": "Ami a csecsemődnek az alkalmazásban jelenik meg",
+    "note": "Ez a valós alkalmazás, valós tartalommal.",
+    "heading": "Az alkalmazásból",
+    "indexAria": "Válassz kategóriát"
+  },
+  "pricing": {
+    "heading": "Egy fizetés. Örökké tevé.",
+    "intro": "Ebben az alkalmazásban egy fizetés van, és csak akkor hajtod végre, ha szeretnéd. Minden más olyan egyszerű, amennyire csak lehet:",
+    "freeTitle": "Ingyenesen kezdd",
+    "freeLines": [
+      "Az Háziállatok kategória mindig ingyenes",
+      "Néhány elem minden más kategóriából, ingyenes",
+      "Nincs fiók, nincs reklám, nincs pop-up",
+      "Biztos egyedül is, vagy felügyeleted alatt"
+    ],
+    "unlockTitle": "Teljes Verzió",
+    "unlockPriceNote": "egyszeri vásárlás",
+    "unlockLines": [
+      "Minden kategória és mind a 137 elem feloldva",
+      "Új tartalom, ahogy hozzáadják – belefoglalva, örökre",
+      "Családi megosztás: az egész család, egy vásárlás",
+      "A vásárlásokat egy egyszerű felnőtt-ellenőrzés védi"
+    ],
+    "after": "Nincs előfizetés. Nincs alkalmazáson belüli reklám. Nincs elrejtett fizetési fal később.",
+    "freeTag": "Ingyenes indulás",
+    "unlockTag": "Egyszeri"
+  },
+  "proof": {
+    "caption": "Az alkalmazás mindezeket a nyelveket beszéli, és a szavai folyamatosan jönnek.",
+    "names": [
+      "arab",
+      "cseh",
+      "dán",
+      "német",
+      "görög",
+      "angol",
+      "spanyol",
+      "finn",
+      "francia",
+      "héber",
+      "horvát",
+      "magyar",
+      "olasz",
+      "japán",
+      "koreai",
+      "holland",
+      "norvég",
+      "lengyel",
+      "portugál",
+      "szlovák",
+      "svéd",
+      "thai",
+      "török",
+      "kínai"
+    ],
+    "aria": "Az alkalmazás 24 nyelve",
+    "heading": "Anyanyelveden"
+  },
+  "faq": {
+    "heading": "Kérdések, amelyeket a szülők tesznek fel",
+    "items": [
+      {
+        "q": "A kisgyerkeim egy évesek. Túl korai ez?",
+        "a": "Nem. A SonicSnap 1–2 évesekre lett tervezve, nagy képekkel, egy dologgal képernyőre, és navigálási menük nélkül. Az App Store-on Made for Kids, és az egész alkalmazás egy ilyen korú gyerek körül épül fel."
+      },
+      {
+        "q": "Van előfizetés?",
+        "a": "Nem. Egyszer fizetsz a Teljes Verzióért, és örökké a tiéd. Nincs előfizetés, nincs havidíj, és megoszthatod az egész családdal a Családi megosztáson keresztül."
+      },
+      {
+        "q": "Tényleg reklámentes?",
+        "a": "Igen – 100% reklámentes. Nincs reklám, nincs rejtett alkalmazáson belüli vásárlás a tartalom mögött, nincs harmadik féltől származó adategyűjtés. Az elemzés magánélet-barát és soha nem azonosítja a gyermeked."
+      },
+      {
+        "q": "Mennyibe kerül?",
+        "a": "Az alkalmazás letöltése ingyenes, és az Háziállatok kategória örökre ingyenes. A Teljes Verzió egy egyszeri fizetés az App Store-ban; a pontos ár az országodtól függ. Soha nincs előfizetés."
+      },
+      {
+        "q": "Hány nyelv van?",
+        "a": "24 nyelv, az egész alkalmazáson át: a nevek, a hangok és a narráció mind követik a gyermeked eszközének nyelvét. A csecsemősegmentben ebben az árkategóriában ritka."
+      },
+      {
+        "q": "Offline is működik?",
+        "a": "Igen. A hangok és a klipek eszközön tárolódnak, ezért repülőn, vonaton vagy bármilyen csatlakozás nélkül is működik."
+      },
+      {
+        "q": "Biztonságos a gyermekem adata?",
+        "a": "A SonicSnap Made for Kids. Nincs fiók, nincs személyes adat, nincs a gyermekedet követő követés. Ami a képernyőn történik, a képernyőn marad."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Az ő első szavai",
+    "heading_b": "itt kezdenek.",
+    "sub": "Ingyenesen letölthető. Az Háziállatok mindig ingyenes. Egy fizetés mindent felold.",
+    "store": "Letöltés az App Store-ból",
+    "age": "Made for Kids · 1–2 évesek · 100% reklámentes",
+    "alt": "A SonicSnap alkalmazás ikonja: egy barátságos rók a teal színben"
+  },
+  "footer": {
+    "statement": "A SonicSnap-et a 12F készítette, családok számára.",
+    "legal": "Made for Kids · 100% reklámentes · Fiók nem szükséges",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Belül",
+      "Árak",
+      "Kérdések"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Töltsd le az alkalmazást",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "A nyelveden",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Háziállatok",
+    "farm": "Ivállatok",
+    "wild": "Vadállatok",
+    "sea": "Tengeri állatok",
+    "vehicles": "Járművek",
+    "instruments": "Hangszerek",
+    "places": "Helyek",
+    "sport": "Sport",
+    "items": "Együttes",
+    "fantasy": "Fantázia"
+  },
+  "skip": "Ugrás a tartalomra"
+}

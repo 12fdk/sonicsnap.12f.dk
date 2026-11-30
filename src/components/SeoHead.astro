@@ -1,0 +1,37 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  locale: string;
+  canonical: string;
+  image?: string;
+  jsonLd?: string;
+}
+const { title, description, locale, canonical, image = '/img/og.jpg', jsonLd } = Astro.props;
+const SITE = 'https://sonicsnap.12f.dk';
+// hreflang set: 22 site locales (en is x-default and at /)
+const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
+const href = (l: string) => l === 'en' ? `${SITE}/` : `${SITE}/${l}/`;
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{locales.map((l) => (
+  <link rel="alternate" hreflang={l === 'en' ? 'x-default' : l} href={href(l)} />
+))}
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SonicSnap" />
+<meta property="og:locale" content={locale === 'en' ? 'en_US' : locale} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={`${SITE}${image}`} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={`${SITE}${image}`} />
+{jsonLd && <script type="application/ld+json" set:html={jsonLd} />}

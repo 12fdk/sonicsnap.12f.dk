@@ -1,0 +1,60 @@
+---
+interface Props {
+  t: Record<string, any>;
+  base: string;
+}
+const { t, base } = Astro.props;
+---
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href={`${base}/`} aria-label="SonicSnap">
+      <img src={`${base}/img/icon.png`} alt="" width="34" height="34" loading="eager" />
+      <span class="brand-name">SonicSnap</span>
+    </a>
+    <nav class="head-nav" aria-label={t.nav.aria}>
+      <a class="link" href={`${base}/#inside`}>{t.nav.inside}</a>
+      <a class="link" href={`${base}/#pricing`}>{t.nav.pricing}</a>
+      <a class="link" href={`${base}/#questions`}>{t.nav.questions}</a>
+    </nav>
+    <a class="button head-cta" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364">
+      <img src={`${base}/img/icon.png`} alt="" width="20" height="20" loading="lazy" />
+      {t.nav.download}
+    </a>
+  </div>
+</header>
+
+<style>
+  .site-head {
+    background: var(--bg);
+    z-index: 40;
+    border-bottom: 2px solid var(--surface);
+  }
+  .head-row {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    min-height: 3.5rem;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.15rem;
+    letter-spacing: -0.02em;
+  }
+  .brand img { border-radius: 8px; }
+  .head-nav {
+    display: flex;
+    gap: 1.4rem;
+    margin-inline-start: auto;
+  }
+  .head-nav .link { font-size: var(--step-body); }
+  .head-cta { min-height: 2.6rem; padding: 0 1rem; font-size: var(--step-small); }
+  @media (max-width: 40em) {
+    .head-nav { display: none; }
+    .head-cta { margin-inline-start: auto; }
+  }
+</style>

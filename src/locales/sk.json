@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Pes",
+    "cat": "Mačka",
+    "canary": "Kanári",
+    "bunny": "Králik",
+    "bear": "Medveď",
+    "bees-sea": "Včely",
+    "lion": "Lev",
+    "ants": "Mravce",
+    "dolphin": "Delfín",
+    "jellyfish": "Medúza",
+    "crab": "Rak",
+    "ambulance": "Záchranná služba",
+    "bike": "Kolo",
+    "boat": "Loď",
+    "banjo": "Banjo",
+    "cello": "Violončelo",
+    "clarinet": "Klarinet",
+    "soccer": "Futbal",
+    "badminton": "Badminton",
+    "basketball": "Košik",
+    "beach": "Pláž",
+    "circus": "Cirkus",
+    "city": "Mesto",
+    "dragon": "Drak",
+    "unicorn": "Jednorožec",
+    "Phoenix": "Fénix"
+  },
+  "lang": "sk",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Učenie pre Batolatá — Prvé slová pre deti 1–2",
+    "description": "SonicSnap premieňa zvedavosť vášho 1–2 ročného dieťaťa na prvé slová: skutočné zvuky, skutočné videoklipty a jasný priateľský hlas v 24 jazykoch. 100 % bez reklám, bez predplatného, jednorazové odomknutie."
+  },
+  "nav": {
+    "inside": "Uvnútri",
+    "pricing": "Cenník",
+    "questions": "Otázky",
+    "download": "Stiahnuť aplikáciu",
+    "aria": "Hlavná navigácia"
+  },
+  "hero": {
+    "standfirst": "Aplikácia na obrazovkový čas, ktorú vaše batole bude milovať a na ktorú budete naozaj veriť — bez reklám, bez predplatného",
+    "title_a": "Prvé slová\n",
+    "title_b": "v 24 jazykoch"
+  },
+  "intro": {
+    "slogan_a": "Malá obrazovka.",
+    "slogan_b": "Veľa prvých slov.",
+    "word": "1–2",
+    "photoAlt": "Cvak, jedno zo zvierat, ktoré vaše batole môže počuť a pomenovať",
+    "lede": "Väčšina aplikácií pre tento vek je plná reklám, účtov a predplatného, ktoré nie sú určené pre jednoročné dieťa. SonicSnap je naopak: skutočné zvuky, skutočné videoklipty a jasný, priateľský hlas, ktorý pomenúva všetko, na čo vaše dieťa zatlačí – zvieratá, dopravné prostriedky, hudobné nástroje a mnoho ďalšieho. Žiadne reklamy. Žiadny účet. Jedna malá platba odomkne všetko, navždy a môžete ju zdieľať s celou rodinou. Funguje offline, je navrhnutá pre malé ruky a kategória Domáce zvieratá je zadarmo, vždy. Vy rozhodujete, kedy sa čas pred obrazovkou oplatí – s SonicSnapom sa naozaj oplatí."
+  },
+  "features": {
+    "heading": "Navrhnuté pre malé ruky",
+    "rows": [
+      {
+        "title": "Skutočné zvuky, skutočné klipy",
+        "lines": [
+          "Každé zviera, dopravný prostriedok a hudobný nástroj prehráva svoj skutočný zvuk",
+          "Krátke klipy ukazujú pohyb, bubí, raje alebo hrá",
+          "Jasný, priateľský hlas pomenúva",
+          "Kliknutím počúvate znova, koľkokrát chcete"
+        ],
+        "alt": "Futbal, jedna z vecí, ktoré v aplikácii prehrávajú skutočný zvuk"
+      },
+      {
+        "title": "Desať kategórií bežného sveta",
+        "lines": [
+          "Domáce zvieratá, hospodárske zvieratá a divoké zvieratá",
+          "Dopravné prostriedky, morské zvieratá a šport",
+          "Hudobné nástroje, miesta a predmety z každodenného života",
+          "137 vecí na objavenie, nové neustále prichádzajú"
+        ],
+        "alt": "Delfín, jedno z morských zvierat v aplikácii"
+      },
+      {
+        "title": "Vo vašom vlastnom jazyku",
+        "lines": [
+          "Názvy, zvuky a rozprávajúci hlas sledujú jazyk zariadenia vášho dieťaťa",
+          "Celá aplikácia hovorí tých istých 24 jazykov",
+          "Skvelé pre rodiny v dvoch domácnostiach a pre deti, ktoré sa učia druhý jazyk"
+        ],
+        "alt": "Lev, jedno z divokých zvierat v aplikácii"
+      },
+      {
+        "title": "Funguje bez akéhokoľvek pripojenia",
+        "lines": [
+          "Zvuky a klipy sa pre vás stiahnu",
+          "Letadlo, vlak alebo pokojné popoludnie – žiadne Wi-Fi nie je potrebné",
+          "Aplikácia ďalej funguje kamkoľvek pôjdete"
+        ],
+        "alt": "Lod, jeden z dopravných prostriedkov v aplikácii"
+      }
+    ],
+    "closer": "Aby bol čas pred obrazovkou vášho drobčeka dobre stratený."
+  },
+  "showcase": {
+    "stageAlt": "Čo vaše batole uvidí v aplikácii",
+    "note": "Toto je skutočná aplikácia so skutočným obsahom.",
+    "heading": "V aplikácii",
+    "indexAria": "Vyberte kategóriu"
+  },
+  "pricing": {
+    "heading": "Jedna platba. Vaša navždy.",
+    "intro": "V tejto aplikácii je len jedna platba a spravíte ju len, keď budete chcieť. Všetko ostatné je čo najjednoduchšie:",
+    "freeTitle": "Zadarmo na začiatku",
+    "freeLines": [
+      "Kategória Domáce zvieratá je zadarmo, vždy",
+      "Pár položiek z každej ďalšej kategórie, zadarmo",
+      "Žiadny účet, žiadne reklamy, žiadne pop-up okná",
+      "Bezpečné samo alebo pod vaším dohľadom"
+    ],
+    "unlockTitle": "Plná verzia",
+    "unlockPriceNote": "jednorazový nákup",
+    "unlockLines": [
+      "Všetky kategórie a všetkých 137 položiek odomknutých",
+      "Nový obsah, keď sa pridáva – zahrnuté, navždy",
+      "Zdieľanie v rodine: celá rodina, jeden nákup",
+      "Nákupy sú chránené jednoduchou kontrolou len pre dospelých"
+    ],
+    "after": "Žiadne predplatné. Žiadne reklamy v aplikácii. Žiadne skryté platobné steny neskôr.",
+    "freeTag": "Začni zadarmo",
+    "unlockTag": "Jednorázové"
+  },
+  "proof": {
+    "caption": "Aplikácia hovorí všetky tieto jazyky a jej slová neustále prichádzajú.",
+    "names": [
+      "arabčina",
+      "čeština",
+      "dánčina",
+      "nemčina",
+      "gréčtina",
+      "angličtina",
+      "španielčina",
+      "finčina",
+      "francúzština",
+      "hebrejčina",
+      "chorvátčina",
+      "maďarčina",
+      "taliančina",
+      "japončina",
+      "kórejčina",
+      "holandčina",
+      "nórčina",
+      "poľština",
+      "portugalčina",
+      "slovenčina",
+      "švédčina",
+      "thajčina",
+      "turečtina",
+      "čínština"
+    ],
+    "aria": "24 jazykov aplikácie",
+    "heading": "Po vášmu"
+  },
+  "faq": {
+    "heading": "Otázky, ktoré kladú rodičia",
+    "items": [
+      {
+        "q": "Moje batole má rok. Je to príliš skoro?",
+        "a": "Nie. SonicSnap je navrhnutá pre deti vo veku 1–2 roky, s veľkými obrázkami, jednou vecou na obrazovku a bez ponúk, po ktorých by ste sa museli pohybovať. Je to Made for Kids v App Store a celá aplikácia je postavená okolo dieťaťa tohto veku."
+      },
+      {
+        "q": "Existuje nejaké predplatné?",
+        "a": "Nie. Zaplatíte raz za Plnú verziu a budete jej vlastník navždy. Žiadne predplatné a žiadne mesačné poplatky a môžete ju zdieľať s celou rodinou cez Zdieľanie v rodine."
+      },
+      {
+        "q": "Je naozaj bez reklám?",
+        "a": "Áno – 100 % bez reklám. Žiadne reklamy, žiadne nákupy v aplikácii skryté za obsahom, žiadne zberanie údajov tretími stranami. Analýza je rešpektujúca súkromie a nikdy neidentifikuje vaše dieťa."
+      },
+      {
+        "q": "Koľko to stojí?",
+        "a": "Stiahnuť aplikáciu je zadarmo a kategória Domáce zvieratá je navždy zadarmo. Plná verzia je jednorazová platba v App Store; presná cena závisí od vašej krajiny. Žiadne predplatné, nikdy."
+      },
+      {
+        "q": "Koľko je jazykov?",
+        "a": "24 jazykov naprieč celou aplikáciou: názvy, zvuky i rozprávajúci hlas vždy sledujú jazyk zariadenia vášho dieťaťa. V segmente batolat v tejto cenovej kategórii je to vzácne."
+      },
+      {
+        "q": "Funguje offline?",
+        "a": "Áno. Zvuky a klipy sú uložené na zariadení, takže funguje v lietadle, vo vlaku alebo kdekoľvek bez pripojenia."
+      },
+      {
+        "q": "Sú údaje môjho dieťaťa v bezpečí?",
+        "a": "SonicSnap je Made for Kids. Žiadny účet, žiadne osobné údaje a žiadne sledovanie, ktoré by nasledovalo vaše dieťa. Čo sa stane na obrazovke, zostane na obrazovke."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Ich prvé slová",
+    "heading_b": "začínajú tu.",
+    "sub": "Stiahnuť zadarmo. Domáce zvieratá sú vždy zadarmo. Jedna platba odomkne všetko.",
+    "store": "Stiahnuť v App Store",
+    "age": "Made for Kids · 1–2 roky · 100 % bez reklám",
+    "alt": "Ikona aplikácie SonicSnap: priateľská líška na tealovej farbe"
+  },
+  "footer": {
+    "statement": "SonicSnap vytvoril 12F, pre rodiny.",
+    "legal": "Made for Kids · 100 % bez reklám · Bez potreby účtu",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Uvnútri",
+      "Cenník",
+      "Otázky"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Stiahnuť aplikáciu",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Po vášom jazyku",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Domáce zvieratá",
+    "farm": "Zvieratá na farme",
+    "wild": "Divoké zvieratá",
+    "sea": "Morské zvieratá",
+    "vehicles": "Dopravné prostriedky",
+    "instruments": "Hudobné nástroje",
+    "places": "Miesta",
+    "sport": "Šport",
+    "items": "Predmety",
+    "fantasy": "Fantázia"
+  },
+  "skip": "Prejsť na obsah"
+}

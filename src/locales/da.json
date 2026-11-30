@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Hund",
+    "cat": "Kat",
+    "canary": "Kanalil",
+    "bunny": "Kanin",
+    "bear": "Bjorn",
+    "bees-sea": "Bier",
+    "lion": "Løve",
+    "ants": "Myrer",
+    "dolphin": "Delfin",
+    "jellyfish": "Mandeldrager",
+    "crab": "Krabbe",
+    "ambulance": "Ambulanc",
+    "bike": "Cykel",
+    "boat": "Båd",
+    "banjo": "Banjo",
+    "cello": "Cello",
+    "clarinet": "Klarinet",
+    "soccer": "Fodbold",
+    "badminton": "Badminton",
+    "basketball": "Basketbold",
+    "beach": "Strand",
+    "circus": "Cirkus",
+    "city": "By",
+    "dragon": "Drage",
+    "unicorn": "Enkornet",
+    "Phoenix": "Phoenix"
+  },
+  "lang": "da",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Læring til småbørn — Første ord til børn 1–2",
+    "description": "SonicSnap gør dit 1–2 åriges nysgerrighed om til første ord: rigtige lyde, rigtige videoklips og en klar, venlig stemme på 24 sprog. 100% reklamefri, ingen abonnement, engangsbetaling."
+  },
+  "nav": {
+    "inside": "Indhold",
+    "pricing": "Priser",
+    "questions": "Spørgsmål",
+    "download": "Hent appen",
+    "aria": "Hovednavigation"
+  },
+  "hero": {
+    "standfirst": "En skærm-tids-app, dit barn vil elske — og du faktisk vil stole på — ingen annoncer og ingen abonnementer",
+    "title_a": "Første ord\n",
+    "title_b": "på 24 sprog"
+  },
+  "intro": {
+    "slogan_a": "En lille skærm.",
+    "slogan_b": "Mange første ord.",
+    "word": "1–2",
+    "photoAlt": "En valp, ét af de dyr, dit barn kan høre og give navn på",
+    "lede": "De fleste apps til denne alder er fulde af reklamer, konti og abonnementer, der ikke er tilrettelagt til et ét-årigt barn. SonicSnap er det modsatte: rigtige lyde, rigtige videoklips og en klar, venlig stemme, der siger navnet på alt, hvad dit barn trykker på — dyr, køretøjer, instrumenter og meget mere. Ingen reklamer. Ingen konto. Én lille betaling låser alt op for altid, og du kan dele den med hele familien. Den virker offline, den er lavet til små hænder, og kæledyr-kategorien er gratis — altid. Det er dig, der bestemmer, hvornår skærm-tid er det værd — med SonicSnap er det faktisk det."
+  },
+  "features": {
+    "heading": "Lavet til små hænder",
+    "rows": [
+      {
+        "title": "Rigtige lyde, rigtige klips",
+        "lines": [
+          "Hvert dyr, køretøj og instrument spiller sin rigtige lyd",
+          "Korte klips viser det, mens det bevæger sig, tuten, brøler eller spiller",
+          "En klar, venlig stemme siger navnet",
+          "Tryk for at høre det igen — så mange gange, du vil"
+        ],
+        "alt": "En bold, ét af tingene, der spiller en rigtig lyd i appen"
+      },
+      {
+        "title": "Ti kategorier af hverdagens verden",
+        "lines": [
+          "Kæledyr, farmedyr og vilde dyr",
+          "Køretøjer, havdyr og sport",
+          "Instrumenter, steder og hverdagsgenstande",
+          "137 ting at opdage — nye kommer løbende"
+        ],
+        "alt": "En delfin, ét af havdyrterne i appen"
+      },
+      {
+        "title": "På dit eget sprog",
+        "lines": [
+          "Navne, lyde og tale følger dit barns enheds sprog",
+          "Hele appen taler de samme 24 sprog",
+          "Fantastisk til to-bolig-familier og børn, der lærer et andet sprog"
+        ],
+        "alt": "En løve, ét af de vilde dyr i appen"
+      },
+      {
+        "title": "Virker helt uden forbindelse",
+        "lines": [
+          "Lyde og klips hentes ned til dig",
+          "En flyvning, en togrejse eller en rolig eftermiddag — ingen Wi-Fi nødvendig",
+          "Appen fortsætter med at virke, hvor end du er"
+        ],
+        "alt": "En båd, ét af køretøjerne i appen"
+      }
+    ],
+    "closer": "Så skærmtiden, din toddler får, bliver tid godt brugt."
+  },
+  "showcase": {
+    "stageAlt": "Hvad dit barn ser i appen",
+    "note": "Dette er den rigtige app med rigtigt indhold.",
+    "heading": "Inde i appen",
+    "indexAria": "Vælg en kategori"
+  },
+  "pricing": {
+    "heading": "Én betaling. Din for altid.",
+    "intro": "Der er én betaling i appen, og du foretager den først, når du selv vil. Alt andet er så enkelt, det kan blive:",
+    "freeTitle": "Gratis i starten",
+    "freeLines": [
+      "Kæledyr-kategorien er gratis — altid",
+      "Få genstande fra hver anden kategori er gratis",
+      "Ingen konto, ingen reklamer, ingen pop-ups",
+      "Sikkert alene eller med dig til stede"
+    ],
+    "unlockTitle": "Fuld udgave",
+    "unlockPriceNote": "engangsbetaling",
+    "unlockLines": [
+      "Alle kategorier og alle 137 genstande låst op",
+      "Nyt indhold, når det tilføjes — med for livet",
+      "Family Sharing: hele familien, én betaling",
+      "Køb er beskyttet af en simpel voksenkontrol"
+    ],
+    "after": "Intet abonnement. Ingen reklamer i appen. Ingen skjulte betalingsmur senere.",
+    "freeTag": "Gratis i gang",
+    "unlockTag": "Engangsbetaling"
+  },
+  "proof": {
+    "caption": "Appen taler alle disse sprog — og ordene fortsætter med at komme.",
+    "names": [
+      "arabisk",
+      "tjekkisk",
+      "dansk",
+      "tysk",
+      "græsk",
+      "engelsk",
+      "spansk",
+      "finsk",
+      "fransk",
+      "hebræisk",
+      "kroatisk",
+      "ungarsk",
+      "italiensk",
+      "japansk",
+      "koreansk",
+      "nederlandsk",
+      "norsk",
+      "polsk",
+      "portugisisk",
+      "slovakisk",
+      "svensk",
+      "thailandsk",
+      "tyrkisk",
+      "kinesisk"
+    ],
+    "aria": "De 24 sprog appen taler",
+    "heading": "På dit sprog"
+  },
+  "faq": {
+    "heading": "Spørgsmål, forældre stiller",
+    "items": [
+      {
+        "q": "Mit barn er ét. Er det for tidligt?",
+        "a": "Nej. SonicSnap er lavet til 1–2 årige med store billeder, én ting pr. skærm og ingen menuer at navigere i. Appen er \"Made for Kids\" på App Store, og hele appen er bygget op om børn i denne alder."
+      },
+      {
+        "q": "Er der et abonnement?",
+        "a": "Nej. Du betaler én gang for den fulde udgave og ejer den for altid. Der er intet abonnement og ingen månedlig afgift, og du kan dele den med hele familien gennem Family Sharing."
+      },
+      {
+        "q": "Er den virkelig reklamefri?",
+        "a": "Ja — 100% reklamefri. Ingen reklamer, ingen indkøb gemt bag indholdet, ingen tredjeparts dataindsamling. Analytik er privatlivsvenskabelig og identificerer aldrig dit barn."
+      },
+      {
+        "q": "Hvor meget koster det?",
+        "a": "Appen er gratis at hente, og kæledyr-kategorien er gratis for altid. Den fulde udgave er én enkelt engangsbetaling i App Store; den præcise pris afhænger af dit land. Intet abonnement — aldrig."
+      },
+      {
+        "q": "Hvor mange sprog er der?",
+        "a": "24 sprog i hele appen: navne, lyde og tale følger alle dit barns enheds sprog. Det er sjældent i småbørnssegmentet til den pris."
+      },
+      {
+        "q": "Virker den offline?",
+        "a": "Ja. Lyde og klips gemmes på enheden, så den virker på en fly, et tog eller hvor end det er uden forbindelse."
+      },
+      {
+        "q": "Er mit barns data sikre?",
+        "a": "SonicSnap er Made for Kids. Der er ingen konto, ingen personlige data og ingen sporning, der følger dit barn. Det, der sker på skærmen, bliver på skærmen."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Deres første ord",
+    "heading_b": "starter her.",
+    "sub": "Gratis at hente. Kæledyr er gratis — altid. Én betaling låser alt op.",
+    "store": "Hent i App Store",
+    "age": "Made for Kids · Alder 1–2 · 100% reklamefri",
+    "alt": "SonicSnap app-ikon: en venlig rev på teal-grøn"
+  },
+  "footer": {
+    "statement": "SonicSnap er lavet af 12F, til familier.",
+    "legal": "Made for Kids · 100% reklamefri · Ingen konto nødvendig",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Indhold",
+      "Priser",
+      "Spørgsmål"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Hent appen",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "På dit sprog",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Kæledyr",
+    "farm": "Landdyr",
+    "wild": "Vilde dyr",
+    "sea": "Havdyr",
+    "vehicles": "Køretøjer",
+    "instruments": "Instrumenter",
+    "places": "Steder",
+    "sport": "Sport",
+    "items": "Ting",
+    "fantasy": "Fantasi"
+  },
+  "skip": "Spring til indhold"
+}

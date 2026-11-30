@@ -1,0 +1,62 @@
+---
+interface Props {
+  t: Record<string, any>;
+  base: string;
+}
+const { t, base } = Astro.props;
+const names: string[] = t.proof.names ?? [];
+---
+<section class="proof">
+  <div class="wrap proof-grid">
+    <div class="proof-left">
+      <h2 class="proof-head">{t.proof.heading}</h2>
+      <p class="proof-caption">{t.proof.caption}</p>
+    </div>
+    <ul class="proof-names" aria-label={t.proof.aria}>
+      {names.map((n) => (
+        <li>{n}</li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .proof { background: var(--teal-dark); color: var(--cream-on-teal); }
+  .proof-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: start;
+  }
+  .proof-head {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem);
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+  }
+  .proof-caption {
+    margin-top: 1rem;
+    font-size: var(--step-body);
+    font-weight: 600;
+    color: #A9D3CF;
+    max-width: 34ch;
+  }
+  .proof-names {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.4rem 1.4rem;
+  }
+  .proof-names li {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.05rem, 0.9rem + 0.8vw, 1.5rem);
+    letter-spacing: -0.01em;
+    padding-block: 0.35rem;
+    border-bottom: 2px solid color-mix(in srgb, var(--cream-on-teal) 16%, transparent);
+  }
+  @media (max-width: 44em) {
+    .proof-grid { grid-template-columns: 1fr; }
+    .proof-names { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>

@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Köpek",
+    "cat": "Kedi",
+    "canary": "Kanarya",
+    "bunny": "Tavşan",
+    "bear": "Ayı",
+    "bees-sea": "Arılar",
+    "lion": "Aslan",
+    "ants": "Karınca",
+    "dolphin": "Yunus",
+    "jellyfish": "Deniz anası",
+    "crab": "Yengeç",
+    "ambulance": "Ambulans",
+    "bike": "Bisiklet",
+    "boat": "Tekne",
+    "banjo": "Banjo",
+    "cello": "Çello",
+    "clarinet": "Klarnet",
+    "soccer": "Futbol",
+    "badminton": "Badminton",
+    "basketball": "Basketbol",
+    "beach": "Plaj",
+    "circus": "Sirk",
+    "city": "Şehir",
+    "dragon": "Ejderha",
+    "unicorn": "Tekboynuzlu",
+    "Phoenix": "Yunus"
+  },
+  "lang": "tr",
+  "dir": "ltr",
+  "enName": "Türkçe",
+  "meta": {
+    "title": "SonicSnap: Bebek Öğrenme — 1-2 Yaş Çocuklar için İlk Kelimeler",
+    "description": "SonicSnap, 1-2 yaşındaki çocuğunuzun merakını ilk kelimelere dönüştürür: gerçek sesler, gerçek kısa videolar ve 24 dilde net, samimi bir ses. %100 reklamsız, abonelik yok, tek seferlik kilidi açma."
+  },
+  "nav": {
+    "inside": "İçerik",
+    "pricing": "Fiyatlandırma",
+    "questions": "Sorular",
+    "download": "Uygulamayı al",
+    "aria": "Ana gezinme"
+  },
+  "hero": {
+    "standfirst": "Bebeğinizin seveceği ve sizin gerçekten güvenebileceği bir ekran süresi uygulaması — reklamsız, abonelik yok",
+    "title_a": "İlk kelimeler\n",
+    "title_b": "24 dilde"
+  },
+  "intro": {
+    "slogan_a": "Küçük bir ekran.",
+    "slogan_b": "Çok fazla ilk kelime.",
+    "word": "1-2",
+    "photoAlt": "Bir yavru köpek, bebeğinizin duyup adlandırabileceği hayvanlardan biri",
+    "lede": "Bu yaş grubu için yapılmış çoğu uygulama reklam, hesap ve bir yaşındaki bebek için yapılmamış aboneliklerle dolu. SonicSnap tam tersi: gerçek sesler, gerçek kısa videolar ve çocuğunuzun dokunduğu her şeyin adını söyleyen net, samimi bir ses — hayvanlar, araçlar, enstrümanlar ve daha fazlası. Reklamsız. Hesap gerektirmez. Küçük bir ödeme ile her şeyi kalıcı olarak kilidi açılır ve tüm aile ile paylaşabilirsiniz. Çevrimdışı çalışır, küçük eller için tasarlanmıştır ve Evcil Hayvanlar kategorisi her zaman ücretsizdir. Ekran süresinin ne zaman değeceğini siz belirlersiniz — SonicSnap ile gerçekten değer."
+  },
+  "features": {
+    "heading": "Küçük eller için yapıldı",
+    "rows": [
+      {
+        "title": "Gerçek sesler, gerçek klipler",
+        "lines": [
+          "Her hayvan, araç ve enstrüman kendi gerçek sesini çalar",
+          "Kısa klipler onu hareket ederken, korna öterken, uluyarak ya da çalarken gösterir",
+          "Net, samimi bir ses adını söyler",
+          "İstediğiniz kadar tekrar duymak için dokunun"
+        ],
+        "alt": "Bir futbol topu, uygulamada gerçek ses çalan şeylerden biri"
+      },
+      {
+        "title": "Günlük dünyanın on kategorisi",
+        "lines": [
+          "Evcil hayvanlar, çiftlik hayvanları ve vahşi hayvanlar",
+          "Araçlar, deniz canlıları ve spor",
+          "Enstrümanlar, yerler ve günlük eşyalar",
+          "137 şey keşfedilecek, yeniler gelmeye devam ediyor"
+        ],
+        "alt": "Bir yunus, uygulamadaki deniz canlılarından biri"
+      },
+      {
+        "title": "Kendi dilinizde",
+        "lines": [
+          "İsimler, sesler ve anlatım çocuğunuzun cihaz dilini takip eder",
+          "Tüm uygulama aynı 24 dili konuşur",
+          "İki evli aileler ve ikinci dil öğrenen çocuklar için harika"
+        ],
+        "alt": "Bir aslan, uygulamadaki vahşi hayvanlardan biri"
+      },
+      {
+        "title": "Bağlantı olmadan çalışır",
+        "lines": [
+          "Sesler ve klipler sizin için indirilir",
+          "Bir uçuş, bir tren ya da sakin bir öğleden sonra — Wi-Fi gerekmez",
+          "Nereye giderseniz gidin uygulama çalışmaya devam eder"
+        ],
+        "alt": "Bir tekne, uygulamadaki araçlardan biri"
+      }
+    ],
+    "closer": "Böbeğinizin ekran süresi gerçekten iyi harcanmış bir süre olsun diye."
+  },
+  "showcase": {
+    "stageAlt": "Bebeğinizin uygulamada gördükleri",
+    "note": "Bu, gerçek içerikli gerçek uygulamadır.",
+    "heading": "Uygulama içinde",
+    "indexAria": "Bir kategori seçin"
+  },
+  "pricing": {
+    "heading": "Tek ödeme. Kalıcı olarak sizindir.",
+    "intro": "Bu uygulamada tek bir ödeme var ve sadece istediğinizde yaparsınız. Geri kalanı olabildiğince basit:",
+    "freeTitle": "Ücretsiz başlayın",
+    "freeLines": [
+      "Evcil Hayvanlar kategorisi her zaman ücretsiz",
+      "Her diğer kategoriden birkaç ürün ücretsiz",
+      "Hesap yok, reklam yok, açılır pencere yok",
+      "Yalnızken ya da siz denetlerken güvenli"
+    ],
+    "unlockTitle": "Tam Sürüm",
+    "unlockPriceNote": "tek seferlik satın alma",
+    "unlockLines": [
+      "Tüm kategoriler ve 137 ürünün tamamı açıldı",
+      "Yeni içerik eklendikçe dahil — kalıcı",
+      "Aile Paylaşımı: tüm aile, tek satın alma",
+      "Satın alma basit bir yetişkin doğrulaması ile korunur"
+    ],
+    "after": "Abonelik yok. Uygulama içi reklam yok. Sonradan gizli ödeme duvarı yok.",
+    "freeTag": "Ücretsiz başla",
+    "unlockTag": "Tek seferlik"
+  },
+  "proof": {
+    "caption": "Uygulama tüm bu dilleri konuşur ve kelimeleri gelmeye devam eder.",
+    "names": [
+      "Arapça",
+      "Çekçe",
+      "Danca",
+      "Almanca",
+      "Yunanca",
+      "İngilizce",
+      "İspanyolca",
+      "Fince",
+      "Fransızca",
+      "İbranice",
+      "Hırvatça",
+      "Macarca",
+      "İtalyanca",
+      "Japonca",
+      "Korece",
+      "Felemenkçe",
+      "Norveççe",
+      "Lehçe",
+      "Portekizce",
+      "Slovakça",
+      "İsveççe",
+      "Tayca",
+      "Türkçe",
+      "Çince (Basitleştirilmiş)"
+    ],
+    "aria": "Uygulamanın 24 dili",
+    "heading": "Dilinizde"
+  },
+  "faq": {
+    "heading": "Velilerin sorduğu sorular",
+    "items": [
+      {
+        "q": "Bebeğim bir yaşında. Bu çok erken mi?",
+        "a": "Hayır. SonicSnap, 1-2 yaş için tasarlanmıştır: büyük resimler, ekranda bir şey ve gezilecek menüler yok. App Store'da Made for Kids etiketine sahip ve tüm uygulama bu yaş grubundaki çocuğun etrafında inşa edildi."
+      },
+      {
+        "q": "Abonelik var mı?",
+        "a": "Hayır. Tam Sürüm için bir kez ödersiniz ve kalıcı olarak size aittir. Abonelik ya da aylık ücret yoktur ve Aile Paylaşımı ile tüm aile ile paylaşabilirsiniz."
+      },
+      {
+        "q": "Gerçekten reklamsız mı?",
+        "a": "Evet — %100 reklamsız. Reklam yok, içerik arkasında gizlenen uygulama içi satın alma yok, üçüncü taraf veri toplama yok. Analitik gizliliğe saygı gösterir ve asla çocuğunuzu tanımlamaz."
+      },
+      {
+        "q": "Ne kadar mal oluyor?",
+        "a": "Uygulama ücretsiz indirilebilir ve Evcil Hayvanlar kategorisi kalıcı olarak ücretsizdir. Tam Sürüm, App Store'da tek seferlik bir ödemedir; tam fiyat ülkenize bağlıdır. Asla abonelik yok."
+      },
+      {
+        "q": "Kaç dil var?",
+        "a": "Tüm uygulama boyunca 24 dil: isimler, sesler ve anlatım çocuğunuzun cihaz dilini takip eder. Bu yaş grubunda bu fiyat noktasında nadirdir."
+      },
+      {
+        "q": "Çevrimdışı çalışıyor mu?",
+        "a": "Evet. Sesler ve klipler cihaza önbelleğe alındığı için uçakta, trende ya da bağlantı olmayan her yerde çalışır."
+      },
+      {
+        "q": "Çocuğumun verileri güvende mi?",
+        "a": "SonicSnap Made for Kids'tir. Hesap, kişisel veri ya da çocuğunuzu takip eden bir izleme yoktur. Ekranda olanlar ekranda kalır."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Onun ilk kelimeleri",
+    "heading_b": "buradan başlıyor.",
+    "sub": "Ücretsiz indirilebilir. Evcil Hayvanlar her zaman ücretsiz. Tek ödeme ile her şeyin kilidi açılır.",
+    "store": "App Store'dan indir",
+    "age": "Made for Kids · 1-2 yaş · %100 reklamsız",
+    "alt": "SonicSnap uygulama simgesi: teal üzerinde dost canlısı bir tilki"
+  },
+  "footer": {
+    "statement": "SonicSnap, 12F tarafından aileler için yapılmıştır.",
+    "legal": "Made for Kids · %100 reklamsız · Hesap gerekmez",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "İçerik",
+      "Fiyatlandırma",
+      "Sorular"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Uygulamayı al",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Sizin dilinizde",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Evcil Hayvanlar",
+    "farm": "Çiftlik Hayvanları",
+    "wild": "Vahşi Hayvanlar",
+    "sea": "Deniz Hayvanları",
+    "vehicles": "Araçlar",
+    "instruments": "Enstrümanlar",
+    "places": "Yerler",
+    "sport": "Spor",
+    "items": "Eşyalar",
+    "fantasy": "Fantazi"
+  },
+  "skip": "İçeriğe atla"
+}

@@ -1,0 +1,103 @@
+---
+interface Props {
+  t: Record<string, any>;
+  base: string;
+  current: string; // current locale code
+}
+const { t, base, current } = Astro.props;
+const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
+const names: Record<string, string> = t.footer.langNames ?? {};
+const isRtl = current === 'ar' || current === 'he';
+---
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="foot-tile foot-statement">
+      <img class="foot-icon" src={`${base}/img/icon.png`} alt="" width="44" height="44" loading="lazy" />
+      <p class="foot-statement-text">{t.footer.statement}</p>
+      <p class="foot-legal">{t.footer.legal}</p>
+    </div>
+    <div class="foot-tile foot-nav">
+      <h3 class="foot-nav-title">{t.footer.navTitle}</h3>
+      <ul class="foot-nav-list">
+        <li><a class="link-plain" href={`${base}/#inside`}>{t.footer.navLinks[0]}</a></li>
+        <li><a class="link-plain" href={`${base}/#pricing`}>{t.footer.navLinks[1]}</a></li>
+        <li><a class="link-plain" href={`${base}/#questions`}>{t.footer.navLinks[2]}</a></li>
+        <li><a class="link-plain" href="mailto:{t.footer.email}">{t.footer.email}</a></li>
+      </ul>
+    </div>
+    <div class="foot-tile foot-langs">
+      <h3 class="foot-langs-title">{t.footer.langsTitle}</h3>
+      <ul class="foot-langs-list">
+        {locales.map((l) => (
+          <li>
+            {l === current
+              ? <span class="foot-lang-current">{names[l] ?? l}</span>
+              : <a class="link-plain foot-lang" href={l === 'en' ? `${base}/` : `${base}/${l}/`}>{names[l] ?? l}</a>}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <div class="foot-tile foot-cta">
+      <a class="foot-cta-link" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364">
+        <span class="foot-cta-word">{t.footer.invite}</span>
+        <svg class="foot-arrow" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+          <path d="M8 26 L26 8 M26 8 H12 M26 8 V22" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <p class="foot-rights">{t.footer.rights}</p>
+  </div>
+</footer>
+
+<style>
+  .footer { background: var(--bg); color: var(--ink); padding-top: var(--section); }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .foot-tile {
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+  }
+  .foot-statement { grid-column: span 5; background: var(--ink); color: var(--bg); }
+  .foot-icon { width: 44px; height: 44px; border-radius: 22%; }
+  .foot-statement-text { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; line-height: 1.2; letter-spacing: -0.02em; }
+  .foot-legal { font-size: var(--step-small); opacity: 0.7; }
+  .foot-nav { grid-column: span 3; background: var(--surface); }
+  .foot-nav-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
+  .foot-nav-list li { padding-block: 0.3rem; font-size: var(--step-body); }
+  .foot-langs { grid-column: span 4; background: var(--surface); }
+  .foot-langs-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
+  .foot-langs-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.2rem 1rem; }
+  .foot-langs-list li { font-size: var(--step-small); }
+  .foot-lang { opacity: 0.8; }
+  .foot-lang-current { font-weight: 800; }
+  .foot-cta { grid-column: span 12; background: var(--teal); color: var(--cream-on-teal); min-height: 0; padding: 0; }
+  .foot-cta-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.4rem 1.6rem;
+    text-decoration: none;
+    border-radius: var(--radius);
+    transition: background-color var(--t-hover) ease;
+  }
+  .foot-cta-link:hover { background-color: color-mix(in srgb, var(--teal) 88%, #000 12%); }
+  .foot-cta-word { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; letter-spacing: -0.02em; }
+  .foot-arrow { flex: 0 0 auto; }
+  .footer-base { padding-block: 1.2rem 2rem; }
+  .foot-rights { font-size: var(--step-small); color: var(--muted); }
+  @media (max-width: 44em) {
+    .foot-statement, .foot-nav, .foot-langs { grid-column: span 12; }
+    .foot-langs-list { grid-template-columns: repeat(3, 1fr); }
+  }
+</style>

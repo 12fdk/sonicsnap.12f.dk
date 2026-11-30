@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Chien",
+    "cat": "Chat",
+    "canary": "Canari",
+    "bunny": "Lapin",
+    "bear": "Ours",
+    "bees-sea": "Abeilles",
+    "lion": "Lion",
+    "ants": "Fourmis",
+    "dolphin": "Dauphin",
+    "jellyfish": "Méduse",
+    "crab": "Crabe",
+    "ambulance": "Ambulance",
+    "bike": "Vélo",
+    "boat": "Bateau",
+    "banjo": "Banjo",
+    "cello": "Violoncelle",
+    "clarinet": "Clarinette",
+    "soccer": "Football",
+    "badminton": "Badminton",
+    "basketball": "Basketball",
+    "beach": "Plage",
+    "circus": "Cirque",
+    "city": "Ville",
+    "dragon": "Dragon",
+    "unicorn": "Licorne",
+    "Phoenix": "Phénix"
+  },
+  "lang": "fr",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Apprendre Enfant — Premiers mots pour les 1–2 ans",
+    "description": "SonicSnap transforme la curiosité de votre enfant de 1–2 ans en premiers mots : de vrais sons, de vraies vidéos et une voix claire et amicale en 24 langues. 100 % sans pub, sans abonnement, débloqué en un paiement."
+  },
+  "nav": {
+    "inside": "À l'intérieur",
+    "pricing": "Tarifs",
+    "questions": "Questions",
+    "download": "Obtenir l'app",
+    "aria": "Navigation principale"
+  },
+  "hero": {
+    "standfirst": "Une application d'écran que votre tout-petit adore — et à laquelle vous faites réellement confiance — sans pub ni abonnement",
+    "title_a": "Premiers mots\n",
+    "title_b": "en 24 langues"
+  },
+  "intro": {
+    "slogan_a": "Un petit écran.",
+    "slogan_b": "Beaucoup de premiers mots.",
+    "word": "1–2",
+    "photoAlt": "Un chiot, l'un des animaux que votre tout-petit peut entendre et nommer",
+    "lede": "La plupart des applications pour cet âge regorgent de publicités, de comptes et d'abonnements qui ne sont pas faits pour un enfant d'un an. SonicSnap, c'est l'inverse : de vrais sons, de vraies vidéos et une voix claire et amicale qui dit le nom de tout ce que votre enfant touche — animaux, véhicules, instruments et plus encore. Pas de publicité. Pas de compte. Un petit paiement unique débloque tout, pour toujours, et vous pouvez le partager avec toute la famille. Elle fonctionne hors ligne, elle est conçue pour de minuscules mains, et la catégorie Animaux de compagnie est gratuite, toujours. C'est à vous de décider quand l'écran en vaut la peine — avec SonicSnap, c'est vraiment le cas."
+  },
+  "features": {
+    "heading": "Conçu pour de minuscules mains",
+    "rows": [
+      {
+        "title": "Vrais sons, vraies vidéos",
+        "lines": [
+          "Chaque animal, véhicule et instrument produit son vrai son",
+          "Des courtes vidéos le montrent en mouvement, klaxonner, rugir ou jouer",
+          "Une voix claire et amicale dit le nom",
+          "Touchez pour réécouter, autant de fois que vous voulez"
+        ],
+        "alt": "Un ballon de football, l'une des choses qui produit un vrai son dans l'app"
+      },
+      {
+        "title": "Dix catégories du monde de tous les jours",
+        "lines": [
+          "Animaux de compagnie, animaux de la ferme et animaux sauvages",
+          "Véhicules, animaux marins et sport",
+          "Instruments, lieux et objets du quotidien",
+          "137 choses à découvrir, de nouvelles arrivent"
+        ],
+        "alt": "Un dauphin, l'un des animaux marins de l'app"
+      },
+      {
+        "title": "Dans votre propre langue",
+        "lines": [
+          "Noms, sons et narration suivent la langue de l'appareil de votre enfant",
+          "Toute l'app parle les mêmes 24 langues",
+          "Parfait pour les familles biculturelles et les enfants qui apprennent une seconde langue"
+        ],
+        "alt": "Un lion, l'un des animaux sauvages de l'app"
+      },
+      {
+        "title": "Fonctionne sans aucune connexion",
+        "lines": [
+          "Sons et vidéos sont téléchargés pour vous",
+          "Un vol, un train ou un après-midi calme — pas besoin de Wi-Fi",
+          "L'app continue de fonctionner où que vous alliez"
+        ],
+        "alt": "Un bateau, l'un des véhicules de l'app"
+      }
+    ],
+    "closer": "Afin que le temps d'écran de votre tout-petit soit un temps bien utilisé."
+  },
+  "showcase": {
+    "stageAlt": "Ce que votre tout-petit voit dans l'app",
+    "note": "C'est la vraie app, avec un vrai contenu.",
+    "heading": "Dans l'application",
+    "indexAria": "Choisir une catégorie"
+  },
+  "pricing": {
+    "heading": "Un seul paiement. À vous pour toujours.",
+    "intro": "Il n'y a qu'un seul paiement dans cette app, et vous le faites uniquement quand vous le souhaitez. Le reste est aussi simple que possible :",
+    "freeTitle": "Gratuit pour commencer",
+    "freeLines": [
+      "La catégorie Animaux de compagnie est gratuite, toujours",
+      "Quelques éléments de chaque autre catégorie, gratuits",
+      "Pas de compte, pas de pub, pas de fenêtre pop-up",
+      "Sécurisé en solo ou sous votre surveillance"
+    ],
+    "unlockTitle": "Version complète",
+    "unlockPriceNote": "achat unique",
+    "unlockLines": [
+      "Toutes les catégories et les 137 éléments débloqués",
+      "Du nouveau contenu à mesure qu'il est ajouté — inclus, pour toujours",
+      "Partage familial : toute la famille, un seul achat",
+      "Les achats sont protégés par une simple vérification réservée aux adultes"
+    ],
+    "after": "Pas d'abonnement. Pas de pub dans l'app. Pas de paywall caché plus tard.",
+    "freeTag": "Gratuit pour commencer",
+    "unlockTag": "Paiement unique"
+  },
+  "proof": {
+    "caption": "L'app parle toutes ces langues — et ses mots continuent d'arriver.",
+    "names": [
+      "arabe",
+      "tchèque",
+      "danois",
+      "allemand",
+      "grec",
+      "anglais",
+      "espagnol",
+      "finnois",
+      "français",
+      "hébreu",
+      "croate",
+      "hongrois",
+      "italien",
+      "japonais",
+      "coréen",
+      "néerlandais",
+      "norvégien",
+      "polonais",
+      "portugais",
+      "slovaque",
+      "suédois",
+      "thai",
+      "turc",
+      "chinois"
+    ],
+    "aria": "Les 24 langues de l'application",
+    "heading": "Dans votre langue"
+  },
+  "faq": {
+    "heading": "Les questions des parents",
+    "items": [
+      {
+        "q": "Mon enfant a un an. C'est trop tôt ?",
+        "a": "Non. SonicSnap est conçu pour les 1–2 ans, avec de grandes images, une chose par écran et aucun menu à explorer. C'est une app « Made for Kids » sur l'App Store, et toute l'app est bâtie autour d'un enfant de cet âge."
+      },
+      {
+        "q": "Y a-t-il un abonnement ?",
+        "a": "Non. Vous payez une fois pour la version complète et vous l'avez pour toujours. Pas d'abonnement, pas de frais mensuels, et vous pouvez la partager avec toute la famille via le Partage familial."
+      },
+      {
+        "q": "Est-elle vraiment sans publicité ?",
+        "a": "Oui — 100 % sans publicité. Pas de pub, pas d'achat in-app caché derrière le contenu, pas de collecte de données par des tiers. L'analyse est respectueuse de la vie privée et n'identifie jamais votre enfant."
+      },
+      {
+        "q": "Combien ça coûte ?",
+        "a": "L'app est gratuite à télécharger et la catégorie Animaux de compagnie est gratuite pour toujours. La version complète est un paiement unique dans l'App Store ; le prix exact dépend de votre pays. Jamais d'abonnement."
+      },
+      {
+        "q": "Combien y a-t-il de langues ?",
+        "a": "24 langues dans toute l'app : les noms, les sons et la narration suivent tous la langue de l'appareil de votre enfant. C'est rare à ce prix dans le segment des tout-petits."
+      },
+      {
+        "q": "Est-ce que ça fonctionne hors ligne ?",
+        "a": "Oui. Les sons et les vidéos sont stockés sur l'appareil, donc ça fonctionne dans un avion, un train ou partout sans connexion."
+      },
+      {
+        "q": "Les données de mon enfant sont-elles en sécurité ?",
+        "a": "SonicSnap est une app Made for Kids. Il n'y a pas de compte, pas de données personnelles et pas de suivi qui suit votre enfant. Ce qui se passe à l'écran reste à l'écran."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Leurs premiers mots",
+    "heading_b": "commencent ici.",
+    "sub": "Gratuit à télécharger. Animaux de compagnie est gratuit, toujours. Un paiement débloque tout.",
+    "store": "Télécharger sur l'App Store",
+    "age": "Made for Kids · Âges 1–2 · 100 % sans pub",
+    "alt": "L'icône de l'app SonicSnap : un renard amical sur fond sarcelle"
+  },
+  "footer": {
+    "statement": "SonicSnap est fait par 12F, pour les familles.",
+    "legal": "Made for Kids · 100 % sans pub · Pas de compte requis",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "À l'intérieur",
+      "Tarifs",
+      "Questions"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Obtenir l'app",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Dans votre langue",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Animaux de compagnie",
+    "farm": "Animaux de la ferme",
+    "wild": "Animaux sauvages",
+    "sea": "Animaux de la mer",
+    "vehicles": "Véhicules",
+    "instruments": "Instruments",
+    "places": "Lieux",
+    "sport": "Sport",
+    "items": "Objets",
+    "fantasy": "Fantaisie"
+  },
+  "skip": "Aller au contenu"
+}

@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Koira",
+    "cat": "Kissa",
+    "canary": "Kanarialintu",
+    "bunny": "Kaniikki",
+    "bear": "Karhu",
+    "bees-sea": "Mesikot",
+    "lion": "Leijona",
+    "ants": "Käkiöt",
+    "dolphin": "Valas",
+    "jellyfish": "Mänty",
+    "crab": "Rapu",
+    "ambulance": "Ambulanssi",
+    "bike": "Pyörä",
+    "boat": "Vene",
+    "banjo": "Banjo",
+    "cello": "Selko",
+    "clarinet": "Klarinetti",
+    "soccer": "Jalkapallo",
+    "badminton": "Squash",
+    "basketball": "Koripallo",
+    "beach": "Ranta",
+    "circus": "Cirkus",
+    "city": "Kaupunki",
+    "dragon": "Lohikäärme",
+    "unicorn": "Yksisarvinen",
+    "Phoenix": "Faeni"
+  },
+  "lang": "fi",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Taapero Oppiminen — Ensimmäiset sanat vauvalle 1–2",
+    "description": "SonicSnap muuntaa 1–2-vuotiaan uteliaisuuden ensimmäisiksi sanoiksi: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä 24 kielellä. 100 % mainokseton, ei tilauksia, kerran maksat."
+  },
+  "nav": {
+    "inside": "Sisältö",
+    "pricing": "Hinnat",
+    "questions": "Kysymykset",
+    "download": "Hanki sovellus",
+    "aria": "Päänavigointi"
+  },
+  "hero": {
+    "standfirst": "Käyttöaikasovellus, jota taaperosi rakastaa ja johon luotat todella — ei mainoksia, ei tilauksia",
+    "title_a": "Ensimmäiset sanat\n",
+    "title_b": "24 kielellä"
+  },
+  "intro": {
+    "slogan_a": "Pieni näyttö.",
+    "slogan_b": "Paljon ensimmäisiä sanoja.",
+    "word": "1–2",
+    "photoAlt": "Pennu, yksi eläimistä, jonka taaperosi voi kuulla ja nimetä",
+    "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se toimii ilman verkkoyhteyttä, on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
+  },
+  "features": {
+    "heading": "Suunniteltu pienille käsille",
+    "rows": [
+      {
+        "title": "Aitoja ääniä, aitoja pätkiä",
+        "lines": [
+          "Jokainen eläin, ajoneuvo ja soittimus soittaa oman aidon äänensä",
+          "Lyhyet pätkät näyttävät sen liikkuvan, torakkelevan, raivaten tai soittamassa",
+          "Selkeä, ystävällinen ääni sanoo nimen",
+          "Kosketa kuulla uudelleen haluamasi monta kertaa"
+        ],
+        "alt": "Jalkapallo, yksi sovelluksessa aidon äänen tuottavista esineistä"
+      },
+      {
+        "title": "Kymmenen arjen maailman kategoriaa",
+        "lines": [
+          "Lemmikit, tilakalalähdöt ja villieläimet",
+          "Ajoneuvot, merieläimet ja urheilu",
+          "Soittimet, paikat ja arjen esineet",
+          "137 esinettä tutkittavaksi – uusia tulee jatkuvasti"
+        ],
+        "alt": "Delfiini, yksi sovelluksen merieläimistä"
+      },
+      {
+        "title": "Oma kielelläsi",
+        "lines": [
+          "Nimet, äänet ja kertomus seuraavat lapsesi laitteen kielen",
+          "Koko sovellus puhuu samat 24 kieltä",
+          "Loistava kahden kodin perheille ja toista kieltä oppiville lapsille"
+        ],
+        "alt": "Leijona, yksi sovelluksen villieläimistä"
+      },
+      {
+        "title": "Toimii ilman minkäänlaista yhteyttä",
+        "lines": [
+          "Äänet ja pätkät ladataan sinulle",
+          "Lento, juna tai hiljainen iltapäivä – Wi-Fi ei ole välttämätöntä",
+          "Sovellus jatkaa toimimista, missä tahansa päin olet"
+        ],
+        "alt": "Vene, yksi sovelluksen ajoneuvoista"
+      }
+    ],
+    "closer": "Näin vauvan ruutuaika on hyvin käytettyä aikaa."
+  },
+  "showcase": {
+    "stageAlt": "Mitä taapero näkee sovelluksessa",
+    "note": "Tämä on todellinen sovellus, todellisella sisällöllä.",
+    "heading": "Sovelluksessa",
+    "indexAria": "Valitse kategoria"
+  },
+  "pricing": {
+    "heading": "Yksi maksu. Sinun ikuisesti.",
+    "intro": "Tässä sovelluksessa on yksi maksu, ja sen teet vain, kun haluat. Muu on niin yksinkertaista kuin mahdollista:",
+    "freeTitle": "Alku ilmaiseksi",
+    "freeLines": [
+      "Lemmikit-kategoria on aina ilmainen",
+      "Muutama esine jokaisesta muusta kategoriasta, ilmaiseksi",
+      "Ei tileä, ei mainoksia, ei pop-up-ikkunoita",
+      "Turvallista yksin tai valvomassasi"
+    ],
+    "unlockTitle": "Koko versio",
+    "unlockPriceNote": "kertamaksu",
+    "unlockLines": [
+      "Kaikki kategoriat ja kaikki 137 esinettä avattu",
+      "Uutta sisältöä, kun sitä lisätään – mukana, ikuisesti",
+      "Perheenjäsenten jakaminen: koko perhe, yksi ostos",
+      "Ostokset suojataan yksinkertaisella aikuisille tarkoitettuilla tarkistuksilla"
+    ],
+    "after": "Ei tilauksia. Ei sovelluksen sisäisiä mainoksia. Ei piilossa olevia maksuseiniä myöhemmin.",
+    "freeTag": "Alku ilmaiseksi",
+    "unlockTag": "Yksittäinen ostos"
+  },
+  "proof": {
+    "caption": "Sovellus puhuu kaikkia näitä kieliä, ja sen sanat jatkuvat edelleen.",
+    "names": [
+      "arabi",
+      "tšekki",
+      "tanska",
+      "saksa",
+      "kreikka",
+      "englanti",
+      "espanja",
+      "suomi",
+      "ranska",
+      "heprea",
+      "kroatia",
+      "unkari",
+      "italia",
+      "japani",
+      "korea",
+      "hollanti",
+      "norja",
+      "puola",
+      "portugali",
+      "slovakia",
+      "ruotsi",
+      "thai",
+      "turkki",
+      "kiina"
+    ],
+    "aria": "Sovelluksen 24 kieltä",
+    "heading": "Oma kielelläsi"
+  },
+  "faq": {
+    "heading": "Vanhempien kysymyksiä",
+    "items": [
+      {
+        "q": "Taapero on yksi. Onko se liian varhainen?",
+        "a": "Ei. SonicSnap on suunniteltu 1–2-vuotiaille, suurilla kuvilla, yhdellä asialla per näyttö ja ilman valikkoja. Se on App Storen Made for Kids, ja koko sovellus on rakennettu tämän ikäisen lapsen ympärille."
+      },
+      {
+        "q": "Onko tilaus?",
+        "a": "Ei. Makset kerran Koko versiosta ja omistat sen ikuisesti. Ei tilauksia eikä kuukausimaksuja, ja voit jakaa sen koko perheen kanssa Perheenjäsenten jakamisen kautta."
+      },
+      {
+        "q": "Onko se todella mainostoton?",
+        "a": "Kyllä – 100 % mainostonta. Ei mainoksia, ei sovelluksen sisäisiä ostoksia piilossa sisällön takana, ei kolmansien osapuolten tietojen keruuta. Analytiikka on yksityisyyttä kunnioittavaa eikä koskaan tunnistaa lastasi."
+      },
+      {
+        "q": "Paljonko se maksaa?",
+        "a": "Sovelluksen lataaminen on ilmaista, ja Lemmikit-kategoria on ikuisesti ilmainen. Koko versio on yksi kertamaksu App Storella; tarkka hinta riippuu maastasi. Ei tilauksia koskaan."
+      },
+      {
+        "q": "Kuinka monta kieltä on?",
+        "a": "24 kieltä koko sovelluksessa: nimet, äänet ja kertomus seuraavat kaikkia lapsesi laitteen kielen. Se on harvinainen tällä hintatasolla taapero-segmentissä."
+      },
+      {
+        "q": "Toimisiko offline?",
+        "a": "Kyllä. Äänet ja pätkät tallennetaan laitteelle, joten se toimii lennolla, junassa tai muualla ilman yhteyttä."
+      },
+      {
+        "q": "Onko lapseni tiedot turvassa?",
+        "a": "SonicSnap on Made for Kids. Ei tilejä, ei henkilötietoja eikä seurantaa, joka seuraa lastasi. Se, mitä tapahtuu näytöllä, jää näytölle."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Heidän ensimmäiset sanat",
+    "heading_b": "alkavat täällä.",
+    "sub": "Ilmainen ladata. Lemmikit on aina ilmainen. Yksi maksu avaa kaiken.",
+    "store": "Lataa App Storesta",
+    "age": "Made for Kids · 1–2-vuotiaat · 100 % mainoston",
+    "alt": "SonicSnapin sovelluskuvake: ystävällinen kettu teal-värisellä"
+  },
+  "footer": {
+    "statement": "SonicSnapin on tehnyt 12F perheille.",
+    "legal": "Made for Kids · 100 % mainoston · Ei tileä tarvita",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Sisältö",
+      "Hinnat",
+      "Kysymykset"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Hanki sovellus",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Oma kielelläsi",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Lemmikit",
+    "farm": "Maatilan eläimet",
+    "wild": "Villieläimet",
+    "sea": "Merieläimet",
+    "vehicles": "Ajoneuvot",
+    "instruments": "Soittimet",
+    "places": "Paikat",
+    "sport": "Urheilu",
+    "items": "Esineet",
+    "fantasy": "Fantasia"
+  },
+  "skip": "Siirry sisältöön"
+}

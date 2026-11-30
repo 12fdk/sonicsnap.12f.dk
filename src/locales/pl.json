@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Pies",
+    "cat": "Kot",
+    "canary": "Kanarek",
+    "bunny": "Zajęc",
+    "bear": "Niedźwiedź",
+    "bees-sea": "Pszołki",
+    "lion": "Lew",
+    "ants": "Mrówki",
+    "dolphin": "Delfin",
+    "jellyfish": "Meduza",
+    "crab": "Rak",
+    "ambulance": "Ambulans",
+    "bike": "Rower",
+    "boat": "Łódź",
+    "banjo": "Banjo",
+    "cello": "Wiolonczela",
+    "clarinet": "Klarinet",
+    "soccer": "Piłka nożna",
+    "badminton": "Badminton",
+    "basketball": "Koszykówka",
+    "beach": "Plaża",
+    "circus": "Cyrk",
+    "city": "Miasto",
+    "dragon": "Smok",
+    "unicorn": "Jednorożec",
+    "Phoenix": "Feniks"
+  },
+  "lang": "pl",
+  "dir": "ltr",
+  "enName": "English",
+  "meta": {
+    "title": "SonicSnap: Nauka dla Maluchów — Pierwsze słowa dla dzieci 1–2",
+    "description": "SonicSnap zamienia ciekawość Twojego 1–2 latka na pierwsze słowa: prawdziwe dźwięki, prawdziwe klipy wideo i wyraźny, przyjazny głos w 24 językach. 100% bez reklam, bez subskrypcji, jednorazowy zakup."
+  },
+  "nav": {
+    "inside": "W aplikacji",
+    "pricing": "Cennik",
+    "questions": "Pytania",
+    "download": "Pobierz aplikację",
+    "aria": "Nawigacja główna"
+  },
+  "hero": {
+    "standfirst": "Aplikacja na czas przy ekranie, którą Twoje dziecko pokocha, a Ty możesz naprawdę jej zaufać — bez reklam, bez subskrypcji",
+    "title_a": "Pierwsze słowa\n",
+    "title_b": "w 24 językach"
+  },
+  "intro": {
+    "slogan_a": "Mały ekran.",
+    "slogan_b": "Wiele pierwszych słów.",
+    "word": "1–2",
+    "photoAlt": "Szczeniak, jedno ze zwierząt, które Twoje dziecko może posłuchać i nazwać",
+    "lede": "Większość aplikacji dla tego wieku jest pełna reklam, kont i subskrypcji, których nie stworzy się dla rocznego dziecka. SonicSnap jest odwrotnością: prawdziwe dźwięki, prawdziwe klipy wideo i wyraźny, przyjazny głos, który mówi nazwę wszystkiego, na co Twoje dziecko stuknie — zwierząt, pojazdów, instrumentów i nie tylko. Bez reklam. Bez konta. Jedna niewielka opłata odblokowuje wszystko, na zawsze, a możesz nią podzielić się z całą rodziną. Działa offline, jest stworzona dla małych rączek, a kategoria Zwierzaki jest zawsze za darmo. To Ty decydujesz, kiedy czas przy ekranie się opłaca — z SonicSnap naprawdę się opłaca."
+  },
+  "features": {
+    "heading": "Stworzone dla małych rączek",
+    "rows": [
+      {
+        "title": "Prawdziwe dźwięki, prawdziwe klipy",
+        "lines": [
+          "Każde zwierzę, pojazd i instrument odtwarza swój prawdziwy dźwięk",
+          "Krótkie klipy pokazują go w ruchu: piszczy, ryczy, gra",
+          "Wyraźny, przyjazny głos mówi nazwę",
+          "Stuknij, żeby posłuchać ponownie — tyle razy, ile chcesz"
+        ],
+        "alt": "Piłka nożna, jedna z rzeczy, które odtwarzają prawdziwy dźwięk w aplikacji"
+      },
+      {
+        "title": "Dziesięć kategorii codziennego świata",
+        "lines": [
+          "Zwierzaki, zwierzęta farmy i zwierzęta dzikie",
+          "Pojazdy, zwierzęta morskie i sport",
+          "Instrumenty, miejsca i przedmioty z codziennego życia",
+          "137 rzeczy do odkrycia, wciąż dochodzą nowe"
+        ],
+        "alt": "Delfin, jedno ze zwierząt morskich w aplikacji"
+      },
+      {
+        "title": "W Twoim własnym języku",
+        "lines": [
+          "Nazwy, dźwięki i opowiadanie podążają za językiem urządzenia dziecka",
+          "Cała aplikacja mówi w tych samych 24 językach",
+          "Świetne dla rodzin w dwóch domach i dzieci uczących się drugiego języka"
+        ],
+        "alt": "Lew, jedno ze zwierząt dzikich w aplikacji"
+      },
+      {
+        "title": "Działa bez żadnego połączenia",
+        "lines": [
+          "Dźwięki i klipy są pobrane za Ciebie",
+          "Lot, pociąg czy spokojne popołudnie — nie potrzeba Wi-Fi",
+          "Aplikacja dalej działa, gdziekolwiek jesteś"
+        ],
+        "alt": "Łódka, jeden z pojazdów w aplikacji"
+      }
+    ],
+    "closer": "Dzięki temu czas przed ekranem Twojego malucha jest dobrze wykorzystany."
+  },
+  "showcase": {
+    "stageAlt": "Co Twoje dziecko widzi w aplikacji",
+    "note": "To prawdziwa aplikacja, z prawdziwą treścią.",
+    "heading": "W aplikacji",
+    "indexAria": "Wybierz kategorię"
+  },
+  "pricing": {
+    "heading": "Jedna opłata. Twoja na zawsze.",
+    "intro": "W tej aplikacji jest jedna opłata, a dokładasz ją tylko wtedy, kiedy chcesz. Reszta jest prosta jak tylko może być:",
+    "freeTitle": "Start za darmo",
+    "freeLines": [
+      "Kategoria Zwierzaki jest za darmo, zawsze",
+      "Kilka elementów z każdej pozostałej kategorii, za darmo",
+      "Bez konta, bez reklam, bez wyskakujących okienek",
+      "Bezpieczne samodzielnie albo pod Twoim okiem"
+    ],
+    "unlockTitle": "Wersja pełna",
+    "unlockPriceNote": "zakup jednorazowy",
+    "unlockLines": [
+      "Wszystkie kategorie i wszystkie 137 elementów odblokowane",
+      "Nowa treść, gdy tylko się pojawia — wliczona, na zawsze",
+      "Rodzinny dostęp: cała rodzina, jeden zakup",
+      "Zakupy są chronione prostym sprawdzianem tylko dla dorosłych"
+    ],
+    "after": "Bez subskrypcji. Bez reklam w aplikacji. Bez ukrytych płatnych murów później.",
+    "freeTag": "Zacznij za darmo",
+    "unlockTag": "Płatność jednorazowa"
+  },
+  "proof": {
+    "caption": "Aplikacja mówi po wszystkich tych językach — i jej słowa wciąż przybywają.",
+    "names": [
+      "arabski",
+      "czeski",
+      "duński",
+      "niemiecki",
+      "grecki",
+      "angielski",
+      "hiszpański",
+      "fiński",
+      "francuski",
+      "hebrajski",
+      "chorwacki",
+      "węgierski",
+      "włoski",
+      "japoński",
+      "koreański",
+      "holenderski",
+      "norweski",
+      "polski",
+      "portugalski",
+      "słowacki",
+      "szwedzki",
+      "tajski",
+      "turecki",
+      "chiński"
+    ],
+    "aria": "24 języki aplikacji",
+    "heading": "Po Twojemu"
+  },
+  "faq": {
+    "heading": "Pytania, które zadają rodzice",
+    "items": [
+      {
+        "q": "Moje dziecko ma rok. Czy to za wcześnie?",
+        "a": "Nie. SonicSnap jest zaprojektowana dla dzieci w wieku 1–2 lat, z dużymi obrazkami, jedną rzeczą na ekranie i bez menu do ogarniania. To Made for Kids w App Store, a cała aplikacja jest zbudowana wokół dziecka w tym wieku."
+      },
+      {
+        "q": "Czy jest subskrypcja?",
+        "a": "Nie. Płacisz raz za Wersję pełną i masz ją na zawsze. Nie ma subskrypcji i nie ma opłaty miesięcznej, a możesz podzielić się nią z całą rodziną przez Rodzinny dostęp."
+      },
+      {
+        "q": "Czy na pewno jest bez reklam?",
+        "a": "Tak — 100% bez reklam. Bez reklam, bez ukrytych zakupy w aplikacji za treścią, bez zbierania danych przez strony trzecie. Analizy są przyjazne prywatności i nigdy nie identyfikują Twojego dziecka."
+      },
+      {
+        "q": "Ile to kosztuje?",
+        "a": "Aplikację pobierzesz za darmo, a kategoria Zwierzaki jest za darmo na zawsze. Wersja pełna to jednorazowa, jedyna opłata w App Store; dokładna cena zależy od Twojego kraju. Bez subskrypcji, zawsze."
+      },
+      {
+        "q": "Ile jest języków?",
+        "a": "24 języki w całej aplikacji: nazwy, dźwięki i opowiadanie podążają wszystkie za językiem urządzenia dziecka. To rzadkość w tej kategorii wiekowej za taką cenę."
+      },
+      {
+        "q": "Czy działa offline?",
+        "a": "Tak. Dźwięki i klipy są buforowane na urządzeniu, więc działa w samolocie, w pociągu i wszędzie tam, gdzie nie ma połączenia."
+      },
+      {
+        "q": "Czy dane mojego dziecka są bezpieczne?",
+        "a": "SonicSnap to Made for Kids. Nie ma konta, nie ma danych osobowych i nie ma śledzenia, które podąża za Twoim dzieckiem. To, co dzieje się na ekranie, zostaje na ekranie."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Ich pierwsze słowa",
+    "heading_b": "zaczynają się tutaj.",
+    "sub": "Pobieranie za darmo. Zwierzaki za darmo, zawsze. Jedna opłata odblokowuje wszystko.",
+    "store": "Pobierz w App Store",
+    "age": "Made for Kids · Wiek 1–2 · 100% bez reklam",
+    "alt": "Ikona aplikacji SonicSnap: przyjazny lis na tle morskiej zieleni"
+  },
+  "footer": {
+    "statement": "SonicSnap tworzy 12F, dla rodzin.",
+    "legal": "Made for Kids · 100% bez reklam · Bez konta",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "W aplikacji",
+      "Cennik",
+      "Pytania"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Pobierz aplikację",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "W Twoim języku",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Zwierzęta domowe",
+    "farm": "Zwierzęta gospodarskie",
+    "wild": "Dzikie zwierzęta",
+    "sea": "Zwierzęta morskie",
+    "vehicles": "Pojazdy",
+    "instruments": "Instrumenty",
+    "places": "Miejsca",
+    "sport": "Sport",
+    "items": "Przedmioty",
+    "fantasy": "Fantazja"
+  },
+  "skip": "Przejdź do treści"
+}

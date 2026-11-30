@@ -1,0 +1,252 @@
+{
+  "showcaseItems": {
+    "dog": "Pas",
+    "cat": "Mačka",
+    "canary": "Kanarić",
+    "bunny": "Zec",
+    "bear": "Medvjed",
+    "bees-sea": "Pčele",
+    "lion": "Lav",
+    "ants": "Mravi",
+    "dolphin": "Delfin",
+    "jellyfish": "Meduza",
+    "crab": "Pijan",
+    "ambulance": "Hitna pomoć",
+    "bike": "Bicikl",
+    "boat": "Broda",
+    "banjo": "Banjo",
+    "cello": "Violončelo",
+    "clarinet": "Klarinet",
+    "soccer": "Fudbal",
+    "badminton": "Badminton",
+    "basketball": "Košarka",
+    "beach": "Plaža",
+    "circus": "Cirkus",
+    "city": "Grad",
+    "dragon": "Zmaj",
+    "unicorn": "Jednorožac",
+    "Phoenix": "Feniks"
+  },
+  "lang": "hr",
+  "dir": "ltr",
+  "enName": "Hrvatski",
+  "meta": {
+    "title": "SonicSnap: Učenje za Mališane — Prve riječi za djecu 1–2",
+    "description": "SonicSnap pretvara znatiželju vašeg djeteta od 1 do 2 godine u prve riječi: pravi zvukovi, pravi video klipovi i jasan, prijatan glas u 24 jezika. 100% bez reklama, bez pretplate, jednokratna kupnja."
+  },
+  "nav": {
+    "inside": "Unutra",
+    "pricing": "Cijene",
+    "questions": "Pitanja",
+    "download": "Preuzmi aplikaciju",
+    "aria": "Glavna navigacija"
+  },
+  "hero": {
+    "standfirst": "Aplikacija za ekransko vrijeme koje će vaš mališan obožavati, a vama ćete moći stvarno vjerovati — bez reklama, bez pretplata",
+    "title_a": "Prve riječi\n",
+    "title_b": "na 24 jezika"
+  },
+  "intro": {
+    "slogan_a": "Mali ekran.",
+    "slogan_b": "Mnogo prvih riječi.",
+    "word": "1–2",
+    "photoAlt": "Štenica, jedno od životinja koje vaš mališan može čuti i poimenuvati",
+    "lede": "Većina aplikacija za ovu dob puna je reklama, računa i pretplata koje nisu stvorene za godišnje dijete. SonicSnap je upravo suprotno: pravi zvukovi, pravi video klipovi i jasan, prijatan glas koji izgovara ime svega što vaše dijete dodirne — životinje, vozila, glazbala i još mnogo toga. Bez reklama. Bez računa. Jedna mala uplata otključava sve, zauvijek, a možete je dijeliti s cijelom obitelji. Radi i bez interneta, stvorena je za mala ručica, a kategorija Kućni ljubimci je besplatna, uvijek. Vi odlučujete kada je ekransko vrijeme vrijedno — s SonicSnapom, stvarno jest."
+  },
+  "features": {
+    "heading": "Stvoreno za mala ručica",
+    "rows": [
+      {
+        "title": "Pravi zvukovi, pravi klipovi",
+        "lines": [
+          "Svaka životinja, svako vozilo i svako glazbalo reproduciraju svoj pravi zvuk",
+          "Kratki klipovi prikazuju ga kako se kreće, trubi, rika ili svira",
+          "Jasan, prijatan glas izgovara ime",
+          "Dodirnite da biste ponovno čuli koliko god puta želite"
+        ],
+        "alt": "Nogometna lopta, jedno od stvari koje reproduciraju pravi zvuk u aplikaciji"
+      },
+      {
+        "title": "Deset kategorija svakodnevnog svijeta",
+        "lines": [
+          "Kućni ljubimci, poljoprivredne životinje i divlje životinje",
+          "Vozila, morske životinje i sport",
+          "Glazbala, mjesta i svakodnevni predmeti",
+          "137 stvari za otkrivanje, nove se stalno dodaju"
+        ],
+        "alt": "Delfin, jedno od morskih životinja u aplikaciji"
+      },
+      {
+        "title": "Na vašem vlastitom jeziku",
+        "lines": [
+          "Imena, zvukovi i naracija prate jezik uređaja vašeg djeteta",
+          "Cijela aplikacija govori istih 24 jezika",
+          "Odlično za obitelji s dva doma i za djecu koja uče drugi jezik"
+        ],
+        "alt": "Lav, jedno od divljih životinja u aplikaciji"
+      },
+      {
+        "title": "Radi bez ijedne veze",
+        "lines": [
+          "Zvukovi i klipovi se preuzimaju za vas",
+          "Let, vlak ili mirno popodne — bez Wi-Fi-ja",
+          "Aplikacija nastavlja raditi svuda kamo god idete"
+        ],
+        "alt": "Brod, jedno od vozila u aplikaciji"
+      }
+    ],
+    "closer": "Tako vrijeme pred ekranom kojeg vaša beba dobiva bude dobro provedeno."
+  },
+  "showcase": {
+    "stageAlt": "Što vaš mališan vidi u aplikaciji",
+    "note": "Ovo je prava aplikacija, s pravim sadržajem.",
+    "heading": "Unutar aplikacije",
+    "indexAria": "Odaberi kategoriju"
+  },
+  "pricing": {
+    "heading": "Jedna uplata. Vaša zauvijek.",
+    "intro": "Postoji jedna uplata u ovoj aplikaciji, i vršite je tek kada to želite. Sve ostalo je što jednostavnije može biti:",
+    "freeTitle": "Besplatno za početak",
+    "freeLines": [
+      "Kategorija Kućni ljubimci je besplatna, uvijek",
+      "Nekoliko stavki iz svake druge kategorije, besplatno",
+      "Bez računa, bez reklama, bez skočnih prozora",
+      "Sigurno samo ili dok vi nadgledavate"
+    ],
+    "unlockTitle": "Puna Verzija",
+    "unlockPriceNote": "jednokratna kupnja",
+    "unlockLines": [
+      "Sve kategorije i svih 137 stavki otključano",
+      "Novi sadržaj kako se dodaje — uključen, zauvijek",
+      "Obiteljsko dijeljenje: cijela obitelj, jedna kupnja",
+      "Kupnje su zaštićene jednostavnom provjerom samo za odrasle"
+    ],
+    "after": "Bez pretplate. Bez unutar-aplikacijskih reklama. Bez skrivenih plaćanja kasnije.",
+    "freeTag": "Besplatno za start",
+    "unlockTag": "Jednokratno"
+  },
+  "proof": {
+    "caption": "Aplikacija govori sve ove jezike, a njezine riječi i dalje dolaze.",
+    "names": [
+      "arapski",
+      "češki",
+      "danski",
+      "njemački",
+      "grčki",
+      "engleski",
+      "španjolski",
+      "finski",
+      "francuski",
+      "hebrejski",
+      "hrvatski",
+      "mađarski",
+      "talijanski",
+      "japanski",
+      "korejski",
+      "nizozemski",
+      "norveški",
+      "poljski",
+      "portugalski",
+      "slovački",
+      "švedski",
+      "tajlandski",
+      "turski",
+      "kineski (pojednostavljeni)"
+    ],
+    "aria": "24 jezika aplikacije",
+    "heading": "Na tvom jeziku"
+  },
+  "faq": {
+    "heading": "Pitanja koja roditelji postavljaju",
+    "items": [
+      {
+        "q": "Moj mališan ima jednu godinu. Je li to premlado?",
+        "a": "Ne. SonicSnap je dizajniran za djecu od 1 do 2 godine, s velikim slikama, jednom stvari po ekranu i bez izbornika za navigaciju. Na App Storeu nosi oznaku Made for Kids, a cijela aplikacija izgrađena je oko djeteta ove dobi."
+      },
+      {
+        "q": "Postoji li pretplata?",
+        "a": "Ne. Jednom platite Punu Verziju i posjedujete je zauvijek. Nema pretplate ni mjesečne naknade, a putem Obiteljskog dijeljenja možete je dijeliti s cijelom obitelji."
+      },
+      {
+        "q": "Zaista nema reklama?",
+        "a": "Da — 100% bez reklama. Bez reklama, bez unutar-aplikacijskih kupnji skrivenih iza sadržaja, bez prikupljanja podataka od trećih strana. Analitika poštuje privatnost i nikada ne identificira vaše dijete."
+      },
+      {
+        "q": "Koliko košta?",
+        "a": "Aplikacija je besplatna za preuzimanje, a kategorija Kućni ljubimci je zauvijek besplatna. Puna Verzija je jednokratna uplata na App Storeu; točna cijena ovisi o vašoj zemlji. Nikad nema pretplate."
+      },
+      {
+        "q": "Koliko ima jezika?",
+        "a": "24 jezika, kroz cijelu aplikaciju: imena, zvukovi i naracija prate jezik uređaja vašeg djeteta. Retko je u ovom cjenovnom rangu u segmentu za najmlađe."
+      },
+      {
+        "q": "Radi li bez interneta?",
+        "a": "Da. Zvukovi i klipovi se keširaju na uređaju, pa radi u avionu, vlaku ili bilo gdje bez veze."
+      },
+      {
+        "q": "Su li podaci mog djeteta sigurni?",
+        "a": "SonicSnap nosi oznaku Made for Kids. Nema računa, osobnih podataka ni praćenja koje prati vaše dijete. Ono što se dogodi na ekranu ostaje na ekranu."
+      }
+    ]
+  },
+  "cta": {
+    "heading_a": "Njegove prve riječi",
+    "heading_b": "počinju ovdje.",
+    "sub": "Besplatno za preuzimanje. Kućni ljubimci su besplatni, uvijek. Jedna uplata otključava sve.",
+    "store": "Preuzmi na App Storeu",
+    "age": "Made for Kids · 1–2 godine · 100% bez reklama",
+    "alt": "Ikona aplikacije SonicSnap: prijatna lisica na tirkiznoj podlozi"
+  },
+  "footer": {
+    "statement": "SonicSnap izrađuje 12F, za obitelji.",
+    "legal": "Made for Kids · 100% bez reklama · Bez potrebe za računom",
+    "navTitle": "SonicSnap",
+    "navLinks": [
+      "Unutra",
+      "Cijene",
+      "Pitanja"
+    ],
+    "email": "hello@12f.dk",
+    "invite": "Preuzmi aplikaciju",
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Na vašem jeziku",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Ćebadica",
+    "farm": "Životinje s farme",
+    "wild": "Divlje životinje",
+    "sea": "Morske životinje",
+    "vehicles": "Vozila",
+    "instruments": "Glazbeni instrumenti",
+    "places": "Mjesta",
+    "sport": "Sport",
+    "items": "Predmeti",
+    "fantasy": "Fantazija"
+  },
+  "skip": "Preskoči na sadržaj"
+}

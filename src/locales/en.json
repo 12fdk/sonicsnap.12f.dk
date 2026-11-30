@@ -1,4 +1,32 @@
 {
+  "showcaseItems": {
+    "dog": "Dog",
+    "cat": "Cat",
+    "canary": "Canary",
+    "bunny": "Bunny",
+    "bear": "Bear",
+    "bees-sea": "Bees",
+    "lion": "Lion",
+    "ants": "Ants",
+    "dolphin": "Dolphin",
+    "jellyfish": "Jellyfish",
+    "crab": "Crab",
+    "ambulance": "Ambulance",
+    "bike": "Bike",
+    "boat": "Boat",
+    "banjo": "Banjo",
+    "cello": "Cello",
+    "clarinet": "Clarinet",
+    "soccer": "Soccer",
+    "badminton": "Badminton",
+    "basketball": "Basketball",
+    "beach": "Beach",
+    "circus": "Circus",
+    "city": "City",
+    "dragon": "Dragon",
+    "unicorn": "Unicorn",
+    "Phoenix": "Phoenix"
+  },
   "lang": "en",
   "dir": "ltr",
   "enName": "English",
@@ -10,11 +38,12 @@
     "inside": "Inside",
     "pricing": "Pricing",
     "questions": "Questions",
-    "download": "Get the app"
+    "download": "Get the app",
+    "aria": "Main navigation"
   },
   "hero": {
-    "standfirst": "A screen-time app your toddler will love and you will actually trust.",
-    "title_a": "First words",
+    "standfirst": "A screen-time app your toddler will love and you will actually trust — no ads, no subscriptions",
+    "title_a": "First words\n",
     "title_b": "in 24 languages"
   },
   "intro": {
@@ -60,16 +89,18 @@
         "title": "Works without any connection",
         "lines": [
           "Sounds and clips are downloaded for you",
-          "A flight, a train or a quiet afternoon — no Wi-Fi needed",
-          "The app keeps working wherever you go"
+          "A flight, a train or a quiet afternoon — no Wi-Fi needed"
         ],
         "alt": "A boat, one of the vehicles in the app"
       }
-    ]
+    ],
+    "closer": "So the screen time your toddler gets is time well spent."
   },
   "showcase": {
     "stageAlt": "What your toddler sees in the app",
-    "note": "This is the real app, with real content."
+    "note": "This is the real app, with real content.",
+    "heading": "Inside the app",
+    "indexAria": "Choose a category"
   },
   "pricing": {
     "heading": "One payment. Yours forever.",
@@ -89,10 +120,40 @@
       "Family Sharing: the whole family, one purchase",
       "Purchases are guarded by a simple adult-only check"
     ],
-    "after": "No subscription. No in-app ads. No hidden paywalls later."
+    "after": "No subscription. No in-app ads. No hidden paywalls later.",
+    "freeTag": "Free to start",
+    "unlockTag": "One-time"
   },
   "proof": {
-    "caption": "The app speaks all of these languages, and its words keep coming."
+    "caption": "The app speaks all of these languages, and its words keep coming.",
+    "names": [
+      "Arabic",
+      "Czech",
+      "Danish",
+      "German",
+      "Greek",
+      "English",
+      "Spanish",
+      "Finnish",
+      "French",
+      "Hebrew",
+      "Croatian",
+      "Hungarian",
+      "Italian",
+      "Japanese",
+      "Korean",
+      "Dutch",
+      "Norwegian",
+      "Polish",
+      "Portuguese",
+      "Slovak",
+      "Swedish",
+      "Thai",
+      "Turkish",
+      "Chinese"
+    ],
+    "aria": "The 24 languages the app speaks",
+    "heading": "In your language"
   },
   "faq": {
     "heading": "Questions parents ask",
@@ -146,6 +207,45 @@
     ],
     "email": "hello@12f.dk",
     "invite": "Get the app",
-    "rights": "© 2026 12F APS · SonicSnap"
-  }
+    "rights": "© 2026 12F APS · SonicSnap",
+    "langsTitle": "Available in your language",
+    "langNames": {
+      "ar": "Arabic",
+      "cs": "Czech",
+      "da": "Danish",
+      "de": "German",
+      "el": "Greek",
+      "en": "English",
+      "es": "Spanish",
+      "fi": "Finnish",
+      "fr": "French",
+      "he": "Hebrew",
+      "hr": "Croatian",
+      "hu": "Hungarian",
+      "it": "Italian",
+      "ja": "Japanese",
+      "ko": "Korean",
+      "nl": "Dutch",
+      "no": "Norwegian",
+      "pl": "Polish",
+      "pt": "Portuguese",
+      "sk": "Slovak",
+      "sv": "Swedish",
+      "tr": "Turkish",
+      "zh": "Chinese"
+    }
+  },
+  "categoryNames": {
+    "pets": "Pets",
+    "farm": "Farm Animals",
+    "wild": "Wild Animals",
+    "sea": "Sea Animals",
+    "vehicles": "Vehicles",
+    "instruments": "Instruments",
+    "places": "Places",
+    "sport": "Sport",
+    "items": "Items",
+    "fantasy": "Fantasy"
+  },
+  "skip": "Skip to content"
 }
