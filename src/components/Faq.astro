@@ -12,7 +12,7 @@ const { t, base } = Astro.props;
     </div>
     <div class="faq-right">
       {t.faq.items.map((item: any, i: number) => (
-        <details class="faq-item" open={i === 0 ? '' : undefined}>
+        <details class="faq-item" open={i === 0 ? true : undefined}>
           <summary>
             <span class="faq-q">{item.q}</span>
             <span class="faq-plus" aria-hidden="true"></span>
@@ -25,6 +25,7 @@ const { t, base } = Astro.props;
 </section>
 
 <style>
+  .faq { padding-block: var(--section); }
   .faq-grid {
     display: grid;
     grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);

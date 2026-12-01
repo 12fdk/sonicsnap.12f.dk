@@ -51,7 +51,7 @@
     "aria": "Ana gezinme"
   },
   "hero": {
-    "standfirst": "Bebeğinizin seveceği ve sizin gerçekten güvenebileceği bir ekran süresi uygulaması — reklamsız, abonelik yok",
+    "standfirst": "Küçük çocuklar için. Reklamsız, aboneliksiz.",
     "title_a": "İlk kelimeler\n",
     "title_b": "24 dilde"
   },
@@ -73,7 +73,7 @@
           "Net, samimi bir ses adını söyler",
           "İstediğiniz kadar tekrar duymak için dokunun"
         ],
-        "alt": "Bir futbol topu, uygulamada gerçek ses çalan şeylerden biri"
+        "alt": "Bir köpek, uygulamada gerçek bir ses çalan şeylerden biri"
       },
       {
         "title": "Günlük dünyanın on kategorisi",
@@ -83,7 +83,7 @@
           "Enstrümanlar, yerler ve günlük eşyalar",
           "137 şey keşfedilecek, yeniler gelmeye devam ediyor"
         ],
-        "alt": "Bir yunus, uygulamadaki deniz canlılarından biri"
+        "alt": "Bir yunus, uygulamdaki deniz hayvanlarından biri"
       },
       {
         "title": "Kendi dilinizde",
@@ -92,7 +92,7 @@
           "Tüm uygulama aynı 24 dili konuşur",
           "İki evli aileler ve ikinci dil öğrenen çocuklar için harika"
         ],
-        "alt": "Bir aslan, uygulamadaki vahşi hayvanlardan biri"
+        "alt": "Bir papağan, uygulamada kendi adını söyleyen hayvanlardan biri"
       },
       {
         "title": "Bağlantı olmadan çalışır",
@@ -101,29 +101,31 @@
           "Bir uçuş, bir tren ya da sakin bir öğleden sonra — Wi-Fi gerekmez",
           "Nereye giderseniz gidin uygulama çalışmaya devam eder"
         ],
-        "alt": "Bir tekne, uygulamadaki araçlardan biri"
+        "alt": "Bir bisiklet, uygulamadaki araçlardan biri"
       }
     ],
-    "closer": "Böbeğinizin ekran süresi gerçekten iyi harcanmış bir süre olsun diye."
+    "closer": "Bebeğinizin ekran süresi gerçekten iyi harcanmış bir süre."
   },
   "showcase": {
     "stageAlt": "Bebeğinizin uygulamada gördükleri",
     "note": "Bu, gerçek içerikli gerçek uygulamadır.",
     "heading": "Uygulama içinde",
-    "indexAria": "Bir kategori seçin"
+    "indexAria": "Bir kategori seçin",
+    "free": "Ücretsiz",
+    "intro": "Bu, gerçek uygulama: çocuğunuzun gördüğü aynı resimler, sesler ve videolar, kategoriye göre gruplandırıldı. Etrafı bakmak için bir kategoriye dokunun."
   },
   "pricing": {
     "heading": "Tek ödeme. Kalıcı olarak sizindir.",
     "intro": "Ücretsiz başlayın. Hazır olduğunuzda her şeyin kilidini bir kez açın.",
-    "freeTitle": "Ücretsiz başlayın",
+    "freeTitle": "Ücretsiz",
     "freeLines": [
       "Evcil Hayvanlar kategorisi her zaman ücretsiz",
       "Her diğer kategoriden birkaç ürün ücretsiz",
       "Hesap yok, reklam yok, açılır pencere yok",
       "Sizinle birlikte kullanmak için tasarlandı"
     ],
-    "unlockTitle": "Tam Sürüm",
-    "unlockPriceNote": "$4,99'dan · tek seferlik",
+    "unlockTitle": "Tam sürüm",
+    "unlockPriceNote": "4,99 ₺'den · tek seferlik",
     "unlockLines": [
       "Tüm kategoriler ve 137 ürünün tamamı açıldı",
       "Yeni içerik eklendikçe dahil — kalıcı",

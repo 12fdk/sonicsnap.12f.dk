@@ -29,15 +29,15 @@ const { t, base } = Astro.props;
         </div>
         <div class="hero-samples">
           <figure>
-            <img src={`${base}/img/items/dog.png`} alt={t.intro.photoAlt} width="400" height="400" loading="eager" />
+            <img src={`${base}/img/items/dog.png`} alt={t.showcaseItems.dog} width="400" height="400" loading="eager" />
             <figcaption>{t.showcaseItems.dog}</figcaption>
           </figure>
           <figure>
-            <img src={`${base}/img/items/lion.png`} alt={t.features.rows[2].alt} width="400" height="400" loading="lazy" />
+            <img src={`${base}/img/items/lion.png`} alt={t.showcaseItems.lion} width="400" height="400" loading="lazy" />
             <figcaption>{t.showcaseItems.lion}</figcaption>
           </figure>
           <figure>
-            <img src={`${base}/img/items/ambulance.png`} alt={t.showcase.note} width="400" height="400" loading="lazy" />
+            <img src={`${base}/img/items/ambulance.png`} alt={t.showcaseItems.ambulance} width="400" height="400" loading="lazy" />
             <figcaption>{t.showcaseItems.ambulance}</figcaption>
           </figure>
         </div>
@@ -82,16 +82,32 @@ const { t, base } = Astro.props;
     align-items: flex-start;
   }
   .hero-cta { min-height: 3.4rem; padding: 0 1.6rem; font-size: 1.05rem; }
-  .hero-visual { min-width: 0; }
+  .hero-visual { min-width: 0; display: flex; justify-content: center; }
   .hero-phone {
+    position: relative;
     background: var(--teal-dark);
-    border-radius: calc(var(--radius) * 1.6);
-    padding: clamp(1.2rem, 2.8vw, 2rem);
+    border: 10px solid #0c0d10;
+    border-radius: 44px;
+    padding: clamp(1.4rem, 2.8vw, 2.2rem);
     display: flex;
     flex-direction: column;
     align-items: stretch;
     gap: 1.2rem;
     color: var(--cream-on-teal);
+    max-width: 360px;
+    width: 100%;
+  }
+  .hero-phone::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 34%;
+    height: 16px;
+    background: #0c0d10;
+    border-radius: 999px;
+    z-index: 2;
   }
   .hero-phone > * { width: 100%; }
   .hero-app-icon {

@@ -51,7 +51,7 @@
     "aria": "Navigazione principale"
   },
   "hero": {
-    "standfirst": "Un'app per il tempo davanti allo schermo che il tuo bimbo amerà e di cui ti fiderai davvero — senza pubblicità, senza abbonamenti",
+    "standfirst": "Per i più piccoli. Senza pubblicità, senza abbonamenti.",
     "title_a": "Prime parole\n",
     "title_b": "in 24 lingue"
   },
@@ -73,7 +73,7 @@
           "Una voce chiara e amichevole dice il nome",
           "Tocca per riascoltarlo quante volte vuoi"
         ],
-        "alt": "Un pallone da calcio, una delle cose che riproduce un suono reale nell'app"
+        "alt": "Un cane, una delle cose che riproduce un suono reale nell'app"
       },
       {
         "title": "Dieci categorie del mondo di tutti i giorni",
@@ -92,7 +92,7 @@
           "Tutta l'app parla le stesse 24 lingue",
           "Ottima per famiglie con due case, e per bambini che stanno imparando una seconda lingua"
         ],
-        "alt": "Un leone, uno degli animali selvatici dell'app"
+        "alt": "Un pappagallo, uno degli animali che dice il proprio nome nell'app"
       },
       {
         "title": "Funziona senza alcuna connessione",
@@ -101,29 +101,31 @@
           "Un volo, un treno o un pomeriggio tranquillo — nessuna Wi-Fi necessaria",
           "L'app continua a funzionare dovunque tu vada"
         ],
-        "alt": "Una barca, uno dei veicoli dell'app"
+        "alt": "Una bicicletta, uno dei veicoli dell'app"
       }
     ],
-    "closer": "Così il tempo sullo schermo del tuo bimbo sarà tempo ben speso."
+    "closer": "Il tempo sullo schermo del tuo bimbo è tempo davvero ben speso."
   },
   "showcase": {
     "stageAlt": "Quello che il tuo bimbo vede nell'app",
     "note": "Questa è l'app vera, con contenuti reali.",
     "heading": "Nell'app",
-    "indexAria": "Scegli una categoria"
+    "indexAria": "Scegli una categoria",
+    "free": "Gratis",
+    "intro": "Questa è l'app vera: le stesse immagini, suoni e clip che vede tuo figlio, raggruppati per categoria. Tocca una categoria per fare un giro."
   },
   "pricing": {
     "heading": "Un pagamento. Tuo per sempre.",
     "intro": "Inizia gratis. Sblocca tutto una volta sola, quando sei pronto.",
-    "freeTitle": "Gratis per iniziare",
+    "freeTitle": "Gratis",
     "freeLines": [
       "La categoria Animali domestici è gratis, sempre",
       "Qualche articolo da ogni altra categoria, gratis",
       "Nessun account, nessuna pubblicità, nessun pop-up",
       "Progettata per essere usata insieme a te"
     ],
-    "unlockTitle": "Versione Completa",
-    "unlockPriceNote": "Da $4,99 · una tantum",
+    "unlockTitle": "Versione completa",
+    "unlockPriceNote": "Da 4,99 € · pagamento unico",
     "unlockLines": [
       "Tutte le categorie e tutti i 137 articoli sbloccati",
       "Contenuti nuovi man mano che vengono aggiunti — inclusi, per sempre",

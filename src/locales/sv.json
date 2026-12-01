@@ -51,7 +51,7 @@
     "aria": "Huvudnavigation"
   },
   "hero": {
-    "standfirst": "En skärmtidsapp som din toddlare kommer att älska – och som du faktiskt litar på – inga reklam, inga prenumerationer",
+    "standfirst": "För småbarn. Inga reklam, inga prenumerationer.",
     "title_a": "Första orden\n",
     "title_b": "på 24 språk"
   },
@@ -73,7 +73,7 @@
           "En tydlig, vänlig röst säger namnet",
           "Tryck för att höra igen hur många gånger du vill"
         ],
-        "alt": "En fotboll, en av sakerna som spelar riktiga ljud i appen"
+        "alt": "En hund, en av sakerna som spelar in en riktig ljud i appen"
       },
       {
         "title": "Tio kategorier från vardagsvärlden",
@@ -83,7 +83,7 @@
           "Instrument, platser och vardagsföremål",
           "137 saker att upptäcka – nya tillsätter ständigt"
         ],
-        "alt": "En delfin, ett av havsdjuren i appen"
+        "alt": "En delfin, ett av havsdyren i appen"
       },
       {
         "title": "På ditt eget språk",
@@ -92,7 +92,7 @@
           "Hela appen talar på samma 24 språk",
           "Perfekt för familjer i två hem, och för barn som lär sig ett andraspråk"
         ],
-        "alt": "En lejon, ett av vilda djuren i appen"
+        "alt": "En papegoj, ett av djuren som säger sitt namn i appen"
       },
       {
         "title": "Fungerar utan någon anslutning",
@@ -101,29 +101,31 @@
           "En flygning, ett tåg eller en lugn eftermiddag – inget Wi-Fi krävs",
           "Appen fortsätter att fungera vart du än går"
         ],
-        "alt": "En båt, ett av fordonen i appen"
+        "alt": "En cykel, ett av fordonen i appen"
       }
     ],
-    "closer": "Så blir skärmtiden din todler får tid väl använd."
+    "closer": "Skärmtiden din barn får är verkligen tid väl använd."
   },
   "showcase": {
     "stageAlt": "Det din barn ser i appen",
     "note": "Det här är den verkliga appen, med verkligt innehåll.",
     "heading": "I appen",
-    "indexAria": "Välj en kategori"
+    "indexAria": "Välj en kategori",
+    "free": "Gratis",
+    "intro": "Det här är den verkliga appen: samma bilder, ljud och klipp som ditt barn ser, grupperade efter kategori. Tryck på en kategori för att titta omkring."
   },
   "pricing": {
     "heading": "En betalning. Din för alltid.",
     "intro": "Kom igång gratis. Lås upp allt en gång, när du är redo.",
-    "freeTitle": "Gratis att börja",
+    "freeTitle": "Gratis",
     "freeLines": [
       "Kategorin Husdjur är gratis, alltid",
       "Några artiklar ur varje annan kategori, gratis",
       "Inget konto, inga annonser, inga pop-ups",
       "Designad för att användas tillsammans med dig"
     ],
-    "unlockTitle": "Full Version",
-    "unlockPriceNote": "Från 4,99 $ · en gång",
+    "unlockTitle": "Full version",
+    "unlockPriceNote": "Från 49,95 kr · engångsbetalning",
     "unlockLines": [
       "Varje kategori och alla 137 artiklar låsta upp",
       "Nytt innehåll när det läggs till – ingett, för alltid",

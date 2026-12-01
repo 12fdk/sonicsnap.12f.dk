@@ -51,7 +51,7 @@
     "aria": "Hauptnavigation"
   },
   "hero": {
-    "standfirst": "Eine Bildschirmpflege-App, die dein Kind lieben wird — und der du wirklich vertrauen kannst — keine Werbung, keine Abos",
+    "standfirst": "Für kleine Kinder. Keine Werbung, keine Abos.",
     "title_a": "Erste Wörter\n",
     "title_b": "in 24 Sprachen"
   },
@@ -73,7 +73,7 @@
           "Eine klare, freundliche Stimme sagt den Namen",
           "Tippen zum erneuten Anhören — so oft du möchtest"
         ],
-        "alt": "Ein Fußball, eines der Dinge, die in der App einen echten Ton abspielen"
+        "alt": "Ein Hund, eines der Dinge, die in der App einen echten Ton abspielt"
       },
       {
         "title": "Zehn Kategorien der Alltagswelt",
@@ -83,7 +83,7 @@
           "Instrumente, Orte und Alltagsdinge",
           "137 Dinge zum Entdecken — neue kommen dazu"
         ],
-        "alt": "Ein Delfin, eines der Meeresbewohner in der App"
+        "alt": "Ein Delfin, eines der Meereslebewesen in der App"
       },
       {
         "title": "In deiner eigenen Sprache",
@@ -92,7 +92,7 @@
           "Die ganze App spricht dieselben 24 Sprachen",
           "Super für Patchwork-Familien mit zwei Haushalten und Kinder, die eine zweite Sprache lernen"
         ],
-        "alt": "Ein Löwe, eines der wilden Tiere in der App"
+        "alt": "Ein Papagei, eines der Tiere, die in der App ihren Namen aussprechen"
       },
       {
         "title": "Funktioniert ohne jede Verbindung",
@@ -101,21 +101,23 @@
           "Ein Flug, ein Zug oder ein ruhiger Nachmittag — kein Wi-Fi nötig",
           "Die App funktioniert weiter, wo immer du bist"
         ],
-        "alt": "Ein Boot, eines der Fahrzeuge in der App"
+        "alt": "Ein Fahrrad, eines der Fahrzeuge in der App"
       }
     ],
-    "closer": "Damit die Bildschirmzeit deines Kleinkinds gut investierte Zeit ist."
+    "closer": "Die Bildschirmzeit deines Kleinkinds ist wirklich gut investierte Zeit."
   },
   "showcase": {
     "stageAlt": "Was dein Kleinkind in der App sieht",
     "note": "Das ist die echte App mit echtem Inhalt.",
     "heading": "In der App",
-    "indexAria": "Kategorie auswählen"
+    "indexAria": "Kategorie auswählen",
+    "free": "Gratis",
+    "intro": "Das ist die echte App: die gleichen Bilder, Klänge und Clips, die Ihr Kind bekommt, nach Kategorien gruppiert. Tippen Sie auf eine Kategorie, um sich umzuschauen."
   },
   "pricing": {
     "heading": "Eine Zahlung. Für immer deine.",
     "intro": "Kostenlos starten. Alles einmalig entsperren, wenn du bereit bist.",
-    "freeTitle": "Kostenlos anfangen",
+    "freeTitle": "Gratis",
     "freeLines": [
       "Die Haustier-Kategorie ist immer kostenlos",
       "Einige Elemente aus jeder anderen Kategorie, kostenlos",
