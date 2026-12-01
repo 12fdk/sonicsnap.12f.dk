@@ -1,5 +1,6 @@
 ---
 import { APP_STORE_URL } from '../data/content';
+import StoreBadge from './StoreBadge.astro';
 interface Props {
   t: Record<string, any>;
   base: string;
@@ -9,16 +10,13 @@ const { t, base } = Astro.props;
 <section class="hero" data-reveal>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="hero-standfirst" data-rise style="--i:0">{t.hero.standfirst}</p>
       <h1 class="hero-title">
         <span class="line" data-rise style="--i:1">{t.hero.title_a}</span>
         <span class="line accent-line" data-rise style="--i:2">{t.hero.title_b}</span>
       </h1>
-      <div class="hero-actions" data-rise style="--i:3">
-        <a class="button hero-cta" href={APP_STORE_URL}>
-          <img src={`${base}/img/icon.png`} alt="" width="26" height="26" loading="eager" />
-          {t.cta.store}
-        </a>
+      <p class="hero-standfirst" data-rise style="--i:3">{t.hero.standfirst}</p>
+      <div class="hero-actions" data-rise style="--i:4">
+        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
       </div>
     </div>
     <div class="hero-visual" data-rise style="--i:1">
@@ -49,7 +47,7 @@ const { t, base } = Astro.props;
 </section>
 
 <style>
-  .hero { background: var(--bg); padding-block: calc(var(--section) * 0.5); }
+  .hero { background: var(--bg); padding-block: var(--section); }
   .hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
@@ -59,19 +57,19 @@ const { t, base } = Astro.props;
   .hero-visual { display: flex; }
   .hero-phone { flex: 1; justify-content: center; }
   .hero-standfirst {
+    margin-top: 1.1rem;
     font-size: var(--step-lead);
-    line-height: 1.3;
-    max-width: 28ch;
-    font-weight: 600;
-    color: var(--ink);
+    line-height: 1.4;
+    max-width: 34ch;
+    font-weight: 500;
+    color: var(--muted);
   }
   .hero-title {
     font-family: var(--font-display);
     font-weight: 800;
     font-size: var(--step-display);
-    line-height: 0.96;
-    letter-spacing: -0.035em;
-    margin-top: 0.9rem;
+    line-height: 1.05;
+    letter-spacing: -0.018em;
     white-space: pre-line;
   }
   .hero-title .line { display: block; }
@@ -86,7 +84,7 @@ const { t, base } = Astro.props;
   .hero-cta { min-height: 3.4rem; padding: 0 1.6rem; font-size: 1.05rem; }
   .hero-visual { min-width: 0; }
   .hero-phone {
-    background: #156F6A;
+    background: var(--teal-dark);
     border-radius: calc(var(--radius) * 1.6);
     padding: clamp(1.2rem, 2.8vw, 2rem);
     display: flex;
@@ -159,8 +157,7 @@ const { t, base } = Astro.props;
   }
   @media (max-width: 48em) {
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-visual { order: -1; }
+    .hero-visual { order: 1; }
     .hero-standfirst { max-width: none; }
-    .hero { padding-bottom: calc(var(--section) * 0.9); }
   }
 </style>

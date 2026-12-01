@@ -25,7 +25,16 @@
     "city": "City",
     "dragon": "Dragon",
     "unicorn": "Unicorn",
-    "Phoenix": "Phoenix"
+    "Phoenix": "Phoenix",
+    "ferret": "Ferret",
+    "goat": "Goat",
+    "cow": "Cow",
+    "bees": "Bees",
+    "horse": "Horse",
+    "snake": "Snake",
+    "bell": "Bell",
+    "blender": "Blender",
+    "cuckooclock": "Cuckoo clock"
   },
   "lang": "en",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It works offline, it is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
   },
   "features": {
-    "heading": "Made for tiny hands",
+    "heading": "Everything a first-words app should be",
     "rows": [
       {
         "title": "Real sounds, real clips",
@@ -104,16 +113,16 @@
   },
   "pricing": {
     "heading": "One payment. Yours forever.",
-    "intro": "There is one payment in this app, and you make it only when you want to. Everything else is as simple as it gets:",
+    "intro": "Start free. Unlock everything once, when you're ready.",
     "freeTitle": "Free to start",
     "freeLines": [
       "The Pets category is free, always",
       "A few items from every other category, free",
       "No account, no ads, no pop-ups",
-      "Safe on their own or while you supervise"
+      "Designed to be used together with you"
     ],
     "unlockTitle": "Full Version",
-    "unlockPriceNote": "one-time purchase",
+    "unlockPriceNote": "From $4.99 · one time",
     "unlockLines": [
       "Every category and all 137 items unlocked",
       "New content as it is added — included, forever",
@@ -121,11 +130,11 @@
       "Purchases are guarded by a simple adult-only check"
     ],
     "after": "No subscription. No in-app ads. No hidden paywalls later.",
-    "freeTag": "Free to start",
+    "freeTag": "Free · no subscription",
     "unlockTag": "One-time"
   },
   "proof": {
-    "caption": "The app speaks all of these languages, and its words keep coming.",
+    "caption": "In every one of these, your child hears and sees the word in their own language.",
     "names": [
       "Arabic",
       "Czech",
@@ -152,8 +161,34 @@
       "Turkish",
       "Chinese"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "The 24 languages the app speaks",
-    "heading": "In your language"
+    "heading": "The app speaks"
   },
   "faq": {
     "heading": "Questions parents ask",
@@ -168,7 +203,7 @@
       },
       {
         "q": "Is it really ad-free?",
-        "a": "Yes — 100% ad-free. No ads, no in-app purchases hiding behind the content, no third-party data collection. Analytics are privacy-friendly and never identify your child."
+        "a": "Yes — 100% ad-free. No ads, no third-party data collection. We log only anonymous, on-device app-usage counts, and we never collect anything that identifies your child."
       },
       {
         "q": "What does it cost?",
@@ -176,7 +211,7 @@
       },
       {
         "q": "How many languages are there?",
-        "a": "24 languages, across the whole app: the names, the sounds and the narration all follow your child's device language. It is rare at this price point in the toddler segment."
+        "a": "24 languages, across the whole app: the names, the sounds and the narration all follow your child's device language."
       },
       {
         "q": "Does it work offline?",
@@ -184,7 +219,7 @@
       },
       {
         "q": "Is my child's data safe?",
-        "a": "SonicSnap is Made for Kids. There is no account, no personal data and no tracking that follows your child. What happens on the screen stays on the screen."
+        "a": "SonicSnap is Made for Kids. There is no account, no personal data and no tracking that follows your child. We collect anonymous on-device usage counts only."
       }
     ]
   },
@@ -194,10 +229,12 @@
     "sub": "Free to download. Pets is free, always. One payment unlocks everything.",
     "store": "Download on the App Store",
     "age": "Made for Kids · Ages 1–2 · 100% ad-free",
-    "alt": "The SonicSnap app icon: a friendly fox on teal"
+    "alt": "The SonicSnap app icon: a friendly fox on teal",
+    "store_top": "Download on the",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap is made by 12F, for families.",
+    "statement": "SonicSnap is made by 12F, a small family studio in Denmark, for families.",
     "legal": "Made for Kids · 100% ad-free · No account needed",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -208,7 +245,7 @@
     "email": "hello@12f.dk",
     "invite": "Get the app",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "Available in your language",
+    "langsTitle": "This site in",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -233,19 +270,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Legal",
+    "legalLinks": [
+      "Privacy",
+      "Terms",
+      "Support"
+    ],
+    "storeLabel": "Download SonicSnap on the App Store",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Pets",
-    "farm": "Farm Animals",
-    "wild": "Wild Animals",
-    "sea": "Sea Animals",
+    "farmanimals": "Farm Animals",
+    "wild_animals": "Wild Animals",
+    "seaanimals": "Sea Animals",
     "vehicles": "Vehicles",
     "instruments": "Instruments",
     "places": "Places",
     "sport": "Sport",
     "items": "Items",
-    "fantasy": "Fantasy"
+    "fantacy": "Fantasy"
   },
   "skip": "Skip to content"
 }

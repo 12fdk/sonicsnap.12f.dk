@@ -92,8 +92,8 @@ const firstCat = CATEGORIES[0].id;
     font-family: var(--font-display);
     font-weight: 800;
     font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem);
-    line-height: 0.98;
-    letter-spacing: -0.03em;
+    line-height: 1.05;
+    letter-spacing: -0.018em;
     margin-bottom: 1.4rem;
   }
   .cat-index { display: flex; flex-direction: column; gap: 0.3rem; }
@@ -151,7 +151,7 @@ const firstCat = CATEGORIES[0].id;
   }
   .stage-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
   }
   .stage-item {
@@ -161,16 +161,20 @@ const firstCat = CATEGORIES[0].id;
     background: var(--surface);
     border-radius: var(--radius);
     overflow: hidden;
+    min-width: 0;
   }
-  .stage-item img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .stage-item img { width: 100%; max-width: 100%; aspect-ratio: 1; object-fit: cover; }
   .stage-item-name {
     font-family: var(--font-display);
     font-weight: 700;
     font-size: 0.95rem;
     padding: 0 0.6rem 0.6rem;
+    text-align: center;
   }
   @media (max-width: 48em) {
-    .showcase-grid { grid-template-columns: 1fr; }
+    .showcase-grid { grid-template-columns: minmax(0, 1fr); }
+    .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .stage-item { padding-bottom: 0.15rem; }
     .cat-index {
       flex-direction: row;
       overflow-x: auto;

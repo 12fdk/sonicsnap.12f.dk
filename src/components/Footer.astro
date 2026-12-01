@@ -14,7 +14,10 @@ const isRtl = current === 'ar' || current === 'he';
     <div class="foot-tile foot-statement">
       <img class="foot-icon" src={`${base}/img/icon.png`} alt="" width="44" height="44" loading="lazy" />
       <p class="foot-statement-text">{t.footer.statement}</p>
-      <p class="foot-legal">{t.footer.legal}</p>
+      <a class="foot-store-badge" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364" aria-label={t.footer.storeLabel ?? 'Download on the App Store'}>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 1.2c.1 1-.3 2-.8 2.7-.6.8-1.5 1.4-2.4 1.3-.1-1 .4-2 1-2.6.5-.6 1.4-1.1 2.2-1.4zM19 17.3c-.4 1-.6 1.4-1.1 2.3-.7 1.2-1.7 2.7-2.9 2.7-1.1 0-1.4-.7-2.9-.7s-1.9.7-2.9.7c-1.3 0-2.3-1.4-3-2.6C3.6 16.4 3 13.4 4.1 12c.6-.8 1.6-1.3 2.6-1.3 1 0 1.7.7 2.6.7.9 0 1.4-.7 2.6-.7 1.1 0 2.2.6 3 1.7-2.6 1.4-2.2 5 1.1 5.9z"/></svg>
+        <span>{t.footer.storeText ?? 'App Store'}</span>
+      </a>
     </div>
     <div class="foot-tile foot-nav">
       <h3 class="foot-nav-title">{t.footer.navTitle}</h3>
@@ -23,6 +26,12 @@ const isRtl = current === 'ar' || current === 'he';
         <li><a class="link-plain" href={`${base}/#pricing`}>{t.footer.navLinks[1]}</a></li>
         <li><a class="link-plain" href={`${base}/#questions`}>{t.footer.navLinks[2]}</a></li>
         <li><a class="link-plain" href="mailto:{t.footer.email}">{t.footer.email}</a></li>
+      </ul>
+      <h3 class="foot-nav-title foot-nav-title-legal">{t.footer.legalTitle ?? 'Legal'}</h3>
+      <ul class="foot-nav-list foot-nav-list-legal">
+        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Privacy">{t.footer.legalLinks?.[0] ?? 'Privacy'}</a></li>
+        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Terms">{t.footer.legalLinks?.[1] ?? 'Terms'}</a></li>
+        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Support">{t.footer.legalLinks?.[2] ?? 'Support'}</a></li>
       </ul>
     </div>
     <div class="foot-tile foot-langs">
@@ -36,14 +45,6 @@ const isRtl = current === 'ar' || current === 'he';
           </li>
         ))}
       </ul>
-    </div>
-    <div class="foot-tile foot-cta">
-      <a class="foot-cta-link" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364">
-        <span class="foot-cta-word">{t.footer.invite}</span>
-        <svg class="foot-arrow" width="34" height="34" viewBox="0 0 34 34" fill="none" aria-hidden="true">
-          <path d="M8 26 L26 8 M26 8 H12 M26 8 V22" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-        </svg>
-      </a>
     </div>
   </div>
   <div class="wrap footer-base">
@@ -67,37 +68,40 @@ const isRtl = current === 'ar' || current === 'he';
     justify-content: flex-start;
     gap: 1rem;
   }
-  .foot-statement { grid-column: span 5; background: var(--ink); color: var(--bg); }
+  .foot-statement { grid-column: span 4; background: var(--ink); color: var(--bg); }
   .foot-icon { width: 44px; height: 44px; border-radius: 22%; }
-  .foot-statement-text { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; line-height: 1.2; letter-spacing: -0.02em; }
-  .foot-legal { font-size: var(--step-small); opacity: 0.7; }
-  .foot-nav { grid-column: span 3; background: var(--surface); }
+  .foot-statement-text { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.02em; }
+  .foot-store-badge {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 999px;
+    background: var(--sun);
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.95rem;
+    width: fit-content;
+  }
+  .foot-nav { grid-column: span 4; background: var(--surface); }
   .foot-nav-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
-  .foot-nav-list li { padding-block: 0.3rem; font-size: var(--step-body); }
+  .foot-nav-title-legal { margin-top: 1rem; }
+  .foot-nav-list li { padding-block: 0.4rem; font-size: var(--step-body); }
+  .foot-nav-list-legal li { padding-block: 0.25rem; }
   .foot-langs { grid-column: span 4; background: var(--surface); }
   .foot-langs-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
-  .foot-langs-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.2rem 1rem; }
+  .foot-langs-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.15rem 1rem; }
   .foot-langs-list li { font-size: var(--step-small); }
+  .foot-langs-list li a, .foot-langs-list li span { display: inline-block; padding-block: 0.35rem; min-height: 1.4rem; }
   .foot-lang { opacity: 0.8; }
   .foot-lang-current { font-weight: 800; }
-  .foot-cta { grid-column: span 12; background: var(--teal); color: var(--cream-on-teal); min-height: 0; padding: 0; }
-  .foot-cta-link {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 1.4rem 1.6rem;
-    text-decoration: none;
-    border-radius: var(--radius);
-    transition: background-color var(--t-hover) ease;
-  }
-  .foot-cta-link:hover { background-color: color-mix(in srgb, var(--teal) 88%, #000 12%); }
-  .foot-cta-word { font-family: var(--font-display); font-weight: 800; font-size: 1.6rem; letter-spacing: -0.02em; }
-  .foot-arrow { flex: 0 0 auto; }
   .footer-base { padding-block: 1.2rem 2rem; }
   .foot-rights { font-size: var(--step-small); color: var(--muted); }
   @media (max-width: 44em) {
     .foot-statement, .foot-nav, .foot-langs { grid-column: span 12; }
-    .foot-langs-list { grid-template-columns: repeat(3, 1fr); }
+    .foot-langs-list { grid-template-columns: repeat(2, 1fr); }
   }
 </style>

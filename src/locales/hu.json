@@ -25,7 +25,16 @@
     "city": "Város",
     "dragon": "Sárkány",
     "unicorn": "Egyszarvú",
-    "Phoenix": "Fenyi"
+    "Phoenix": "Fenyi",
+    "ferret": "Sárkány",
+    "goat": "Kez",
+    "cow": "Tehén",
+    "bees": "Méhek",
+    "horse": "Ló",
+    "snake": "Kígyó",
+    "bell": "Harang",
+    "blender": "Mikser",
+    "cuckooclock": "Kukucsa óra"
   },
   "lang": "hu",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Offline is működik, kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
   },
   "features": {
-    "heading": "Kicsi kezekre készült",
+    "heading": "Minden, aminek egy első-szavak alkalmazásnak lennie kell",
     "rows": [
       {
         "title": "Valódi hangok, valódi klippek",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Egy fizetés. Örökké tevé.",
-    "intro": "Ebben az alkalmazásban egy fizetés van, és csak akkor hajtod végre, ha szeretnéd. Minden más olyan egyszerű, amennyire csak lehet:",
+    "intro": "Kezdd ingyen. Old fel mindet egyszer, amikor készen állsz.",
     "freeTitle": "Ingyenesen kezdd",
     "freeLines": [
       "Az Háziállatok kategória mindig ingyenes",
       "Néhány elem minden más kategóriából, ingyenes",
       "Nincs fiók, nincs reklám, nincs pop-up",
-      "Biztos egyedül is, vagy felügyeleted alatt"
+      "A tiédet veled együttenre terveztük"
     ],
     "unlockTitle": "Teljes Verzió",
-    "unlockPriceNote": "egyszeri vásárlás",
+    "unlockPriceNote": "4,99 $-tól · egyszeri",
     "unlockLines": [
       "Minden kategória és mind a 137 elem feloldva",
       "Új tartalom, ahogy hozzáadják – belefoglalva, örökre",
@@ -122,11 +131,11 @@
       "A vásárlásokat egy egyszerű felnőtt-ellenőrzés védi"
     ],
     "after": "Nincs előfizetés. Nincs alkalmazáson belüli reklám. Nincs elrejtett fizetési fal később.",
-    "freeTag": "Ingyenes indulás",
+    "freeTag": "Ingyenes · előfizetés nélkül",
     "unlockTag": "Egyszeri"
   },
   "proof": {
-    "caption": "Az alkalmazás mindezeket a nyelveket beszéli, és a szavai folyamatosan jönnek.",
+    "caption": "Mindegyikben a gyermeked a saját nyelvén hallja és látja a szót.",
     "names": [
       "arab",
       "cseh",
@@ -153,8 +162,34 @@
       "török",
       "kínai"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "Az alkalmazás 24 nyelve",
-    "heading": "Anyanyelveden"
+    "heading": "Az app beszél"
   },
   "faq": {
     "heading": "Kérdések, amelyeket a szülők tesznek fel",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Tényleg reklámentes?",
-        "a": "Igen – 100% reklámentes. Nincs reklám, nincs rejtett alkalmazáson belüli vásárlás a tartalom mögött, nincs harmadik féltől származó adategyűjtés. Az elemzés magánélet-barát és soha nem azonosítja a gyermeked."
+        "a": "Igen – 100% reklámentes. Nincs reklám, nincs harmadik féltől származó adategyűjtés. Csak anonim, az eszközön történő használati számokat rögzítünk, és soha nem gyűjtünk semmit, ami a gyermekedet azonosítaná."
       },
       {
         "q": "Mennyibe kerül?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Hány nyelv van?",
-        "a": "24 nyelv, az egész alkalmazáson át: a nevek, a hangok és a narráció mind követik a gyermeked eszközének nyelvét. A csecsemősegmentben ebben az árkategóriában ritka."
+        "a": "24 nyelv, az egész alkalmazáson át: a nevek, a hangok és a narráció mind követik a gyermeked eszközének nyelvét."
       },
       {
         "q": "Offline is működik?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Biztonságos a gyermekem adata?",
-        "a": "A SonicSnap Made for Kids. Nincs fiók, nincs személyes adat, nincs a gyermekedet követő követés. Ami a képernyőn történik, a képernyőn marad."
+        "a": "A SonicSnap Made for Kids. Nincs fiók, nincs személyes adat, nincs a gyermekedet követő követés. Csak anonim, az eszközön történő használati számokat gyűjtünk."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Ingyenesen letölthető. Az Háziállatok mindig ingyenes. Egy fizetés mindent felold.",
     "store": "Letöltés az App Store-ból",
     "age": "Made for Kids · 1–2 évesek · 100% reklámentes",
-    "alt": "A SonicSnap alkalmazás ikonja: egy barátságos rók a teal színben"
+    "alt": "A SonicSnap alkalmazás ikonja: egy barátságos rók a teal színben",
+    "store_top": "Letöltés az",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "A SonicSnap-et a 12F készítette, családok számára.",
+    "statement": "A SonicSnap-et a 12F, egy kis dán családi stúdió készítette, családok számára.",
     "legal": "Made for Kids · 100% reklámentes · Fiók nem szükséges",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Töltsd le az alkalmazást",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "A nyelveden",
+    "langsTitle": "Ez az oldal nyelven",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Jogi",
+    "legalLinks": [
+      "Adatvédelem",
+      "Feltételek",
+      "Támogatás"
+    ],
+    "storeLabel": "Töltse le a SonicSnappet az App Store-ból",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Háziállatok",
-    "farm": "Ivállatok",
-    "wild": "Vadállatok",
-    "sea": "Tengeri állatok",
+    "farmanimals": "Ivállatok",
+    "wild_animals": "Vadállatok",
+    "seaanimals": "Tengeri állatok",
     "vehicles": "Járművek",
     "instruments": "Hangszerek",
     "places": "Helyek",
     "sport": "Sport",
     "items": "Együttes",
-    "fantasy": "Fantázia"
+    "fantacy": "Fantázia"
   },
   "skip": "Ugrás a tartalomra"
 }

@@ -25,7 +25,16 @@
     "city": "Şehir",
     "dragon": "Ejderha",
     "unicorn": "Tekboynuzlu",
-    "Phoenix": "Yunus"
+    "Phoenix": "Yunus",
+    "ferret": "Sırtlan",
+    "goat": "Keçi",
+    "cow": "İnek",
+    "bees": "Arılar",
+    "horse": "At",
+    "snake": "Yılan",
+    "bell": "Zil",
+    "blender": "Karışık",
+    "cuckooclock": "Kukuleteli saat"
   },
   "lang": "tr",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "Bu yaş grubu için yapılmış çoğu uygulama reklam, hesap ve bir yaşındaki bebek için yapılmamış aboneliklerle dolu. SonicSnap tam tersi: gerçek sesler, gerçek kısa videolar ve çocuğunuzun dokunduğu her şeyin adını söyleyen net, samimi bir ses — hayvanlar, araçlar, enstrümanlar ve daha fazlası. Reklamsız. Hesap gerektirmez. Küçük bir ödeme ile her şeyi kalıcı olarak kilidi açılır ve tüm aile ile paylaşabilirsiniz. Çevrimdışı çalışır, küçük eller için tasarlanmıştır ve Evcil Hayvanlar kategorisi her zaman ücretsizdir. Ekran süresinin ne zaman değeceğini siz belirlersiniz — SonicSnap ile gerçekten değer."
   },
   "features": {
-    "heading": "Küçük eller için yapıldı",
+    "heading": "Bir ilk kelimeler uygulamasının olması gereken her şey",
     "rows": [
       {
         "title": "Gerçek sesler, gerçek klipler",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Tek ödeme. Kalıcı olarak sizindir.",
-    "intro": "Bu uygulamada tek bir ödeme var ve sadece istediğinizde yaparsınız. Geri kalanı olabildiğince basit:",
+    "intro": "Ücretsiz başlayın. Hazır olduğunuzda her şeyin kilidini bir kez açın.",
     "freeTitle": "Ücretsiz başlayın",
     "freeLines": [
       "Evcil Hayvanlar kategorisi her zaman ücretsiz",
       "Her diğer kategoriden birkaç ürün ücretsiz",
       "Hesap yok, reklam yok, açılır pencere yok",
-      "Yalnızken ya da siz denetlerken güvenli"
+      "Sizinle birlikte kullanmak için tasarlandı"
     ],
     "unlockTitle": "Tam Sürüm",
-    "unlockPriceNote": "tek seferlik satın alma",
+    "unlockPriceNote": "$4,99'dan · tek seferlik",
     "unlockLines": [
       "Tüm kategoriler ve 137 ürünün tamamı açıldı",
       "Yeni içerik eklendikçe dahil — kalıcı",
@@ -122,11 +131,11 @@
       "Satın alma basit bir yetişkin doğrulaması ile korunur"
     ],
     "after": "Abonelik yok. Uygulama içi reklam yok. Sonradan gizli ödeme duvarı yok.",
-    "freeTag": "Ücretsiz başla",
+    "freeTag": "Ücretsiz · aboneliksiz",
     "unlockTag": "Tek seferlik"
   },
   "proof": {
-    "caption": "Uygulama tüm bu dilleri konuşur ve kelimeleri gelmeye devam eder.",
+    "caption": "Bunların her birinde çocuğunuz kelimeyi kendi dilinde duyuyor ve görüyor.",
     "names": [
       "Arapça",
       "Çekçe",
@@ -153,8 +162,34 @@
       "Türkçe",
       "Çince (Basitleştirilmiş)"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "Uygulamanın 24 dili",
-    "heading": "Dilinizde"
+    "heading": "Uygulama konuşuyor"
   },
   "faq": {
     "heading": "Velilerin sorduğu sorular",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Gerçekten reklamsız mı?",
-        "a": "Evet — %100 reklamsız. Reklam yok, içerik arkasında gizlenen uygulama içi satın alma yok, üçüncü taraf veri toplama yok. Analitik gizliliğe saygı gösterir ve asla çocuğunuzu tanımlamaz."
+        "a": "Evet — %100 reklamsız. Reklam yok, üçüncü taraf veri toplama yok. Yalnızca cihazda çalışan, anonim uygulama kullanım sayılarını kaydederiz ve asla çocuğunuzu tanımlayacak bir şey toplamayız."
       },
       {
         "q": "Ne kadar mal oluyor?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Kaç dil var?",
-        "a": "Tüm uygulama boyunca 24 dil: isimler, sesler ve anlatım çocuğunuzun cihaz dilini takip eder. Bu yaş grubunda bu fiyat noktasında nadirdir."
+        "a": "Tüm uygulama boyunca 24 dil: isimler, sesler ve anlatım çocuğunuzun cihaz dilini takip eder."
       },
       {
         "q": "Çevrimdışı çalışıyor mu?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Çocuğumun verileri güvende mi?",
-        "a": "SonicSnap Made for Kids'tir. Hesap, kişisel veri ya da çocuğunuzu takip eden bir izleme yoktur. Ekranda olanlar ekranda kalır."
+        "a": "SonicSnap Made for Kids'tir. Hesap, kişisel veri ya da çocuğunuzu takip eden bir izleme yoktur. Yalnızca cihazda çalışan, anonim kullanım sayılarını toplarız."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Ücretsiz indirilebilir. Evcil Hayvanlar her zaman ücretsiz. Tek ödeme ile her şeyin kilidi açılır.",
     "store": "App Store'dan indir",
     "age": "Made for Kids · 1-2 yaş · %100 reklamsız",
-    "alt": "SonicSnap uygulama simgesi: teal üzerinde dost canlısı bir tilki"
+    "alt": "SonicSnap uygulama simgesi: teal üzerinde dost canlısı bir tilki",
+    "store_top": "İndirin",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap, 12F tarafından aileler için yapılmıştır.",
+    "statement": "SonicSnap, Danimarka'daki küçük bir aile stüdyosu olan 12F tarafından, aileler için yapılmıştır.",
     "legal": "Made for Kids · %100 reklamsız · Hesap gerekmez",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Uygulamayı al",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "Sizin dilinizde",
+    "langsTitle": "Bu site şu dilde",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Yasal",
+    "legalLinks": [
+      "Gizlilik",
+      "Şartlar",
+      "Destek"
+    ],
+    "storeLabel": "SonicSnap'i App Store'dan indirin",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Evcil Hayvanlar",
-    "farm": "Çiftlik Hayvanları",
-    "wild": "Vahşi Hayvanlar",
-    "sea": "Deniz Hayvanları",
+    "farmanimals": "Çiftlik Hayvanları",
+    "wild_animals": "Vahşi Hayvanlar",
+    "seaanimals": "Deniz Hayvanları",
     "vehicles": "Araçlar",
     "instruments": "Enstrümanlar",
     "places": "Yerler",
     "sport": "Spor",
     "items": "Eşyalar",
-    "fantasy": "Fantazi"
+    "fantacy": "Fantazi"
   },
   "skip": "İçeriğe atla"
 }

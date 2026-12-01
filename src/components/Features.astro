@@ -43,7 +43,7 @@ const rowImg = [
 </section>
 
 <style>
-  .features { background: #0F4C48; color: var(--bg); padding-block: var(--section); }
+  .features { background: var(--teal-dark); color: var(--bg); padding-block: var(--section); }
   .features .muted { color: #A9D3CF; }
   .features-closer {
     margin-top: clamp(2rem, 4vw, 3rem);
@@ -59,8 +59,8 @@ const rowImg = [
     font-family: var(--font-display);
     font-weight: 800;
     font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4.2rem);
-    line-height: 0.98;
-    letter-spacing: -0.03em;
+    line-height: 1.05;
+    letter-spacing: -0.018em;
     margin-bottom: clamp(2rem, 4vw, 3rem);
     max-width: 22ch;
   }
@@ -112,7 +112,15 @@ const rowImg = [
   }
   @media (max-width: 48em) {
     .features-grid { grid-template-columns: 1fr; }
-    .feature-block { grid-template-columns: 1fr; }
-    .feature-img-wrap { max-width: 260px; }
+    .feature-block {
+      grid-template-columns: 92px 1fr;
+      grid-template-areas:
+        "img copy"
+        "bullets bullets";
+      row-gap: 0.8rem;
+    }
+    .feature-img-wrap { grid-area: img; max-width: 92px; width: 92px; }
+    .feature-copy { grid-area: copy; }
+    .feature-list { grid-column: 1 / -1; padding-top: 0.2rem; border-top: 2px solid color-mix(in srgb, var(--sun) 40%, transparent); }
   }
 </style>

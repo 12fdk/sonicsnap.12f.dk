@@ -25,7 +25,16 @@
     "city": "Mesto",
     "dragon": "Drak",
     "unicorn": "Jednorožec",
-    "Phoenix": "Fénix"
+    "Phoenix": "Fénix",
+    "ferret": "Sokola",
+    "goat": "Koza",
+    "cow": "Krava",
+    "bees": "Včely",
+    "horse": "Kôň",
+    "snake": "Had",
+    "bell": "Zvonek",
+    "blender": "Mikser",
+    "cuckooclock": "Kukučka"
   },
   "lang": "sk",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "Väčšina aplikácií pre tento vek je plná reklám, účtov a predplatného, ktoré nie sú určené pre jednoročné dieťa. SonicSnap je naopak: skutočné zvuky, skutočné videoklipty a jasný, priateľský hlas, ktorý pomenúva všetko, na čo vaše dieťa zatlačí – zvieratá, dopravné prostriedky, hudobné nástroje a mnoho ďalšieho. Žiadne reklamy. Žiadny účet. Jedna malá platba odomkne všetko, navždy a môžete ju zdieľať s celou rodinou. Funguje offline, je navrhnutá pre malé ruky a kategória Domáce zvieratá je zadarmo, vždy. Vy rozhodujete, kedy sa čas pred obrazovkou oplatí – s SonicSnapom sa naozaj oplatí."
   },
   "features": {
-    "heading": "Navrhnuté pre malé ruky",
+    "heading": "Všetko, čím by mala byť aplikácia prvých slov",
     "rows": [
       {
         "title": "Skutočné zvuky, skutočné klipy",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Jedna platba. Vaša navždy.",
-    "intro": "V tejto aplikácii je len jedna platba a spravíte ju len, keď budete chcieť. Všetko ostatné je čo najjednoduchšie:",
+    "intro": "Začnite zadarmo. Odomknite všetko jednorazovo, keď budete pripravení.",
     "freeTitle": "Zadarmo na začiatku",
     "freeLines": [
       "Kategória Domáce zvieratá je zadarmo, vždy",
       "Pár položiek z každej ďalšej kategórie, zadarmo",
       "Žiadny účet, žiadne reklamy, žiadne pop-up okná",
-      "Bezpečné samo alebo pod vaším dohľadom"
+      "Navrhnuté na použitie spoločne s vami"
     ],
     "unlockTitle": "Plná verzia",
-    "unlockPriceNote": "jednorazový nákup",
+    "unlockPriceNote": "Od 4,99 $ · jednorazovo",
     "unlockLines": [
       "Všetky kategórie a všetkých 137 položiek odomknutých",
       "Nový obsah, keď sa pridáva – zahrnuté, navždy",
@@ -122,11 +131,11 @@
       "Nákupy sú chránené jednoduchou kontrolou len pre dospelých"
     ],
     "after": "Žiadne predplatné. Žiadne reklamy v aplikácii. Žiadne skryté platobné steny neskôr.",
-    "freeTag": "Začni zadarmo",
+    "freeTag": "Zdarma · bez predplatného",
     "unlockTag": "Jednorázové"
   },
   "proof": {
-    "caption": "Aplikácia hovorí všetky tieto jazyky a jej slová neustále prichádzajú.",
+    "caption": "V každom z nich vaše dieťa počuje a vidí slovo vo svojom jazyku.",
     "names": [
       "arabčina",
       "čeština",
@@ -153,8 +162,34 @@
       "turečtina",
       "čínština"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "24 jazykov aplikácie",
-    "heading": "Po vášmu"
+    "heading": "Aplikácia hovorí"
   },
   "faq": {
     "heading": "Otázky, ktoré kladú rodičia",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Je naozaj bez reklám?",
-        "a": "Áno – 100 % bez reklám. Žiadne reklamy, žiadne nákupy v aplikácii skryté za obsahom, žiadne zberanie údajov tretími stranami. Analýza je rešpektujúca súkromie a nikdy neidentifikuje vaše dieťa."
+        "a": "Áno – 100 % bez reklám. Žiadne reklamy, žiadne zberanie údajov tretími stranami. Zaznamenávame len anonymné lokálne počty používania aplikácie a nikdy nezberáme nič, čo by identifikovalo vaše dieťa."
       },
       {
         "q": "Koľko to stojí?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Koľko je jazykov?",
-        "a": "24 jazykov naprieč celou aplikáciou: názvy, zvuky i rozprávajúci hlas vždy sledujú jazyk zariadenia vášho dieťaťa. V segmente batolat v tejto cenovej kategórii je to vzácne."
+        "a": "24 jazykov naprieč celou aplikáciou: názvy, zvuky i rozprávajúci hlas vždy sledujú jazyk zariadenia vášho dieťaťa."
       },
       {
         "q": "Funguje offline?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Sú údaje môjho dieťaťa v bezpečí?",
-        "a": "SonicSnap je Made for Kids. Žiadny účet, žiadne osobné údaje a žiadne sledovanie, ktoré by nasledovalo vaše dieťa. Čo sa stane na obrazovke, zostane na obrazovke."
+        "a": "SonicSnap je Made for Kids. Žiadny účet, žiadne osobné údaje a žiadne sledovanie, ktoré by nasledovalo vaše dieťa. Zaznamenávame len anonymné lokálne počty používania aplikácie."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Stiahnuť zadarmo. Domáce zvieratá sú vždy zadarmo. Jedna platba odomkne všetko.",
     "store": "Stiahnuť v App Store",
     "age": "Made for Kids · 1–2 roky · 100 % bez reklám",
-    "alt": "Ikona aplikácie SonicSnap: priateľská líška na tealovej farbe"
+    "alt": "Ikona aplikácie SonicSnap: priateľská líška na tealovej farbe",
+    "store_top": "Stiahnuť v",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap vytvoril 12F, pre rodiny.",
+    "statement": "SonicSnap vytvoril 12F, malé rodinné studio v Dánsku, pre rodiny.",
     "legal": "Made for Kids · 100 % bez reklám · Bez potreby účtu",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Stiahnuť aplikáciu",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "Po vášom jazyku",
+    "langsTitle": "Táto stránka v jazyku",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Právne",
+    "legalLinks": [
+      "Ochrana súkromia",
+      "Podmienky",
+      "Podpora"
+    ],
+    "storeLabel": "Stiahnite SonicSnap z App Store",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Domáce zvieratá",
-    "farm": "Zvieratá na farme",
-    "wild": "Divoké zvieratá",
-    "sea": "Morské zvieratá",
+    "farmanimals": "Zvieratá na farme",
+    "wild_animals": "Divoké zvieratá",
+    "seaanimals": "Morské zvieratá",
     "vehicles": "Dopravné prostriedky",
     "instruments": "Hudobné nástroje",
     "places": "Miesta",
     "sport": "Šport",
     "items": "Predmety",
-    "fantasy": "Fantázia"
+    "fantacy": "Fantázia"
   },
   "skip": "Prejsť na obsah"
 }

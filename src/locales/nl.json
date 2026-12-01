@@ -25,7 +25,16 @@
     "city": "Stad",
     "dragon": "Draak",
     "unicorn": "Eenhoorn",
-    "Phoenix": "Phoenix"
+    "Phoenix": "Phoenix",
+    "ferret": "Marter",
+    "goat": "Geit",
+    "cow": "Koe",
+    "bees": "Bijen",
+    "horse": "Paard",
+    "snake": "Slang",
+    "bell": "Klok",
+    "blender": "Blender",
+    "cuckooclock": "Kukussenklok"
   },
   "lang": "nl",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: echte geluiden, echte video-clips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het werkt offline, het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
   },
   "features": {
-    "heading": "Gemaakt voor handjes",
+    "heading": "Alles wat een eerste-woorden-app zou moeten zijn",
     "rows": [
       {
         "title": "Echte geluiden, echte clips",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Eén betaling. Voor altijd van jou.",
-    "intro": "Er is één betaling in deze app, en je doet die pas als je dat wilt. Alles anders is zo simpel als het maar kan:",
+    "intro": "Begin gratis. Ontgrendel alles een keer, als je klaar bent.",
     "freeTitle": "Gratis beginnen",
     "freeLines": [
       "De categorie Huisdieren is gratis, altijd",
       "Enkele items uit elke andere categorie, gratis",
       "Geen account, geen reclames, geen pop-ups",
-      "Veilig op z'n eentje of met jou toezicht"
+      "Ontworpen om samen met jou te gebruiken"
     ],
     "unlockTitle": "Volledige versie",
-    "unlockPriceNote": "eenmalige aankoop",
+    "unlockPriceNote": "Vanaf 4,99 $ · eenmalig",
     "unlockLines": [
       "Elke categorie en alle 137 items ontgrendeld",
       "Nieuwe content zodra er is — meegezegd, voor altijd",
@@ -122,11 +131,11 @@
       "Aankopen zijn beschermd door een eenvoudige volwassenencontrole"
     ],
     "after": "Geen abonnement. Geen reclames in de app. Geen verborgen betaalwall later.",
-    "freeTag": "Gratis beginnen",
+    "freeTag": "Gratis · geen abonnement",
     "unlockTag": "Eenmalig"
   },
   "proof": {
-    "caption": "De app spreekt al deze talen, en haar woorden blijven komen.",
+    "caption": "In elk van deze talen hoort en ziet je kind het woord in zijn of haar eigen taal.",
     "names": [
       "Arabisch",
       "Tsjechisch",
@@ -153,8 +162,34 @@
       "Turks",
       "Chinees"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "De 24 talen van de app",
-    "heading": "In je taal"
+    "heading": "De app spreekt"
   },
   "faq": {
     "heading": "Vragen van ouders",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Is het écht reclamevrij?",
-        "a": "Ja — 100% reclamevrij. Geen reclames, geen in-app aankopen verstopt achter de content, geen dataverzameling door derden. De analyses zijn privacyvriendelijk en identificeren nooit je kind."
+        "a": "Ja — 100% reclamevrij. Geen reclames, geen dataverzameling door derden. We loggen alleen anonieme, op het apparaat verzamelde gebruikscijfers, en we verzamelen nooit iets dat je kind identificeert."
       },
       {
         "q": "Wat kost het?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Hoeveel talen zijn er?",
-        "a": "24 talen door de hele app: namen, geluiden en stem volgen allemaal de taal van het apparaat van je kind. Zeldzaam voor deze prijs in het peutergedeelte."
+        "a": "24 talen door de hele app: namen, geluiden en stem volgen allemaal de taal van het apparaat van je kind."
       },
       {
         "q": "Werkt het offline?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Is de data van mijn kind veilig?",
-        "a": "SonicSnap is Made for Kids. Er is geen account, geen persoonsgegevens en geen tracking die je kind volgt. Wat er op het scherm gebeurt, blijft op het scherm."
+        "a": "SonicSnap is Made for Kids. Er is geen account, geen persoonsgegevens en geen tracking die je kind volgt. We verzamelen alleen anonieme gebruikscijfers op het apparaat."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Gratis te downloaden. Huisdieren is gratis, altijd. Eén betaling ontgrendelt alles.",
     "store": "Download in de App Store",
     "age": "Made for Kids · Leeftijd 1–2 · 100% reclamevrij",
-    "alt": "Het SonicSnap app-icoon: een vriendelijke vos op teal"
+    "alt": "Het SonicSnap app-icoon: een vriendelijke vos op teal",
+    "store_top": "Download in de",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap is gemaakt door 12F, voor gezinnen.",
+    "statement": "SonicSnap is gemaakt door 12F, een klein familiestudio in Denemarken, voor gezinnen.",
     "legal": "Made for Kids · 100% reclamevrij · Geen account nodig",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Haal de app",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "In jouw taal",
+    "langsTitle": "Deze site in",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Juridisch",
+    "legalLinks": [
+      "Privacy",
+      "Voorwaarden",
+      "Ondersteuning"
+    ],
+    "storeLabel": "Download SonicSnap in de App Store",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Huisdieren",
-    "farm": "Boerderijdieren",
-    "wild": "Wilde dieren",
-    "sea": "Zeedieren",
+    "farmanimals": "Boerderijdieren",
+    "wild_animals": "Wilde dieren",
+    "seaanimals": "Zeedieren",
     "vehicles": "Voertuigen",
     "instruments": "Instrumenten",
     "places": "Plaatsen",
     "sport": "Sport",
     "items": "Voorwerpen",
-    "fantasy": "Fantasie"
+    "fantacy": "Fantasie"
   },
   "skip": "Naar inhoud"
 }
