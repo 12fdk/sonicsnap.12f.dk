@@ -25,7 +25,16 @@
     "city": "城市",
     "dragon": "龙",
     "unicorn": "独角兽",
-    "Phoenix": "凤凰"
+    "Phoenix": "凤凰",
+    "ferret": "雪貂",
+    "goat": "山羊",
+    "cow": "奶牛",
+    "bees": "蜜蜂",
+    "horse": "马",
+    "snake": "蛇",
+    "bell": "铃铛",
+    "blender": "搅拌机",
+    "cuckooclock": "布谷鸟钟"
   },
   "lang": "zh-Hans",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "这个年龄段的大多数应用都充斥着广告、账号和并不适合一岁宝宝的订阅。SonicSnap 恰恰相反：真实的声音、真实的短视频，以及清晰友好的语音，会念出孩子点到的每一样东西的名字——动物、车辆、乐器，还有更多。没有广告。没有账号。一次小小的付款即可永久解锁全部内容，并且可以与整个家庭共享。它离线也能运行，专为小手打造，而「宠物」分类永远免费。屏幕时间是否值得，由您来定——有了 SonicSnap，它确实值得。"
   },
   "features": {
-    "heading": "为小小的手而设计",
+    "heading": "一款第一批单词应用该有的，它都有",
     "rows": [
       {
         "title": "真实的声音，真实的短片",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "一次付款，永久拥有。",
-    "intro": "这个应用只有一次付款，而且只有您想付的时候才付。其余的都尽量简单：",
+    "intro": "免费开始。准备好时，一次解锁全部内容。",
     "freeTitle": "免费开始",
     "freeLines": [
       "「宠物」分类永远免费",
       "每个其他分类都有若干免费条目",
       "无账号、无广告、无弹窗",
-      "无论孩子独处还是您在一旁看护，都很安全"
+      "设计为和您一起使用"
     ],
     "unlockTitle": "完整版",
-    "unlockPriceNote": "一次性购买",
+    "unlockPriceNote": "低至 4.99 美元 · 一次性",
     "unlockLines": [
       "解锁全部分类和全部 137 个条目",
       "新增内容自动包含在内——永久有效",
@@ -122,11 +131,11 @@
       "购买操作受简单的成人验证保护"
     ],
     "after": "无订阅。无应用内广告。以后也不会出现隐藏的付费墙。",
-    "freeTag": "免费开始",
+    "freeTag": "免费 · 无订阅",
     "unlockTag": "一次性"
   },
   "proof": {
-    "caption": "这款应用说得通所有这些语言，而它的词汇还在不断增长。",
+    "caption": "每一种语言里，宝宝都能用自己的语言听到并看到这个词。",
     "names": [
       "阿拉伯语",
       "捷克语",
@@ -153,8 +162,34 @@
       "土耳其语",
       "中文（简体）"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "应用支持的24种语言",
-    "heading": "你的语言"
+    "heading": "应用会说"
   },
   "faq": {
     "heading": "家长常问的问题",
@@ -169,7 +204,7 @@
       },
       {
         "q": "真的无广告吗？",
-        "a": "是的——100% 无广告。没有广告、没有藏在内容后面的应用内购买、没有第三方数据采集。数据分析尊重隐私，绝不会识别您的孩子。"
+        "a": "是的——100% 无广告。没有广告、没有第三方数据采集。我们只记录设备上的匿名应用使用次数，绝不会收集任何能识别您孩子的信息。"
       },
       {
         "q": "要花多少钱？",
@@ -177,7 +212,7 @@
       },
       {
         "q": "有多少种语言？",
-        "a": "24 种语言，贯穿整个应用：名称、声音和旁白都会跟随孩子设备的语言。对于这个价位的幼儿应用来说，这相当少见。"
+        "a": "24 种语言，贯穿整个应用：名称、声音和旁白都会跟随孩子设备的语言。"
       },
       {
         "q": "离线能用吗？",
@@ -185,7 +220,7 @@
       },
       {
         "q": "我孩子的数据安全吗？",
-        "a": "SonicSnap 是 Made for Kids。没有账号、没有个人数据、也没有会跟踪您孩子的追踪。屏幕上的事情就留在屏幕上。"
+        "a": "SonicSnap 是 Made for Kids。没有账号、没有个人数据、也没有会跟踪您孩子的追踪。我们只记录设备上的匿名使用次数。"
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "免费下载。「宠物」永远免费。一次付款即可解锁全部内容。",
     "store": "在 App Store 上下载",
     "age": "Made for Kids · 1-2岁 · 100% 无广告",
-    "alt": "SonicSnap 应用图标：青色背景上的一只友好的狐狸"
+    "alt": "SonicSnap 应用图标：青色背景上的一只友好的狐狸",
+    "store_top": "下载",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap 由 12F 为家庭而打造。",
+    "statement": "SonicSnap 由 12F 打造——一家位于丹麦的小型家庭工作室，专为家庭而做。",
     "legal": "Made for Kids · 100% 无广告 · 无需账号",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "获取应用",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "用你的语言",
+    "langsTitle": "本网站可用语言：",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "法律信息",
+    "legalLinks": [
+      "隐私政策",
+      "服务条款",
+      "支持"
+    ],
+    "storeLabel": "在 App Store 下载 SonicSnap",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "宠物",
-    "farm": "农场动物",
-    "wild": "野生动物",
-    "sea": "海洋动物",
+    "farmanimals": "农场动物",
+    "wild_animals": "野生动物",
+    "seaanimals": "海洋动物",
     "vehicles": "交通工具",
     "instruments": "乐器",
     "places": "地点",
     "sport": "运动",
     "items": "物品",
-    "fantasy": "幻想"
+    "fantacy": "幻想"
   },
   "skip": "跳转到内容"
 }

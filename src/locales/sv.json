@@ -25,7 +25,16 @@
     "city": "Stad",
     "dragon": "Drage",
     "unicorn": "Enckorn",
-    "Phoenix": "Phoenix"
+    "Phoenix": "Phoenix",
+    "ferret": "Grissling",
+    "goat": "Geting",
+    "cow": "Ko",
+    "bees": "Bier",
+    "horse": "Häst",
+    "snake": "Orm",
+    "bell": "Klocka",
+    "blender": "Mixersk",
+    "cuckooclock": "Kukursklocka"
   },
   "lang": "sv",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "De flesta appar för den här åldern är fulla av annonser, konton och prenumerationer som inte är gjorda för ettåringar. SonicSnap är motsatsen: riktiga ljud, riktiga videoclips och en tydlig, vänlig röst som säger namnet på allt ditt barn trycker på – djur, fordon, instrument och mer. Inga annonser. Inget konto. En liten engångsbetalning låser upp allt, för alltid, och du kan dela den med hela familjen. Den fungerar utan internet, är gjord för små händer, och kategorin Husdjur är gratis – alltid. Du bestämmer själv när skärmtid är värt det – med SonicSnap är det det verkligen."
   },
   "features": {
-    "heading": "Gjord för små händer",
+    "heading": "Allt som en första-ord-app bör vara",
     "rows": [
       {
         "title": "Riktiga ljud, riktiga klipp",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "En betalning. Din för alltid.",
-    "intro": "Det finns en betalning i den här appen, och du gör den bara när du vill. Allt annat är så enkelt som det kan bli:",
+    "intro": "Kom igång gratis. Lås upp allt en gång, när du är redo.",
     "freeTitle": "Gratis att börja",
     "freeLines": [
       "Kategorin Husdjur är gratis, alltid",
       "Några artiklar ur varje annan kategori, gratis",
       "Inget konto, inga annonser, inga pop-ups",
-      "Säkert på egen hand eller medan du övervakar"
+      "Designad för att användas tillsammans med dig"
     ],
     "unlockTitle": "Full Version",
-    "unlockPriceNote": "engångsköp",
+    "unlockPriceNote": "Från 4,99 $ · en gång",
     "unlockLines": [
       "Varje kategori och alla 137 artiklar låsta upp",
       "Nytt innehåll när det läggs till – ingett, för alltid",
@@ -122,11 +131,11 @@
       "Köp skyddas av en enkel kontroll för vuxna"
     ],
     "after": "Ingen prenumeration. Inga in-app-annonser. Inga dolda betalväggar senare.",
-    "freeTag": "Gratis att börja",
+    "freeTag": "Gratis · utan prenumeration",
     "unlockTag": "Engångsköp"
   },
   "proof": {
-    "caption": "Appen talar alla dessa språk, och dess ord fortsätter att komma.",
+    "caption": "På varje ett av dessa hör och ser ditt barn ordet på sitt eget språk.",
     "names": [
       "arabiska",
       "tjeckiska",
@@ -153,8 +162,34 @@
       "turkiska",
       "kinesiska"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "Appens 24 språk",
-    "heading": "På ditt språk"
+    "heading": "Appen talar"
   },
   "faq": {
     "heading": "Frågor föräldrar ställer",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Är den verkligen annonsfri?",
-        "a": "Ja – 100% annonsfri. Inga annonser, inga in-app-köp dolda bakom innehållet, ingen tredjepartssamling av data. Analysen är integritetsvänlig och identifierar aldrig ditt barn."
+        "a": "Ja – 100% annonsfri. Inga annonser, ingen tredjepartssamling av data. Vi loggar endast anonyma, lokala användningssiffror för appen, och vi samlar aldrig in något som identifierar ditt barn."
       },
       {
         "q": "Vad kostar den?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Hur många språk finns det?",
-        "a": "24 språk, i hela appen: namn, ljud och berättare följer allt ditt barns enhetsspråk. Det är sällsynt vid det här prisnivån i barnsegmentet."
+        "a": "24 språk i hela appen: namn, ljud och berättare följer allt ditt barns enhetsspråk."
       },
       {
         "q": "Fungerar den offline?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Är mitt barns data säkra?",
-        "a": "SonicSnap är Made for Kids. Det finns inget konto, ingen personlig data och ingen spårning som följer ditt barn. Det som händer på skärmen stannar på skärmen."
+        "a": "SonicSnap är Made for Kids. Det finns inget konto, ingen personlig data och ingen spårning som följer ditt barn. Vi samlar bara in anonyma lokala användningssiffror."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Gratis att hämta. Husdjur är gratis, alltid. En betalning låser upp allt.",
     "store": "Ladda ner på App Store",
     "age": "Made for Kids · 1–2 år · 100% annonsfri",
-    "alt": "SonicSnap app-ikonen: en vänlig räva på teal"
+    "alt": "SonicSnap app-ikonen: en vänlig räva på teal",
+    "store_top": "Ladda ner i",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap är gjord av 12F, för familjer.",
+    "statement": "SonicSnap är gjord av 12F, ett litet familjestudio i Danmark, för familjer.",
     "legal": "Made for Kids · 100% annonsfri · Inget konto krävs",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Hämta appen",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "På ditt språk",
+    "langsTitle": "Denna webbplats på",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Juridiskt",
+    "legalLinks": [
+      "Integritet",
+      "Villkor",
+      "Support"
+    ],
+    "storeLabel": "Ladda ner SonicSnap i App Store",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Husdjur",
-    "farm": "Lantbruksdjur",
-    "wild": "Vilda djur",
-    "sea": "Havsdjur",
+    "farmanimals": "Lantbruksdjur",
+    "wild_animals": "Vilda djur",
+    "seaanimals": "Havsdjur",
     "vehicles": "Fordon",
     "instruments": "Instrument",
     "places": "Platser",
     "sport": "Sport",
     "items": "Saker",
-    "fantasy": "Fantasi"
+    "fantacy": "Fantasi"
   },
   "skip": "Hoppa till innehållet"
 }

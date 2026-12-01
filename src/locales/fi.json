@@ -25,7 +25,16 @@
     "city": "Kaupunki",
     "dragon": "Lohikäärme",
     "unicorn": "Yksisarvinen",
-    "Phoenix": "Faeni"
+    "Phoenix": "Faeni",
+    "ferret": "Kästä",
+    "goat": "Kauris",
+    "cow": "Lehmä",
+    "bees": "Mehiläiset",
+    "horse": "Hevonen",
+    "snake": "Korva",
+    "bell": "Kellon",
+    "blender": "Mikser",
+    "cuckooclock": "Kuukellon"
   },
   "lang": "fi",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se toimii ilman verkkoyhteyttä, on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
   },
   "features": {
-    "heading": "Suunniteltu pienille käsille",
+    "heading": "Kaikki, minkä ensimmäisten sanojen sovelluksen tulisi olla",
     "rows": [
       {
         "title": "Aitoja ääniä, aitoja pätkiä",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Yksi maksu. Sinun ikuisesti.",
-    "intro": "Tässä sovelluksessa on yksi maksu, ja sen teet vain, kun haluat. Muu on niin yksinkertaista kuin mahdollista:",
+    "intro": "Aloita ilmaiseksi. Avaa kaikki kerran, kun olet valmis.",
     "freeTitle": "Alku ilmaiseksi",
     "freeLines": [
       "Lemmikit-kategoria on aina ilmainen",
       "Muutama esine jokaisesta muusta kategoriasta, ilmaiseksi",
       "Ei tileä, ei mainoksia, ei pop-up-ikkunoita",
-      "Turvallista yksin tai valvomassasi"
+      "Suunniteltu käytettäväksi yhdessä sinun kanssasi"
     ],
     "unlockTitle": "Koko versio",
-    "unlockPriceNote": "kertamaksu",
+    "unlockPriceNote": "Alkaen 4,99 $ · kerran",
     "unlockLines": [
       "Kaikki kategoriat ja kaikki 137 esinettä avattu",
       "Uutta sisältöä, kun sitä lisätään – mukana, ikuisesti",
@@ -122,11 +131,11 @@
       "Ostokset suojataan yksinkertaisella aikuisille tarkoitettuilla tarkistuksilla"
     ],
     "after": "Ei tilauksia. Ei sovelluksen sisäisiä mainoksia. Ei piilossa olevia maksuseiniä myöhemmin.",
-    "freeTag": "Alku ilmaiseksi",
+    "freeTag": "Ilmainen · tilaukseton",
     "unlockTag": "Yksittäinen ostos"
   },
   "proof": {
-    "caption": "Sovellus puhuu kaikkia näitä kieliä, ja sen sanat jatkuvat edelleen.",
+    "caption": "Jokaisella näistä lapsesi kuulee ja näkee sanan omalla kielellään.",
     "names": [
       "arabi",
       "tšekki",
@@ -153,8 +162,34 @@
       "turkki",
       "kiina"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "Sovelluksen 24 kieltä",
-    "heading": "Oma kielelläsi"
+    "heading": "Sovellus puhuu"
   },
   "faq": {
     "heading": "Vanhempien kysymyksiä",
@@ -169,7 +204,7 @@
       },
       {
         "q": "Onko se todella mainostoton?",
-        "a": "Kyllä – 100 % mainostonta. Ei mainoksia, ei sovelluksen sisäisiä ostoksia piilossa sisällön takana, ei kolmansien osapuolten tietojen keruuta. Analytiikka on yksityisyyttä kunnioittavaa eikä koskaan tunnistaa lastasi."
+        "a": "Kyllä – 100 % mainostonta. Ei mainoksia, ei kolmansien osapuolten tietojen keruuta. Kirjaamme vain anonyymejä laitteen paikallisia käyttötilastoja emmekä kerää koskaan mitään, joka tunnistaa lastasi."
       },
       {
         "q": "Paljonko se maksaa?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "Kuinka monta kieltä on?",
-        "a": "24 kieltä koko sovelluksessa: nimet, äänet ja kertomus seuraavat kaikkia lapsesi laitteen kielen. Se on harvinainen tällä hintatasolla taapero-segmentissä."
+        "a": "24 kieltä koko sovelluksessa: nimet, äänet ja kertomus seuraavat kaikkia lapsesi laitteen kielen."
       },
       {
         "q": "Toimisiko offline?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "Onko lapseni tiedot turvassa?",
-        "a": "SonicSnap on Made for Kids. Ei tilejä, ei henkilötietoja eikä seurantaa, joka seuraa lastasi. Se, mitä tapahtuu näytöllä, jää näytölle."
+        "a": "SonicSnap on Made for Kids. Ei tilejä, ei henkilötietoja eikä seurantaa, joka seuraa lastasi. Keräämme vain anonyymejä laitteen paikallisia käyttötilastoja."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Ilmainen ladata. Lemmikit on aina ilmainen. Yksi maksu avaa kaiken.",
     "store": "Lataa App Storesta",
     "age": "Made for Kids · 1–2-vuotiaat · 100 % mainoston",
-    "alt": "SonicSnapin sovelluskuvake: ystävällinen kettu teal-värisellä"
+    "alt": "SonicSnapin sovelluskuvake: ystävällinen kettu teal-värisellä",
+    "store_top": "Lataa",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnapin on tehnyt 12F perheille.",
+    "statement": "SonicSnapin on tehnyt 12F, pieni perhestudio Tanskassa, perheille.",
     "legal": "Made for Kids · 100 % mainoston · Ei tileä tarvita",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Hanki sovellus",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "Oma kielelläsi",
+    "langsTitle": "Tämä sivusto kielellä",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Lakisääntö",
+    "legalLinks": [
+      "Tietosuoja",
+      "Käyttöehdot",
+      "Tuki"
+    ],
+    "storeLabel": "Lataa SonicSnap App Storesta",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Lemmikit",
-    "farm": "Maatilan eläimet",
-    "wild": "Villieläimet",
-    "sea": "Merieläimet",
+    "farmanimals": "Maatilan eläimet",
+    "wild_animals": "Villieläimet",
+    "seaanimals": "Merieläimet",
     "vehicles": "Ajoneuvot",
     "instruments": "Soittimet",
     "places": "Paikat",
     "sport": "Urheilu",
     "items": "Esineet",
-    "fantasy": "Fantasia"
+    "fantacy": "Fantasia"
   },
   "skip": "Siirry sisältöön"
 }

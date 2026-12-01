@@ -1,5 +1,6 @@
 ---
 import { APP_STORE_URL } from '../data/content';
+import StoreBadge from './StoreBadge.astro';
 interface Props {
   t: Record<string, any>;
   base: string;
@@ -14,9 +15,9 @@ const { t, base } = Astro.props;
         <span>{t.cta.heading_b}</span>
       </h2>
       <p class="cta-sub">{t.cta.sub}</p>
-      <a class="button cta-btn button-sun" href={APP_STORE_URL}>
-        {t.cta.store}
-      </a>
+      <div class="cta-btn-wrap">
+        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="lg" />
+      </div>
       <p class="cta-age">{t.cta.age}</p>
     </div>
     <div class="cta-visual" aria-hidden="true">
@@ -37,12 +38,12 @@ const { t, base } = Astro.props;
     font-family: var(--font-display);
     font-weight: 800;
     font-size: clamp(2.6rem, 1.5rem + 5vw, 5.5rem);
-    line-height: 0.94;
-    letter-spacing: -0.035em;
+    line-height: 1.05;
+    letter-spacing: -0.018em;
   }
   .cta-head span { display: block; }
   .cta-sub { margin-top: 1.2rem; font-size: var(--step-lead); line-height: 1.4; max-width: 34ch; }
-  .cta-btn { margin-top: 1.8rem; min-height: 3.4rem; padding: 0 1.8rem; font-size: 1.05rem; }
+  .cta-btn-wrap { margin-top: 1.8rem; }
   .cta-age { color: var(--bg); }
   .cta-age { margin-top: 0.9rem; font-size: var(--step-small); font-weight: 700; opacity: 0.85; }
   .cta-visual { display: flex; justify-content: center; }
@@ -61,6 +62,7 @@ const { t, base } = Astro.props;
   }
   @media (max-width: 48em) {
     .cta-grid { grid-template-columns: 1fr; }
-    .cta-visual { order: -1; }
+    .cta-visual { order: 1; }
+    .cta-icon { width: 160px; }
   }
 </style>

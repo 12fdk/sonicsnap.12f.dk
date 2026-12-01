@@ -1,4 +1,5 @@
 ---
+import { APP_STORE_URL } from '../data/content';
 interface Props {
   t: Record<string, any>;
   base: string;
@@ -14,11 +15,13 @@ const { t, base } = Astro.props;
     <div class="pricing-board">
       <div class="price-card card-free" data-rise style="--i:0">
         <h3 class="price-title">{t.pricing.freeTitle}</h3>
+        <p class="price-note">{t.pricing.freeTag}</p>
         <ul class="price-lines">
           {t.pricing.freeLines.map((l: string) => (
             <li>{l}</li>
           ))}
         </ul>
+        <a class="price-cta cta-free" href={APP_STORE_URL}>{t.cta.store}</a>
       </div>
       <div class="price-card card-full" data-rise style="--i:1">
         <h3 class="price-title">{t.pricing.unlockTitle}</h3>
@@ -28,6 +31,7 @@ const { t, base } = Astro.props;
             <li>{l}</li>
           ))}
         </ul>
+        <a class="price-cta cta-full" href={APP_STORE_URL}>{t.pricing.unlockCta ?? t.cta.store}</a>
       </div>
     </div>
     <p class="pricing-after">{t.pricing.after}</p>
@@ -40,8 +44,8 @@ const { t, base } = Astro.props;
     font-family: var(--font-display);
     font-weight: 800;
     font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4rem);
-    line-height: 0.98;
-    letter-spacing: -0.03em;
+    line-height: 1.05;
+    letter-spacing: -0.018em;
   }
   .pricing-intro { margin-top: 1rem; font-size: var(--step-lead); line-height: 1.4; color: var(--muted); }
   .pricing-board {
@@ -59,7 +63,11 @@ const { t, base } = Astro.props;
     gap: 1.2rem;
   }
   .card-free { background: var(--surface); color: var(--ink); }
-  .card-full { background: #0B3B38; color: var(--bg); }
+  .card-full { background: var(--teal-dark); color: var(--bg); }
+  .card-free .card-title,
+  .card-full .card-title { margin-top: 0; }
+  .card-free { color: var(--ink); }
+  .card-free .card-title { color: var(--ink); }
   .price-title {
     font-family: var(--font-display);
     font-weight: 800;
@@ -67,7 +75,8 @@ const { t, base } = Astro.props;
     line-height: 1.05;
     letter-spacing: -0.02em;
   }
-  .price-note { font-size: var(--step-body); font-weight: 700; color: var(--bg); margin-top: -0.6rem; }
+  .price-note { font-size: var(--step-body); font-weight: 700; color: var(--muted); margin-top: -0.6rem; }
+  .card-full .price-note { color: color-mix(in srgb, var(--bg) 75%, var(--teal-dark)); }
   .price-lines li {
     font-size: var(--step-body);
     line-height: 1.5;
@@ -75,6 +84,23 @@ const { t, base } = Astro.props;
     border-bottom: 2px solid color-mix(in srgb, currentColor 18%, transparent);
   }
   .price-lines li:last-child { border-bottom: 0; }
+  .price-lines { margin-top: 0.2rem; }
+  .price-cta {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding: 0 1.4rem;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.02rem;
+    white-space: nowrap;
+  }
+  .cta-free { background: var(--ink); color: var(--bg); }
+  .cta-full { background: var(--sun); color: var(--ink); }
   .pricing-after {
     margin-top: 2.4rem;
     margin-inline: auto;
@@ -86,7 +112,7 @@ const { t, base } = Astro.props;
     text-align: center;
     padding-bottom: 1rem;
   }
-  .pricing { padding-bottom: calc(var(--section) * 1.1); }
+  .pricing { padding-block: var(--section); }
   @media (max-width: 44em) {
     .pricing-board { grid-template-columns: 1fr; }
   }

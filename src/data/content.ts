@@ -9,29 +9,31 @@ export interface Category {
 
 export const CATEGORIES: Category[] = [
   { id: 'pets', image: '/img/items/dog.png', count: 13 },
-  { id: 'farm', image: '/img/items/bunny.png', count: 19 },
-  { id: 'wild', image: '/img/items/lion.png', count: 46 },
-  { id: 'sea', image: '/img/items/dolphin.png', count: 13 },
+  { id: 'farmanimals', image: '/img/items/bunny.png', count: 19 },
+  { id: 'wild_animals', image: '/img/items/bear.png', count: 46 },
+  { id: 'seaanimals', image: '/img/items/dolphin.png', count: 13 },
   { id: 'vehicles', image: '/img/items/ambulance.png', count: 18 },
   { id: 'instruments', image: '/img/items/banjo.png', count: 14 },
   { id: 'places', image: '/img/items/beach.png', count: 9 },
   { id: 'sport', image: '/img/items/soccer.png', count: 5 },
-  { id: 'items', image: '/img/items/boat.png', count: 11 },
-  { id: 'fantasy', image: '/img/items/dragon.png', count: 14 },
+  { id: 'items', image: '/img/items/bell.png', count: 11 },
+  { id: 'fantacy', image: '/img/items/dragon.png', count: 14 },
 ];
 
-// Items shown in the showcase stage per category (the app's own pictures + names).
+// Items shown in the showcase stage per category — the app's own pictures + names,
+// taken straight from the content snapshot (only items whose image ships in the snapshot).
+// Categories with fewer than six image-backed items show fewer cells (no filler).
 export const SHOWCASE_ITEMS: Record<string, string[]> = {
-  pets: ['dog', 'cat', 'canary', 'bunny', 'bear', 'bees-sea'],
-  farm: ['bunny', 'cat', 'bees-sea', 'dog', 'lion', 'bear'],
-  wild: ['lion', 'bear', 'ants', 'dog', 'bees-sea', 'dragon'],
-  sea: ['dolphin', 'jellyfish', 'crab', 'bees-sea', 'boat', 'canary'],
-  vehicles: ['ambulance', 'bike', 'boat', 'soccer', 'cello', 'clarinet'],
-  instruments: ['banjo', 'cello', 'clarinet', 'soccer', 'bike', 'boat'],
-  places: ['beach', 'circus', 'city', 'boat', 'banjo', 'cello'],
-  sport: ['soccer', 'badminton', 'basketball', 'bike', 'ambulance', 'cat'],
-  items: ['boat', 'bike', 'cello', 'clarinet', 'circus', 'city'],
-  fantasy: ['dragon', 'unicorn', 'Phoenix', 'lion', 'beach', 'cello'],
+  pets: ['dog', 'cat', 'canary', 'bunny', 'ferret', 'goat'],
+  farmanimals: ['bees', 'bunny', 'cat', 'cow', 'dog', 'goat'],
+  wild_animals: ['ants', 'bear', 'bees', 'horse', 'lion', 'snake'],
+  seaanimals: ['dolphin', 'jellyfish', 'crab'],
+  vehicles: ['ambulance', 'bike', 'boat'],
+  instruments: ['banjo', 'cello', 'clarinet'],
+  places: ['beach', 'circus', 'city'],
+  sport: ['badminton', 'basketball', 'soccer'],
+  items: ['bell', 'blender', 'cuckooclock'],
+  fantacy: ['dragon', 'unicorn', 'Phoenix'],
 };
 
 export const TOTAL_ITEMS = 137;

@@ -1,0 +1,50 @@
+---
+import { APP_STORE_URL } from '../data/content';
+interface Props {
+  // two-line localized label, e.g. { top: "Download on the", bottom: "App Store" }
+  top: string;
+  bottom: string;
+  label?: string;
+  size?: 'sm' | 'md' | 'lg';
+}
+const { top, bottom, label, size = 'md' } = Astro.props;
+---
+<a class={`store-badge store-badge--${size}`} href={APP_STORE_URL} aria-label={label ?? `${top} ${bottom}`}>
+  <svg class="store-badge__apple" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path d="M16.4 1.2c.1 1-.3 2-.8 2.7-.6.8-1.5 1.4-2.4 1.3-.1-1 .4-2 1-2.6.5-.6 1.4-1.1 2.2-1.4zM19 17.3c-.4 1-.6 1.4-1.1 2.3-.7 1.2-1.7 2.7-2.9 2.7-1.1 0-1.4-.7-2.9-.7s-1.9.7-2.9.7c-1.3 0-2.3-1.4-3-2.6C3.6 16.4 3 13.4 4.1 12c.6-.8 1.6-1.3 2.6-1.3 1 0 1.7.7 2.6.7.9 0 1.4-.7 2.6-.7 1.1 0 2.2.6 3 1.7-2.6 1.4-2.2 5 1.1 5.9z"/>
+  </svg>
+  <span class="store-badge__text">
+    <span class="store-badge__top">{top}</span>
+    <span class="store-badge__bottom">{bottom}</span>
+  </span>
+</a>
+<style>
+  .store-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.55rem 1.1rem 0.55rem 0.9rem;
+    background: var(--ink);
+    color: var(--bg);
+    border-radius: 14px;
+    text-decoration: none;
+    line-height: 1;
+    transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease;
+  }
+  .store-badge__apple { flex: 0 0 auto; }
+  .store-badge--sm .store-badge__apple { width: 18px; height: 18px; }
+  .store-badge--md .store-badge__apple { width: 26px; height: 26px; }
+  .store-badge--lg .store-badge__apple { width: 30px; height: 30px; }
+  .store-badge__text { display: flex; flex-direction: column; align-items: flex-start; }
+  .store-badge__top { font-size: 0.81rem; font-weight: 600; opacity: 0.9; letter-spacing: 0.01em; }
+  .store-badge__bottom { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.01em; }
+  .store-badge--sm .store-badge__top { font-size: 0.81rem; }
+  .store-badge--sm .store-badge__bottom { font-size: 0.82rem; }
+  .store-badge--md .store-badge__top { font-size: 0.81rem; }
+  .store-badge--md .store-badge__bottom { font-size: 1rem; }
+  .store-badge--lg .store-badge__top { font-size: 0.84rem; }
+  .store-badge--lg .store-badge__bottom { font-size: 1.12rem; }
+  @media (hover: hover) and (pointer: fine) {
+    .store-badge:hover { background: #000; transform: translateY(-1px); }
+  }
+</style>

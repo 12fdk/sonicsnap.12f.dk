@@ -25,7 +25,16 @@
     "city": "Ciudad",
     "dragon": "Dragón",
     "unicorn": "Unicornio",
-    "Phoenix": "Fénix"
+    "Phoenix": "Fénix",
+    "ferret": "Furet",
+    "goat": "Cabra",
+    "cow": "Vaca",
+    "bees": "Abejas",
+    "horse": "Caballo",
+    "snake": "Serpiente",
+    "bell": "Campana",
+    "blender": "Batidor",
+    "cuckooclock": "Reloj de cucú"
   },
   "lang": "es",
   "dir": "ltr",
@@ -54,7 +63,7 @@
     "lede": "La mayoría de las apps de esta edad están llenas de anuncios, cuentas y suscripciones que no están pensadas para un bebé de un año. SonicSnap es lo contrario: sonidos reales, vídeos reales y una voz clara y amable que dice el nombre de todo lo que tu hijo toca: animales, vehículos, instrumentos y más. Sin anuncios. Sin cuenta. Un pequeño pago único desbloquea todo, para siempre, y puedes compartirlo con toda la familia. Funciona sin conexión, está hecha para manitas pequeñas, y la categoría Mascotas es gratis, siempre. Tú decides cuándo la pantalla merece la pena: con SonicSnap, de verdad que sí."
   },
   "features": {
-    "heading": "Hecha para manitas pequeñas",
+    "heading": "Todo lo que una app de primeras palabras debería ser",
     "rows": [
       {
         "title": "Sonidos reales, clips reales",
@@ -105,16 +114,16 @@
   },
   "pricing": {
     "heading": "Un solo pago. Tuyo para siempre.",
-    "intro": "En esta app hay un solo pago, y tú lo haces solo cuando quieras. Todo lo demás es tan sencillo como puede ser:",
+    "intro": "Empieza gratis. Desbloquea todo de una vez, cuando quieras.",
     "freeTitle": "Gratis para empezar",
     "freeLines": [
       "La categoría Mascotas es gratis, siempre",
       "Algunos elementos de cada otra categoría, gratis",
       "Sin cuenta, sin anuncios, sin ventanas emergentes",
-      "Seguro en solitario o con tu supervisión"
+      "Diseñada para usarse junto a ti"
     ],
     "unlockTitle": "Versión completa",
-    "unlockPriceNote": "compra única",
+    "unlockPriceNote": "Desde $4,99 · pago único",
     "unlockLines": [
       "Todas las categorías y los 137 elementos desbloqueados",
       "Novedades a medida que se añaden: incluidas, para siempre",
@@ -122,11 +131,11 @@
       "Las compras están protegidas por una simple comprobación solo para adultos"
     ],
     "after": "Sin suscripción. Sin anuncios en la app. Sin muros de pago ocultos después.",
-    "freeTag": "Gratis para empezar",
+    "freeTag": "Gratis · sin suscripción",
     "unlockTag": "Pago único"
   },
   "proof": {
-    "caption": "La app habla todos estos idiomas, y sus palabras siguen llegando.",
+    "caption": "En cada uno de ellos, tu hijo oye y ve la palabra en su propio idioma.",
     "names": [
       "árabe",
       "checo",
@@ -153,8 +162,34 @@
       "turco",
       "chino"
     ],
+    "endonyms": [
+      "العربية",
+      "Čeština",
+      "Dansk",
+      "Deutsch",
+      "Ελληνικά",
+      "English",
+      "Español",
+      "Suomi",
+      "Français",
+      "עברית",
+      "Hrvatski",
+      "Magyar",
+      "Italiano",
+      "日本語",
+      "한국어",
+      "Nederlands",
+      "Norsk",
+      "Polski",
+      "Português",
+      "Slovenčina",
+      "Svenska",
+      "ไทย",
+      "Türkçe",
+      "中文"
+    ],
     "aria": "Los 24 idiomas de la app",
-    "heading": "En tu idioma"
+    "heading": "La app habla"
   },
   "faq": {
     "heading": "Preguntas de padres",
@@ -169,7 +204,7 @@
       },
       {
         "q": "¿De verdad no hay anuncios?",
-        "a": "Sí: 100 % sin anuncios. Sin publicidad, sin compras dentro de la app escondidas tras el contenido y sin recopilación de datos de terceros. Las analíticas respetan la privacidad y nunca identifican a tu hijo."
+        "a": "Sí: 100 % sin anuncios. Sin anuncios, sin recopilación de datos de terceros. Solo registramos contadores anónimos de uso de la app en el dispositivo, y nunca recopilamos nada que identifique a tu hijo."
       },
       {
         "q": "¿Cuánto cuesta?",
@@ -177,7 +212,7 @@
       },
       {
         "q": "¿Cuántos idiomas hay?",
-        "a": "24 idiomas en toda la app: los nombres, los sonidos y la narración siguen todos el idioma del dispositivo de tu hijo. Es poco habitual a este precio en el segmento de peques."
+        "a": "24 idiomas en toda la app: los nombres, los sonidos y la narración siguen todos el idioma del dispositivo de tu hijo."
       },
       {
         "q": "¿Funciona sin conexión?",
@@ -185,7 +220,7 @@
       },
       {
         "q": "¿Los datos de mi hijo están a salvo?",
-        "a": "SonicSnap es Made for Kids. No hay cuenta, no hay datos personales y no hay rastreo que siga a tu hijo. Lo que ocurre en la pantalla se queda en la pantalla."
+        "a": "SonicSnap es Made for Kids. No hay cuenta, no hay datos personales y no hay rastreo que siga a tu hijo. Solo recopilamos contadores anónimos de uso en el dispositivo."
       }
     ]
   },
@@ -195,10 +230,12 @@
     "sub": "Gratis para descargar. Mascotas es gratis, siempre. Un pago desbloquea todo.",
     "store": "Descargar en la App Store",
     "age": "Made for Kids · 1–2 años · 100 % sin anuncios",
-    "alt": "El icono de la app SonicSnap: un zorro amable sobre fondo verde azulado"
+    "alt": "El icono de la app SonicSnap: un zorro amable sobre fondo verde azulado",
+    "store_top": "Descargar en la",
+    "store_bottom": "App Store"
   },
   "footer": {
-    "statement": "SonicSnap es de 12F, para las familias.",
+    "statement": "SonicSnap es de 12F, un pequeño estudio familiar en Dinamarca, para las familias.",
     "legal": "Made for Kids · 100 % sin anuncios · Sin cuenta",
     "navTitle": "SonicSnap",
     "navLinks": [
@@ -209,7 +246,7 @@
     "email": "hello@12f.dk",
     "invite": "Descargar la app",
     "rights": "© 2026 12F APS · SonicSnap",
-    "langsTitle": "En tu idioma",
+    "langsTitle": "Este sitio en",
     "langNames": {
       "ar": "Arabic",
       "cs": "Czech",
@@ -234,19 +271,27 @@
       "sv": "Swedish",
       "tr": "Turkish",
       "zh": "Chinese"
-    }
+    },
+    "legalTitle": "Legal",
+    "legalLinks": [
+      "Privacidad",
+      "Términos",
+      "Soporte"
+    ],
+    "storeLabel": "Descarga SonicSnap en la App Store",
+    "storeText": "App Store"
   },
   "categoryNames": {
     "pets": "Mascotas",
-    "farm": "Animales de granja",
-    "wild": "Animales salvajes",
-    "sea": "Animales del mar",
+    "farmanimals": "Animales de granja",
+    "wild_animals": "Animales salvajes",
+    "seaanimals": "Animales del mar",
     "vehicles": "Vehiculos",
     "instruments": "Instrumentos",
     "places": "Lugares",
     "sport": "Deporte",
     "items": "Objetos",
-    "fantasy": "Fantasia"
+    "fantacy": "Fantasia"
   },
   "skip": "Ir al contenido"
 }
