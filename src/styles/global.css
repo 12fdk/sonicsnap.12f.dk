@@ -31,7 +31,7 @@
   --content-max: 104rem;
   --wrap-pad: max(var(--margin), (100vw - var(--content-max)) / 2);
   --gutter: clamp(0.85rem, 1.8vw, 1.6rem);
-  --section: clamp(4.5rem, 11vw, 12rem);
+  --section: clamp(5rem, 12vw, 13.5rem);
   --radius: 18px;           /* one rounded corner for the whole page (the app is rounded) */
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
