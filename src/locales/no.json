@@ -51,7 +51,7 @@
     "aria": "Hovednavigasjon"
   },
   "hero": {
-    "standfirst": "En skjermidstid-app som småbarnet ditt vil elske – og som du faktisk kan stole på – ingen reklame, ingen abonnementer",
+    "standfirst": "Laget til småbarn. Ingen reklame, ingen abonnementer.",
     "title_a": "Første ord\n",
     "title_b": "på 24 språk"
   },
@@ -73,7 +73,7 @@
           "En klar, vennlig stemme sier navnet",
           "Trykk for å høre det på nytt så mange ganger du vil"
         ],
-        "alt": "En fotball, ett av tingene som spiller ekte lyd i appen"
+        "alt": "En hund, én av tingene som spiller av en ekte lyd i appen"
       },
       {
         "title": "Ti kategorier fra hverdagsverdenen",
@@ -92,7 +92,7 @@
           "Hele appen taler på de samme 24 språkene",
           "Godt for tohjem-familier, og for barn som lærer seg et andrespråk"
         ],
-        "alt": "En leier, ett av villene dyrene i appen"
+        "alt": "En papegøy, ett av dyrene som sier navnet sitt i appen"
       },
       {
         "title": "Fungerer uten noen tilkobling",
@@ -101,29 +101,31 @@
           "En flytur, et tog eller en stille ettermiddag – ingen Wi-Fi nødvendig",
           "Appen fortsetter å fungere uansett hvor du går"
         ],
-        "alt": "En båt, ett av kjøretøyene i appen"
+        "alt": "En sykkels, ett av kjøretøyene i appen"
       }
     ],
-    "closer": "Så skjermtiden barnet ditt får, er tid godt brukt."
+    "closer": "Skjærmtiden barnet ditt får er virkelig tid godt brukt."
   },
   "showcase": {
     "stageAlt": "Det småbarnet ditt ser i appen",
     "note": "Dette er den ekte appen, med ekte innhold.",
     "heading": "I appen",
-    "indexAria": "Velg en kategori"
+    "indexAria": "Velg en kategori",
+    "free": "Gratis",
+    "intro": "Dette er den ekte appen: de samme bildene, lydene og klippene barnet ditt får, gruppert etter kategori. Trykk på en kategori for å se nærmere."
   },
   "pricing": {
     "heading": "En betaling. Din for alltid.",
     "intro": "Start gratis. Lås opp alt én gang, når du er klar.",
-    "freeTitle": "Gratis å starte",
+    "freeTitle": "Gratis",
     "freeLines": [
       "Kategorien Husdyr er gratis, alltid",
       "Noen ting fra hver annen kategori, gratis",
       "Ingen konto, ingen annonser, ingen pop-ups",
       "Designet til bruk sammen med deg"
     ],
-    "unlockTitle": "Full Versjon",
-    "unlockPriceNote": "Fra $4,99 · en gang",
+    "unlockTitle": "Full versjon",
+    "unlockPriceNote": "Fra 49,95 kr · engangsavgjeld",
     "unlockLines": [
       "Hver kategori og alle 137 ting låst opp",
       "Nytt innhold når det legges til – med, for alltid",

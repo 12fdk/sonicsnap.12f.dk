@@ -51,7 +51,7 @@
     "aria": "Hovednavigation"
   },
   "hero": {
-    "standfirst": "En skærm-tids-app, dit barn vil elske — og du faktisk vil stole på — ingen annoncer og ingen abonnementer",
+    "standfirst": "Lavet til små børn. Ingen reklamer, ingen abonnementer.",
     "title_a": "Første ord\n",
     "title_b": "på 24 sprog"
   },
@@ -73,7 +73,7 @@
           "En klar, venlig stemme siger navnet",
           "Tryk for at høre det igen — så mange gange, du vil"
         ],
-        "alt": "En bold, ét af tingene, der spiller en rigtig lyd i appen"
+        "alt": "En hund, én af tingene, der giver et ægte lyd i appen"
       },
       {
         "title": "Ti kategorier af hverdagens verden",
@@ -83,7 +83,7 @@
           "Instrumenter, steder og hverdagsgenstande",
           "137 ting at opdage — nye kommer løbende"
         ],
-        "alt": "En delfin, ét af havdyrterne i appen"
+        "alt": "En delfin, ét af havdyrene i appen"
       },
       {
         "title": "På dit eget sprog",
@@ -92,7 +92,7 @@
           "Hele appen taler de samme 24 sprog",
           "Fantastisk til to-bolig-familier og børn, der lærer et andet sprog"
         ],
-        "alt": "En løve, ét af de vilde dyr i appen"
+        "alt": "En papegøje, ét af dyrene, der siger sit navn i appen"
       },
       {
         "title": "Virker helt uden forbindelse",
@@ -101,21 +101,23 @@
           "En flyvning, en togrejse eller en rolig eftermiddag — ingen Wi-Fi nødvendig",
           "Appen fortsætter med at virke, hvor end du er"
         ],
-        "alt": "En båd, ét af køretøjerne i appen"
+        "alt": "En cykel, ét af køretøjerne i appen"
       }
     ],
-    "closer": "Så skærmtiden, din toddler får, bliver tid godt brugt."
+    "closer": "Din babys skærmtid er i sanden godt brugt tid."
   },
   "showcase": {
     "stageAlt": "Hvad dit barn ser i appen",
     "note": "Dette er den rigtige app med rigtigt indhold.",
     "heading": "Inde i appen",
-    "indexAria": "Vælg en kategori"
+    "indexAria": "Vælg en kategori",
+    "free": "Gratis",
+    "intro": "Dette er den rigtige app: de samme billeder, lyde og klipper, dit barn får, grupperet efter kategori. Tryk på en kategori for at se rundt."
   },
   "pricing": {
     "heading": "Én betaling. Din for altid.",
     "intro": "Kom i gang gratis. Lås det hele op én gang, når du er klar.",
-    "freeTitle": "Gratis i starten",
+    "freeTitle": "Gratis",
     "freeLines": [
       "Kæledyr-kategorien er gratis — altid",
       "Få genstande fra hver anden kategori er gratis",
@@ -123,7 +125,7 @@
       "Designet til brug sammen med dig"
     ],
     "unlockTitle": "Fuld udgave",
-    "unlockPriceNote": "Fra 49 kr. · engang",
+    "unlockPriceNote": "Fra 49,95 kr. · engangsbetaling",
     "unlockLines": [
       "Alle kategorier og alle 137 genstande låst op",
       "Nyt indhold, når det tilføjes — med for livet",

@@ -51,7 +51,7 @@
     "aria": "Hlavní navigace"
   },
   "hero": {
-    "standfirst": "Aplikace na obrazovkový čas, kterou vaše batole bude milovat a na kterou budete opravdu věřit — bez reklam, bez předplatného",
+    "standfirst": "Pro nejmenší. Bez reklám, bez předplatného.",
     "title_a": "První slova\n",
     "title_b": "ve 24 jazycích"
   },
@@ -73,7 +73,7 @@
           "Jasný, přátelský hlas říká název",
           "Klepnutím slyšíte znovu, kolikrát chcete"
         ],
-        "alt": "Fotbal, jedna ze věcí, které v aplikaci přehrají skutečný zvuk"
+        "alt": "Pes, jedna z věcí, které v aplikaci vydávají pravý zvuk"
       },
       {
         "title": "Deset kategorií běžného světa",
@@ -92,7 +92,7 @@
           "Celá aplikace mluví týchch 24 jazyků",
           "Skvělé pro rodiny v domácnostech s dvěma jazyky a pro děti, které se učí druhý jazyk"
         ],
-        "alt": "Lev, jedno z divokých zvířat v aplikaci"
+        "alt": "Papoušek, jedno ze zvířat, která si v aplikaci vysloví své jméno"
       },
       {
         "title": "Funguje bez jakéhokoli připojení",
@@ -101,21 +101,23 @@
           "Letadlo, vlak nebo klidné odpoledne – žádná Wi-Fi není potřeba",
           "Aplikace dál funguje kdekoli, kam půjdete"
         ],
-        "alt": "Loď, jeden z dopravních prostředků v aplikaci"
+        "alt": "Kolo, jedno z vozidel v aplikaci"
       }
     ],
-    "closer": "Aby čas před obrazovkou vašeho malého byl dobře stravený."
+    "closer": "Čas před obrazovkou vašeho malého je opravdu dobře stravený čas."
   },
   "showcase": {
     "stageAlt": "Co vaše batole uvidí v aplikaci",
     "note": "Toto je skutečná aplikace se skutečným obsahem.",
     "heading": "V aplikaci",
-    "indexAria": "Vyberte kategorii"
+    "indexAria": "Vyberte kategorii",
+    "free": "Zdarma",
+    "intro": "Toto je skutečná aplikace: stejné obrázky, zvuky a klipy, které vidí i vaše dítě, rozdělené podle kategorií. Klepnutím na kategorii si prohlédnete, co je uvnitř."
   },
   "pricing": {
     "heading": "Jedna platba. Vaše navždy.",
     "intro": "Začněte zdarma. Odemkněte vše jednorázově, až budete připraveni.",
-    "freeTitle": "Zdarma na začátek",
+    "freeTitle": "Zdarma",
     "freeLines": [
       "Kategorie Domácí zvířata je zdarma, vždy",
       "Několik položek z každé další kategorie, zdarma",
@@ -123,7 +125,7 @@
       "Navrženo pro použití společně s vámi"
     ],
     "unlockTitle": "Plná verze",
-    "unlockPriceNote": "Od 4,99 $ · jednorázově",
+    "unlockPriceNote": "Od 109 Kč · jednorázově",
     "unlockLines": [
       "Odemknuty všechny kategorie a všech 137 položek",
       "Nový obsah, jak se přidává – zahrnuto, navždy",

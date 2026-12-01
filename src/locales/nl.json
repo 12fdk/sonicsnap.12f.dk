@@ -51,7 +51,7 @@
     "aria": "Hoofdnavigatie"
   },
   "hero": {
-    "standfirst": "Een scherm-tijd-app die je peuter liefheeft — en die je écht kunt vertrouwen — geen advertenties, geen abonnementen",
+    "standfirst": "Voor de kleintjes. Geen advertenties, geen abonnementen.",
     "title_a": "Eerste woorden\n",
     "title_b": "in 24 talen"
   },
@@ -73,7 +73,7 @@
           "Een heldere, vriendelijke stem noemt de naam",
           "Tik om het zo vaak te horen als je wilt"
         ],
-        "alt": "Een voetbal, één van de dingen die een echt geluid speelt in de app"
+        "alt": "Een hond, een van de dingen die een echt geluid afspelt in de app"
       },
       {
         "title": "Tien categorieën van de alledaagse wereld",
@@ -83,7 +83,7 @@
           "Instrumenten, plaatsen en spullen van alledag",
           "137 dingen te ontdekken, er komen steeds nieuwe bij"
         ],
-        "alt": "Een dolfijn, één van de zeedieren in de app"
+        "alt": "Een dolfijn, een van de zeedieren in de app"
       },
       {
         "title": "In jouw eigen taal",
@@ -92,7 +92,7 @@
           "De hele app spreekt dezelfde 24 talen",
           "Fijn voor gezinnen met twee adressen en kinderen die een tweede taal leren"
         ],
-        "alt": "Een leeuw, één van de wilde dieren in de app"
+        "alt": "Een papegaai, een van de dieren die zijn naam uitspreekt in de app"
       },
       {
         "title": "Werkt zonder enige verbinding",
@@ -101,21 +101,23 @@
           "Een vlucht, een trein of een rustige middag — geen wifi nodig",
           "De app blijft werken waar je ook gaat"
         ],
-        "alt": "Een boot, één van de voertuigen in de app"
+        "alt": "Een fiets, een van de voertuigen in de app"
       }
     ],
-    "closer": "Zodat het schermtijdje van je peuter écht goed besteed is."
+    "closer": "Het schermtijdje van je peuter is écht goed besteed."
   },
   "showcase": {
     "stageAlt": "Wat je peuter in de app ziet",
     "note": "Dit is de echte app, met echte content.",
     "heading": "In de app",
-    "indexAria": "Kies een categorie"
+    "indexAria": "Kies een categorie",
+    "free": "Gratis",
+    "intro": "Dit is de echte app: dezelfde plaatjes, geluiden en clips die je kind ziet, gegroepeerd per categorie. Tik op een categorie om rond te kijken."
   },
   "pricing": {
     "heading": "Eén betaling. Voor altijd van jou.",
     "intro": "Begin gratis. Ontgrendel alles een keer, als je klaar bent.",
-    "freeTitle": "Gratis beginnen",
+    "freeTitle": "Gratis",
     "freeLines": [
       "De categorie Huisdieren is gratis, altijd",
       "Enkele items uit elke andere categorie, gratis",
@@ -123,7 +125,7 @@
       "Ontworpen om samen met jou te gebruiken"
     ],
     "unlockTitle": "Volledige versie",
-    "unlockPriceNote": "Vanaf 4,99 $ · eenmalig",
+    "unlockPriceNote": "Vanaf € 4,99 · eenmalig",
     "unlockLines": [
       "Elke categorie en alle 137 items ontgrendeld",
       "Nieuwe content zodra er is — meegezegd, voor altijd",

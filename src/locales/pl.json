@@ -51,7 +51,7 @@
     "aria": "Nawigacja główna"
   },
   "hero": {
-    "standfirst": "Aplikacja na czas przy ekranie, którą Twoje dziecko pokocha, a Ty możesz naprawdę jej zaufać — bez reklam, bez subskrypcji",
+    "standfirst": "Dla maluchów. Bez reklam, bez subskrypcji.",
     "title_a": "Pierwsze słowa\n",
     "title_b": "w 24 językach"
   },
@@ -73,7 +73,7 @@
           "Wyraźny, przyjazny głos mówi nazwę",
           "Stuknij, żeby posłuchać ponownie — tyle razy, ile chcesz"
         ],
-        "alt": "Piłka nożna, jedna z rzeczy, które odtwarzają prawdziwy dźwięk w aplikacji"
+        "alt": "Pies, jedna z rzeczy, które odtwarzają prawdziwy dźwięk w aplikacji"
       },
       {
         "title": "Dziesięć kategorii codziennego świata",
@@ -83,7 +83,7 @@
           "Instrumenty, miejsca i przedmioty z codziennego życia",
           "137 rzeczy do odkrycia, wciąż dochodzą nowe"
         ],
-        "alt": "Delfin, jedno ze zwierząt morskich w aplikacji"
+        "alt": "Delfin, jedno z morskich zwierząt w aplikacji"
       },
       {
         "title": "W Twoim własnym języku",
@@ -92,7 +92,7 @@
           "Cała aplikacja mówi w tych samych 24 językach",
           "Świetne dla rodzin w dwóch domach i dzieci uczących się drugiego języka"
         ],
-        "alt": "Lew, jedno ze zwierząt dzikich w aplikacji"
+        "alt": "Papuga, jedno ze zwierząt, które wymawia swoje imię w aplikacji"
       },
       {
         "title": "Działa bez żadnego połączenia",
@@ -101,29 +101,31 @@
           "Lot, pociąg czy spokojne popołudnie — nie potrzeba Wi-Fi",
           "Aplikacja dalej działa, gdziekolwiek jesteś"
         ],
-        "alt": "Łódka, jeden z pojazdów w aplikacji"
+        "alt": "Rower, jedno z pojazdów w aplikacji"
       }
     ],
-    "closer": "Dzięki temu czas przed ekranem Twojego malucha jest dobrze wykorzystany."
+    "closer": "Czas przed ekranem Twojego malucha to naprawdę dobrze wykorzystany czas."
   },
   "showcase": {
     "stageAlt": "Co Twoje dziecko widzi w aplikacji",
     "note": "To prawdziwa aplikacja, z prawdziwą treścią.",
     "heading": "W aplikacji",
-    "indexAria": "Wybierz kategorię"
+    "indexAria": "Wybierz kategorię",
+    "free": "Darmowe",
+    "intro": "To jest prawdziwa aplikacja: te same obrazki, dźwięki i klipy, które widzi Twoje dziecko, pogrupowane według kategorii. Dotknij kategorii, żeby się rozejrzeć."
   },
   "pricing": {
     "heading": "Jedna opłata. Twoja na zawsze.",
     "intro": "Zacznij za darmo. Odblokuj wszystko jednorazowo, gdy będziesz gotów.",
-    "freeTitle": "Start za darmo",
+    "freeTitle": "Za darmo",
     "freeLines": [
       "Kategoria Zwierzaki jest za darmo, zawsze",
       "Kilka elementów z każdej pozostałej kategorii, za darmo",
       "Bez konta, bez reklam, bez wyskakujących okienek",
       "Zaprojektowana, by używać jej razem z Tobą"
     ],
-    "unlockTitle": "Wersja pełna",
-    "unlockPriceNote": "Od 4,99 $ · jednorazowo",
+    "unlockTitle": "Pełna wersja",
+    "unlockPriceNote": "Od 4,99 zł · jednorazowa płatność",
     "unlockLines": [
       "Wszystkie kategorie i wszystkie 137 elementów odblokowane",
       "Nowa treść, gdy tylko się pojawia — wliczona, na zawsze",

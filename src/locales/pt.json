@@ -51,7 +51,7 @@
     "aria": "Navegação principal"
   },
   "hero": {
-    "standfirst": "Uma app de tempo de ecrã que o seu filho vai adorar e da qual você vai confiar — sem anúncios, sem assinaturas",
+    "standfirst": "Para os mais pequenos. Sem anúncios, sem assinaturas.",
     "title_a": "Primeiras palavras\n",
     "title_b": "em 24 línguas"
   },
@@ -73,7 +73,7 @@
           "Uma voz clara e amigável diz o nome",
           "Toque para ouvir novamente quantas vezes quiser"
         ],
-        "alt": "Uma bola de futebol, uma das coisas que toca um som real na app"
+        "alt": "Um cão, uma das coisas que reproduz um som real na app"
       },
       {
         "title": "Dez categorias do mundo do dia a dia",
@@ -83,7 +83,7 @@
           "Instrumentos, lugares e artigos do dia a dia",
           "137 coisas a descobrir, e as novas continuam a chegar"
         ],
-        "alt": "Uma baleia, um dos animais do mar na app"
+        "alt": "Um golfinho, um dos animais marinhos da app"
       },
       {
         "title": "Na sua própria língua",
@@ -92,7 +92,7 @@
           "Toda a app fala as mesmas 24 línguas",
           "Ótimo para famílias com duas casas e para crianças que aprendem uma segunda língua"
         ],
-        "alt": "Um leão, um dos animais selvagens na app"
+        "alt": "Um papagaio, um dos animais que diz o seu nome na app"
       },
       {
         "title": "Funciona sem qualquer ligação",
@@ -101,29 +101,31 @@
           "Um voo, um comboio ou uma tarde calma — sem Wi-Fi",
           "A app continua a funcionar onde quer que vá"
         ],
-        "alt": "Um barco, um dos veículos na app"
+        "alt": "Uma bicicleta, um dos veículos da app"
       }
     ],
-    "closer": "Para que a tela que o seu filho vê seja tempo bem aproveitado."
+    "closer": "O tempo de tela que seu filho usa é tempo verdadeiramente bem aproveitado."
   },
   "showcase": {
     "stageAlt": "O que o seu filho vê na app",
     "note": "Esta é a app real, com conteúdo real.",
     "heading": "Dentro do app",
-    "indexAria": "Escolha uma categoria"
+    "indexAria": "Escolha uma categoria",
+    "free": "Grátis",
+    "intro": "Esta é a app real: as mesmas imagens, sons e clips que o seu filho vê, agrupados por categoria. Toque numa categoria para dar uma volta."
   },
   "pricing": {
     "heading": "Um pagamento. Seu para sempre.",
     "intro": "Comece gratuitamente. Desbloqueie tudo de uma vez, quando quiser.",
-    "freeTitle": "Gratuito para começar",
+    "freeTitle": "Gratuito",
     "freeLines": [
       "A categoria Animais é gratuita, sempre",
       "Alguns artigos de cada outra categoria, gratuitos",
       "Sem conta, sem anúncios, sem janelas emergentes",
       "Feita para ser usada com você"
     ],
-    "unlockTitle": "Versão Completa",
-    "unlockPriceNote": "A partir de $4,99 · pagamento único",
+    "unlockTitle": "Versão completa",
+    "unlockPriceNote": "A partir de 4,99 € · pagamento único",
     "unlockLines": [
       "Todas as categorias e todos os 137 artigos desbloqueados",
       "Novo conteúdo conforme for adicionado — incluído, para sempre",

@@ -51,7 +51,7 @@
     "aria": "Main navigation"
   },
   "hero": {
-    "standfirst": "A screen-time app your toddler will love and you will actually trust — no ads, no subscriptions",
+    "standfirst": "Made for small children. No ads, no subscriptions.",
     "title_a": "First words\n",
     "title_b": "in 24 languages"
   },
@@ -73,7 +73,7 @@
           "A clear, friendly voice says the name",
           "Tap to hear it again as many times as you like"
         ],
-        "alt": "A soccer ball, one of the things that plays a real sound in the app"
+        "alt": "A dog, one of the things that plays a real sound in the app"
       },
       {
         "title": "Ten categories of the everyday world",
@@ -92,7 +92,7 @@
           "The whole app speaks the same 24 languages",
           "Great for two-home families, and for kids who are learning a second language"
         ],
-        "alt": "A lion, one of the wild animals in the app"
+        "alt": "A parrot, one of the animals that says its name in the app"
       },
       {
         "title": "Works without any connection",
@@ -100,21 +100,23 @@
           "Sounds and clips are downloaded for you",
           "A flight, a train or a quiet afternoon — no Wi-Fi needed"
         ],
-        "alt": "A boat, one of the vehicles in the app"
+        "alt": "A bike, one of the vehicles in the app"
       }
     ],
-    "closer": "So the screen time your toddler gets is time well spent."
+    "closer": "Your toddler's screen time is genuinely time well spent."
   },
   "showcase": {
     "stageAlt": "What your toddler sees in the app",
     "note": "This is the real app, with real content.",
     "heading": "Inside the app",
-    "indexAria": "Choose a category"
+    "indexAria": "Choose a category",
+    "free": "Free",
+    "intro": "This is the real app: the same pictures, sounds and clips your child gets, grouped by category. Tap a category to look around."
   },
   "pricing": {
     "heading": "One payment. Yours forever.",
     "intro": "Start free. Unlock everything once, when you're ready.",
-    "freeTitle": "Free to start",
+    "freeTitle": "Free",
     "freeLines": [
       "The Pets category is free, always",
       "A few items from every other category, free",

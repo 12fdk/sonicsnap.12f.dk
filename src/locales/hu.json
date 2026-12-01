@@ -51,7 +51,7 @@
     "aria": "Fő navigáció"
   },
   "hero": {
-    "standfirst": "Képernyőidő-alkalmazás, amelyet a csecsemőd szeretni fog, és amelyben valóban megbízhatsz — hirdetésmentes, előfizetés nélkül",
+    "standfirst": "Kisgyermeknek. Hirdetésmentes, előfizetés nélkül.",
     "title_a": "Első szavak\n",
     "title_b": "24 nyelven"
   },
@@ -73,7 +73,7 @@
           "Egy tiszta, barátságos hang kimondja a nevet",
           "Nyomd meg, hogy újra hallgasd, akárhányszor is akarod"
         ],
-        "alt": "Egy focilabda, az egyik dolog, amely valódi hangot szólaltat meg az alkalmazásban"
+        "alt": "Egy kutya, az egyik dolog, amely az alkalmazásban valódi hangot ad"
       },
       {
         "title": "Tíz hétköznapi világ kategóriája",
@@ -92,7 +92,7 @@
           "Az egész alkalmazás ugyanazt a 24 nyelvet beszéli",
           "Kitűnő két házas családoknak, és másodnyelvet tanuló gyerekeknek"
         ],
-        "alt": "Egy oroszlán, az egyik vadon élő állat az alkalmazásban"
+        "alt": "Egy papagáj, az egyik állat, amely elmondja a nevét az alkalmazásban"
       },
       {
         "title": "Csatlakozás nélkül is működik",
@@ -101,29 +101,31 @@
           "Egy repülőút, egy vonathúzás vagy egy csendes délután – nincs szükség Wi-Fire",
           "Az alkalmazás bárhová mész, ott folytatja a működést"
         ],
-        "alt": "Egy hajó, az egyik jármű az alkalmazásban"
+        "alt": "Egy bicikli, az egyik jármű az alkalmazásban"
       }
     ],
-    "closer": "Így a csemete képernyyőideje jól eltöltött idő lesz."
+    "closer": "A csemete képernyőideje valóban jól eltöltött idő."
   },
   "showcase": {
     "stageAlt": "Ami a csecsemődnek az alkalmazásban jelenik meg",
     "note": "Ez a valós alkalmazás, valós tartalommal.",
     "heading": "Az alkalmazásból",
-    "indexAria": "Válassz kategóriát"
+    "indexAria": "Válassz kategóriát",
+    "free": "Ingyenes",
+    "intro": "Ez a valós alkalmazás: ugyanazok a képek, hangok és klipek, amelyeket a gyerek is kap, kategóriák szerint csoportosítva. Érintsen meg egy kategóriát, hogy körülnézhessen."
   },
   "pricing": {
     "heading": "Egy fizetés. Örökké tevé.",
     "intro": "Kezdd ingyen. Old fel mindet egyszer, amikor készen állsz.",
-    "freeTitle": "Ingyenesen kezdd",
+    "freeTitle": "Ingyenes",
     "freeLines": [
       "Az Háziállatok kategória mindig ingyenes",
       "Néhány elem minden más kategóriából, ingyenes",
       "Nincs fiók, nincs reklám, nincs pop-up",
       "A tiédet veled együttenre terveztük"
     ],
-    "unlockTitle": "Teljes Verzió",
-    "unlockPriceNote": "4,99 $-tól · egyszeri",
+    "unlockTitle": "Teljes verzió",
+    "unlockPriceNote": "1 650 Ft-tól · egyszeri díj",
     "unlockLines": [
       "Minden kategória és mind a 137 elem feloldva",
       "Új tartalom, ahogy hozzáadják – belefoglalva, örökre",

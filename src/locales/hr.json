@@ -51,7 +51,7 @@
     "aria": "Glavna navigacija"
   },
   "hero": {
-    "standfirst": "Aplikacija za ekransko vrijeme koje će vaš mališan obožavati, a vama ćete moći stvarno vjerovati — bez reklama, bez pretplata",
+    "standfirst": "Za najmanje. Bez reklama, bez pretplata.",
     "title_a": "Prve riječi\n",
     "title_b": "na 24 jezika"
   },
@@ -73,7 +73,7 @@
           "Jasan, prijatan glas izgovara ime",
           "Dodirnite da biste ponovno čuli koliko god puta želite"
         ],
-        "alt": "Nogometna lopta, jedno od stvari koje reproduciraju pravi zvuk u aplikaciji"
+        "alt": "Pas, jedna od stvari koje u aplikaciji reproducira pravi zvuk"
       },
       {
         "title": "Deset kategorija svakodnevnog svijeta",
@@ -92,7 +92,7 @@
           "Cijela aplikacija govori istih 24 jezika",
           "Odlično za obitelji s dva doma i za djecu koja uče drugi jezik"
         ],
-        "alt": "Lav, jedno od divljih životinja u aplikaciji"
+        "alt": "Papega, jedno od životinja koja izgovara svoje ime u aplikaciji"
       },
       {
         "title": "Radi bez ijedne veze",
@@ -101,29 +101,31 @@
           "Let, vlak ili mirno popodne — bez Wi-Fi-ja",
           "Aplikacija nastavlja raditi svuda kamo god idete"
         ],
-        "alt": "Brod, jedno od vozila u aplikaciji"
+        "alt": "Bicikl, jedno od vozila u aplikaciji"
       }
     ],
-    "closer": "Tako vrijeme pred ekranom kojeg vaša beba dobiva bude dobro provedeno."
+    "closer": "Vrijeme pred ekranom vaše bebe je stvarno dobro provedeno."
   },
   "showcase": {
     "stageAlt": "Što vaš mališan vidi u aplikaciji",
     "note": "Ovo je prava aplikacija, s pravim sadržajem.",
     "heading": "Unutar aplikacije",
-    "indexAria": "Odaberi kategoriju"
+    "indexAria": "Odaberi kategoriju",
+    "free": "Besplatno",
+    "intro": "Ovo je prava aplikacija: iste slike, zvukovi i isjecci koje vaše dijete vidi, poredani po kategorijama. Dodirnite kategoriju i pogledajte što je unutra."
   },
   "pricing": {
     "heading": "Jedna uplata. Vaša zauvijek.",
     "intro": "Započnite besplatno. Otključajte sve jednom, kada budete spremni.",
-    "freeTitle": "Besplatno za početak",
+    "freeTitle": "Besplatno",
     "freeLines": [
       "Kategorija Kućni ljubimci je besplatna, uvijek",
       "Nekoliko stavki iz svake druge kategorije, besplatno",
       "Bez računa, bez reklama, bez skočnih prozora",
       "Označena za korištenje zajedno s vama"
     ],
-    "unlockTitle": "Puna Verzija",
-    "unlockPriceNote": "Od $4,99 · jednokratno",
+    "unlockTitle": "Puna verzija",
+    "unlockPriceNote": "Od 4,99 kn · jednokratna naplata",
     "unlockLines": [
       "Sve kategorije i svih 137 stavki otključano",
       "Novi sadržaj kako se dodaje — uključen, zauvijek",

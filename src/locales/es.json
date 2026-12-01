@@ -51,7 +51,7 @@
     "aria": "Navegación principal"
   },
   "hero": {
-    "standfirst": "Una app de pantalla que tu peque adorará y en la que tú realmente confías — sin anuncios ni suscripciones",
+    "standfirst": "Para los más pequeños. Sin anuncios ni suscripciones.",
     "title_a": "Primeras palabras\n",
     "title_b": "en 24 idiomas"
   },
@@ -73,7 +73,7 @@
           "Una voz clara y amable dice el nombre",
           "Toca para oírlo de nuevo las veces que quieras"
         ],
-        "alt": "Un balón de fútbol, una de las cosas que emite un sonido real en la app"
+        "alt": "Un perro, una de las cosas que reproduce un sonido real en la app"
       },
       {
         "title": "Diez categorías del mundo cotidiano",
@@ -92,7 +92,7 @@
           "Toda la app habla los mismos 24 idiomas",
           "Ideal para familias biculturales y niños que aprenden una segunda lengua"
         ],
-        "alt": "Un león, uno de los animales salvajes de la app"
+        "alt": "Un loro, uno de los animales que dice su nombre en la app"
       },
       {
         "title": "Funciona sin ninguna conexión",
@@ -101,21 +101,23 @@
           "Un avión, un tren o una tarde tranquila: no hace falta Wi-Fi",
           "La app sigue funcionando dondequiera que vayas"
         ],
-        "alt": "Un barco, uno de los vehículos de la app"
+        "alt": "Una bicicleta, uno de los vehículos de la app"
       }
     ],
-    "closer": "Para que la pantalla que usa tu peque sea tiempo bien aprovechado."
+    "closer": "La pantalla que usa tu peque es tiempo bien aprovechado."
   },
   "showcase": {
     "stageAlt": "Lo que tu peque ve en la app",
     "note": "Esta es la app real, con contenido real.",
     "heading": "Dentro de la app",
-    "indexAria": "Elige una categoría"
+    "indexAria": "Elige una categoría",
+    "free": "Gratis",
+    "intro": "Esta es la app real: las mismas imágenes, sonidos y clips que ve tu hijo, agrupados por categoría. Toca una categoría para dar una vuelta."
   },
   "pricing": {
     "heading": "Un solo pago. Tuyo para siempre.",
     "intro": "Empieza gratis. Desbloquea todo de una vez, cuando quieras.",
-    "freeTitle": "Gratis para empezar",
+    "freeTitle": "Gratis",
     "freeLines": [
       "La categoría Mascotas es gratis, siempre",
       "Algunos elementos de cada otra categoría, gratis",
@@ -123,7 +125,7 @@
       "Diseñada para usarse junto a ti"
     ],
     "unlockTitle": "Versión completa",
-    "unlockPriceNote": "Desde $4,99 · pago único",
+    "unlockPriceNote": "Desde 4,99 € · pago único",
     "unlockLines": [
       "Todas las categorías y los 137 elementos desbloqueados",
       "Novedades a medida que se añaden: incluidas, para siempre",

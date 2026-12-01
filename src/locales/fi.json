@@ -51,7 +51,7 @@
     "aria": "Päänavigointi"
   },
   "hero": {
-    "standfirst": "Käyttöaikasovellus, jota taaperosi rakastaa ja johon luotat todella — ei mainoksia, ei tilauksia",
+    "standfirst": "Pienille. Ei mainoksia, ei tilauksia.",
     "title_a": "Ensimmäiset sanat\n",
     "title_b": "24 kielellä"
   },
@@ -73,7 +73,7 @@
           "Selkeä, ystävällinen ääni sanoo nimen",
           "Kosketa kuulla uudelleen haluamasi monta kertaa"
         ],
-        "alt": "Jalkapallo, yksi sovelluksessa aidon äänen tuottavista esineistä"
+        "alt": "Koira, yksi asioista, jotka toistaa oikean äänen sovelluksessa"
       },
       {
         "title": "Kymmenen arjen maailman kategoriaa",
@@ -83,7 +83,7 @@
           "Soittimet, paikat ja arjen esineet",
           "137 esinettä tutkittavaksi – uusia tulee jatkuvasti"
         ],
-        "alt": "Delfiini, yksi sovelluksen merieläimistä"
+        "alt": "Valas, yksi sovelluksen merieläimistä"
       },
       {
         "title": "Oma kielelläsi",
@@ -92,7 +92,7 @@
           "Koko sovellus puhuu samat 24 kieltä",
           "Loistava kahden kodin perheille ja toista kieltä oppiville lapsille"
         ],
-        "alt": "Leijona, yksi sovelluksen villieläimistä"
+        "alt": "Korppi, yksi eläimistä, jotka sanovat nimensä sovelluksessa"
       },
       {
         "title": "Toimii ilman minkäänlaista yhteyttä",
@@ -101,21 +101,23 @@
           "Lento, juna tai hiljainen iltapäivä – Wi-Fi ei ole välttämätöntä",
           "Sovellus jatkaa toimimista, missä tahansa päin olet"
         ],
-        "alt": "Vene, yksi sovelluksen ajoneuvoista"
+        "alt": "Polkupyörä, yksi sovelluksen ajoneuvoista"
       }
     ],
-    "closer": "Näin vauvan ruutuaika on hyvin käytettyä aikaa."
+    "closer": "Vauvan ruutuaika on aidosti hyvin käytetty aika."
   },
   "showcase": {
     "stageAlt": "Mitä taapero näkee sovelluksessa",
     "note": "Tämä on todellinen sovellus, todellisella sisällöllä.",
     "heading": "Sovelluksessa",
-    "indexAria": "Valitse kategoria"
+    "indexAria": "Valitse kategoria",
+    "free": "Ilmainen",
+    "intro": "Tämä on todellinen sovellus: samat kuvat, äänet ja klipit, jotka lapsesi näkee, jaettuna kategorioihin. Napauta kategoriaa tutustaksesi sisältöön."
   },
   "pricing": {
     "heading": "Yksi maksu. Sinun ikuisesti.",
     "intro": "Aloita ilmaiseksi. Avaa kaikki kerran, kun olet valmis.",
-    "freeTitle": "Alku ilmaiseksi",
+    "freeTitle": "Ilmainen",
     "freeLines": [
       "Lemmikit-kategoria on aina ilmainen",
       "Muutama esine jokaisesta muusta kategoriasta, ilmaiseksi",
@@ -123,7 +125,7 @@
       "Suunniteltu käytettäväksi yhdessä sinun kanssasi"
     ],
     "unlockTitle": "Koko versio",
-    "unlockPriceNote": "Alkaen 4,99 $ · kerran",
+    "unlockPriceNote": "Aloita 4,99 €:lla · kertamaksu",
     "unlockLines": [
       "Kaikki kategoriat ja kaikki 137 esinettä avattu",
       "Uutta sisältöä, kun sitä lisätään – mukana, ikuisesti",

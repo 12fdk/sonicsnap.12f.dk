@@ -51,7 +51,7 @@
     "aria": "Navigation principale"
   },
   "hero": {
-    "standfirst": "Une application d'écran que votre tout-petit adore — et à laquelle vous faites réellement confiance — sans pub ni abonnement",
+    "standfirst": "Pour les tout-petits. Sans pub, sans abonnement.",
     "title_a": "Premiers mots\n",
     "title_b": "en 24 langues"
   },
@@ -73,7 +73,7 @@
           "Une voix claire et amicale dit le nom",
           "Touchez pour réécouter, autant de fois que vous voulez"
         ],
-        "alt": "Un ballon de football, l'une des choses qui produit un vrai son dans l'app"
+        "alt": "Un chien, l'un des objets qui joue un son réel dans l'app"
       },
       {
         "title": "Dix catégories du monde de tous les jours",
@@ -92,7 +92,7 @@
           "Toute l'app parle les mêmes 24 langues",
           "Parfait pour les familles biculturelles et les enfants qui apprennent une seconde langue"
         ],
-        "alt": "Un lion, l'un des animaux sauvages de l'app"
+        "alt": "Un perroquet, l'un des animaux qui prononce son nom dans l'app"
       },
       {
         "title": "Fonctionne sans aucune connexion",
@@ -101,21 +101,23 @@
           "Un vol, un train ou un après-midi calme — pas besoin de Wi-Fi",
           "L'app continue de fonctionner où que vous alliez"
         ],
-        "alt": "Un bateau, l'un des véhicules de l'app"
+        "alt": "Un vélo, l'un des véhicules de l'app"
       }
     ],
-    "closer": "Afin que le temps d'écran de votre tout-petit soit un temps bien utilisé."
+    "closer": "Le temps d'écran de votre tout-petit est un temps vraiment bien utilisé."
   },
   "showcase": {
     "stageAlt": "Ce que votre tout-petit voit dans l'app",
     "note": "C'est la vraie app, avec un vrai contenu.",
     "heading": "Dans l'application",
-    "indexAria": "Choisir une catégorie"
+    "indexAria": "Choisir une catégorie",
+    "free": "Gratuit",
+    "intro": "C'est la vraie app : les mêmes images, sons et clips que votre enfant voit, regroupés par catégorie. Touchez une catégorie pour vous y promener."
   },
   "pricing": {
     "heading": "Un seul paiement. À vous pour toujours.",
     "intro": "Commencez gratuitement. Débloquez tout d'un coup, quand vous serez prêt.",
-    "freeTitle": "Gratuit pour commencer",
+    "freeTitle": "Gratuit",
     "freeLines": [
       "La catégorie Animaux de compagnie est gratuite, toujours",
       "Quelques éléments de chaque autre catégorie, gratuits",
@@ -123,7 +125,7 @@
       "Conçue pour être utilisée avec vous"
     ],
     "unlockTitle": "Version complète",
-    "unlockPriceNote": "À partir de 4,99 $ · une seule fois",
+    "unlockPriceNote": "À partir de 4,99 € · en une seule fois",
     "unlockLines": [
       "Toutes les catégories et les 137 éléments débloqués",
       "Du nouveau contenu à mesure qu'il est ajouté — inclus, pour toujours",
