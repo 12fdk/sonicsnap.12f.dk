@@ -8,6 +8,7 @@ const { t, base, current } = Astro.props;
 const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
 const names: Record<string, string> = t.footer.langNames ?? {};
 const isRtl = current === 'ar' || current === 'he';
+const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
 ---
 <footer class="footer">
   <div class="wrap footer-grid">
@@ -29,7 +30,7 @@ const isRtl = current === 'ar' || current === 'he';
       </ul>
       <h3 class="foot-nav-title foot-nav-title-legal">{t.footer.legalTitle ?? 'Legal'}</h3>
       <ul class="foot-nav-list foot-nav-list-legal">
-        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Privacy">{t.footer.legalLinks?.[0] ?? 'Privacy'}</a></li>
+        <li><a class="link-plain" href={PRIVACY_URL} rel="noopener">{t.footer.legalLinks?.[0] ?? 'Privacy'}</a></li>
         <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Terms">{t.footer.legalLinks?.[1] ?? 'Terms'}</a></li>
         <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Support">{t.footer.legalLinks?.[2] ?? 'Support'}</a></li>
       </ul>

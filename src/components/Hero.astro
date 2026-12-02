@@ -18,6 +18,7 @@ const { t, base } = Astro.props;
       <div class="hero-actions" data-rise style="--i:4">
         <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
       </div>
+      {t.cta.rating && <p class="hero-rating" data-rise style="--i:5" aria-label={t.cta.rating}><span class="hero-rating-stars" aria-hidden="true">★★★★★</span> <span>{t.cta.rating}</span></p>}
     </div>
     <div class="hero-visual" data-rise style="--i:1">
       <div class="hero-phone" data-ui>
@@ -75,12 +76,21 @@ const { t, base } = Astro.props;
   .hero-title .line { display: block; }
   .accent-line { color: var(--accent); }
   .hero-actions {
-    margin-top: 2rem;
+    margin-top: 1.6rem;
     display: flex;
-    flex-direction: column;
-    gap: 0.7rem;
-    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.8rem;
   }
+  .hero-rating {
+    margin-top: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: var(--step-small);
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .hero-rating-stars { color: var(--sun); letter-spacing: 0.08em; font-size: 0.9em; }
   .hero-cta { min-height: 3.4rem; padding: 0 1.6rem; font-size: 1.05rem; }
   .hero-visual { min-width: 0; display: flex; justify-content: center; }
   .hero-phone {
