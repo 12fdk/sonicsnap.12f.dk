@@ -60,7 +60,7 @@
     "slogan_b": "Sok első szó.",
     "word": "1–2",
     "photoAlt": "Egy kiskutya, az egyik állat, amelyet a kisgyereked hallhat és elnevezhet",
-    "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Offline is működik, kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
+    "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
   },
   "features": {
     "heading": "Minden, aminek egy első-szavak alkalmazásnak lennie kell",
@@ -91,15 +91,6 @@
           "Kitűnő két házas családoknak, és másodnyelvet tanuló gyerekeknek"
         ],
         "alt": "Egy papagáj, az egyik állat, amely elmondja a nevét az alkalmazásban"
-      },
-      {
-        "title": "Csatlakozás nélkül is működik",
-        "lines": [
-          "A hangok és a klipek magukért letöltenek",
-          "Egy repülőút, egy vonathúzás vagy egy csendes délután – nincs szükség Wi-Fire",
-          "Az alkalmazás bárhová mész, ott folytatja a működést"
-        ],
-        "alt": "Egy bicikli, az egyik jármű az alkalmazásban"
       }
     ],
     "closer": "A csemete képernyőideje valóban jól eltöltött idő."
@@ -215,10 +206,6 @@
         "a": "24 nyelv, az egész alkalmazáson át: a nevek, a hangok és a narráció mind követik a gyermeked eszközének nyelvét."
       },
       {
-        "q": "Offline is működik?",
-        "a": "Igen. A hangok és a klipek eszközön tárolódnak, ezért repülőn, vonaton vagy bármilyen csatlakozás nélkül is működik."
-      },
-      {
         "q": "Biztonságos a gyermekem adata?",
         "a": "A SonicSnap Made for Kids. Nincs fiók, nincs személyes adat, nincs a gyermekedet követő követés. Csak anonim, az eszközön történő használati számokat gyűjtünk."
       }
@@ -233,7 +220,7 @@
     "alt": "A SonicSnap alkalmazás ikonja: egy barátságos rók a teal színben",
     "store_top": "Letöltés az",
     "store_bottom": "App Store",
-    "rating": "5,0 csillag · 3 értékelés"
+    "rating": "5,0/5 csillag az App Store-ban"
   },
   "footer": {
     "statement": "A SonicSnap-et a 12F, egy kis dán családi stúdió készítette, családok számára.",
@@ -244,7 +231,6 @@
       "Árak",
       "Kérdések"
     ],
-    "email": "hello@12f.dk",
     "invite": "Töltsd le az alkalmazást",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Ez az oldal nyelven",

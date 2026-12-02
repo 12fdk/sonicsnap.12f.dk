@@ -42,7 +42,7 @@ const firstCat = CATEGORIES[0].id;
             <div class="stage-grid">
               {(SHOWCASE_ITEMS[c.id] ?? []).map((item) => (
                 <div class="stage-item">
-                  <img src={`${base}/img/items/${item}.png`} alt={t.showcaseItems[item]} width="400" height="400" loading={c.id === firstCat ? 'eager' : 'lazy'} />
+                  <img src={`${base}/img/items/${item}.webp`} alt={t.showcaseItems[item]} width="400" height="400" loading="lazy" decoding="async" />
                   <span class="stage-item-name">{t.showcaseItems[item]}</span>
                 </div>
               ))}
@@ -203,8 +203,10 @@ const firstCat = CATEGORIES[0].id;
     .stage-item { padding-bottom: 0.15rem; }
     .cat-index {
       flex-direction: row;
+      flex-wrap: nowrap;
       overflow-x: auto;
       scroll-snap-type: x proximity;
+      gap: 0.5rem;
       padding-bottom: 0.6rem;
       margin-inline: calc(var(--wrap-pad) * -1);
       padding-inline: var(--wrap-pad);
@@ -214,7 +216,7 @@ const firstCat = CATEGORIES[0].id;
       flex: 0 0 auto;
       scroll-snap-align: start;
       min-height: 44px;
-      font-size: 1rem;
+      font-size: 0.95rem;
       white-space: nowrap;
     }
   }

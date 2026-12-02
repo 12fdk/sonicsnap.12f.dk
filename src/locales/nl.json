@@ -60,7 +60,7 @@
     "slogan_b": "Veel eerste woorden.",
     "word": "1–2",
     "photoAlt": "Een pup, één van de dieren die je peuter kan horen en noemen",
-    "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: echte geluiden, echte video-clips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het werkt offline, het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
+    "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: echte geluiden, echte video-clips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
   },
   "features": {
     "heading": "Alles wat een eerste-woorden-app zou moeten zijn",
@@ -91,15 +91,6 @@
           "Fijn voor gezinnen met twee adressen en kinderen die een tweede taal leren"
         ],
         "alt": "Een papegaai, een van de dieren die zijn naam uitspreekt in de app"
-      },
-      {
-        "title": "Werkt zonder enige verbinding",
-        "lines": [
-          "Geluiden en clips worden voor je gedownload",
-          "Een vlucht, een trein of een rustige middag — geen wifi nodig",
-          "De app blijft werken waar je ook gaat"
-        ],
-        "alt": "Een fiets, een van de voertuigen in de app"
       }
     ],
     "closer": "Het schermtijdje van je peuter is écht goed besteed."
@@ -215,10 +206,6 @@
         "a": "24 talen door de hele app: namen, geluiden en stem volgen allemaal de taal van het apparaat van je kind."
       },
       {
-        "q": "Werkt het offline?",
-        "a": "Ja. Geluiden en clips worden op het apparaat opgeslagen, dus het werkt in een vliegtuig, een trein of overal zonder verbinding."
-      },
-      {
         "q": "Is de data van mijn kind veilig?",
         "a": "SonicSnap is Made for Kids. Er is geen account, geen persoonsgegevens en geen tracking die je kind volgt. We verzamelen alleen anonieme gebruikscijfers op het apparaat."
       }
@@ -233,7 +220,7 @@
     "alt": "Het SonicSnap app-icoon: een vriendelijke vos op teal",
     "store_top": "Download in de",
     "store_bottom": "App Store",
-    "rating": "5,0 van 5 sterren · 3 reviews"
+    "rating": "5,0 van 5 sterren in de App Store"
   },
   "footer": {
     "statement": "SonicSnap is gemaakt door 12F, een klein familiestudio in Denemarken, voor gezinnen.",
@@ -244,7 +231,6 @@
       "Prijs",
       "Vragen"
     ],
-    "email": "hello@12f.dk",
     "invite": "Haal de app",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Deze site in",

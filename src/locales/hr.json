@@ -60,7 +60,7 @@
     "slogan_b": "Mnogo prvih riječi.",
     "word": "1–2",
     "photoAlt": "Štenica, jedno od životinja koje vaš mališan može čuti i poimenuvati",
-    "lede": "Većina aplikacija za ovu dob puna je reklama, računa i pretplata koje nisu stvorene za godišnje dijete. SonicSnap je upravo suprotno: pravi zvukovi, pravi video klipovi i jasan, prijatan glas koji izgovara ime svega što vaše dijete dodirne — životinje, vozila, glazbala i još mnogo toga. Bez reklama. Bez računa. Jedna mala uplata otključava sve, zauvijek, a možete je dijeliti s cijelom obitelji. Radi i bez interneta, stvorena je za mala ručica, a kategorija Kućni ljubimci je besplatna, uvijek. Vi odlučujete kada je ekransko vrijeme vrijedno — s SonicSnapom, stvarno jest."
+    "lede": "Većina aplikacija za ovu dob puna je reklama, računa i pretplata koje nisu stvorene za godišnje dijete. SonicSnap je upravo suprotno: pravi zvukovi, pravi video klipovi i jasan, prijatan glas koji izgovara ime svega što vaše dijete dodirne — životinje, vozila, glazbala i još mnogo toga. Bez reklama. Bez računa. Jedna mala uplata otključava sve, zauvijek, a možete je dijeliti s cijelom obitelji. Stvorena je za mala ručica, a kategorija Kućni ljubimci je besplatna, uvijek. Vi odlučujete kada je ekransko vrijeme vrijedno — s SonicSnapom, stvarno jest."
   },
   "features": {
     "heading": "Sve što bi aplikacija prvih riječi trebala biti",
@@ -91,15 +91,6 @@
           "Odlično za obitelji s dva doma i za djecu koja uče drugi jezik"
         ],
         "alt": "Papega, jedno od životinja koja izgovara svoje ime u aplikaciji"
-      },
-      {
-        "title": "Radi bez ijedne veze",
-        "lines": [
-          "Zvukovi i klipovi se preuzimaju za vas",
-          "Let, vlak ili mirno popodne — bez Wi-Fi-ja",
-          "Aplikacija nastavlja raditi svuda kamo god idete"
-        ],
-        "alt": "Bicikl, jedno od vozila u aplikaciji"
       }
     ],
     "closer": "Vrijeme pred ekranom vaše bebe je stvarno dobro provedeno."
@@ -215,10 +206,6 @@
         "a": "24 jezika, kroz cijelu aplikaciju: imena, zvukovi i naracija prate jezik uređaja vašeg djeteta."
       },
       {
-        "q": "Radi li bez interneta?",
-        "a": "Da. Zvukovi i klipovi se keširaju na uređaju, pa radi u avionu, vlaku ili bilo gdje bez veze."
-      },
-      {
         "q": "Su li podaci mog djeteta sigurni?",
         "a": "SonicSnap nosi oznaku Made for Kids. Nema računa, osobnih podataka ni praćenja koje prati vaše dijete. Bilježimo samo anonimizirane lokalne brojeve korištenja aplikacije."
       }
@@ -233,7 +220,7 @@
     "alt": "Ikona aplikacije SonicSnap: prijatna lisica na tirkiznoj podlozi",
     "store_top": "Preuzmi na",
     "store_bottom": "App Store",
-    "rating": "Ocijenjeno 5,0 · 3 recenzije"
+    "rating": "Ocijenjeno 5,0 od 5 na App Storeu"
   },
   "footer": {
     "statement": "SonicSnap izrađuje 12F, mali obiteljski studio u Danskoj, za obitelji.",
@@ -244,7 +231,6 @@
       "Cijene",
       "Pitanja"
     ],
-    "email": "hello@12f.dk",
     "invite": "Preuzmi aplikaciju",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Ova stranica na",

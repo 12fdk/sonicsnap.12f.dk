@@ -9,6 +9,15 @@ const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu
 const names: Record<string, string> = t.footer.langNames ?? {};
 const isRtl = current === 'ar' || current === 'he';
 const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
+const TERMS_URL = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+const SUPPORT_URL = 'https://www.12f.dk';
+// endonyms (native names) for the language dropdown — used regardless of locale
+const ENDONYMS: Record<string, string> = {
+  en:'English', da:'Dansk', de:'Deutsch', fr:'Français', es:'Español', nl:'Nederlands',
+  pl:'Polski', sv:'Svenska', no:'Norsk', fi:'Suomi', cs:'Čeština', sk:'Slovenčina',
+  hu:'Magyar', it:'Italiano', pt:'Português', el:'Ελληνικά', hr:'Hrvatski', tr:'Türkçe',
+  ja:'日本語', ko:'한국어', zh:'中文', he:'עברית',
+};
 ---
 <footer class="footer">
   <div class="wrap footer-grid">
@@ -16,7 +25,7 @@ const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
       <img class="foot-icon" src={`${base}/img/icon.png`} alt="" width="44" height="44" loading="lazy" />
       <p class="foot-statement-text">{t.footer.statement}</p>
       <a class="foot-store-badge" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364" aria-label={t.footer.storeLabel ?? 'Download on the App Store'}>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 1.2c.1 1-.3 2-.8 2.7-.6.8-1.5 1.4-2.4 1.3-.1-1 .4-2 1-2.6.5-.6 1.4-1.1 2.2-1.4zM19 17.3c-.4 1-.6 1.4-1.1 2.3-.7 1.2-1.7 2.7-2.9 2.7-1.1 0-1.4-.7-2.9-.7s-1.9.7-2.9.7c-1.3 0-2.3-1.4-3-2.6C3.6 16.4 3 13.4 4.1 12c.6-.8 1.6-1.3 2.6-1.3 1 0 1.7.7 2.6.7.9 0 1.4-.7 2.6-.7 1.1 0 2.2.6 3 1.7-2.6 1.4-2.2 5 1.1 5.9z"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
         <span>{t.footer.storeText ?? 'App Store'}</span>
       </a>
     </div>
@@ -26,27 +35,39 @@ const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
         <li><a class="link-plain" href={`${base}/#inside`}>{t.footer.navLinks[0]}</a></li>
         <li><a class="link-plain" href={`${base}/#pricing`}>{t.footer.navLinks[1]}</a></li>
         <li><a class="link-plain" href={`${base}/#questions`}>{t.footer.navLinks[2]}</a></li>
-        <li><a class="link-plain" href="mailto:{t.footer.email}">{t.footer.email}</a></li>
       </ul>
       <h3 class="foot-nav-title foot-nav-title-legal">{t.footer.legalTitle ?? 'Legal'}</h3>
       <ul class="foot-nav-list foot-nav-list-legal">
         <li><a class="link-plain" href={PRIVACY_URL} rel="noopener">{t.footer.legalLinks?.[0] ?? 'Privacy'}</a></li>
-        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Terms">{t.footer.legalLinks?.[1] ?? 'Terms'}</a></li>
-        <li><a class="link-plain" href="mailto:{t.footer.email}?subject=Support">{t.footer.legalLinks?.[2] ?? 'Support'}</a></li>
+        <li><a class="link-plain" href={TERMS_URL} rel="noopener">{t.footer.legalLinks?.[1] ?? 'Terms'}</a></li>
+        <li><a class="link-plain" href={SUPPORT_URL} rel="noopener">{t.footer.legalLinks?.[2] ?? 'Support'}</a></li>
       </ul>
     </div>
     <div class="foot-tile foot-langs">
-      <h3 class="foot-langs-title">{t.footer.langsTitle}</h3>
-      <ul class="foot-langs-list">
+      <label class="foot-langs-title" for="lang-select">{t.footer.langsTitle}</label>
+      <select id="lang-select" class="foot-lang-select" dir={isRtl ? 'rtl' : 'ltr'}>
         {locales.map((l) => (
-          <li>
-            {l === current
-              ? <span class="foot-lang-current">{names[l] ?? l}</span>
-              : <a class="link-plain foot-lang" href={l === 'en' ? `${base}/` : `${base}/${l}/`}>{names[l] ?? l}</a>}
-          </li>
+          <option value={l === 'en' ? `${base}/` : `${base}/${l}/`} selected={l === current} lang={l}>{ENDONYMS[l] ?? l}</option>
         ))}
-      </ul>
+      </select>
+      <noscript>
+        <ul class="foot-langs-list">
+          {locales.map((l) => (
+            <li>
+              {l === current
+                ? <span class="foot-lang-current">{ENDONYMS[l] ?? l}</span>
+                : <a class="link-plain foot-lang" href={l === 'en' ? `${base}/` : `${base}/${l}/`}>{ENDONYMS[l] ?? l}</a>}
+            </li>
+          ))}
+        </ul>
+      </noscript>
     </div>
+    <script>
+      document.getElementById('lang-select')?.addEventListener('change', (e: Event) => {
+        const sel = e.target as HTMLSelectElement;
+        if (sel.value) location.href = sel.value;
+      });
+    </script>
   </div>
   <div class="wrap footer-base">
     <p class="foot-rights">{t.footer.rights}</p>
@@ -59,11 +80,11 @@ const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     gap: 10px;
+    align-items: stretch;
   }
   .foot-tile {
     border-radius: var(--radius);
     padding: 1.5rem;
-    min-height: 168px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -76,15 +97,16 @@ const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
     margin-top: auto;
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
-    padding: 0.55rem 0.9rem;
-    border-radius: 999px;
-    background: var(--sun);
+    gap: 0.55rem;
+    padding: 0.6rem 1.05rem;
+    border-radius: 14px;
+    background: var(--bg);
     color: var(--ink);
     text-decoration: none;
     font-family: var(--font-display);
     font-weight: 800;
     font-size: 0.95rem;
+    line-height: 1.15;
     width: fit-content;
   }
   .foot-nav { grid-column: span 4; background: var(--surface); }
@@ -94,7 +116,26 @@ const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
   .foot-nav-list li a { display: flex; align-items: center; min-height: 2.5rem; }
   .foot-nav-list-legal li { padding-block: 0.2rem; min-height: 2.75rem; display: flex; align-items: center; }
   .foot-langs { grid-column: span 4; background: var(--surface); }
-  .foot-langs-title { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
+  .foot-langs-title { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; margin-bottom: 0.4rem; }
+  .foot-lang-select {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.55rem 2.7rem 0.55rem 1.05rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--step-body);
+    color: var(--ink);
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2312141A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 0.9rem center / 0.85rem,
+      var(--bg);
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  [dir="rtl"] .foot-lang-select { padding: 0.55rem 1.05rem 0.55rem 2.7rem; background-position: left 0.9rem center, center; }
+  .foot-lang-select:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
   .foot-langs-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.15rem 1rem; }
   .foot-langs-list li { font-size: var(--step-small); }
   .foot-langs-list li a, .foot-langs-list li span { display: flex; align-items: center; padding-block: 0.55rem; min-height: 2.6rem; }

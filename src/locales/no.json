@@ -60,7 +60,7 @@
     "slogan_b": "Mange første ord.",
     "word": "1–2",
     "photoAlt": "En valp, ett av dyrene småbarnet ditt kan høre og navngi",
-    "lede": "Mesteparten av apper for denne alderen er full av annonser, konti og abonnement som ikke er laget for ettåringer. SonicSnap er motsatte: ekte lyder, ekte videoklipp og en klar, vennlig stemme som sier navnet på alt barnet ditt trykker på – dyr, kjøretøy, instrumenter og mer. Ingen annonser. Ingen konto. En liten engangsbetaling låser opp alt, for alltid, og du kan dele den med hele familien. Den fungerer offline, er laget for små hender, og kategorien Husdyr er gratis – alltid. Du bestemmer selv når skjermid er verdt det – med SonicSnap er det det faktisk."
+    "lede": "Mesteparten av apper for denne alderen er full av annonser, konti og abonnement som ikke er laget for ettåringer. SonicSnap er motsatte: ekte lyder, ekte videoklipp og en klar, vennlig stemme som sier navnet på alt barnet ditt trykker på – dyr, kjøretøy, instrumenter og mer. Ingen annonser. Ingen konto. En liten engangsbetaling låser opp alt, for alltid, og du kan dele den med hele familien. Den er laget for små hender, og kategorien Husdyr er gratis – alltid. Du bestemmer selv når skjermid er verdt det – med SonicSnap er det det faktisk."
   },
   "features": {
     "heading": "Alt et første-ord-app burde være",
@@ -91,15 +91,6 @@
           "Godt for tohjem-familier, og for barn som lærer seg et andrespråk"
         ],
         "alt": "En papegøy, ett av dyrene som sier navnet sitt i appen"
-      },
-      {
-        "title": "Fungerer uten noen tilkobling",
-        "lines": [
-          "Lyder og klipp lastes ned for deg",
-          "En flytur, et tog eller en stille ettermiddag – ingen Wi-Fi nødvendig",
-          "Appen fortsetter å fungere uansett hvor du går"
-        ],
-        "alt": "En sykkels, ett av kjøretøyene i appen"
       }
     ],
     "closer": "Skjærmtiden barnet ditt får er virkelig tid godt brukt."
@@ -215,10 +206,6 @@
         "a": "24 språk i hele appen: navnene, lydene og fortellingen følger alle barnets enhetsspråk."
       },
       {
-        "q": "Fungerer den offline?",
-        "a": "Ja. Lyder og klipp lagres på enheten, så den fungerer på en flytur, et tog eller hvor som helst uten tilkobling."
-      },
-      {
         "q": "Er barnets data trygge?",
         "a": "SonicSnap er Made for Kids. Det er ingen konto, ingen personlige data og ingen sporing som følger barnet ditt. Vi samler kun anonyme lokale bruksantall."
       }
@@ -233,7 +220,7 @@
     "alt": "SonicSnap app-ikonet: en vennlig rev på teal",
     "store_top": "Last ned i",
     "store_bottom": "App Store",
-    "rating": "Vurdert 5,0 · 3 anmeldelser"
+    "rating": "Vurdert 5,0 av 5 i App Store"
   },
   "footer": {
     "statement": "SonicSnap er laget av 12F, et lite familiestudio i Danmark, for familier.",
@@ -244,7 +231,6 @@
       "Priser",
       "Spørsmål"
     ],
-    "email": "hello@12f.dk",
     "invite": "Hent appen",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Denne siden på",

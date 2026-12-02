@@ -60,7 +60,7 @@
     "slogan_b": "Paljon ensimmäisiä sanoja.",
     "word": "1–2",
     "photoAlt": "Pennu, yksi eläimistä, jonka taaperosi voi kuulla ja nimetä",
-    "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se toimii ilman verkkoyhteyttä, on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
+    "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
   },
   "features": {
     "heading": "Kaikki, minkä ensimmäisten sanojen sovelluksen tulisi olla",
@@ -91,15 +91,6 @@
           "Loistava kahden kodin perheille ja toista kieltä oppiville lapsille"
         ],
         "alt": "Korppi, yksi eläimistä, jotka sanovat nimensä sovelluksessa"
-      },
-      {
-        "title": "Toimii ilman minkäänlaista yhteyttä",
-        "lines": [
-          "Äänet ja pätkät ladataan sinulle",
-          "Lento, juna tai hiljainen iltapäivä – Wi-Fi ei ole välttämätöntä",
-          "Sovellus jatkaa toimimista, missä tahansa päin olet"
-        ],
-        "alt": "Polkupyörä, yksi sovelluksen ajoneuvoista"
       }
     ],
     "closer": "Vauvan ruutuaika on aidosti hyvin käytetty aika."
@@ -215,10 +206,6 @@
         "a": "24 kieltä koko sovelluksessa: nimet, äänet ja kertomus seuraavat kaikkia lapsesi laitteen kielen."
       },
       {
-        "q": "Toimisiko offline?",
-        "a": "Kyllä. Äänet ja pätkät tallennetaan laitteelle, joten se toimii lennolla, junassa tai muualla ilman yhteyttä."
-      },
-      {
         "q": "Onko lapseni tiedot turvassa?",
         "a": "SonicSnap on Made for Kids. Ei tilejä, ei henkilötietoja eikä seurantaa, joka seuraa lastasi. Keräämme vain anonyymejä laitteen paikallisia käyttötilastoja."
       }
@@ -233,7 +220,7 @@
     "alt": "SonicSnapin sovelluskuvake: ystävällinen kettu teal-värisellä",
     "store_top": "Lataa",
     "store_bottom": "App Store",
-    "rating": "Arviointi 5,0 · 3 arviota"
+    "rating": "Arvosteltu 5,0/5 App Storesta"
   },
   "footer": {
     "statement": "SonicSnapin on tehnyt 12F, pieni perhestudio Tanskassa, perheille.",
@@ -244,7 +231,6 @@
       "Hinnat",
       "Kysymykset"
     ],
-    "email": "hello@12f.dk",
     "invite": "Hanki sovellus",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Tämä sivusto kielellä",
