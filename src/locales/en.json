@@ -60,7 +60,7 @@
     "slogan_b": "A lot of first words.",
     "word": "1–2",
     "photoAlt": "A puppy, one of the animals your toddler can hear and name",
-    "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It works offline, it is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
+    "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
   },
   "features": {
     "heading": "Everything a first-words app should be",
@@ -91,15 +91,6 @@
           "Great for two-home families, and for kids who are learning a second language"
         ],
         "alt": "A parrot, one of the animals that says its name in the app"
-      },
-      {
-        "title": "Works without any connection",
-        "lines": [
-          "Sounds and clips are downloaded for you",
-          "A flight, a train or a quiet afternoon — no Wi-Fi needed",
-          "The app keeps working wherever you are"
-        ],
-        "alt": "A bike, one of the vehicles in the app"
       }
     ],
     "closer": "Your toddler's screen time is genuinely time well spent."
@@ -215,10 +206,6 @@
         "a": "24 languages, across the whole app: the names, the sounds and the narration all follow your child's device language."
       },
       {
-        "q": "Does it work offline?",
-        "a": "Yes. Sounds and clips are cached on the device, so it works on a plane, a train or anywhere without a connection."
-      },
-      {
         "q": "Is my child's data safe?",
         "a": "SonicSnap is Made for Kids. There is no account, no personal data and no tracking that follows your child. We collect anonymous on-device usage counts only."
       }
@@ -233,7 +220,7 @@
     "alt": "The SonicSnap app icon: a friendly fox on teal",
     "store_top": "Download on the",
     "store_bottom": "App Store",
-    "rating": "Rated 5.0 from 3 reviews"
+    "rating": "Rated 5.0 out of 5 on the App Store"
   },
   "footer": {
     "statement": "SonicSnap is made by 12F, a small family studio in Denmark, for families.",
@@ -244,7 +231,6 @@
       "Pricing",
       "Questions"
     ],
-    "email": "hello@12f.dk",
     "invite": "Get the app",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "This site in",

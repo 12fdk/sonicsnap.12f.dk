@@ -1,23 +1,23 @@
 // The real app content, from ios/SonicSnap/ContentSnapshot/content-snapshot.json.
-// 10 categories, 137 items. The pictures are the app's own (public/img/items/*.png).
+// 10 categories, 137 items. The pictures are the app's own (public/img/items/*.webp).
 
 export interface Category {
   id: string;
-  image: string; // /img/items/<name>.png
+  image: string; // /img/items/<name>.webp
   count: number;
 }
 
 export const CATEGORIES: Category[] = [
-  { id: 'pets', image: '/img/items/dog.png', count: 13 },
-  { id: 'farmanimals', image: '/img/items/bunny.png', count: 19 },
-  { id: 'wild_animals', image: '/img/items/bear.png', count: 46 },
-  { id: 'seaanimals', image: '/img/items/dolphin.png', count: 13 },
-  { id: 'vehicles', image: '/img/items/ambulance.png', count: 18 },
-  { id: 'instruments', image: '/img/items/banjo.png', count: 14 },
-  { id: 'places', image: '/img/items/beach.png', count: 9 },
-  { id: 'sport', image: '/img/items/soccer.png', count: 5 },
-  { id: 'items', image: '/img/items/bell.png', count: 11 },
-  { id: 'fantacy', image: '/img/items/dragon.png', count: 14 },
+  { id: 'pets', image: '/img/items/dog.webp', count: 13 },
+  { id: 'farmanimals', image: '/img/items/bunny.webp', count: 19 },
+  { id: 'wild_animals', image: '/img/items/bear.webp', count: 46 },
+  { id: 'seaanimals', image: '/img/items/dolphin.webp', count: 13 },
+  { id: 'vehicles', image: '/img/items/ambulance.webp', count: 18 },
+  { id: 'instruments', image: '/img/items/banjo.webp', count: 14 },
+  { id: 'places', image: '/img/items/beach.webp', count: 9 },
+  { id: 'sport', image: '/img/items/soccer.webp', count: 5 },
+  { id: 'items', image: '/img/items/bell.webp', count: 11 },
+  { id: 'fantacy', image: '/img/items/dragon.webp', count: 14 },
 ];
 
 // Items shown in the showcase stage per category — the app's own pictures + names,

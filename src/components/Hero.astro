@@ -30,15 +30,15 @@ const { t, base } = Astro.props;
         </div>
         <div class="hero-samples">
           <figure>
-            <img src={`${base}/img/items/dog.png`} alt={t.showcaseItems.dog} width="400" height="400" loading="eager" />
+            <img src={`${base}/img/items/dog.webp`} alt={t.showcaseItems.dog} width="400" height="400" loading="eager" fetchpriority="high" decoding="async" />
             <figcaption>{t.showcaseItems.dog}</figcaption>
           </figure>
           <figure>
-            <img src={`${base}/img/items/lion.png`} alt={t.showcaseItems.lion} width="400" height="400" loading="lazy" />
+            <img src={`${base}/img/items/lion.webp`} alt={t.showcaseItems.lion} width="400" height="400" loading="lazy" decoding="async" />
             <figcaption>{t.showcaseItems.lion}</figcaption>
           </figure>
           <figure>
-            <img src={`${base}/img/items/ambulance.png`} alt={t.showcaseItems.ambulance} width="400" height="400" loading="lazy" />
+            <img src={`${base}/img/items/ambulance.webp`} alt={t.showcaseItems.ambulance} width="400" height="400" loading="lazy" decoding="async" />
             <figcaption>{t.showcaseItems.ambulance}</figcaption>
           </figure>
         </div>
@@ -82,16 +82,16 @@ const { t, base } = Astro.props;
     gap: 0.8rem;
   }
   .hero-rating {
-    margin-top: 0.9rem;
+    margin-top: 1rem;
     display: inline-flex;
     align-items: center;
     gap: 0.55rem;
-    font-size: var(--step-small);
+    font-size: clamp(0.875rem, 0.85rem + 0.15vw, 1rem);
     font-weight: 700;
     color: var(--ink);
     background: var(--surface);
     border-radius: 999px;
-    padding: 0.4rem 0.95rem;
+    padding: 0.5rem 1.05rem;
   }
   .hero-rating::before {
     content: "";

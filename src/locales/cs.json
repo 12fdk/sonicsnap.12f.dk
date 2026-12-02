@@ -60,7 +60,7 @@
     "slogan_b": "Spousta prvních slov.",
     "word": "1–2",
     "photoAlt": "Vrabc, jedno ze zvířat, která vaše batole může slyšet a nazvat",
-    "lede": "Většina aplikací pro tento věk je plná reklam, účtů a předplatného, která nejsou určená pro jednoleté dítě. SonicSnap je naopak: skutečné zvuky, skutečné videoklipy a jasný, přátelský hlas, který říká název všemu, co vaše dítě zatlačí – zvířata, dopravní prostředky, hudební nástroje a mnohem více. Žádné reklamy. Žádný účet. Jedna malá platba odemkne vše, navždy a můžete s ní sdílet s celou rodinou. Funguje offline, je navržená pro malé ruce a kategorie Domácí zvířata je zdarma, vždy. Vy rozhodujete, kdy se čas před obrazovkou vyplatí – s SonicSnapem se vyplatí opravdu."
+    "lede": "Většina aplikací pro tento věk je plná reklam, účtů a předplatného, která nejsou určená pro jednoleté dítě. SonicSnap je naopak: skutečné zvuky, skutečné videoklipy a jasný, přátelský hlas, který říká název všemu, co vaše dítě zatlačí – zvířata, dopravní prostředky, hudební nástroje a mnohem více. Žádné reklamy. Žádný účet. Jedna malá platba odemkne vše, navždy a můžete s ní sdílet s celou rodinou. Je navržená pro malé ruce a kategorie Domácí zvířata je zdarma, vždy. Vy rozhodujete, kdy se čas před obrazovkou vyplatí – s SonicSnapem se vyplatí opravdu."
   },
   "features": {
     "heading": "Vše, čím by měla být aplikace prvních slov",
@@ -91,15 +91,6 @@
           "Skvělé pro rodiny v domácnostech s dvěma jazyky a pro děti, které se učí druhý jazyk"
         ],
         "alt": "Papoušek, jedno ze zvířat, která si v aplikaci vysloví své jméno"
-      },
-      {
-        "title": "Funguje bez jakéhokoli připojení",
-        "lines": [
-          "Zvuky a klipy se pro vás stáhnou",
-          "Letadlo, vlak nebo klidné odpoledne – žádná Wi-Fi není potřeba",
-          "Aplikace dál funguje kdekoli, kam půjdete"
-        ],
-        "alt": "Kolo, jedno z vozidel v aplikaci"
       }
     ],
     "closer": "Čas před obrazovkou vašeho malého je opravdu dobře stravený čas."
@@ -215,10 +206,6 @@
         "a": "24 jazyků napřícelou aplikací: názvy, zvuky i vyprávění vždy sledují jazyk zařízení vašeho dítěte."
       },
       {
-        "q": "Funguje offline?",
-        "a": "Ano. Zvuky a klipy jsou uloženy v zařízení, takže funguje v letadle, ve vlaku nebo kdekoli bez připojení."
-      },
-      {
         "q": "Jsou údaje mého dítěte v bezpečí?",
         "a": "SonicSnap je Made for Kids. Žádný účet, žádné osobní údaje a žádné sledování, které by následovalo vaše dítě. Zaznamenáváme jen anonymní lokální počty používání aplikace."
       }
@@ -233,7 +220,7 @@
     "alt": "Ikona aplikace SonicSnap: přátelská liška na tealové barvě",
     "store_top": "Stáhnout v",
     "store_bottom": "App Store",
-    "rating": "Hodnoceno 5,0 · 3 recenze"
+    "rating": "Hodnoceno 5,0 z 5 v App Storu"
   },
   "footer": {
     "statement": "SonicSnap vytvořil 12F, malé rodinné studio v Dánsku, pro rodiny.",
@@ -244,7 +231,6 @@
       "Ceník",
       "Otázky"
     ],
-    "email": "hello@12f.dk",
     "invite": "Stáhnout aplikaci",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Tento web v jazyce",

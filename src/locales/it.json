@@ -60,7 +60,7 @@
     "slogan_b": "Tante prime parole.",
     "word": "1–2",
     "photoAlt": "Un cucciolo, uno degli animali che il tuo bimbo può sentire e nominare",
-    "lede": "La maggior parte delle app per questa età è piena di pubblicità, account e abbonamenti non pensati per un bimbo di un anno. SonicSnap è l'opposto: suoni reali, clip video reali e una voce chiara e amichevole che dice il nome di tutto ciò su cui il tuo bambino preme — animali, veicoli, strumenti e altro. Nessuna pubblicità. Nessun account. Un piccolo pagamento una tantum sblocca tutto, per sempre, e puoi condividerlo con tutta la famiglia. Funziona offline, è pensato per manine piccole, e la categoria Animali domestici è gratis, sempre. Decidi tu quando il tempo davanti allo schermo vale la pena — con SonicSnap, vale davvero."
+    "lede": "La maggior parte delle app per questa età è piena di pubblicità, account e abbonamenti non pensati per un bimbo di un anno. SonicSnap è l'opposto: suoni reali, clip video reali e una voce chiara e amichevole che dice il nome di tutto ciò su cui il tuo bambino preme — animali, veicoli, strumenti e altro. Nessuna pubblicità. Nessun account. Un piccolo pagamento una tantum sblocca tutto, per sempre, e puoi condividerlo con tutta la famiglia. È pensato per manine piccole, e la categoria Animali domestici è gratis, sempre. Decidi tu quando il tempo davanti allo schermo vale la pena — con SonicSnap, vale davvero."
   },
   "features": {
     "heading": "Tutto ciò che un'app di prime parole dovrebbe essere",
@@ -91,15 +91,6 @@
           "Ottima per famiglie con due case, e per bambini che stanno imparando una seconda lingua"
         ],
         "alt": "Un pappagallo, uno degli animali che dice il proprio nome nell'app"
-      },
-      {
-        "title": "Funziona senza alcuna connessione",
-        "lines": [
-          "Suoni e clip vengono scaricati per te",
-          "Un volo, un treno o un pomeriggio tranquillo — nessuna Wi-Fi necessaria",
-          "L'app continua a funzionare dovunque tu vada"
-        ],
-        "alt": "Una bicicletta, uno dei veicoli dell'app"
       }
     ],
     "closer": "Il tempo sullo schermo del tuo bimbo è tempo davvero ben speso."
@@ -215,10 +206,6 @@
         "a": "24 lingue, per tutta l'app: i nomi, i suoni e la narrazione seguono sempre la lingua del dispositivo del tuo bambino."
       },
       {
-        "q": "Funziona offline?",
-        "a": "Sì. Suoni e clip sono in cache sul dispositivo, quindi funziona su un aereo, su un treno o ovunque senza connessione."
-      },
-      {
         "q": "I dati di mio figlio sono al sicuro?",
         "a": "SonicSnap è Made for Kids. Nessun account, nessun dato personale e nessun tracciamento che segua il tuo bambino. Raccogliamo solo contatori anonimi di utilizzo sul dispositivo."
       }
@@ -233,7 +220,7 @@
     "alt": "L'icona dell'app SonicSnap: una volpe amichevole su teal",
     "store_top": "Scarica su",
     "store_bottom": "App Store",
-    "rating": "Valutato 5,0 su 5 · 3 recensioni"
+    "rating": "Valutato 5,0 su 5 su App Store"
   },
   "footer": {
     "statement": "SonicSnap è fatta da 12F, un piccolo studio familiare in Danimarca, per le famiglie.",
@@ -244,7 +231,6 @@
       "Prezzi",
       "Domande"
     ],
-    "email": "hello@12f.dk",
     "invite": "Scarica l'app",
     "rights": "© 2026 12F APS · SonicSnap",
     "langsTitle": "Questo sito in",
