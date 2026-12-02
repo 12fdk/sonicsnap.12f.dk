@@ -69,7 +69,6 @@
         "title": "Ekte lyder, ekte klipp",
         "lines": [
           "Hvert dyr, kjøretøy og instrument spiller sin ekte lyd",
-          "Korte klipp viser det i bevegelse, som hører, røyer eller spiller",
           "En klar, vennlig stemme sier navnet",
           "Trykk for å høre det på nytt så mange ganger du vil"
         ],
@@ -80,8 +79,7 @@
         "lines": [
           "Husdyr, husdyr og ville dyr",
           "Kjøretøy, havdyr og sport",
-          "Instrumenter, steder og hverdagsting",
-          "137 ting å oppdage – nye kommer stadig"
+          "Instrumenter, steder og hverdagsting"
         ],
         "alt": "En delfin, ett av havdyrene i appen"
       },
