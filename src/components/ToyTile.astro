@@ -1,0 +1,121 @@
+---
+/** ToyTile: a big tappable picture tile that plays a sound on tap (the app's core gesture).
+ *  - A solid "edge" shape sits under the face so it reads as a toy (no box-shadow — lint bans it).
+ *  - Tap plays /audio/<id>.mp3 via the shared WebAudio pool (src/lib/sound.ts) + a tiny pop scale.
+ *  - A speaker icon overlay signals "tap to hear"; tiles without a sound hide it (no dead button).
+ *  - `data-ui` exempts it from the inspect gate (it's UI, not content). */
+import { HAS_SOUND } from '../data/content';
+
+interface Props {
+  id: string;             // sound id == image id (dog, cat, ambulance, ...)
+  label: string;          // the word (localised) — also the tile's accessible name
+  src: string;            // /img/items/<id>.webp
+  base: string;
+  eager?: boolean;
+  big?: boolean;
+}
+
+const { id, label, src, base, eager = false, big = false } = Astro.props;
+const sound = HAS_SOUND.has(id);
+const audio = sound ? `/audio/${id}.mp3` : '';
+---
+<button
+  class={`toptile ${big ? 'toptile-big' : ''} ${sound ? 'toptile-sound' : ''}`}
+  data-ui
+  data-sound={sound ? audio : ''}
+  aria-label={sound ? `${label} — ${'tap to hear'}` : label}
+>
+  <span class="toptile-face">
+    <img
+      src={src}
+      alt={label}
+      width="400"
+      height="400"
+      loading={eager ? 'eager' : 'lazy'}
+      {eager ? 'fetchpriority="high"' : ''}
+      decoding="async"
+    />
+    {sound && (
+      <span class="toptile-speaker" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22">
+          <path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" />
+          <path d="M16.5 8.5a4 4 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          <path d="M19 6.5a7 7 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </span>
+    )}
+  </span>
+  <span class="toptile-word">{(label ?? '').toString().replace(/\S/, (c) => c.toUpperCase())}</span>
+</button>
+
+<style>
+  /* solid edge under the face (filled shape, not a shadow); press = face drops onto the edge */
+  .toptile {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: color-mix(in srgb, var(--teal) 55%, #000 12%);
+    border: 0;
+    border-radius: var(--r-tile);
+    cursor: pointer;
+    isolation: isolate;
+    font: inherit;
+    color: var(--ink);
+    text-align: center;
+  }
+  .toptile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: var(--r-tile);
+    background: var(--teal);
+    transform: translateY(-5px);
+    transition: transform var(--t-press) var(--ease-out);
+  }
+  .toptile-sound:hover::before { transform: translateY(-7px); }
+  .toptile:active::before { transform: translateY(0); }
+  .toptile-face {
+    position: relative;
+    display: block;
+    border-radius: var(--r-tile);
+    overflow: hidden;
+    background: var(--bg);
+  }
+  .toptile img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    display: block;
+    transition: transform 120ms var(--ease-out);
+  }
+  .toptile:active .toptile-face { transform: scale(0.97); }
+  .toptile-speaker {
+    position: absolute;
+    top: 9px;
+    inset-inline-end: 9px;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--sun);
+    color: var(--ink);
+  }
+  .toptile-word {
+    display: block;
+    margin: 0.5rem 0.1rem 0.65rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(0.95rem, 0.9rem + 0.3vw, 1.15rem);
+    color: var(--ink);
+    text-transform: capitalize;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .toptile-big .toptile-word { font-size: clamp(1.05rem, 1rem + 0.5vw, 1.4rem); }
+  .toptile:focus-visible { outline: 3px solid var(--teal-dark); outline-offset: 3px; }
+</style>

@@ -2,14 +2,14 @@
   "showcaseItems": {
     "dog": "Hund",
     "cat": "Kat",
-    "canary": "Kanalil",
+    "canary": "Kanalik",
     "bunny": "Kanin",
-    "bear": "Bjorn",
+    "bear": "Bjørn",
     "bees-sea": "Bier",
     "lion": "Løve",
     "ants": "Myrer",
     "dolphin": "Delfin",
-    "jellyfish": "Mandeldrager",
+    "jellyfish": "Manedel",
     "crab": "Krabbe",
     "ambulance": "Ambulanc",
     "bike": "Cykel",
@@ -24,17 +24,18 @@
     "circus": "Cirkus",
     "city": "By",
     "dragon": "Drage",
-    "unicorn": "Enkornet",
+    "unicorn": "Enhjørning",
     "Phoenix": "Phoenix",
-    "ferret": "Ræv",
-    "goat": "Geting",
+    "ferret": "Marter",
+    "goat": "Geit",
     "cow": "Ko",
     "bees": "Bier",
     "horse": "Hest",
     "snake": "Slange",
     "bell": "Klokke",
     "blender": "Blandemaskine",
-    "cuckooclock": "Kukurklokke"
+    "cuckooclock": "Kukurelklokke",
+    "parrot": "Papegøje"
   },
   "lang": "da",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Lavet til små børn. Ingen reklamer, ingen abonnementer.",
     "title_a": "Første ord\n",
-    "title_b": "på 24 sprog"
+    "title_b": "på 24 sprog",
+    "tap_note": "Tryk på et billede — det siger sit navn.",
+    "trustLine": "Made for Kids · Alder 1–2 · 100% reklamefri"
   },
   "intro": {
     "slogan_a": "En lille skærm.",
@@ -63,7 +66,7 @@
     "lede": "De fleste apps til denne alder er fulde af reklamer, konti og abonnementer, der ikke er tilrettelagt til et ét-årigt barn. SonicSnap er det modsatte: rigtige lyde, rigtige videoklips og en klar, venlig stemme, der siger navnet på alt, hvad dit barn trykker på — dyr, køretøjer, instrumenter og meget mere. Ingen reklamer. Ingen konto. Én lille betaling låser alt op for altid, og du kan dele den med hele familien. Den er lavet til små hænder, og kæledyr-kategorien er gratis — altid. Det er dig, der bestemmer, hvornår skærm-tid er det værd — med SonicSnap er det faktisk det."
   },
   "features": {
-    "heading": "Alt, hvad en første-ord-app skal være",
+    "heading": "Alt, hvad en første‑ord-app skal være",
     "rows": [
       {
         "title": "Rigtige lyde, rigtige klips",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Hvad dit barn ser i appen",
     "note": "Dette er den rigtige app med rigtigt indhold.",
+    "countNote": "Nogle emner optræder i mere end én kategori, så tallene til sammen ender højere end de 137 unikke.",
     "heading": "Inde i appen",
     "indexAria": "Vælg en kategori",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Spørgsmål, forældre stiller",
+    "support": "Undrer du dig stadig om noget? Vi er et lille studie, og vi læser hver eneste besked.",
+    "supportLink": "Kontakt os",
     "items": [
       {
         "q": "Mit barn er ét. Er det for tidligt?",
@@ -232,7 +238,7 @@
       "Spørgsmål"
     ],
     "invite": "Hent appen",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Dette site på",
     "langNames": {
       "ar": "Arabic",

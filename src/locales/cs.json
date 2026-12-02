@@ -19,7 +19,7 @@
     "clarinet": "Klarinet",
     "soccer": "Fotbal",
     "badminton": "Badminton",
-    "basketball": "Kosik",
+    "basketball": "Koš",
     "beach": "Pláž",
     "circus": "Cirkus",
     "city": "Město",
@@ -34,7 +34,8 @@
     "snake": "Had",
     "bell": "Zvon",
     "blender": "Mikser",
-    "cuckooclock": "Kukučka"
+    "cuckooclock": "Kukučka",
+    "parrot": "Papoušek"
   },
   "lang": "cs",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Pro nejmenší. Bez reklám, bez předplatného.",
     "title_a": "První slova\n",
-    "title_b": "ve 24 jazycích"
+    "title_b": "ve 24 jazycích",
+    "tap_note": "Klepněte na obrázek — řekne své jméno.",
+    "trustLine": "Made for Kids · 1–2 roky · 100 % bez reklam"
   },
   "intro": {
     "slogan_a": "Malá obrazovka.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Co vaše batole uvidí v aplikaci",
     "note": "Toto je skutečná aplikace se skutečným obsahem.",
+    "countNote": "Některé položky se objevují v více než jedné kategorii, proto čísla dohromady vyšší než 137 jedinečných.",
     "heading": "V aplikaci",
     "indexAria": "Vyberte kategorii",
     "free": "Zdarma",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Otázky, které rodiče kladou",
+    "support": "Zbývá vám ještě otázka? Jsme malé studio a čteme každou zprávu.",
+    "supportLink": "Kontaktujte nás",
     "items": [
       {
         "q": "Mé batole má rok. Je to příliš brzy?",
@@ -232,7 +238,7 @@
       "Otázky"
     ],
     "invite": "Stáhnout aplikaci",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Tento web v jazyce",
     "langNames": {
       "ar": "Arabic",

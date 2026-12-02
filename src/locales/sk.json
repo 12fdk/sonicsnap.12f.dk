@@ -26,7 +26,7 @@
     "dragon": "Drak",
     "unicorn": "Jednorožec",
     "Phoenix": "Fénix",
-    "ferret": "Sokola",
+    "ferret": "Fretka",
     "goat": "Koza",
     "cow": "Krava",
     "bees": "Včely",
@@ -34,7 +34,8 @@
     "snake": "Had",
     "bell": "Zvonek",
     "blender": "Mikser",
-    "cuckooclock": "Kukučka"
+    "cuckooclock": "Kukučka",
+    "parrot": "Papagáj"
   },
   "lang": "sk",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Pre najmenších. Bez reklám, bez predplatného.",
     "title_a": "Prvé slová\n",
-    "title_b": "v 24 jazykoch"
+    "title_b": "v 24 jazykoch",
+    "tap_note": "Klepnite na obrázok — povie svoje meno.",
+    "trustLine": "Made for Kids · 1–2 roky · 100 % bez reklám"
   },
   "intro": {
     "slogan_a": "Malá obrazovka.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Čo vaše batole uvidí v aplikácii",
     "note": "Toto je skutočná aplikácia so skutočným obsahom.",
+    "countNote": "Niektoré položky sa objavujú vo viac ako jednej kategórii, preto čísla spolu sú vyššie než 137 jedinečných.",
     "heading": "V aplikácii",
     "indexAria": "Vyberte kategóriu",
     "free": "Zdarma",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Otázky, ktoré kladú rodičia",
+    "support": "Máte ešte otázku? Sme malé štúdio a čítame každú správu.",
+    "supportLink": "Kontaktujte nás",
     "items": [
       {
         "q": "Moje batole má rok. Je to príliš skoro?",
@@ -232,7 +238,7 @@
       "Otázky"
     ],
     "invite": "Stiahnuť aplikáciu",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Táto stránka v jazyku",
     "langNames": {
       "ar": "Arabic",

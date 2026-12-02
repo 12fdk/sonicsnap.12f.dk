@@ -18,7 +18,7 @@
     "cello": "Violoncello",
     "clarinet": "Clarinetto",
     "soccer": "Calcio",
-    "badminton": "Battimentone",
+    "badminton": "Badminton",
     "basketball": "Basketball",
     "beach": "Spiaggia",
     "circus": "Circo",
@@ -34,7 +34,8 @@
     "snake": "Serpente",
     "bell": "Campana",
     "blender": "Frullatore",
-    "cuckooclock": "Orologio a cucù"
+    "cuckooclock": "Orologio a cucù",
+    "parrot": "Pappagallo"
   },
   "lang": "it",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Per i più piccoli. Senza pubblicità, senza abbonamenti.",
     "title_a": "Prime parole\n",
-    "title_b": "in 24 lingue"
+    "title_b": "in 24 lingue",
+    "tap_note": "Tocca un'immagine: dice il suo nome.",
+    "trustLine": "Made for Kids · 1–2 anni · 100% senza pubblicità"
   },
   "intro": {
     "slogan_a": "Uno schermo piccolo.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Quello che il tuo bimbo vede nell'app",
     "note": "Questa è l'app vera, con contenuti reali.",
+    "countNote": "Alcuni elementi compaiono in più di una categoria, per questo i numeri totali superano i 137 unici.",
     "heading": "Nell'app",
     "indexAria": "Scegli una categoria",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Domande che fanno i genitori",
+    "support": "Hai ancora dei dubbi? Siamo uno studio piccolo e leggiamo ogni messaggio.",
+    "supportLink": "Contattaci",
     "items": [
       {
         "q": "Il mio bimbo ha un anno. È troppo presto?",
@@ -232,7 +238,7 @@
       "Domande"
     ],
     "invite": "Scarica l'app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Questo sito in",
     "langNames": {
       "ar": "Arabic",

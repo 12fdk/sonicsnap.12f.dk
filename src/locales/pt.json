@@ -33,8 +33,9 @@
     "horse": "Cavalo",
     "snake": "Serpente",
     "bell": "Sino",
-    "blender": "Batedor",
-    "cuckooclock": "Relógio de cucú"
+    "blender": "Liquidificador",
+    "cuckooclock": "Relógio de cucú",
+    "parrot": "Papagaio"
   },
   "lang": "pt",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Para os mais pequenos. Sem anúncios, sem assinaturas.",
     "title_a": "Primeiras palavras\n",
-    "title_b": "em 24 línguas"
+    "title_b": "em 24 línguas",
+    "tap_note": "Toca numa imagem: diz o seu nome.",
+    "trustLine": "Made for Kids · 1–2 anos · 100% sem anúncios"
   },
   "intro": {
     "slogan_a": "Um ecrã pequeno.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "O que o seu filho vê na app",
     "note": "Esta é a app real, com conteúdo real.",
+    "countNote": "Alguns itens aparecem em mais de uma categoria, por isso os totais somam mais que os 137 únicos.",
     "heading": "Dentro do app",
     "indexAria": "Escolha uma categoria",
     "free": "Grátis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Perguntas que os pais fazem",
+    "support": "Ainda tem dúvidas? Somos um estúdio pequeno e lemos cada mensagem.",
+    "supportLink": "Fale connosco",
     "items": [
       {
         "q": "O meu filho tem um ano. É cedo demais?",
@@ -232,7 +238,7 @@
       "Perguntas"
     ],
     "invite": "Obter a app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Este site em",
     "langNames": {
       "ar": "Arabic",

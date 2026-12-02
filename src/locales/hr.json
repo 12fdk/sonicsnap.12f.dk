@@ -10,7 +10,7 @@
     "ants": "Mravi",
     "dolphin": "Delfin",
     "jellyfish": "Meduza",
-    "crab": "Pijan",
+    "crab": "Rak",
     "ambulance": "Hitna pomoć",
     "bike": "Bicikl",
     "boat": "Broda",
@@ -28,13 +28,14 @@
     "Phoenix": "Feniks",
     "ferret": "Rakun",
     "goat": "Koza",
-    "cow": "Kra",
+    "cow": "Krava",
     "bees": "Pčele",
     "horse": "Konj",
     "snake": "Zmija",
     "bell": "Zvon",
     "blender": "Mikser",
-    "cuckooclock": "Kukurčična"
+    "cuckooclock": "Sat sa kukavicom",
+    "parrot": "Papagaj"
   },
   "lang": "hr",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Za najmanje. Bez reklama, bez pretplata.",
     "title_a": "Prve riječi\n",
-    "title_b": "na 24 jezika"
+    "title_b": "na 24 jezika",
+    "tap_note": "Dodirnite sliku — izgovorit će svoje ime.",
+    "trustLine": "Made for Kids · 1–2 godine · 100% bez reklama"
   },
   "intro": {
     "slogan_a": "Mali ekran.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Što vaš mališan vidi u aplikaciji",
     "note": "Ovo je prava aplikacija, s pravim sadržajem.",
+    "countNote": "Neki elementi pojavljuju se u više od jedne kategorije, zato je zbroj veći od 137 jedinstvenih.",
     "heading": "Unutar aplikacije",
     "indexAria": "Odaberi kategoriju",
     "free": "Besplatno",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Pitanja koja roditelji postavljaju",
+    "support": "Imate li još pitanja? Mi smo mali studio i čitamo svaku poruku.",
+    "supportLink": "Kontaktirajte nas",
     "items": [
       {
         "q": "Moj mališan ima jednu godinu. Je li to premlado?",
@@ -232,7 +238,7 @@
       "Pitanja"
     ],
     "invite": "Preuzmi aplikaciju",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Ova stranica na",
     "langNames": {
       "ar": "Arabic",

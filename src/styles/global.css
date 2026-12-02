@@ -3,36 +3,41 @@
 
 /* ---------- tokens ---------- */
 :root {
-  --bg: #FAF4E8;            /* warm bone ground (kept from the icon's cream, lowered chroma) */
-  --surface: #F0E6CF;       /* one step darker, for panels/tiles */
+  --bg: #FBF3E0;            /* brighter warm cream ground */
+  --surface: #F3E9CF;       /* one step darker, for panels/tiles */
   --ink: #12141A;           /* the app's ink */
   --muted: #5A5548;
-  --accent: #1F8983;        /* brand teal */
+  --accent: #1F8983;        /* brand teal (large/bold text only — fails AA for body size) */
   --accent-ink: #FFFFFF;
 
   --teal: #1F8983;
-  --teal-dark: #125C58;
+  --teal-dark: #125C58;     /* body-size teal text must use this (4.35:1 on cream) */
   --sun: #FFC21A;
   --blush: #F5B396;
   --orange: #F26B21;
+  --orange-edge: #C2521A;   /* contrast-safe orange (4.21:1 on cream) for button edges / small orange text */
   --ink-on-cream: #12141A;
   --cream-on-teal: #FBF3E0;
+  --font-display: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
 
-  --font-display: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', system-ui, sans-serif;
-  --font-text: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', system-ui, sans-serif;
+  --font-text: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
 
   --step-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.9375rem);
   --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
   --step-lead: clamp(1.3125rem, 1.1rem + 0.7vw, 1.75rem);
-  --step-head: clamp(1.75rem, 1.2rem + 2.8vw, 3.25rem);
-  --step-display: clamp(2.5rem, 1.3rem + 5.6vw, 5.4rem);
+  --step-title: clamp(1.35rem, 1.15rem + 0.9vw, 1.9rem);
+  --step-head: clamp(1.85rem, 1.3rem + 2.9vw, 3.3rem);
+  --step-display: clamp(2.1rem, 1.35rem + 3.6vw, 3.7rem);
 
   --margin: clamp(1rem, 2.4vw, 2.25rem);
   --content-max: 104rem;
   --wrap-pad: max(var(--margin), (100vw - var(--content-max)) / 2);
   --gutter: clamp(0.85rem, 1.8vw, 1.6rem);
   --section: clamp(3.5rem, 8vw, 8rem);
-  --radius: 18px;           /* one rounded corner for the whole page (the app is rounded) */
+  --radius: 18px;           /* legacy — role radii below take over */
+  --r-tile: 30px;           /* tiles, cards */
+  --r-pill: 999px;          /* buttons, chips, badges */
+  --r-ui: 12px;             /* small UI, inputs */
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
@@ -60,9 +65,9 @@ a { color: inherit; }
 [dir='rtl'] :focus-visible { outline-offset: 3px; }
 
 /* ---------- type ---------- */
-h1, h2, h3 { font-family: var(--font-display); font-weight: 800; text-wrap: balance; hyphens: none; letter-spacing: -0.02em; }
-.display { font-size: var(--step-display); line-height: 1.05; letter-spacing: -0.018em; }
-.head { font-size: var(--step-head); line-height: 1.04; letter-spacing: -0.02em; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 900; text-wrap: balance; hyphens: none; letter-spacing: 0; }
+.display { font-size: var(--step-display); line-height: 1.05; }
+.head { font-size: var(--step-head); line-height: 1.04; }
 .lead { font-size: var(--step-lead); line-height: 1.35; max-width: 42ch; }
 .small { font-size: var(--step-small); line-height: 1.45; }
 .muted { color: var(--muted); }
@@ -90,10 +95,17 @@ p + p { margin-top: 0.9em; }
 .chapter-ink { background: var(--ink); color: var(--bg); }
 
 /* ---------- controls ---------- */
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0 1.4rem;   background: var(--teal-dark); color: var(--bg); border-radius: var(--radius); text-decoration: none; font-weight: 800; white-space: nowrap; transition: transform var(--t-press) var(--ease-out), background-color var(--t-hover) ease, color var(--t-hover) ease; }
-.button:active { transform: scale(0.97); }
-.button-sun { background: var(--sun); color: var(--ink); }
-.button-cream { background: var(--bg); color: var(--ink); }
+/* toy button: the element's own background is the face (bright, ink-safe); a filled
+   "edge" (filled shape, not a box-shadow) sits 4px lower so the face appears to sit on
+   a solid base. Press translates the face down onto the edge. */
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0 1.4rem; background: var(--orange); color: var(--ink); border-radius: var(--r-tile); text-decoration: none; font-weight: 800; white-space: nowrap; position: relative; isolation: isolate; transition: transform var(--t-press) var(--ease-out); }
+.button::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: var(--r-tile); background: var(--orange-edge); }
+.button:active { transform: translateY(4px); }
+@media (hover: hover) and (pointer: fine) {
+  .button:hover { transform: translateY(-2px); }
+}
+.button-sun { background: var(--sun); }
+.button-cream { background: var(--bg); }
 .link { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.2em; text-decoration-thickness: 0.07em; transition: text-decoration-color var(--t-hover) ease; font-weight: 600; }
 .link-plain { text-decoration: underline; text-underline-offset: 0.18em; text-decoration-thickness: 0.07em; }
 @media (hover: hover) and (pointer: fine) {
@@ -102,16 +114,23 @@ p + p { margin-top: 0.9em; }
   .button-sun:hover { background-color: color-mix(in srgb, var(--sun) 88%, #000 12%); }
 }
 
-/* ---------- motion helpers (content stays visible without JavaScript) ---------- */
+/* ---------- motion helpers (content is always visible — no scroll-reveal) ---------- */
+/* Per #69: the per-section reveal is removed so nothing (incl. the App Store button)
+   is hidden after load. Instead: a one-time load entrance for the hero, press feedback
+   on every toy control, and a single "moving picture" (the pulsing speaker badge).
+   All transform/opacity only, all behind prefers-reduced-motion. */
 .lines .line { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
 .lines [data-line] { display: block; }
 .shutter { overflow: hidden; }
+@keyframes ss-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes ss-pop { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: none; } }
+@keyframes ss-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
 @media (prefers-reduced-motion: no-preference) {
-  .js [data-rise] { opacity: 0; transform: translateY(10px); animation: ad-rise var(--t-reveal) var(--ease-out) forwards; animation-delay: calc(var(--i, 0) * 90ms + 120ms); }
-  .js [data-reveal] { opacity: 0; transform: translateY(12px); transition: opacity 700ms var(--ease-out), transform 900ms var(--ease-out); }
-  .js [data-reveal].is-in { opacity: 1; transform: none; }
+  .hero-title { animation: ss-rise 620ms var(--ease-out) both; }
+  .hero-copy, .hero-standfirst, .hero-actions, .hero-rating { animation: ss-rise 620ms var(--ease-out) 90ms both; }
+  .hero-tiles .toptile { animation: ss-pop 520ms var(--ease-out) both; animation-delay: calc(140ms + var(--tile-i, 0) * 90ms); }
+  .toptile-sound .toptile-speaker { animation: ss-pulse 1.9s var(--ease-in-out) 900ms infinite; }
 }
-@keyframes ad-rise { to { opacity: 1; transform: none; } }
 
 /* ---------- skip link ---------- */
 .skip { position: absolute; left: var(--margin); top: -100px; z-index: 50; background: var(--ink); color: var(--bg); padding: 0.7rem 1.1rem; border-radius: var(--radius); font-weight: 800; transition: top 160ms var(--ease-out); }

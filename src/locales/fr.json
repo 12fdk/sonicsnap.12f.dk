@@ -34,7 +34,8 @@
     "snake": "Serpent",
     "bell": "Cloche",
     "blender": "Mixeur",
-    "cuckooclock": "Montre à coucou"
+    "cuckooclock": "Horloge à coucou",
+    "parrot": "Perroquet"
   },
   "lang": "fr",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Pour les tout-petits. Sans pub, sans abonnement.",
     "title_a": "Premiers mots\n",
-    "title_b": "en 24 langues"
+    "title_b": "en 24 langues",
+    "tap_note": "Touchez une image — elle dit son nom.",
+    "trustLine": "Made for Kids · Âges 1–2 · 100 % sans pub"
   },
   "intro": {
     "slogan_a": "Un petit écran.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Ce que votre tout-petit voit dans l'app",
     "note": "C'est la vraie app, avec un vrai contenu.",
+    "countNote": "Certains éléments figurent dans plus d'une catégorie, c'est pourquoi les totaux dépassent les 137 éléments uniques.",
     "heading": "Dans l'application",
     "indexAria": "Choisir une catégorie",
     "free": "Gratuit",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Les questions des parents",
+    "support": "Vous vous posez encore des questions ? Nous sommes un petit studio et nous lisons chaque message.",
+    "supportLink": "Contactez-nous",
     "items": [
       {
         "q": "Mon enfant a un an. C'est trop tôt ?",
@@ -232,7 +238,7 @@
       "Questions"
     ],
     "invite": "Obtenir l'app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Ce site en",
     "langNames": {
       "ar": "Arabic",

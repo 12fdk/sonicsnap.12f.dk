@@ -34,7 +34,8 @@
     "snake": "Snake",
     "bell": "Bell",
     "blender": "Blender",
-    "cuckooclock": "Cuckoo clock"
+    "cuckooclock": "Cuckoo clock",
+    "parrot": "Parrot"
   },
   "lang": "en",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Made for small children. No ads, no subscriptions.",
     "title_a": "First words\n",
-    "title_b": "in 24 languages"
+    "title_b": "in 24 languages",
+    "tap_note": "Tap a picture — it says its name.",
+    "trustLine": "Made for Kids · Ages 1–2 · 100% ad-free"
   },
   "intro": {
     "slogan_a": "A little screen.",
@@ -63,7 +66,7 @@
     "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
   },
   "features": {
-    "heading": "Everything a first-words app should be",
+    "heading": "Everything a first‑words app should be",
     "rows": [
       {
         "title": "Real sounds, real clips",
@@ -72,7 +75,7 @@
           "A clear, friendly voice says the name",
           "Tap to hear it again as many times as you like"
         ],
-        "alt": "A dog, one of the things that plays a real sound in the app"
+        "alt": "A goat, one of the farm animals in the app"
       },
       {
         "title": "Ten categories of the everyday world",
@@ -90,7 +93,7 @@
           "The whole app speaks the same 24 languages",
           "Great for two-home families, and for kids who are learning a second language"
         ],
-        "alt": "A parrot, one of the animals that says its name in the app"
+        "alt": "A canary, one of the birds that says its name in the app"
       }
     ],
     "closer": "Your toddler's screen time is genuinely time well spent."
@@ -101,7 +104,8 @@
     "heading": "Inside the app",
     "indexAria": "Choose a category",
     "free": "Free",
-    "intro": "This is the real app: the same pictures, sounds and clips your child gets, grouped by category. Tap a category to look around."
+    "intro": "This is the real app: the same pictures, sounds and clips your child gets, grouped by category. Tap a category to look around.",
+    "countNote": "Some items appear in more than one category, so the numbers add up to more than the 137 unique ones."
   },
   "pricing": {
     "heading": "One payment. Yours forever.",
@@ -209,7 +213,9 @@
         "q": "Is my child's data safe?",
         "a": "SonicSnap is Made for Kids. There is no account, no personal data and no tracking that follows your child. We collect anonymous on-device usage counts only."
       }
-    ]
+    ],
+    "support": "Still wondering something? We're a small studio and we read every message.",
+    "supportLink": "Contact us"
   },
   "cta": {
     "heading_a": "Their first words",
@@ -232,7 +238,7 @@
       "Questions"
     ],
     "invite": "Get the app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "This site in",
     "langNames": {
       "ar": "Arabic",

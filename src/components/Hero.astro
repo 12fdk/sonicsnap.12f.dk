@@ -1,82 +1,89 @@
 ---
 import { APP_STORE_URL } from '../data/content';
 import StoreBadge from './StoreBadge.astro';
+import ToyTile from './ToyTile.astro';
 interface Props {
   t: Record<string, any>;
   base: string;
 }
 const { t, base } = Astro.props;
+// Big tappable tiles (the app's core gesture, demonstrated right here). All have real sounds.
+// 2×2: full on both desktop and mobile, capped so it sits inside the first screen.
+// Clean animal art (no garbled vehicle lettering); dog/cat also lead the showcase's Pets.
+const HERO_TILES = ['dog', 'cat', 'bunny', 'parrot'];
 ---
-<section class="hero" data-reveal>
+<section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1 class="hero-title">
-        <span class="line" data-rise style="--i:1">{t.hero.title_a}</span>
-        <span class="line accent-line" data-rise style="--i:2">{t.hero.title_b}</span>
+        <span class="line">{t.hero.title_a}</span>
+        <span class="line accent-line">{t.hero.title_b}</span>
       </h1>
-      <p class="hero-standfirst" data-rise style="--i:3">{t.hero.standfirst}</p>
-      <div class="hero-actions" data-rise style="--i:4">
+      <p class="hero-standfirst">{t.hero.standfirst}</p>
+      <div class="hero-actions">
         <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
       </div>
-      {t.cta.rating && <p class="hero-rating" data-rise style="--i:5">{t.cta.rating}</p>}
+      {t.cta.rating && (
+        <p class="hero-rating">
+          <span class="hero-stars" aria-hidden="true">
+            {Array.from({ length: 5 }).map(() => (
+              <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.5 1.5 6.7L12 17.3 5.9 20.1l1.5-6.7L2.2 8.9l6.9-.6z" fill="currentColor" /></svg>
+            ))}
+          </span>
+          {t.cta.rating}
+        </p>
+      )}
+      <p class="hero-trust">{t.hero.trustLine}</p>
     </div>
-    <div class="hero-visual" data-rise style="--i:1">
-      <div class="hero-phone" data-ui>
-        <div class="hero-film">
-          <video class="hero-film-video" autoplay muted loop playsinline poster={`${base}/img/poster.jpg`} preload="metadata">
-            <source src={`${base}/launch/LaunchFilm.mp4`} type="video/mp4" />
-          </video>
-          <img class="hero-film-poster" src={`${base}/img/poster.jpg`} alt="" width="300" height="300" loading="eager" />
-        </div>
-        <div class="hero-samples">
-          <figure>
-            <img src={`${base}/img/items/dog.webp`} alt={t.showcaseItems.dog} width="400" height="400" loading="eager" fetchpriority="high" decoding="async" />
-            <figcaption>{t.showcaseItems.dog}</figcaption>
-          </figure>
-          <figure>
-            <img src={`${base}/img/items/lion.webp`} alt={t.showcaseItems.lion} width="400" height="400" loading="lazy" decoding="async" />
-            <figcaption>{t.showcaseItems.lion}</figcaption>
-          </figure>
-          <figure>
-            <img src={`${base}/img/items/ambulance.webp`} alt={t.showcaseItems.ambulance} width="400" height="400" loading="lazy" decoding="async" />
-            <figcaption>{t.showcaseItems.ambulance}</figcaption>
-          </figure>
-        </div>
+    <div class="hero-visual" data-ui>
+      <p class="hero-tap-note">{t.hero.tap_note}</p>
+      <div class="hero-tiles">
+        {HERO_TILES.map((id, i) => (
+          <div class="hero-tile-slot" style={`--tile-i: ${i}`}>
+            <ToyTile
+              id={id}
+              label={t.showcaseItems[id] ?? id}
+              src={`/img/items/${id}.webp`}
+              base={base}
+              big
+              eager={i === 0}
+            />
+          </div>
+        ))}
       </div>
     </div>
   </div>
 </section>
 
 <style>
-  .hero { background: var(--bg); padding-block: var(--section); }
+  .hero { background: var(--bg); padding-block: clamp(2.5rem, 5vw, 4.5rem); }
   .hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 11fr) minmax(0, 9fr);
-    gap: clamp(2rem, 5vw, 5rem);
-    align-items: stretch;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: start;
   }
-  .hero-visual { display: flex; }
-  .hero-phone { flex: 1; justify-content: center; }
+  .hero-copy { padding-top: clamp(1.2rem, 2.5vw, 2.4rem); }
+  .hero-title {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: var(--step-display);
+    line-height: 1.04;
+    margin-bottom: 1.3rem;
+  }
+  .hero-title .line { display: block; }
+  .accent-line { color: var(--teal-dark); }
   .hero-standfirst {
-    margin-top: 1.1rem;
+    margin-bottom: 1.4rem;
     font-size: var(--step-lead);
     line-height: 1.4;
     max-width: 34ch;
     font-weight: 500;
-    color: var(--muted);
+    color: var(--teal-dark);
+    text-wrap: balance;
   }
-  .hero-title {
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: var(--step-display);
-    line-height: 1.05;
-    letter-spacing: -0.018em;
-    white-space: pre-line;
-  }
-  .hero-title .line { display: block; }
-  .accent-line { color: var(--accent); }
   .hero-actions {
-    margin-top: 1.6rem;
+    margin-top: 1.7rem;
     display: flex;
     flex-wrap: wrap;
     gap: 0.8rem;
@@ -90,110 +97,49 @@ const { t, base } = Astro.props;
     font-weight: 700;
     color: var(--ink);
     background: var(--surface);
-    border-radius: 999px;
+    border-radius: var(--r-pill);
     padding: 0.5rem 1.05rem;
   }
-  .hero-rating::before {
-    content: "";
-    width: 0.6rem;
-    height: 0.6rem;
-    border-radius: 50%;
-    background: var(--sun);
+  .hero-stars {
+    display: inline-flex;
+    gap: 1px;
+    color: var(--sun);
     flex: 0 0 auto;
   }
-  .hero-cta { min-height: 3.4rem; padding: 0 1.6rem; font-size: 1.05rem; }
-  .hero-visual { min-width: 0; display: flex; justify-content: center; }
-  .hero-phone {
-    position: relative;
-    background: var(--teal-dark);
-    border: 10px solid #0c0d10;
-    border-radius: 44px;
-    padding: clamp(1.4rem, 2.8vw, 2.2rem);
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 1.2rem;
-    color: var(--cream-on-teal);
-    max-width: 360px;
-    width: 100%;
-  }
-  .hero-phone::before {
-    content: "";
-    position: absolute;
-    top: 12px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 34%;
-    height: 16px;
-    background: #0c0d10;
-    border-radius: 999px;
-    z-index: 2;
-  }
-  .hero-phone > * { width: 100%; }
-  .hero-app-icon {
-    width: clamp(96px, 16vw, 168px);
-    height: auto;
-    border-radius: 24%;
-  }
-  .hero-film {
-    width: 100%;
-    max-width: 220px;
-    margin-inline: auto;
-    aspect-ratio: 1;
-    border-radius: 18%;
-    overflow: hidden;
-    background: var(--teal-dark);
-    flex: 0 0 auto;
-  }
-  .hero-film-video,
-  .hero-film-poster {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-  }
-  .hero-film { position: relative; }
-  .hero-film-poster { display: none; }
-  @media (prefers-reduced-motion: reduce) {
-    .hero-film-video { display: none; }
-    .hero-film-poster { display: block; }
-  }
-  .hero-samples {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: clamp(8px, 1.6vw, 14px);
-    width: 100%;
-    flex: 1;
-  }
-  .hero-samples figure { margin: 0; min-width: 0; }
-  .hero-samples img {
-    width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
-    border-radius: 14px;
-    background: var(--bg);
-  }
-  .hero-samples figcaption {
-    margin-top: 0.4rem;
-    text-align: center;
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.95rem;
-    color: var(--cream-on-teal);
-    
-  }
-  .hero-visual-note {
-    font-size: var(--step-small);
+  .hero-stars svg { display: block; }
+  .hero-trust {
+    margin-top: 1rem;
+    font-size: clamp(0.95rem, 0.92rem + 0.15vw, 1.05rem);
     font-weight: 600;
-    text-align: center;
-    max-width: 26ch;
-    color: #CFE7E4;
-    
+    color: var(--teal-dark);
+    letter-spacing: 0.01em;
   }
+  .hero-visual { min-width: 0; }
+  .hero-tap-note {
+    margin: 0 0 0.85rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(1rem, 0.95rem + 0.3vw, 1.3rem);
+    color: var(--ink);
+    text-align: center;
+  }
+  .hero-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(14px, 2vw, 22px);
+    width: 100%;
+    max-height: calc(100vh - 12rem);
+  }
+  .hero-tile-slot { min-height: 0; }
   @media (max-width: 48em) {
-    .hero-grid { grid-template-columns: 1fr; }
+    .hero-tiles { max-height: none; }
+  }
+  .hero-tile-slot { min-width: 0; }
+  .hero-tile-slot .toptile { width: 100%; }
+  @media (max-width: 48em) {
+    .hero-grid { grid-template-columns: 1fr; gap: 1.6rem; }
     .hero-visual { order: 1; }
     .hero-standfirst { max-width: none; }
+    .hero-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   }
 </style>

@@ -8,14 +8,14 @@
     "bees-sea": "Mesikot",
     "lion": "Leijona",
     "ants": "Käkiöt",
-    "dolphin": "Valas",
-    "jellyfish": "Mänty",
+    "dolphin": "Delfiini",
+    "jellyfish": "Punamurtalo",
     "crab": "Rapu",
     "ambulance": "Ambulanssi",
     "bike": "Pyörä",
     "boat": "Vene",
     "banjo": "Banjo",
-    "cello": "Selko",
+    "cello": "Cello",
     "clarinet": "Klarinetti",
     "soccer": "Jalkapallo",
     "badminton": "Squash",
@@ -26,15 +26,16 @@
     "dragon": "Lohikäärme",
     "unicorn": "Yksisarvinen",
     "Phoenix": "Faeni",
-    "ferret": "Kästä",
-    "goat": "Kauris",
+    "ferret": "Sääl",
+    "goat": "Vuohi",
     "cow": "Lehmä",
     "bees": "Mehiläiset",
     "horse": "Hevonen",
-    "snake": "Korva",
-    "bell": "Kellon",
+    "snake": "Käärme",
+    "bell": "Kello",
     "blender": "Mikser",
-    "cuckooclock": "Kuukellon"
+    "cuckooclock": "Kukukello",
+    "parrot": "Papukaija"
   },
   "lang": "fi",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Pienille. Ei mainoksia, ei tilauksia.",
     "title_a": "Ensimmäiset sanat\n",
-    "title_b": "24 kielellä"
+    "title_b": "24 kielellä",
+    "tap_note": "Kosketa kuvaa — se sanoo nimensä.",
+    "trustLine": "Made for Kids · 1–2-vuotiaat · 100 % mainoston"
   },
   "intro": {
     "slogan_a": "Pieni näyttö.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Mitä taapero näkee sovelluksessa",
     "note": "Tämä on todellinen sovellus, todellisella sisällöllä.",
+    "countNote": "Jotkut kohteet esiintyvät useammassakin kategoriassa, joten luvut yhdessä ovat enemmän kuin 137 ainutlaatuista.",
     "heading": "Sovelluksessa",
     "indexAria": "Valitse kategoria",
     "free": "Ilmainen",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Vanhempien kysymyksiä",
+    "support": "Oletko vielä utelias? Olemme pieni studio, ja luemme jokaisen viestin.",
+    "supportLink": "Ota yhteys",
     "items": [
       {
         "q": "Taapero on yksi. Onko se liian varhainen?",
@@ -232,7 +238,7 @@
       "Kysymykset"
     ],
     "invite": "Hanki sovellus",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Tämä sivusto kielellä",
     "langNames": {
       "ar": "Arabic",

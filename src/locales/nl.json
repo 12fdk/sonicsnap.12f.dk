@@ -26,7 +26,7 @@
     "dragon": "Draak",
     "unicorn": "Eenhoorn",
     "Phoenix": "Phoenix",
-    "ferret": "Marter",
+    "ferret": "Fret",
     "goat": "Geit",
     "cow": "Koe",
     "bees": "Bijen",
@@ -34,7 +34,8 @@
     "snake": "Slang",
     "bell": "Klok",
     "blender": "Blender",
-    "cuckooclock": "Kukussenklok"
+    "cuckooclock": "Kukuksklok",
+    "parrot": "Papegaai"
   },
   "lang": "nl",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Voor de kleintjes. Geen advertenties, geen abonnementen.",
     "title_a": "Eerste woorden\n",
-    "title_b": "in 24 talen"
+    "title_b": "in 24 talen",
+    "tap_note": "Tik op een plaatje — het zegt zijn naam.",
+    "trustLine": "Made for Kids · Leeftijd 1–2 · 100% reclamevrij"
   },
   "intro": {
     "slogan_a": "Een klein scherm.",
@@ -63,7 +66,7 @@
     "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: echte geluiden, echte video-clips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
   },
   "features": {
-    "heading": "Alles wat een eerste-woorden-app zou moeten zijn",
+    "heading": "Alles wat een eerste‑woorden-app zou moeten zijn",
     "rows": [
       {
         "title": "Echte geluiden, echte clips",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Wat je peuter in de app ziet",
     "note": "Dit is de echte app, met echte content.",
+    "countNote": "Sommige items staan in meer dan één categorie, daarom tellen de aantallen samen meer op dan de 137 unieke.",
     "heading": "In de app",
     "indexAria": "Kies een categorie",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Vragen van ouders",
+    "support": "Nog een vraag? Wij zijn een klein studio en we lezen elk bericht.",
+    "supportLink": "Neem contact met ons op",
     "items": [
       {
         "q": "Mijn peuter is één jaar. Is dat te vroeg?",
@@ -232,7 +238,7 @@
       "Vragen"
     ],
     "invite": "Haal de app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Deze site in",
     "langNames": {
       "ar": "Arabic",
