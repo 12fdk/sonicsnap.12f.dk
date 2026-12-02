@@ -69,7 +69,6 @@
         "title": "Real sounds, real clips",
         "lines": [
           "Every animal, vehicle and instrument plays its real sound",
-          "Short clips show it moving, honking, roaring or playing",
           "A clear, friendly voice says the name",
           "Tap to hear it again as many times as you like"
         ],
@@ -80,8 +79,7 @@
         "lines": [
           "Pets, farm animals and wild animals",
           "Vehicles, sea animals and sport",
-          "Instruments, places and everyday items",
-          "137 things to discover, new ones keep coming"
+          "Instruments, places and everyday items"
         ],
         "alt": "A dolphin, one of the sea animals in the app"
       },
@@ -98,7 +96,8 @@
         "title": "Works without any connection",
         "lines": [
           "Sounds and clips are downloaded for you",
-          "A flight, a train or a quiet afternoon — no Wi-Fi needed"
+          "A flight, a train or a quiet afternoon — no Wi-Fi needed",
+          "The app keeps working wherever you are"
         ],
         "alt": "A bike, one of the vehicles in the app"
       }
