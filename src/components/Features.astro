@@ -4,22 +4,23 @@ interface Props {
   base: string;
 }
 const { t, base } = Astro.props;
+// Pick artwork that doesn't repeat the hero's (dog, cat, bunny, parrot) and crops well.
 const rowImg = [
-  '/img/items/dog.webp',
+  '/img/items/goat.webp',
   '/img/items/dolphin.webp',
-  '/img/items/parrot.webp',
+  '/img/items/canary.webp',
 ];
 ---
-<section class="features" id="inside" data-reveal>
+<section class="features" id="inside">
   <div class="wrap">
-    <h2 class="features-head" data-rise>{t.features.heading}</h2>
+    <h2 class="features-head">{t.features.heading}</h2>
     <div class="features-grid">
       {t.features.rows.map((row: any, i: number) => (
-        <div class="feature-block" data-rise style={`--i:${i}`}>
+        <div class="feature-block">
           <div class="feature-img-wrap">
             <img
               class="feature-img"
-              src={`${base}${rowImg[i]}`}
+              src={rowImg[i]}
               alt={row.alt}
               width="400"
               height="400"
@@ -43,29 +44,32 @@ const rowImg = [
 </section>
 
 <style>
-  .features { background: var(--teal-dark); color: var(--bg); padding-block: var(--section); }
+  .features { background: var(--teal-dark); color: var(--bg); padding-top: clamp(3rem, 6vw, 5.5rem); padding-bottom: var(--section); }
   .features .muted { color: #A9D3CF; }
   .features-closer {
-    margin-top: clamp(2rem, 4vw, 2.6rem);
+    margin-top: clamp(2.5rem, 5vw, 3.2rem);
     font-family: var(--font-display);
-    font-weight: 800;
-    font-size: clamp(1.3rem, 1.05rem + 1.2vw, 2rem);
+    font-weight: 900;
+    font-size: clamp(1.4rem, 1.1rem + 1.3vw, 2.2rem);
     line-height: 1.2;
-    letter-spacing: -0.02em;
     max-width: 30ch;
-    color: var(--bg);
     margin-inline: auto;
     text-align: center;
+    text-wrap: balance;
+    color: var(--bg);
   }
   .features-head {
     font-family: var(--font-display);
-    font-weight: 800;
-    font-size: clamp(2.2rem, 1.4rem + 3.6vw, 4.2rem);
-    line-height: 1.05;
-    letter-spacing: -0.018em;
+    font-weight: 900;
+    font-size: clamp(1.7rem, 1.15rem + 2.3vw, 3rem);
+    line-height: 1.1;
     margin-bottom: clamp(2rem, 4vw, 3rem);
-    max-width: 16ch;
+    max-width: 28ch;
     text-wrap: balance;
+    hyphens: manual;
+  }
+  @media (max-width: 48em) {
+    .features-head { font-size: clamp(1.35rem, 1.1rem + 1.4vw, 1.7rem); max-width: 100%; line-height: 1.15; }
   }
   .features-grid {
     display: grid;
@@ -78,7 +82,7 @@ const rowImg = [
     grid-template-columns: 1fr;
     align-content: start;
     background: color-mix(in srgb, var(--bg) 7%, transparent);
-    border-radius: calc(var(--radius) * 1.2);
+    border-radius: var(--r-tile);
     padding: 0;
     overflow: hidden;
   }
@@ -87,15 +91,15 @@ const rowImg = [
     aspect-ratio: 4 / 3;
     border-radius: 0;
   }
-  .feature-img { width: 100%; height: 100%; object-fit: cover; }
+  .feature-img { width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
   .feature-copy { padding: clamp(1.1rem, 2.4vw, 1.6rem); }
   .feature-title {
     font-family: var(--font-display);
-    font-weight: 800;
+    font-weight: 900;
     font-size: clamp(1.3rem, 1.05rem + 0.9vw, 1.7rem);
-    line-height: 1.08;
-    letter-spacing: -0.02em;
+    line-height: 1.1;
     margin-bottom: 0.7rem;
+    min-height: 2.2em;
   }
   .feature-list li {
     font-size: var(--step-body);
@@ -120,6 +124,6 @@ const rowImg = [
   }
   @media (max-width: 48em) {
     .features-grid { grid-template-columns: 1fr; }
-    .feature-img-wrap { aspect-ratio: 16 / 9; }
+    .feature-img-wrap { aspect-ratio: 4 / 3; }
   }
 </style>

@@ -9,7 +9,7 @@
     "lion": "사자",
     "ants": "개미",
     "dolphin": "돌고래",
-    "jellyfish": "수영",
+    "jellyfish": "해파리",
     "crab": "게",
     "ambulance": "구급차",
     "bike": "자전거",
@@ -26,7 +26,7 @@
     "dragon": "용",
     "unicorn": "유니콘",
     "Phoenix": "페닉스",
-    "ferret": "여우사슴",
+    "ferret": "페럿",
     "goat": "염소",
     "cow": "소",
     "bees": "꿀벌",
@@ -34,7 +34,8 @@
     "snake": "뱀",
     "bell": "종",
     "blender": "블렌더",
-    "cuckooclock": "쿠쿠시계"
+    "cuckooclock": "뻐꾸기시계",
+    "parrot": "앵무새"
   },
   "lang": "ko",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "아기들용입니다. 광고 없이, 구독 없이.",
     "title_a": "첫 단어\n",
-    "title_b": "24개 언어로"
+    "title_b": "24개 언어로",
+    "tap_note": "그림을 탭하면 이름이 나오요.",
+    "trustLine": "Made for Kids · 1-2세 · 100% 광고 없음"
   },
   "intro": {
     "slogan_a": "작은 화면 하나.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "아이가 앱에서 보는 것",
     "note": "이것은 실제 콘텐츠가 담긴 실제 앱입니다.",
+    "countNote": "일부 항목은 여러 카테고리에 들어 있어서, 합계는 137개의 고유 항목보다 많아집니다.",
     "heading": "앱 안에서",
     "indexAria": "카테고리를 선택하세요",
     "free": "무료",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "부모님이 자주 묻는 질문",
+    "support": "아직 궁금한 점이 있으신가요? 저희는 작은 스튜디오이며, 모든 메시지를 읽습니다.",
+    "supportLink": "문의하기",
     "items": [
       {
         "q": "우리 아이는 1세입니다. 너무 이른가요?",
@@ -232,7 +238,7 @@
       "자주 묻는 질문"
     ],
     "invite": "앱 받아보기",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "이 사이트는",
     "langNames": {
       "ar": "Arabic",

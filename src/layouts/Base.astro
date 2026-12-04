@@ -7,11 +7,27 @@ import '@fontsource/nunito/400.css';
 import '@fontsource/nunito/600.css';
 import '@fontsource/nunito/700.css';
 import '@fontsource/nunito/800.css';
+import '@fontsource/nunito/900.css';
 // CJK + Thai fallbacks so Japanese / Korean / Chinese / Thai names never render as tofu
 import '@fontsource/noto-sans-jp/400.css';
+import '@fontsource/noto-sans-jp/600.css';
+import '@fontsource/noto-sans-jp/900.css';
 import '@fontsource/noto-sans-kr/400.css';
+import '@fontsource/noto-sans-kr/600.css';
+import '@fontsource/noto-sans-kr/900.css';
 import '@fontsource/noto-sans-sc/400.css';
+import '@fontsource/noto-sans-sc/600.css';
+import '@fontsource/noto-sans-sc/900.css';
 import '@fontsource/noto-sans-thai/400.css';
+import '@fontsource/noto-sans-thai/600.css';
+import '@fontsource/noto-sans-thai/900.css';
+// Arabic + Hebrew fallbacks so those language chips render at the same weight as the Latin ones
+import '@fontsource/noto-sans-arabic/400.css';
+import '@fontsource/noto-sans-arabic/600.css';
+import '@fontsource/noto-sans-arabic/900.css';
+import '@fontsource/noto-sans-hebrew/400.css';
+import '@fontsource/noto-sans-hebrew/600.css';
+import '@fontsource/noto-sans-hebrew/900.css';
 
 import { SITE } from '../data/content';
 
@@ -40,42 +56,30 @@ const canonical = locale === 'en' ? `${SITE}/` : `${SITE}/${locale}/`;
       image={image}
       jsonLd={jsonLd}
     />
-    <link rel="icon" type="image/png" sizes="32x32" href={`${base}/favicon-32.png`} />
-    <link rel="icon" type="image/png" sizes="48x48" href={`${base}/favicon-48.png`} />
-    <link rel="icon" type="image/png" sizes="64x64" href={`${base}/favicon-64.png`} />
-    <link rel="apple-touch-icon" href={`${base}/favicon-64.png`} />
+    <link rel="icon" type="image/png" sizes="32x32" href={`/favicon-32.png`} />
+    <link rel="icon" type="image/png" sizes="48x48" href={`/favicon-48.png`} />
+    <link rel="icon" type="image/png" sizes="64x64" href={`/favicon-64.png`} />
+    <link rel="apple-touch-icon" href={`/favicon-64.png`} />
     <meta name="theme-color" content="#1F8983" />
+    <script type="module">
+      const umami = document.createElement('script');
+      umami.defer = true;
+      umami.src = 'https://umami.robert-jensen.dk/script.js';
+      umami.setAttribute('data-website-id', '6228ef3b-d310-4bbe-ba5f-f8820fd385c0');
+      document.head.appendChild(umami);
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">{tg.skip ?? 'Skip to content'}</a>
     <Header t={tg} base={base} />
-    <main id="main" style={`--i:0`}>
+    <main id="main">
       <slot />
     </main>
     <Footer t={tg} base={base} current={locale} />
+    <script>
+      import { bindTiles } from '../lib/sound';
+      bindTiles();
+    </script>
   </body>
 </html>
 
-<script>
-  document.documentElement.classList.add('js');
-  const els = Array.from(document.querySelectorAll('[data-reveal]'));
-  const reveal = (el) => el.classList.add('is-in');
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            reveal(e.target);
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { threshold: 0.05, rootMargin: '0px 0px -6% 0px' }
-    );
-    els.forEach((el) => io.observe(el));
-    // safety net: never leave content invisible (slow scroll, missed callback, print, screenshot)
-    window.setTimeout(() => els.forEach((el) => { if (!el.classList.contains('is-in')) reveal(el); }), 2600);
-  } else {
-    els.forEach((el) => reveal(el));
-  }
-</script>

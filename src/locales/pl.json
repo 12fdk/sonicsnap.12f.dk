@@ -3,9 +3,9 @@
     "dog": "Pies",
     "cat": "Kot",
     "canary": "Kanarek",
-    "bunny": "Zajęc",
+    "bunny": "Zając",
     "bear": "Niedźwiedź",
-    "bees-sea": "Pszołki",
+    "bees-sea": "Pszczółki",
     "lion": "Lew",
     "ants": "Mrówki",
     "dolphin": "Delfin",
@@ -34,7 +34,8 @@
     "snake": "Wąż",
     "bell": "Dzwonek",
     "blender": "Mikser",
-    "cuckooclock": "Kukułka"
+    "cuckooclock": "Zegar kukułka",
+    "parrot": "Papuga"
   },
   "lang": "pl",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Dla maluchów. Bez reklam, bez subskrypcji.",
     "title_a": "Pierwsze słowa\n",
-    "title_b": "w 24 językach"
+    "title_b": "w 24 językach",
+    "tap_note": "Dotknij obrazka — powie swoje imię.",
+    "trustLine": "Made for Kids · Wiek 1–2 · 100% bez reklam"
   },
   "intro": {
     "slogan_a": "Mały ekran.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Co Twoje dziecko widzi w aplikacji",
     "note": "To prawdziwa aplikacja, z prawdziwą treścią.",
+    "countNote": "Niektóre elementy pojawiają się w więcej niż jednej kategorii, dlatego w sumie jest ich więcej niż 137 unikalnych.",
     "heading": "W aplikacji",
     "indexAria": "Wybierz kategorię",
     "free": "Darmowe",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Pytania, które zadają rodzice",
+    "support": "Masz nadal pytania? Jesteśmy małym studiem i czytamy każdą wiadomość.",
+    "supportLink": "Skontaktuj się z nami",
     "items": [
       {
         "q": "Moje dziecko ma rok. Czy to za wcześnie?",
@@ -232,7 +238,7 @@
       "Pytania"
     ],
     "invite": "Pobierz aplikację",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Ta strona w języku",
     "langNames": {
       "ar": "Arabic",

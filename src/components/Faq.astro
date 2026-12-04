@@ -5,10 +5,14 @@ interface Props {
 }
 const { t, base } = Astro.props;
 ---
-<section class="faq chapter-blush" id="questions" data-reveal>
+<section class="faq chapter-blush" id="questions">
   <div class="wrap faq-grid">
     <div class="faq-left">
-      <h2 class="faq-head">{t.faq.heading}</h2>
+      <div class="faq-left-sticky">
+        <h2 class="faq-head">{t.faq.heading}</h2>
+        <p class="faq-support">{t.faq.support}</p>
+        <a class="faq-support-link" href="https://www.12f.dk">{t.faq.supportLink}</a>
+      </div>
     </div>
     <div class="faq-right">
       {t.faq.items.map((item: any, i: number) => (
@@ -28,18 +32,31 @@ const { t, base } = Astro.props;
   .faq { padding-block: var(--section); }
   .faq-grid {
     display: grid;
-    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     gap: clamp(2rem, 5vw, 4rem);
     align-items: start;
   }
+  .faq-left-sticky { position: sticky; top: calc(3.5rem + 2rem); display: grid; gap: 0.9rem; }
   .faq-head {
     font-family: var(--font-display);
+    font-weight: 900;
+    font-size: clamp(1.7rem, 1.15rem + 2.2vw, 2.8rem);
+    line-height: 1.08;
+  }
+  .faq-support {
+    font-size: var(--step-body);
+    line-height: 1.45;
+    color: color-mix(in srgb, var(--ink) 72%, transparent);
+    max-width: 30ch;
+  }
+  .faq-support-link {
+    display: inline-flex;
+    font-family: var(--font-display);
     font-weight: 800;
-    font-size: clamp(2rem, 1.3rem + 3vw, 3.6rem);
-    line-height: 1.05;
-    letter-spacing: -0.018em;
-    position: sticky;
-    top: calc(3.5rem + 2rem);
+    font-size: var(--step-body);
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
   .faq-item {
     background: var(--bg);
@@ -95,6 +112,6 @@ const { t, base } = Astro.props;
   }
   @media (max-width: 48em) {
     .faq-grid { grid-template-columns: 1fr; }
-    .faq-head { position: static; margin-bottom: 1rem; }
+    .faq-left-sticky { position: static; margin-bottom: 1.2rem; }
   }
 </style>

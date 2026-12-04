@@ -5,11 +5,11 @@
     "canary": "Kanariefågel",
     "bunny": "Kanin",
     "bear": "Björn",
-    "bees-sea": "Bier",
-    "lion": "Løve",
+    "bees-sea": "Bipar",
+    "lion": "Lejon",
     "ants": "Myror",
     "dolphin": "Delfin",
-    "jellyfish": "Mandeldraget",
+    "jellyfish": "Manet",
     "crab": "Krabbe",
     "ambulance": "Ambulans",
     "bike": "Cykel",
@@ -23,18 +23,19 @@
     "beach": "Strand",
     "circus": "Cirkus",
     "city": "Stad",
-    "dragon": "Drage",
+    "dragon": "Dragon",
     "unicorn": "Enckorn",
     "Phoenix": "Phoenix",
     "ferret": "Grissling",
-    "goat": "Geting",
+    "goat": "Get",
     "cow": "Ko",
     "bees": "Bier",
     "horse": "Häst",
     "snake": "Orm",
     "bell": "Klocka",
-    "blender": "Mixersk",
-    "cuckooclock": "Kukursklocka"
+    "blender": "Blandare",
+    "cuckooclock": "Kukuksklocka",
+    "parrot": "Papegoj"
   },
   "lang": "sv",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "För småbarn. Inga reklam, inga prenumerationer.",
     "title_a": "Första orden\n",
-    "title_b": "på 24 språk"
+    "title_b": "på 24 språk",
+    "tap_note": "Tryck på en bild — den säger sitt namn.",
+    "trustLine": "Made for Kids · 1–2 år · 100% annonsfri"
   },
   "intro": {
     "slogan_a": "En liten skärm.",
@@ -63,7 +66,7 @@
     "lede": "De flesta appar för den här åldern är fulla av annonser, konton och prenumerationer som inte är gjorda för ettåringar. SonicSnap är motsatsen: riktiga ljud, riktiga videoclips och en tydlig, vänlig röst som säger namnet på allt ditt barn trycker på – djur, fordon, instrument och mer. Inga annonser. Inget konto. En liten engångsbetalning låser upp allt, för alltid, och du kan dela den med hela familjen. Den är gjord för små händer, och kategorin Husdjur är gratis – alltid. Du bestämmer själv när skärmtid är värt det – med SonicSnap är det det verkligen."
   },
   "features": {
-    "heading": "Allt som en första-ord-app bör vara",
+    "heading": "Allt som en första‑ord-app bör vara",
     "rows": [
       {
         "title": "Riktiga ljud, riktiga klipp",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Det din barn ser i appen",
     "note": "Det här är den verkliga appen, med verkligt innehåll.",
+    "countNote": "Vissa objekt finns i mer än en kategori, därför blir summan högre än de 137 unika.",
     "heading": "I appen",
     "indexAria": "Välj en kategori",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Frågor föräldrar ställer",
+    "support": "Har du fler frågor? Vi är ett litet studio och läser varje meddelande.",
+    "supportLink": "Kontakta oss",
     "items": [
       {
         "q": "Min barn är ett år. Är det för tidigt?",
@@ -232,7 +238,7 @@
       "Frågor"
     ],
     "invite": "Hämta appen",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Denna webbplats på",
     "langNames": {
       "ar": "Arabic",

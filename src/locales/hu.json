@@ -5,16 +5,16 @@
     "canary": "Kanária",
     "bunny": "Nyúl",
     "bear": "Medve",
-    "bees-sea": "Majomok",
-    "lion": "Ország",
-    "ants": "Kutyák",
+    "bees-sea": "Méhek",
+    "lion": "Oroszlán",
+    "ants": "Hangyák",
     "dolphin": "Delfin",
-    "jellyfish": "Máj",
+    "jellyfish": "Medúza",
     "crab": "Rák",
     "ambulance": "Mentő",
     "bike": "Bicikli",
     "boat": "Csónak",
-    "banjo": "Banco",
+    "banjo": "Bendzsó",
     "cello": "Cello",
     "clarinet": "Klarinét",
     "soccer": "Labdarúgás",
@@ -26,15 +26,16 @@
     "dragon": "Sárkány",
     "unicorn": "Egyszarvú",
     "Phoenix": "Fenyi",
-    "ferret": "Sárkány",
-    "goat": "Kez",
+    "ferret": "Görény",
+    "goat": "Kecske",
     "cow": "Tehén",
     "bees": "Méhek",
     "horse": "Ló",
     "snake": "Kígyó",
     "bell": "Harang",
     "blender": "Mikser",
-    "cuckooclock": "Kukucsa óra"
+    "cuckooclock": "Kakukkos óra",
+    "parrot": "Papagáj"
   },
   "lang": "hu",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Kisgyermeknek. Hirdetésmentes, előfizetés nélkül.",
     "title_a": "Első szavak\n",
-    "title_b": "24 nyelven"
+    "title_b": "24 nyelven",
+    "tap_note": "Nyomj egy képre — kimondja a nevét.",
+    "trustLine": "Made for Kids · 1–2 évesek · 100% reklámentes"
   },
   "intro": {
     "slogan_a": "Egy kis képernyő.",
@@ -63,7 +66,7 @@
     "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
   },
   "features": {
-    "heading": "Minden, aminek egy első-szavak alkalmazásnak lennie kell",
+    "heading": "Minden, aminek egy első‑szavak alkalmazásnak lennie kell",
     "rows": [
       {
         "title": "Valódi hangok, valódi klippek",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Ami a csecsemődnek az alkalmazásban jelenik meg",
     "note": "Ez a valós alkalmazás, valós tartalommal.",
+    "countNote": "Egyes elemek több kategóriában is szerepelnek, ezért az összes több, mint a 137 egyedi.",
     "heading": "Az alkalmazásból",
     "indexAria": "Válassz kategóriát",
     "free": "Ingyenes",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Kérdések, amelyeket a szülők tesznek fel",
+    "support": "Még van kérdésed? Kis stúdió vagyunk, és minden üzenetet elolvasunk.",
+    "supportLink": "Írj nekünk",
     "items": [
       {
         "q": "A kisgyerkeim egy évesek. Túl korai ez?",
@@ -232,7 +238,7 @@
       "Kérdések"
     ],
     "invite": "Töltsd le az alkalmazást",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Ez az oldal nyelven",
     "langNames": {
       "ar": "Arabic",

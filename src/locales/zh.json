@@ -34,7 +34,8 @@
     "snake": "蛇",
     "bell": "铃铛",
     "blender": "搅拌机",
-    "cuckooclock": "布谷鸟钟"
+    "cuckooclock": "布谷鸟钟",
+    "parrot": "鹦鹉"
   },
   "lang": "zh-Hans",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "专为宝宝打造。无广告、无订阅。",
     "title_a": "第一批单词\n",
-    "title_b": "覆盖 24 种语言"
+    "title_b": "覆盖 24 种语言",
+    "tap_note": "点一下图片，它就会说出自己的名字。",
+    "trustLine": "Made for Kids · 1-2岁 · 100% 无广告"
   },
   "intro": {
     "slogan_a": "一块小屏幕。",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "宝宝在应用里看到的画面",
     "note": "这是真实的应用，包含真实的内容。",
+    "countNote": "有些物品同时出现在多个分类里，所以各分类的数字加起来会多于137种。",
     "heading": "应用中",
     "indexAria": "选择分类",
     "free": "免费",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "家长常问的问题",
+    "support": "还有疑问吗？我们是一个小工作室，每一封来信都会认真阅读。",
+    "supportLink": "联系我们",
     "items": [
       {
         "q": "我孩子才一岁，现在用是不是太早了？",
@@ -232,7 +238,7 @@
       "常见问题"
     ],
     "invite": "获取应用",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "本网站可用语言：",
     "langNames": {
       "ar": "Arabic",

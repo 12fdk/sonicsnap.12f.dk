@@ -21,12 +21,12 @@
     "badminton": "Bádminton",
     "basketball": "Baloncesto",
     "beach": "Playa",
-    "circus": "Circos",
+    "circus": "Circo",
     "city": "Ciudad",
     "dragon": "Dragón",
     "unicorn": "Unicornio",
     "Phoenix": "Fénix",
-    "ferret": "Furet",
+    "ferret": "Fura",
     "goat": "Cabra",
     "cow": "Vaca",
     "bees": "Abejas",
@@ -34,7 +34,8 @@
     "snake": "Serpiente",
     "bell": "Campana",
     "blender": "Batidor",
-    "cuckooclock": "Reloj de cucú"
+    "cuckooclock": "Reloj de cucú",
+    "parrot": "Perico"
   },
   "lang": "es",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Para los más pequeños. Sin anuncios ni suscripciones.",
     "title_a": "Primeras palabras\n",
-    "title_b": "en 24 idiomas"
+    "title_b": "en 24 idiomas",
+    "tap_note": "Toca una imagen: dice su nombre.",
+    "trustLine": "Made for Kids · 1–2 años · 100 % sin anuncios"
   },
   "intro": {
     "slogan_a": "Una pantalla pequeña.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Lo que tu peque ve en la app",
     "note": "Esta es la app real, con contenido real.",
+    "countNote": "Algunos elementos aparecen en más de una categoría, por eso las cifras suman más que las 137 únicas.",
     "heading": "Dentro de la app",
     "indexAria": "Elige una categoría",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Preguntas de padres",
+    "support": "¿Aún tienes dudas? Somos un estudio pequeño y leemos cada mensaje.",
+    "supportLink": "Contáctanos",
     "items": [
       {
         "q": "Mi hijo tiene un año. ¿Es pronto?",
@@ -232,7 +238,7 @@
       "Preguntas"
     ],
     "invite": "Descargar la app",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Este sitio en",
     "langNames": {
       "ar": "Arabic",

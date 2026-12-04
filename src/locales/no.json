@@ -4,12 +4,12 @@
     "cat": "Katt",
     "canary": "Kanarifugl",
     "bunny": "Kanin",
-    "bear": "BJØRN",
+    "bear": "Bjørn",
     "bees-sea": "Bier",
     "lion": "Løve",
     "ants": "Myre",
     "dolphin": "Delfin",
-    "jellyfish": "Mandeldrager",
+    "jellyfish": "Manet",
     "crab": "Krabbe",
     "ambulance": "Ambulans",
     "bike": "Sykkel",
@@ -24,17 +24,18 @@
     "circus": "Sirkus",
     "city": "By",
     "dragon": "Drage",
-    "unicorn": "Enkjern",
+    "unicorn": "Enkornet",
     "Phoenix": "Phoenix",
-    "ferret": "Ræv",
-    "goat": "Geting",
+    "ferret": "Pelsdyr",
+    "goat": "Geit",
     "cow": "Ku",
     "bees": "Bier",
     "horse": "Hest",
     "snake": "Slange",
     "bell": "Klokke",
     "blender": "Blender",
-    "cuckooclock": "Kukursklokke"
+    "cuckooclock": "Kukuklokke",
+    "parrot": "Papegøy"
   },
   "lang": "no",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Laget til småbarn. Ingen reklame, ingen abonnementer.",
     "title_a": "Første ord\n",
-    "title_b": "på 24 språk"
+    "title_b": "på 24 språk",
+    "tap_note": "Trykk på et bilde — det sier navnet sitt.",
+    "trustLine": "Made for Kids · 1–2 år · 100 % reklamefri"
   },
   "intro": {
     "slogan_a": "En liten skjerm.",
@@ -63,7 +66,7 @@
     "lede": "Mesteparten av apper for denne alderen er full av annonser, konti og abonnement som ikke er laget for ettåringer. SonicSnap er motsatte: ekte lyder, ekte videoklipp og en klar, vennlig stemme som sier navnet på alt barnet ditt trykker på – dyr, kjøretøy, instrumenter og mer. Ingen annonser. Ingen konto. En liten engangsbetaling låser opp alt, for alltid, og du kan dele den med hele familien. Den er laget for små hender, og kategorien Husdyr er gratis – alltid. Du bestemmer selv når skjermid er verdt det – med SonicSnap er det det faktisk."
   },
   "features": {
-    "heading": "Alt et første-ord-app burde være",
+    "heading": "Alt et første‑ord-app burde være",
     "rows": [
       {
         "title": "Ekte lyder, ekte klipp",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Det småbarnet ditt ser i appen",
     "note": "Dette er den ekte appen, med ekte innhold.",
+    "countNote": "Noen elementer finnes i mer enn én kategori, derfor blir summen høyere enn de 137 unike.",
     "heading": "I appen",
     "indexAria": "Velg en kategori",
     "free": "Gratis",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Spørsmål foreldre stiller",
+    "support": "Har du flere spørsmål? Vi er et lite studio og vi leser hver eneste melding.",
+    "supportLink": "Kontakt oss",
     "items": [
       {
         "q": "Småbarnet mitt er ett. Er det for tidlig?",
@@ -232,7 +238,7 @@
       "Spørsmål"
     ],
     "invite": "Hent appen",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Denne siden på",
     "langNames": {
       "ar": "Arabic",

@@ -25,16 +25,17 @@
     "city": "Şehir",
     "dragon": "Ejderha",
     "unicorn": "Tekboynuzlu",
-    "Phoenix": "Yunus",
-    "ferret": "Sırtlan",
+    "Phoenix": "Anka Kuşu",
+    "ferret": "Gelincik",
     "goat": "Keçi",
     "cow": "İnek",
     "bees": "Arılar",
     "horse": "At",
     "snake": "Yılan",
     "bell": "Zil",
-    "blender": "Karışık",
-    "cuckooclock": "Kukuleteli saat"
+    "blender": "Blender",
+    "cuckooclock": "Guguklu saat",
+    "parrot": "Papağan"
   },
   "lang": "tr",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "Küçük çocuklar için. Reklamsız, aboneliksiz.",
     "title_a": "İlk kelimeler\n",
-    "title_b": "24 dilde"
+    "title_b": "24 dilde",
+    "tap_note": "Bir resme dokun — adını söyler.",
+    "trustLine": "Made for Kids · 1-2 yaş · %100 reklamsız"
   },
   "intro": {
     "slogan_a": "Küçük bir ekran.",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "Bebeğinizin uygulamada gördükleri",
     "note": "Bu, gerçek içerikli gerçek uygulamadır.",
+    "countNote": "Bazı öğeler birden fazla kategoride göründüğü için, sayılar 137 benzersiz öğeden fazla çıkar.",
     "heading": "Uygulama içinde",
     "indexAria": "Bir kategori seçin",
     "free": "Ücretsiz",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "Velilerin sorduğu sorular",
+    "support": "Hâlâ aklınızda bir soru mu var? Biz küçük bir stüdyoyuz ve her mesajı okuyoruz.",
+    "supportLink": "Bize ulaşın",
     "items": [
       {
         "q": "Bebeğim bir yaşında. Bu çok erken mi?",
@@ -232,7 +238,7 @@
       "Sorular"
     ],
     "invite": "Uygulamayı al",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "Bu site şu dilde",
     "langNames": {
       "ar": "Arabic",

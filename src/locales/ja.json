@@ -34,7 +34,8 @@
     "snake": "ヘビ",
     "bell": "鈴",
     "blender": "ブレンダー",
-    "cuckooclock": "クックウクロック"
+    "cuckooclock": "クックウクロック",
+    "parrot": "インコ"
   },
   "lang": "ja",
   "dir": "ltr",
@@ -53,7 +54,9 @@
   "hero": {
     "standfirst": "小さな子のために。広告なし、サブスクなし。",
     "title_a": "ことばのはじまり\n",
-    "title_b": "24か国語で"
+    "title_b": "24か国語で",
+    "tap_note": "えがいをタップすると、名前をいいます。",
+    "trustLine": "Made for Kids · 1-2歳 · 100%広告なし"
   },
   "intro": {
     "slogan_a": "ちょっとの画面で。",
@@ -98,6 +101,7 @@
   "showcase": {
     "stageAlt": "こどもがアプリで見るもの",
     "note": "これは実在のアプリです。本物の内容が入っています。",
+    "countNote": "同じものが複数のカテゴリーに入っているため、合計は137種類より多くなります。",
     "heading": "アプリでは",
     "indexAria": "カテゴリーを選ぶ",
     "free": "無料",
@@ -184,6 +188,8 @@
   },
   "faq": {
     "heading": "保護者の方によくある質問",
+    "support": "まだ気になっていることはありますか?私たちの小さなスタジオは、すべてのメッセージに目を通しています。",
+    "supportLink": "お問い合わせ",
     "items": [
       {
         "q": "うちのこどもは1歳です。早すぎませんか?",
@@ -232,7 +238,7 @@
       "よくある質問"
     ],
     "invite": "アプリを入手する",
-    "rights": "© 2026 12F APS · SonicSnap",
+    "rights": "© 2026 12F ApS · SonicSnap",
     "langsTitle": "このサイトは",
     "langNames": {
       "ar": "Arabic",

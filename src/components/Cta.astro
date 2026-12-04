@@ -21,31 +21,35 @@ const { t, base } = Astro.props;
       <p class="cta-age">{t.cta.age}</p>
     </div>
     <div class="cta-visual" aria-hidden="true">
-      <img class="cta-icon" src={`${base}/img/icon.png`} alt="" width="512" height="512" loading="lazy" />
+      <img class="cta-icon" src={`/img/icon.png`} alt="" width="512" height="512" loading="lazy" />
     </div>
   </div>
 </section>
 
 <style>
-  .cta { background: var(--teal-dark); color: var(--cream-on-teal); padding-block: var(--section); }
+  .cta { background: var(--teal-dark); color: var(--cream-on-teal); padding-top: clamp(3rem, 6vw, 5.5rem); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
   .cta-grid {
     display: grid;
-    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
-    gap: clamp(2rem, 6vw, 5rem);
+    grid-template-columns: minmax(0, 7fr) minmax(0, 4fr);
+    gap: clamp(2rem, 5vw, 3.5rem);
     align-items: center;
   }
   .cta-head {
     font-family: var(--font-display);
-    font-weight: 800;
-    font-size: clamp(2.6rem, 1.5rem + 5vw, 5.5rem);
-    line-height: 1.05;
-    letter-spacing: -0.018em;
+    font-weight: 900;
+    font-size: clamp(1.9rem, 1.2rem + 3.4vw, 3.7rem);
+    line-height: 1.08;
+    text-wrap: balance;
   }
   .cta-head span { display: block; }
   .cta-sub { margin-top: 1.2rem; font-size: var(--step-lead); line-height: 1.4; max-width: 34ch; }
   .cta-btn-wrap { margin-top: 1.8rem; }
-  .cta-age { color: var(--bg); }
-  .cta-age { margin-top: 0.9rem; font-size: var(--step-small); font-weight: 700; opacity: 0.85; }
+  .cta-age {
+    margin-top: 0.9rem;
+    font-size: clamp(0.9rem, 0.88rem + 0.1vw, 1.05rem);
+    font-weight: 700;
+    color: var(--bg);
+  }
   .cta-visual { display: flex; justify-content: center; }
   .cta-icon {
     width: clamp(180px, 30vw, 340px);
@@ -54,8 +58,8 @@ const { t, base } = Astro.props;
     animation: cta-bob 5s var(--ease-in-out) infinite;
   }
   @keyframes cta-bob {
-    0%, 100% { transform: translateY(0) rotate(-2deg); }
-    50% { transform: translateY(-14px) rotate(2deg); }
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
   }
   @media (prefers-reduced-motion: reduce) {
     .cta-icon { animation: none; }
@@ -64,5 +68,6 @@ const { t, base } = Astro.props;
     .cta-grid { grid-template-columns: 1fr; }
     .cta-visual { order: 1; }
     .cta-icon { width: 160px; }
+    .cta-head { font-size: clamp(1.6rem, 1.2rem + 2.2vw, 2.1rem); }
   }
 </style>

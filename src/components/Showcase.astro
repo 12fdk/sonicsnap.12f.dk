@@ -1,12 +1,14 @@
 ---
 import { CATEGORIES, SHOWCASE_ITEMS } from '../data/content';
+import ToyTile from './ToyTile.astro';
 interface Props {
   t: Record<string, any>;
   base: string;
 }
 const { t, base } = Astro.props;
 const catNames: Record<string, string> = t.categoryNames;
-const firstCat = CATEGORIES[0].id;
+// Default to Vehicles so the demo doesn't open on the same Dog/Cat the hero already shows.
+const firstCat = CATEGORIES.find((c) => c.id === 'vehicles')?.id ?? CATEGORIES[0].id;
 ---
 <section class="showcase chapter-sun" id="showcase" data-free-suffix={JSON.stringify(t.showcase.free ?? 'Free')}>
   <div class="wrap showcase-grid">
@@ -14,12 +16,12 @@ const firstCat = CATEGORIES[0].id;
       <h2 class="showcase-head">{t.showcase.heading}</h2>
       <p class="showcase-intro">{t.showcase.intro}</p>
       <ul class="cat-index" role="tablist" aria-label={t.showcase.indexAria}>
-        {CATEGORIES.map((c, i) => (
+        {CATEGORIES.map((c) => (
           <li>
             <button
-              class={`cat-btn ${i === 0 ? 'is-active' : ''}`}
+              class={`cat-btn ${c.id === firstCat ? 'is-active' : ''}`}
               role="tab"
-              aria-selected={i === 0 ? 'true' : 'false'}
+              aria-selected={c.id === firstCat ? 'true' : 'false'}
               aria-controls={`stage-${c.id}`}
               data-cat={c.id}
             >
@@ -29,23 +31,30 @@ const firstCat = CATEGORIES[0].id;
           </li>
         ))}
       </ul>
-      <p class="showcase-note">{t.showcase.note}</p>
+      {t.showcase.countNote && <p class="showcase-note">{t.showcase.countNote}</p>}
     </div>
     <div class="stage-wrap">
       <div class="stage" data-active={firstCat} role="tabpanel" aria-label={t.showcase.stageAlt} data-ui>
         <div class="stage-head">
           <span class="stage-app">SonicSnap</span>
-          <span class="stage-free">{catNames[firstCat]} · {t.showcase.free}</span>
+          <span class="stage-free">{catNames[firstCat]}{firstCat === 'pets' ? ` · ${t.showcase.free}` : ''}</span>
         </div>
         {CATEGORIES.map((c) => (
           <div class="stage-group" id={`stage-${c.id}`} hidden={c.id !== firstCat ? '' : undefined} data-cat={c.id}>
             <div class="stage-grid">
-              {(SHOWCASE_ITEMS[c.id] ?? []).map((item) => (
-                <div class="stage-item">
-                  <img src={`${base}/img/items/${item}.webp`} alt={t.showcaseItems[item]} width="400" height="400" loading="lazy" decoding="async" />
-                  <span class="stage-item-name">{t.showcaseItems[item]}</span>
-                </div>
-              ))}
+              {(SHOWCASE_ITEMS[c.id] ?? []).map((item, idx, arr) => {
+                const spans = arr.length % 2 === 1 && idx === arr.length - 1;
+                return (
+                  <div class={`stage-cell${spans ? ' stage-cell-span' : ''}`}>
+                    <ToyTile
+                      id={item}
+                      label={t.showcaseItems[item] ?? item}
+                      src={`/img/items/${item}.webp`}
+                      base={base}
+                    />
+                  </div>
+                );
+              })}
             </div>
           </div>
         ))}
@@ -104,13 +113,15 @@ const firstCat = CATEGORIES[0].id;
 </script>
 
 <style>
-  .showcase { color: var(--ink); overflow: clip; padding-block: var(--section); }
+  .showcase { color: var(--ink); overflow: clip; padding-top: var(--section); padding-bottom: clamp(2rem, 4vw, 3.5rem); }
   .showcase-grid {
     display: grid;
     grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
     gap: clamp(1.6rem, 4vw, 3.5rem);
     align-items: start;
   }
+  .stage-wrap { position: sticky; top: 4.5rem; align-self: start; }
+  @media (max-width: 48em) { .stage-wrap { position: static; } }
   .showcase-head {
     font-family: var(--font-display);
     font-weight: 800;
@@ -119,8 +130,9 @@ const firstCat = CATEGORIES[0].id;
     letter-spacing: -0.018em;
     margin-bottom: 1.4rem;
   }
-  .showcase-intro { margin-top: 0.9rem; font-size: var(--step-body); line-height: 1.45; color: color-mix(in srgb, var(--ink) 68%, transparent); max-width: 30ch; }
-  .cat-index { display: flex; flex-direction: column; gap: 0.3rem; }
+  .showcase-intro { margin-top: 0.9rem; font-size: var(--step-body); line-height: 1.5; color: var(--ink); max-width: 34ch; }
+  .cat-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.4rem 0.5rem; }
+  .cat-index li { min-width: 0; }
   .cat-btn {
     display: flex;
     align-items: center;
@@ -149,11 +161,11 @@ const firstCat = CATEGORIES[0].id;
   .showcase-left { position: relative; }
   .cat-index::-webkit-scrollbar { display: none; }
   .cat-index { scrollbar-width: none; }
-  .showcase-note { margin-top: 1.1rem; font-size: var(--step-small); font-weight: 600; color: color-mix(in srgb, var(--ink) 62%, transparent); }
+  .showcase-note { margin-top: 1.1rem; font-size: clamp(0.9rem, 0.88rem + 0.1vw, 1rem); font-weight: 600; line-height: 1.4; color: color-mix(in srgb, var(--ink) 70%, transparent); }
   .stage-wrap { min-width: 0; }
   .stage {
-    background: var(--bg);
-    border-radius: calc(var(--radius) * 1.4);
+    background: var(--surface);
+    border-radius: calc(var(--r-tile) * 1.3);
     padding: clamp(1rem, 2.5vw, 1.8rem);
   }
   .stage-head {
@@ -178,46 +190,25 @@ const firstCat = CATEGORIES[0].id;
   .stage-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
+    gap: clamp(10px, 1.4vw, 16px);
   }
-  .stage-item {
-    display: flex;
-    flex-direction: column;
-    gap: 0.35rem;
-    background: var(--surface);
-    border-radius: var(--radius);
-    overflow: hidden;
-    min-width: 0;
-  }
-  .stage-item img { width: 100%; max-width: 100%; aspect-ratio: 1; object-fit: cover; }
-  .stage-item-name {
-    font-family: var(--font-display);
-    font-weight: 700;
-    font-size: 0.95rem;
-    padding: 0 0.6rem 0.6rem;
-    text-align: center;
-  }
+  .stage-cell { min-width: 0; display: flex; }
+  .stage-cell > .toptile { width: 100%; margin: 0; }
+  .stage-cell > .toptile-word { margin-top: 0.4rem; }
   @media (max-width: 48em) {
     .showcase-grid { grid-template-columns: minmax(0, 1fr); }
     .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .stage-item { padding-bottom: 0.15rem; }
+    .stage-cell-span { grid-column: 1 / -1; }
     .cat-index {
-      flex-direction: row;
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      scroll-snap-type: x proximity;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.5rem;
-      padding-bottom: 0.6rem;
-      margin-inline: calc(var(--wrap-pad) * -1);
-      padding-inline: var(--wrap-pad);
-      -webkit-overflow-scrolling: touch;
     }
     .cat-btn {
-      flex: 0 0 auto;
-      scroll-snap-align: start;
       min-height: 44px;
+      width: 100%;
       font-size: 0.95rem;
-      white-space: nowrap;
+      justify-content: flex-start;
     }
   }
 </style>

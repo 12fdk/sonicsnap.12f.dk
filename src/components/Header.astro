@@ -8,7 +8,7 @@ const { t, base } = Astro.props;
 <header class="site-head">
   <div class="wrap head-row">
     <a class="brand" href={`${base}/`} aria-label="SonicSnap">
-      <img src={`${base}/img/icon.png`} alt="" width="34" height="34" loading="eager" />
+      <img src={`/img/icon.png`} alt="" width="34" height="34" loading="eager" />
       <span class="brand-name">SonicSnap</span>
     </a>
     <nav class="head-nav" aria-label={t.nav.aria}>
@@ -57,5 +57,8 @@ const { t, base } = Astro.props;
   @media (max-width: 40em) {
     .head-nav { display: none; }
     .head-cta { margin-inline-start: auto; }
+    .head-row { min-height: 3.25rem; }
+    .brand { font-size: 1.05rem; }
+    .brand img { width: 28px; height: 28px; }
   }
 </style>
