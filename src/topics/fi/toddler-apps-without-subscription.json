@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Lasten sovellus ilman kuukausimaksua | SonicSnap",
+    "description": "Kyllästyttävätkö uusiutuvat maksut sovelluksesta, josta lapsi pian kasvaa ulos? Näin löydät sovelluksen ilman kuukausimaksua, ja mitä kertamaksu sisältää."
+  },
+  "kicker": "Maksa kerran, valmis",
+  "title": "Taaperon sovellukset ilman kuukausimaksua: mitä kertamaksu oikeasti tarkoittaa",
+  "lede": "Taapero siirtyy nopeasti eteenpäin. Sovellus, joka kiehtoo 15 kuukauden ikäistä, voi olla unohdettu toiseen syntymäpäivään mennessä, ja kuukausimaksu jatkuu pitkään sen jälkeen. Siksi yhä useampi vanhempi etsii sovelluksia ilman kuukausimaksua: ilmainen kokeilla, ja jos haluat lisää, yksi maksu eikä uusiutumisia.",
+  "sections": [
+    {
+      "heading": "Miksi vanhemmat ovat kyllästyneet tilauksiin",
+      "paragraphs": [
+        "Moni taaperosovellus maksaa nykyään muutaman euron viikossa tai kuukausimaksun, ja summat kertyvät. Vanhemmat kirjoittavat arvosteluissa, että sovellus on ”vähän kallis vauvasovellukseksi”, että ilmainen osa loppui muutamassa minuutissa tai että he maksoivat ja huomasivat myöhemmin sisältöä taas lukituksi.",
+        "Tilaus pitää myös muistaa. Se uusiutuu hiljaa, se voi pitää perua ennen kokeilujakson loppua, eikä kaikkia voi jakaa muun perheen kanssa. Sovellukselle, jota lapsi käyttää vuoden verran, se on paljon ylläpitoa."
+      ]
+    },
+    {
+      "heading": "Ilmainen, kertamaksu, tilaus: kolme mallia",
+      "paragraphs": [
+        "Taaperosovellukset jakautuvat yleensä kolmeen ryhmään. On hyvä tietää, mistä on kyse, ennen kuin lataat."
+      ],
+      "bullets": [
+        "Ilmainen ja mainoksia: ei maksa mitään, mutta mainokset keskeyttävät ja taapero koskettaa niitä.",
+        "Tilaus: usein mainokseton, mutta viikko-, kuukausi- tai vuosimaksu, joka uusiutuu, kunnes perut sen.",
+        "Ilmainen kokeilla, sitten kertamaksulla avattava: maksat kerran, pidät sen, eikä mikään uusiudu."
+      ]
+    },
+    {
+      "heading": "Mitä tarkistaa ennen kuin maksat",
+      "paragraphs": [
+        "”Kertaostoksen” pitäisi tarkoittaa juuri sitä. Muutama kysymys tekee asian selväksi:"
+      ],
+      "bullets": [
+        "Kuinka paljon on ilmaista, ja onko ilmainen osa hyödyllinen sellaisenaan?",
+        "Sisältääkö kertaostos kaiken, vai onko myöhemmin ostettavana lisää paketteja?",
+        "Sisältyykö uusi sisältö, vai myydäänkö se erikseen?",
+        "Toimiiko se Perheenjäsenten jakamisen kanssa, niin että toinen laite tai sisarus on myös mukana?",
+        "Ovatko ostokset tarkistuksen takana, jota taapero ei pysty läpäisemään?"
+      ]
+    },
+    {
+      "heading": "SonicSnapin hinnoittelu",
+      "paragraphs": [
+        "SonicSnapissa ei ole tilausta. Sen lataaminen on ilmaista, ja ilmainen osa on oikeasti käyttökelpoinen: Lemmikit-kategoria on ikuisesti ilmainen, ja jokaisessa muussa kategoriassa on muutama ilmainen kohde, joten lapsesi voi kokeilla maatilan eläimiä, ajoneuvoja, soittimia ja muuta.",
+        "Koko versio on yksi vapaaehtoinen sovelluksen sisäinen ostos alkaen 1,99 € (hinta vaihtelee maittain). Se avaa kaikki 137 kohdetta 10 kategoriassa, ja myöhemmin lisättävä uusi sisältö sisältyy hintaan. Se toimii Perheenjäsenten jakamisen kanssa, joten yksi ostos kattaa perheen. Ostos on suojattu yksinkertaisella aikuisille tarkoitetulla tarkistuksella, joten taapero ei voi ostaa sitä vahingossa.",
+        "Mainoksia ei ole ilmaisessa osassa eikä koko sovelluksessa, eikä tiliä tarvitse luoda."
+      ]
+    },
+    {
+      "heading": "Kokeile ensin ilmaista osaa",
+      "paragraphs": [
+        "Anna ilmaiselle osalle viikko. Istu lapsesi kanssa ja katso, mihin hän kurottaa. Jos hän pyytää koiraa ja kissaa yhä uudelleen ja haluaa lisää, avaaminen voi olla sen arvoista. Jos ei, et ole menettänyt mitään, eikä mikään uusiudu."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Onko olemassa taaperon oppimissovelluksia ilman tilausta?",
+      "a": "On. Jotkin sovellukset käyttävät sen sijaan kertaostosta. SonicSnapin lataaminen on ilmaista, ja yksi vapaaehtoinen maksu avaa kaiken pysyvästi, ilman tilausta ja ilman kuukausimaksua."
+    },
+    {
+      "q": "Onko SonicSnapissa sovelluksen sisäisiä ostoja?",
+      "a": "Yksi: vapaaehtoinen Koko versio, joka maksetaan kerran. Kaikki muu on joko ilmaista tai sisältyy tuohon yhteen ostokseen, eikä mainoksia tai tilauksia ole."
+    },
+    {
+      "q": "Voinko jakaa kertaostoksen perheeni kanssa?",
+      "a": "SonicSnapin kanssa voit. Koko versio toimii Applen Perheenjäsenten jakamisen kanssa, joten yksi ostos kattaa perheen laitteet."
+    },
+    {
+      "q": "Mikä SonicSnapissa on ilmaista?",
+      "a": "Lemmikit-kategoria on ikuisesti ilmainen, ja myös muutama kohde jokaisesta muusta kategoriasta on ilmainen. Voit käyttää ilmaista osaa niin kauan kuin haluat."
+    }
+  ],
+  "cta": {
+    "heading": "Ilmainen aloittaa. Maksa kerran.",
+    "sub": "Lataa SonicSnap ilmaiseksi ja avaa kaikki yhdellä maksulla vain, jos lapsesi haluaa lisää."
+  }
+}

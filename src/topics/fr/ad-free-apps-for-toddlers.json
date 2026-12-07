@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Application enfant sans pub : comment les repérer",
+    "description": "Trouver une application enfant vraiment sans pub, ce que « sans pub » peut cacher, et comment vérifier une app avant que votre enfant de 1–2 ans y touche."
+  },
+  "kicker": "Zéro pub, vraiment",
+  "title": "Application enfant sans pub : comment trouver les vraies",
+  "lede": "Un tout-petit touche tout. Dans une app avec de la pub, cela veut dire toucher la pub aussi, et se retrouver dans une boutique, une vidéo ou une autre app. C'est pour cela que tant de parents cherchent une application enfant sans pub. Voici comment repérer les apps vraiment sans publicité, et celles qui se contentent de le dire.",
+  "sections": [
+    {
+      "heading": "Pourquoi la pub et les tout-petits ne font pas bon ménage",
+      "paragraphs": [
+        "La pub est la plainte la plus fréquente dans les avis sur les apps pour tout-petits. Les parents écrivent qu'il faut fermer une pub chaque minute, que les pubs n'arrêtent pas de surgir, ou que l'app ressemble à « 80 % de pub et 20 % de jeu ».",
+        "Pour un enfant d'un ou deux ans, c'est pire qu'un simple agacement. Un petit enfant ne distingue pas la pub du jeu. Il la touche, et l'app l'envoie là où vous n'avez jamais choisi d'aller : une page de boutique, une bande-annonce, une autre app à télécharger. Le moment calme que vous aviez prévu est fichu, et c'est vous qui devez réparer."
+      ]
+    },
+    {
+      "heading": "« Sans pub » ne veut pas toujours dire sans pub",
+      "paragraphs": [
+        "Lisez bien la fiche de l'app. Certaines apps ne sont sans pub que si vous vous abonnez, et les pubs reviennent quand l'abonnement prend fin. D'autres sont gratuites à télécharger mais affichent des pubs jusqu'à ce que vous payiez. Certaines remplacent les bannières par des boutons « regarde une vidéo pour débloquer », qui sont aussi de la pub.",
+        "Les questions à se poser avant de télécharger :"
+      ],
+      "bullets": [
+        "La partie gratuite est-elle aussi sans pub, ou seulement la partie payante ?",
+        "L'absence de pub dépend-elle d'un abonnement qui peut expirer ?",
+        "Y a-t-il des vidéos « à regarder pour débloquer » ?",
+        "L'app est-elle dans la catégorie Enfants de l'App Store, faite pour les enfants de cet âge ?",
+        "Que disent les avis récents ? Les parents signalent vite les pubs."
+      ]
+    },
+    {
+      "heading": "Comment vérifier une app en deux minutes",
+      "paragraphs": [
+        "Ouvrez la fiche App Store et faites défiler vers le bas. La section Confidentialité de l'app indique quelles données l'app collecte, et les apps qui collectent des données à des fins publicitaires doivent le dire. Regardez la classification par âge et, pour les plus jeunes, si l'app figure dans la catégorie Enfants.",
+        "Puis essayez l'app vous-même avant de la confier. Touchez un peu partout dans la partie gratuite pendant quelques minutes, comme le ferait votre enfant. Si une pub apparaît, vous avez votre réponse. Si un bouton mène à une page web ou à une boutique, votre enfant le trouvera aussi."
+      ]
+    },
+    {
+      "heading": "Ce que fait SonicSnap",
+      "paragraphs": [
+        "SonicSnap est 100 % sans pub, dans la partie gratuite comme dans la partie payante. Pas de bannières, pas de fenêtres pop-up et pas de vidéos à regarder contre une récompense. Elle est Made for Kids sur l'App Store, il n'y a pas de compte à créer, et aucune collecte de données par des tiers.",
+        "L'app est conçue pour les 1–2 ans : de grandes images, une seule chose par écran et aucun menu à explorer. Votre enfant touche une image et obtient un vrai son, une vraie vidéo et une voix claire et chaleureuse qui dit le nom.",
+        "Elle est gratuite à télécharger. La catégorie Animaux de compagnie est gratuite pour toujours, et quelques éléments de chaque autre catégorie sont gratuits aussi. Si vous voulez tout, la version complète est un achat facultatif, payé une seule fois. Pas d'abonnement, et pas de pub dans un cas comme dans l'autre."
+      ]
+    },
+    {
+      "heading": "Sans pub, c'est un début, pas toute la réponse",
+      "paragraphs": [
+        "Sans pub, une app est plus calme, mais la meilleure façon d'utiliser une app pour tout-petit reste de le faire ensemble. Asseyez-vous avec votre enfant, nommez ce que vous voyez et refaites les bruits. Restez bref, puis rangez l'appareil pour jouer, lire et aller voir le vrai chien des voisins. Une app sans pub, c'est simplement que rien ne s'interpose entre vous et ce moment."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Existe-t-il des jeux pour enfant sans pub du tout ?",
+      "a": "Oui. Cherchez des apps sans pub aussi dans leur partie gratuite, pas seulement après abonnement. SonicSnap n'a aucune pub nulle part dans l'app, que vous achetiez ou non la version complète."
+    },
+    {
+      "q": "Pourquoi les apps gratuites pour enfants ont-elles autant de pub ?",
+      "a": "La pub, c'est ce qui finance beaucoup d'apps gratuites. Cela fonctionne pour les adultes, mais un tout-petit ne distingue pas la pub du jeu : il la touche et quitte l'app."
+    },
+    {
+      "q": "YouTube Kids est-il sans pub ?",
+      "a": "YouTube Kids peut afficher des publicités payantes, sauf si vous payez YouTube Premium. Si la pub est le problème, une app fermée sans aucune pub est un choix plus simple pour un enfant de 1–2 ans."
+    },
+    {
+      "q": "Comment empêcher mon tout-petit de toucher les pubs ?",
+      "a": "Le plus sûr est de choisir des apps sans pub. Avant de confier une app, essayez vous-même la partie gratuite et voyez si quelque chose surgit ou mène hors de l'app."
+    }
+  ],
+  "cta": {
+    "heading": "Pas de pub. Pas une seule.",
+    "sub": "Téléchargez SonicSnap gratuitement : Animaux de compagnie est gratuit pour toujours, et il n'y a aucune pub dans l'app."
+  }
+}

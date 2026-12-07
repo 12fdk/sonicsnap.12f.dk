@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Säkra appar för småbarn: en checklista | SonicSnap",
+    "description": "Säkra appar för småbarn: integritet, ingen reklam, inga oväntade köp. Plus hur du ställer in Be om köp, köpspärrar och Guidad åtkomst på iPhone och iPad."
+  },
+  "kicker": "Checklista för trygghet",
+  "title": "Säkra appar för småbarn: en checklista, och iPhone-inställningarna som hjälper",
+  "lede": "Att räcka över telefonen till en ettåring är en liten handling av förtroende. Du vill veta att barnet inte kan hamna i reklam, öppna en webbsida, dela data eller köpa något av misstag. Här är vad du ska titta efter i säkra appar för småbarn, och inställningarna på din iPhone eller iPad som ger ett extra skydd.",
+  "sections": [
+    {
+      "heading": "Vad ”säker” betyder vid 1–2 år",
+      "paragraphs": [
+        "För ett litet barn handlar säkerhet mest om vart ett tryck kan leda. Ett barn i den här åldern trycker på allt, så en säker app är en där varje tryck stannar inne i appen och inget kostar pengar utan dig."
+      ],
+      "bullets": [
+        "Ingen reklam, så att inget drar iväg ditt barn till en butik eller en annan app.",
+        "Inga länkar ut till webben eller sociala medier.",
+        "Inget konto, ingen chatt och ingen kontakt med främlingar.",
+        "Inga data som samlas in om ditt barn, och ingen spårning som följer barnet.",
+        "Inga oväntade köp: köpen ligger bakom en kontroll gjord för vuxna."
+      ]
+    },
+    {
+      "heading": "Läs integritetsetiketten",
+      "paragraphs": [
+        "Varje app i App Store har ett avsnitt om appens integritet. Där ser du vilka data appen samlar in och om några används för att spåra dig i andra appar och på andra webbplatser. För en app för småbarn är mindre bättre. Titta också efter kategorin för barn och åldersgränsen, och läs några färska recensioner; föräldrar är snabba att nämna reklam och oväntade köp."
+      ]
+    },
+    {
+      "heading": "Stoppa oväntade köp på iPhone och iPad",
+      "paragraphs": [
+        "Apples supportforum är fullt av föräldrar som ber om återbetalning efter att ett barn köpt något. Apple har inbyggda verktyg som förhindrar det. Menynamnen har flyttats runt mellan olika iOS-versioner, så om du inte hittar ett alternativ kan du söka efter det i Inställningar."
+      ],
+      "bullets": [
+        "Be om köp: om ditt barn har ett eget Apple-konto i din familjedelningsgrupp, slå på Be om köp i Inställningar under Familj. Barnets köp, också köp inuti appar, kräver då ditt godkännande.",
+        "Blockera köp inuti appar: i Skärmtid, ställ in Köp inuti appar på Tillåt inte (Blockerad i nyare versioner). I iOS 26 finns det under Innehålls- och integritetsbegränsningar och sedan iTunes- och App Store-köp. I nyare versioner, titta under Appar och webbplatser och sedan App Store.",
+        "Kräv alltid lösenord: på samma ställe kan du be enheten att kräva lösenord för varje köp.",
+        "Ställ in en lösenkod för Skärmtid som ditt barn inte känner till, så att inställningarna förblir som du lämnade dem."
+      ]
+    },
+    {
+      "heading": "Guidad åtkomst: lås skärmen till en app",
+      "paragraphs": [
+        "Guidad åtkomst är en föga känd funktion på iPhone och iPad som håller enheten kvar i en app. Slå på den i Inställningar, Hjälpmedel, Guidad åtkomst, och välj en lösenkod. Öppna sedan appen och tryck tre gånger på sidoknappen (den övre knappen på iPad, eller hemknappen på äldre enheter) för att starta.",
+        "Medan funktionen är på kan ett svep eller ett knapptryck inte ta ditt barn ut ur appen. Du kan också ställa in en tidsgräns för sessionen. Tryck tre gånger igen och ange din lösenkod för att avsluta. För ett litet barn är det det enklaste sättet att se till att appen barnet har är appen det stannar i."
+      ]
+    },
+    {
+      "heading": "Så är SonicSnap byggd för detta",
+      "paragraphs": [
+        "SonicSnap är Made for Kids i App Store och designad för 1–2 år. Den är 100% annonsfri, utan konto och utan datainsamling av tredje part. Appen samlar inte in något som identifierar ditt barn; den sparar bara anonyma användningssiffror lokalt på enheten.",
+        "Det finns ingen prenumeration. Appen är gratis att hämta, och det enda frivilliga köpet, Full Version, skyddas av en enkel kontroll för vuxna. Inne i appen finns en stor bild per skärm och inga menyer: ditt barn trycker, hör ett riktigt ljud, ser ett riktigt klipp och hör namnet. Kombinera den med Guidad åtkomst så har ni en lugn, sluten plats att utforska tillsammans."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Hur vet jag om en app är säker för mitt barn?",
+      "a": "Kontrollera integritetsetiketten, åldersgränsen och om appen ligger i kategorin för barn, läs färska recensioner och prova gratisdelen själv. Håll utkik efter reklam, länkar ut ur appen och köpknappar som ett barn kan nå."
+    },
+    {
+      "q": "Mitt barn köpte något i en app av misstag. Vad kan jag göra?",
+      "a": "Du kan begära återbetalning från Apple på reportaproblem.apple.com. För att förhindra det nästa gång, slå på Be om köp eller blockera köp inuti appar i Skärmtid."
+    },
+    {
+      "q": "Samlar SonicSnap in data om mitt barn?",
+      "a": "Inga personuppgifter. Det finns inget konto och ingen datainsamling av tredje part; appen sparar bara anonyma användningssiffror på enheten."
+    },
+    {
+      "q": "Hur hindrar jag mitt barn från att lämna appen?",
+      "a": "Använd Guidad åtkomst. Slå på den i Inställningar under Hjälpmedel, öppna appen och tryck tre gånger på sidoknappen eller den övre knappen för att låsa enheten till appen."
+    }
+  ],
+  "cta": {
+    "heading": "En lugn, sluten plats",
+    "sub": "Ingen reklam, inget konto, ingen prenumeration: hämta SonicSnap gratis och prova den med ditt barn."
+  }
+}

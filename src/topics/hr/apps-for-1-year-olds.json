@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Aplikacija za bebe od 1 godine: što zaista radi",
+    "description": "Što dijete od godinu dana zaista može s aplikacijom, od 12 do 18 mjeseci i nakon toga, na što paziti i kako je koristiti zajedno, kako predlaže AAP."
+  },
+  "kicker": "Dob od 12 do 24 mjeseca",
+  "title": "Aplikacija za bebe od 1 godine: što jednogodišnjak zaista može koristiti",
+  "lede": "Većina aplikacija za malu djecu namijenjena je djeci od 3 godine naviše. Jednogodišnjak ne zna čitati, ne može pratiti igru i dodiruje cijelom šakom. Zato je prava aplikacija za bebe od godinu dana jednostavnija nego što biste mislili. Evo što funkcionira od 12 do 18 mjeseci i od 18 mjeseci naviše te kako je koristiti zajedno.",
+  "sections": [
+    {
+      "heading": "Što jednogodišnjak može na ekranu",
+      "paragraphs": [
+        "U toj je dobi vještina uzrok i posljedica: dodirnem, nešto se dogodi. To je sve što aplikaciji treba. Sve što od djeteta traži povlačenje, prelazak prstom u određenom smjeru, praćenje pravila ili snalaženje u izbornicima previše je i završava frustracijom ili time da se igra roditelj.",
+        "Funkcioniraju velike slike, jedna stvar odjednom i trenutačna reakcija. Roditelji na forumima kažu isto: aplikacije i igre za djecu od 1 godine koje su njihova djeca voljela bile su jednostavne aplikacije tipa „dodirni i čuj“."
+      ]
+    },
+    {
+      "heading": "Od 12 do 18 mjeseci: vrlo malo i uvijek zajedno",
+      "paragraphs": [
+        "Američka akademija za pedijatriju savjetuje izbjegavanje ekranskih medija osim videopoziva prije 18. mjeseca. To vrijedi shvatiti ozbiljno. U toj dobi slikovnica, pjesma ili šetnja do pataka čine više od bilo koje aplikacije.",
+        "Ako se ekran ipak pojavi, na dugom putovanju ili kad je dijete bolesno, neka bude kratko i u krilu. Držite dijete, dodirujte zajedno i razgovarajte o onome što vidite. Zamislite to kao slikovnicu koja proizvodi zvukove, a ne kao nešto što djetetu samo pružite."
+      ]
+    },
+    {
+      "heading": "Od 18 mjeseci naviše: kvalitetno i zajedno",
+      "paragraphs": [
+        "Od 18 do 24 mjeseca AAP kaže da, ako želite uvesti digitalne medije, birate kvalitetan sadržaj i koristite ga zajedno s djetetom. Otprilike tada mnogi mališani počinju pokazivati stvari koje žele da im imenujete i oponašati zvukove. Dobra aplikacija može pratiti taj interes, a vi ste uz dijete da izgovorite riječ i pričekate njegovu."
+      ]
+    },
+    {
+      "heading": "Na što paziti",
+      "paragraphs": [
+        "Kratak popis za provjeru za jednogodišnjaka:"
+      ],
+      "bullets": [
+        "Napravljeno za tu dob: osmišljeno za djecu od 1 do 2 godine, a ne aplikacija za 3+ s lakšim načinom.",
+        "Jedna velika slika po ekranu i bez izbornika.",
+        "Trenutačna reakcija: jedan dodir, nešto se dogodi.",
+        "Prave stvari: prave slike i zvukovi koje će dijete susresti u svijetu.",
+        "Ništa za čitanje i ništa za pobijediti ili izgubiti.",
+        "Bez reklama, bez računa i bez neželjenih kupnji.",
+        "Jasan kraj, kako bi bilo lako odložiti uređaj."
+      ]
+    },
+    {
+      "heading": "Kako je SonicSnap izgrađen za djecu od 1 do 2 godine",
+      "paragraphs": [
+        "SonicSnap je od početka osmišljen za ovu dob. Svaki ekran prikazuje jednu veliku sliku. Dijete je dodirne i dobije pravi zvuk, pravi video isječak i jasan, prijateljski glas koji izgovara ime. Može ponovno dodirnuti koliko god puta želi. Nema izbornika, ničega za čitanje i nema bodova.",
+        "Ima 137 svakodnevnih stvari u 10 kategorija, od kućnih ljubimaca i životinja s farme do vozila i glazbenih instrumenata, na 24 jezika. Nosi oznaku Made for Kids, 100% je bez reklama i bez računa. Preuzmite je besplatno; kategorija Kućni ljubimci zauvijek je besplatna, a jedna neobavezna uplata otključava ostalo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Postoje li dobre aplikacije za dijete od godinu dana?",
+      "a": "Da, ako su jednostavne: jedna velika slika, jedan dodir, trenutačan pravi zvuk i bez reklama. Koristite ih kratko i zajedno, kako predlaže AAP."
+    },
+    {
+      "q": "Koje su aplikacije najbolje za dijete od 18 mjeseci?",
+      "a": "Jednostavne aplikacije tipa dodirni i čuj s pravim slikama i zvukovima, osmišljene za djecu od 1 do 2 godine, bez čitanja i bez reklama. Koristite ih zajedno i imenujte što vidite."
+    },
+    {
+      "q": "Može li dijete od godinu dana koristiti iPad?",
+      "a": "Jednogodišnjak zna dodirnuti, što je dovoljno za vrlo jednostavnu aplikaciju. Treba vas uz sebe, a AAP savjetuje izbjegavanje ekrana osim videopoziva prije 18. mjeseca."
+    },
+    {
+      "q": "Je li SonicSnap prerano za moje dijete od godinu dana?",
+      "a": "Nije. SonicSnap je osmišljen za djecu od 1 do 2 godine, s velikim slikama, jednom stvari po ekranu i bez izbornika. Napravljen je za korištenje zajedno s roditeljem."
+    }
+  ],
+  "cta": {
+    "heading": "Za djecu od 1 do 2 godine",
+    "sub": "Preuzmite SonicSnap besplatno i zajedno istražujte prave zvukove i isječke, dodir po dodir."
+  }
+}

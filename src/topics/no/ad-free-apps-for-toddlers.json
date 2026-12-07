@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "App uten reklame for barn: slik finner du dem",
+    "description": "Slik finner du apper for barn som virkelig er uten reklame, hva «reklamefri» kan skjule, og hvordan du sjekker en app før 1–2-åringen trykker på den."
+  },
+  "kicker": "Ingen reklame, på ekte",
+  "title": "App uten reklame for barn: slik finner du de ekte",
+  "lede": "Et lite barn trykker på alt. I en app med reklame betyr det at barnet trykker på annonsen også, og havner i en butikk, en video eller en annen app. Derfor leter så mange foreldre etter apper uten reklame for barn. Slik kjenner du igjen appene som virkelig er reklamefrie, og dem som bare påstår det.",
+  "sections": [
+    {
+      "heading": "Derfor passer ikke reklame og småbarn sammen",
+      "paragraphs": [
+        "Reklame er den vanligste klagen i anmeldelser av apper for småbarn. Foreldre skriver at de må lukke en annonse hvert minutt, at annonser stadig dukker opp, eller at appen føles som «80 % reklame og 20 % spill».",
+        "For en ett- eller toåring er det verre enn irriterende. Et lite barn kan ikke skille en annonse fra spillet. Barnet trykker på den, og appen sender det et sted du aldri valgte: en butikkside, en trailer, en annen app å laste ned. Den rolige stunden du planla, er borte, og det er du som må rydde opp."
+      ]
+    },
+    {
+      "heading": "«Reklamefri» betyr ikke alltid reklamefri",
+      "paragraphs": [
+        "Les beskrivelsen nøye. Noen apper er reklamefrie bare hvis du abonnerer, og reklamen kommer tilbake når abonnementet går ut. Andre er gratis å laste ned, men viser reklame til du betaler. Noen bytter ut bannere med knapper av typen «se en video for å låse opp», og det er også reklame.",
+        "Spørsmål det er verdt å stille før du laster ned:"
+      ],
+      "bullets": [
+        "Er gratisdelen også reklamefri, eller bare den betalte delen?",
+        "Avhenger reklamefriheten av et abonnement som kan løpe ut?",
+        "Finnes det videoer av typen «se for å låse opp»?",
+        "Ligger appen i App Stores kategori for barn, laget for barn i denne alderen?",
+        "Hva sier de siste anmeldelsene? Foreldre nevner reklame raskt."
+      ]
+    },
+    {
+      "heading": "Slik sjekker du en app på to minutter",
+      "paragraphs": [
+        "Åpne appens side i App Store og bla ned. Delen om personvern i appen viser hvilke data appen samler inn, og apper som samler inn data til reklame, må opplyse om det. Se på aldersgrensen og, for yngre barn, om appen ligger i kategorien for barn.",
+        "Prøv så appen selv før du gir den fra deg. Trykk rundt i gratisdelen i noen minutter, slik barnet ville gjort. Hvis en annonse dukker opp, har du svaret. Hvis en knapp fører til en nettside eller en butikk, kommer barnet til å finne den også."
+      ]
+    },
+    {
+      "heading": "Dette gjør SonicSnap",
+      "paragraphs": [
+        "SonicSnap er 100 % reklamefri, både i gratisdelen og i den betalte delen. Det er ingen bannere, ingen popup-vinduer og ingen videoer å se for en belønning. Appen er Made for Kids i App Store, det er ingen konto å opprette, og ingen datainnsamling fra tredjeparter.",
+        "Appen er laget for 1–2 år: store bilder, én ting per skjerm og ingen menyer å navigere. Barnet trykker på et bilde og får en ekte lyd, et ekte videoklipp og en klar, vennlig stemme som sier navnet.",
+        "Den er gratis å laste ned. Kategorien Kjæledyr er gratis for alltid, og noen ting i hver av de andre kategoriene er også gratis. Vil du ha alt, er Full versjon ett valgfritt kjøp, gjort én gang. Ikke noe abonnement, og ingen reklame uansett."
+      ]
+    },
+    {
+      "heading": "Reklamefritt er en start, ikke hele svaret",
+      "paragraphs": [
+        "Uten reklame blir en app roligere, men den beste måten å bruke en app for småbarn på er fortsatt sammen. Sitt med barnet, sett ord på det dere ser, og lag lydene tilbake. Hold det kort, og legg den bort til fordel for lek, bøker og den ekte hunden ved siden av. En reklamefri app betyr ganske enkelt at ingenting kommer mellom dere og det øyeblikket."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Finnes det apper for småbarn helt uten reklame?",
+      "a": "Ja. Se etter apper som er reklamefrie også i gratisdelen, ikke bare når du abonnerer. SonicSnap har ingen reklame noe sted i appen, enten du kjøper Full versjon eller ikke."
+    },
+    {
+      "q": "Hvorfor har gratis barneapper så mye reklame?",
+      "a": "Reklame er måten mange gratisapper betaler for seg på. Det fungerer for voksne, men et lite barn kan ikke skille en annonse fra spillet, så det trykker på den og forlater appen."
+    },
+    {
+      "q": "Er YouTube Kids reklamefritt?",
+      "a": "YouTube Kids kan vise betalt reklame med mindre du betaler for YouTube Premium. Hvis reklamen er problemet, er en lukket app helt uten reklame et enklere valg for en 1–2-åring."
+    },
+    {
+      "q": "Hvordan hindrer jeg barnet i å trykke på annonser?",
+      "a": "Den sikreste måten er å velge apper uten reklame. Før du gir fra deg en app, prøv gratisdelen selv og se om noe dukker opp eller fører ut av appen."
+    }
+  ],
+  "cta": {
+    "heading": "Ingen reklame. Ikke én.",
+    "sub": "Last ned SonicSnap gratis: Kjæledyr er gratis for alltid, og det er ingen reklame noe sted i appen."
+  }
+}

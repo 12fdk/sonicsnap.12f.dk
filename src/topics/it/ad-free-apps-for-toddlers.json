@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "App per bambini senza pubblicità: come riconoscerle",
+    "description": "Come trovare app per bambini davvero senza pubblicità, cosa può nascondere «senza pubblicità» e come controllare un'app prima di darla al bimbo."
+  },
+  "kicker": "Zero pubblicità, davvero",
+  "title": "App per bambini senza pubblicità: come trovare quelle vere",
+  "lede": "Un bimbo piccolo tocca tutto. In un'app con la pubblicità, questo vuol dire toccare anche la pubblicità, e finire in uno store, in un video o in un'altra app. Ecco perché tanti genitori cercano app per bambini senza pubblicità. Ecco come riconoscere le app davvero senza pubblicità, e quelle che lo dicono soltanto.",
+  "sections": [
+    {
+      "heading": "Perché pubblicità e bimbi piccoli non vanno d'accordo",
+      "paragraphs": [
+        "La pubblicità è la lamentela più comune nelle recensioni delle app per bimbi piccoli. I genitori scrivono che devono chiudere una pubblicità ogni minuto, che le pubblicità continuano a spuntare, o che l'app sembra «80% pubblicità e 20% gioco».",
+        "Per un bimbo di uno o due anni è peggio di un fastidio. Un bambino piccolo non distingue una pubblicità dal gioco. La tocca, e l'app lo manda dove tu non hai mai scelto di andare: una pagina dello store, un trailer, un'altra app da scaricare. Il momento tranquillo che avevi in mente è sfumato, e tocca a te rimediare."
+      ]
+    },
+    {
+      "heading": "«Senza pubblicità» non sempre vuol dire senza pubblicità",
+      "paragraphs": [
+        "Leggi bene la scheda dell'app. Alcune app sono senza pubblicità solo se ti abboni, e la pubblicità torna quando l'abbonamento finisce. Altre si scaricano gratis ma mostrano pubblicità finché non paghi. Alcune sostituiscono i banner con pulsanti «guarda un video per sbloccare», che sono pubblicità anche quelli.",
+        "Domande da farsi prima di scaricare:"
+      ],
+      "bullets": [
+        "Anche la parte gratuita è senza pubblicità, o solo quella a pagamento?",
+        "L'assenza di pubblicità dipende da un abbonamento che può scadere?",
+        "Ci sono video «guarda per sbloccare»?",
+        "L'app è nella categoria Bambini dell'App Store, fatta per bambini di questa età?",
+        "Cosa dicono le recensioni recenti? I genitori segnalano subito la pubblicità."
+      ]
+    },
+    {
+      "heading": "Come controllare un'app in due minuti",
+      "paragraphs": [
+        "Apri la scheda sull'App Store e scorri verso il basso. La sezione Privacy dell'app mostra quali dati raccoglie, e le app che raccolgono dati a scopo pubblicitario devono dichiararlo. Guarda la classificazione per età e, per i più piccoli, se l'app è nella categoria Bambini.",
+        "Poi prova l'app tu prima di passarla al bimbo. Tocca un po' ovunque nella parte gratuita per qualche minuto, come farebbe lui. Se compare una pubblicità, hai la tua risposta. Se un pulsante porta a una pagina web o a uno store, il tuo bambino lo troverà."
+      ]
+    },
+    {
+      "heading": "Cosa fa SonicSnap",
+      "paragraphs": [
+        "SonicSnap è 100% senza pubblicità, nella parte gratuita come in quella a pagamento. Niente banner, niente pop-up e niente video da guardare in cambio di un premio. È Made for Kids sull'App Store, non c'è un account da creare e non c'è raccolta di dati da parte di terzi.",
+        "L'app è pensata per bambini di 1–2 anni: immagini grandi, una cosa per schermata e nessun menu da navigare. Il bimbo tocca un'immagine e riceve un suono vero, una clip video vera e una voce chiara e amichevole che dice il nome.",
+        "Si scarica gratis. La categoria Animali domestici è gratis per sempre, e anche alcuni elementi di ogni altra categoria sono gratuiti. Se vuoi tutto, la Versione Completa è un acquisto facoltativo, fatto una volta sola. Nessun abbonamento, e nessuna pubblicità in ogni caso."
+      ]
+    },
+    {
+      "heading": "Senza pubblicità è un inizio, non tutta la risposta",
+      "paragraphs": [
+        "Senza pubblicità un'app è più tranquilla, ma il modo migliore di usare qualsiasi app per bimbi piccoli resta farlo insieme. Siediti con il tuo bambino, nomina quello che vedete e rifate i versi. Fai sessioni brevi, poi mettila via per giocare, leggere e salutare il cane vero dei vicini. Un'app senza pubblicità vuol dire semplicemente che niente si mette tra voi e quel momento."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Esistono giochi per bambini senza pubblicità?",
+      "a": "Sì. Cerca app senza pubblicità anche nella parte gratuita, non solo dopo l'abbonamento. SonicSnap non ha pubblicità da nessuna parte nell'app, che tu acquisti o meno la Versione Completa."
+    },
+    {
+      "q": "Perché le app gratuite per bambini hanno così tanta pubblicità?",
+      "a": "La pubblicità è il modo in cui molte app gratuite si ripagano. Con gli adulti funziona, ma un bimbo piccolo non distingue una pubblicità dal gioco, quindi la tocca ed esce dall'app."
+    },
+    {
+      "q": "YouTube Kids è senza pubblicità?",
+      "a": "YouTube Kids può mostrare pubblicità a pagamento, a meno che tu non paghi YouTube Premium. Se il problema è la pubblicità, un'app chiusa e senza alcuna pubblicità è una scelta più semplice per un bimbo di 1–2 anni."
+    },
+    {
+      "q": "Come evito che il mio bimbo tocchi le pubblicità?",
+      "a": "Il modo più sicuro è scegliere app senza pubblicità. Prima di passargli un'app, prova tu la parte gratuita e guarda se spunta qualcosa o se qualcosa porta fuori dall'app."
+    }
+  ],
+  "cta": {
+    "heading": "Niente pubblicità. Nemmeno una.",
+    "sub": "Scarica SonicSnap gratis: Animali domestici è gratis per sempre e non c'è pubblicità da nessuna parte nell'app."
+  }
+}

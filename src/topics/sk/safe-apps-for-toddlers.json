@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Bezpečné aplikácie pre deti: kontrolný zoznam | SonicSnap",
+    "description": "Bezpečné aplikácie pre deti: súkromie, bez reklám, bez nečakaných platieb. Plus ako nastaviť schvaľovanie nákupov a Asistovaný prístup na iPhone."
+  },
+  "kicker": "Kontrolný zoznam bezpečnosti",
+  "title": "Bezpečné aplikácie pre deti: kontrolný zoznam a nastavenia iPhonu, ktoré pomôžu",
+  "lede": "Podať telefón ročnému dieťaťu je malý prejav dôvery. Chcete vedieť, že sa nedostane k reklamám, neotvorí webovú stránku, nezdieľa údaje ani nič omylom nekúpi. Tu je, čo hľadať pri bezpečných aplikáciách pre deti, a nastavenia na iPhone alebo iPade, ktoré pridajú druhú vrstvu ochrany.",
+  "sections": [
+    {
+      "heading": "Čo znamená „bezpečné“ vo veku 1–2 roky",
+      "paragraphs": [
+        "Pri batoľati je bezpečnosť hlavne o tom, kam môže viesť klepnutie. Dieťa v tomto veku klepne na všetko, takže bezpečná aplikácia je taká, kde každé klepnutie zostane v aplikácii a nič nestojí peniaze bez vás."
+      ],
+      "bullets": [
+        "Žiadne reklamy, takže nič neodvedie dieťa do obchodu alebo inej aplikácie.",
+        "Žiadne odkazy na web alebo sociálne siete.",
+        "Žiadny účet, chat ani kontakt s cudzími ľuďmi.",
+        "Žiadne údaje zbierané o vašom dieťati a žiadne sledovanie.",
+        "Žiadne nečakané platby: nákupy sú za kontrolou určenou pre dospelých."
+      ]
+    },
+    {
+      "heading": "Prečítajte si štítok o súkromí",
+      "paragraphs": [
+        "Každá stránka v App Store má časť Súkromie v aplikácii. Hovorí, aké údaje aplikácia zbiera a či sa niektoré používajú na sledovanie naprieč inými aplikáciami a webmi. Pri aplikácii pre batoľatá platí: čím menej, tým lepšie. Pozrite sa aj na kategóriu Deti a vekové hodnotenie a prečítajte si pár najnovších recenzií; rodičia rýchlo spomenú reklamy a nečakané platby."
+      ]
+    },
+    {
+      "heading": "Zabráňte nečakaným nákupom na iPhone a iPade",
+      "paragraphs": [
+        "Komunita Apple je plná rodičov, ktorí žiadajú vrátenie peňazí, keď dieťa niečo kúpilo. Apple má zabudované nástroje, ktoré tomu zabránia. Názvy ponúk sa medzi verziami iOS menili, takže ak niečo nenájdete, vyhľadajte to v Nastaveniach."
+      ],
+      "bullets": [
+        "Žiadosť o nákup (Ask to Buy): ak má vaše dieťa vlastný Apple účet vo vašej skupine Zdieľania v rodine, zapnite túto funkciu v Nastaveniach v časti Rodina. Jeho nákupy vrátane nákupov v aplikáciách potom potrebujú vaše schválenie.",
+        "Zablokujte nákupy v aplikáciách: v Čase pred obrazovkou nastavte Nákupy v aplikáciách na Nepovoliť (v novších verziách Blokované). V iOS 26 je to v časti Obmedzenia obsahu a súkromia, potom Nákupy v iTunes a App Store. V novších verziách hľadajte v časti Aplikácie a weby, potom App Store.",
+        "Vždy vyžadovať heslo: na tom istom mieste môžete nastaviť, aby zariadenie pri každom nákupe vyžadovalo heslo.",
+        "Nastavte kód Času pred obrazovkou, ktorý vaše dieťa nepozná, aby nastavenia zostali tak, ako ste ich nechali."
+      ]
+    },
+    {
+      "heading": "Asistovaný prístup: uzamknite obrazovku na jednu aplikáciu",
+      "paragraphs": [
+        "Asistovaný prístup je málo známa funkcia iPhonu a iPadu, ktorá udrží zariadenie v jednej aplikácii. Zapnite ho v Nastaveniach, Prístupnosť, Asistovaný prístup, a nastavte kód. Potom otvorte aplikáciu a trikrát stlačte bočné tlačidlo (na iPade horné tlačidlo, na starších zariadeniach tlačidlo Domov).",
+        "Kým je zapnutý, potiahnutie ani stlačenie tlačidla dieťa z aplikácie nedostane. Môžete nastaviť aj časový limit relácie. Na ukončenie znova trikrát stlačte tlačidlo a zadajte kód. Pre batoľa je to najjednoduchší spôsob, ako zaistiť, že zostane v aplikácii, ktorú dostalo."
+      ]
+    },
+    {
+      "heading": "Ako je na to SonicSnap postavený",
+      "paragraphs": [
+        "SonicSnap je Made for Kids v App Store a navrhnutý pre deti vo veku 1–2 roky. Je 100 % bez reklám, bez účtu a bez zberu údajov tretími stranami. Nezbiera nič, čo by identifikovalo vaše dieťa; uchováva len anonymné počty používania priamo v zariadení.",
+        "Nemá predplatné. Stiahnutie je zadarmo a jediný dobrovoľný nákup, Plná verzia, je chránený jednoduchou kontrolou len pre dospelých. Vo vnútri je na obrazovke jeden veľký obrázok a žiadne ponuky: dieťa klepne, počuje skutočný zvuk, vidí skutočný klip a počuje názov. Spojte ho s Asistovaným prístupom a máte pokojný, uzavretý priestor na spoločné objavovanie."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ako zistím, či je aplikácia pre moje dieťa bezpečná?",
+      "a": "Skontrolujte štítok Súkromie v aplikácii, vekové hodnotenie a či je v kategórii Deti, prečítajte si najnovšie recenzie a vyskúšajte bezplatnú časť sami. Sledujte reklamy, odkazy mimo aplikácie a tlačidlá nákupu, na ktoré by dieťa dosiahlo."
+    },
+    {
+      "q": "Moje dieťa omylom niečo kúpilo v aplikácii. Čo môžem robiť?",
+      "a": "O vrátenie peňazí môžete požiadať Apple na reportaproblem.apple.com. Aby sa to neopakovalo, zapnite Žiadosť o nákup alebo zablokujte nákupy v aplikáciách v Čase pred obrazovkou."
+    },
+    {
+      "q": "Zbiera SonicSnap údaje o mojom dieťati?",
+      "a": "Žiadne osobné údaje. Nie je tu účet ani zber údajov tretími stranami; aplikácia uchováva len anonymné počty používania v zariadení."
+    },
+    {
+      "q": "Ako zabrániť, aby batoľa opustilo aplikáciu?",
+      "a": "Použite Asistovaný prístup. Zapnite ho v Nastaveniach v časti Prístupnosť, otvorte aplikáciu a trikrát stlačte bočné alebo horné tlačidlo, aby ste zariadenie uzamkli na túto aplikáciu."
+    }
+  ],
+  "cta": {
+    "heading": "Pokojný, uzavretý priestor",
+    "sub": "Bez reklám, bez účtu, bez predplatného: stiahnite si SonicSnap zadarmo a vyskúšajte ho s dieťaťom."
+  }
+}

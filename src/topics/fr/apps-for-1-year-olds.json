@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Application bébé 1 an : ce qui marche vraiment",
+    "description": "Ce qu'un enfant d'un an peut vraiment faire avec une app, de 12 à 18 mois et au-delà, ce qu'il faut chercher, et comment l'utiliser ensemble."
+  },
+  "kicker": "De 12 à 24 mois",
+  "title": "Application bébé 1 an : ce qu'un enfant d'un an peut vraiment utiliser",
+  "lede": "La plupart des apps pour jeunes enfants sont faites pour les 3 ans et plus. Un enfant d'un an ne sait pas lire, ne suit pas les règles d'un jeu et touche l'écran avec toute la main. Une bonne application pour bébé d'un an est donc plus simple qu'on ne le pense. Voici ce qui fonctionne entre 12 et 18 mois et à partir de 18 mois, et comment l'utiliser ensemble.",
+  "sections": [
+    {
+      "heading": "Ce qu'un enfant d'un an sait faire sur un écran",
+      "paragraphs": [
+        "À cet âge, la compétence, c'est la cause et l'effet : je touche, il se passe quelque chose. C'est tout ce dont une app a besoin. Tout ce qui demande à l'enfant de faire glisser, de balayer dans une direction, de suivre des règles ou de naviguer dans des menus est trop, et finit en frustration ou avec un parent qui joue à sa place.",
+        "De grandes images, une chose à la fois et une réaction immédiate : voilà ce qui marche. Les parents sur les forums disent la même chose : les apps que leur enfant d'un an aimait étaient de simples apps « je touche, j'entends »."
+      ]
+    },
+    {
+      "heading": "De 12 à 18 mois : très peu, et toujours ensemble",
+      "paragraphs": [
+        "L'Académie américaine de pédiatrie (AAP) conseille d'éviter les écrans, à part les appels vidéo, avant 18 mois. C'est à prendre au sérieux. À cet âge, un livre, une chanson ou une promenade pour voir les canards apportent plus que n'importe quelle app.",
+        "Si un écran sort quand même, lors d'un long trajet ou d'un jour de maladie, restez bref et faites-en une activité sur les genoux. Tenez votre enfant, touchez ensemble et parlez de ce que vous voyez. Voyez-le comme un imagier qui fait des sons, pas comme quelque chose qu'on lui confie seul."
+      ]
+    },
+    {
+      "heading": "À partir de 18 mois : de la qualité, et à deux",
+      "paragraphs": [
+        "Entre 18 et 24 mois, l'AAP indique que si vous voulez introduire les médias numériques, il faut choisir des contenus de qualité et les utiliser avec votre enfant. Vers cet âge, beaucoup de tout-petits commencent à montrer du doigt les choses qu'ils veulent entendre nommer, et à imiter les sons. Une bonne app peut suivre cet intérêt, avec vous à côté pour dire le mot et attendre le sien."
+      ]
+    },
+    {
+      "heading": "Ce qu'il faut chercher",
+      "paragraphs": [
+        "Une courte check-list pour un enfant d'un an :"
+      ],
+      "bullets": [
+        "Faite pour cet âge : conçue pour les 1–2 ans, pas une app 3+ avec un mode facile.",
+        "Une grande image par écran, et aucun menu à explorer.",
+        "Réponse immédiate : un toucher, il se passe quelque chose.",
+        "Des choses réelles : de vraies images et de vrais sons qu'un enfant rencontrera dans le monde.",
+        "Rien à lire, rien à gagner ni à perdre.",
+        "Pas de pub, pas de compte et pas d'achat surprise.",
+        "Une fin claire, pour qu'il soit facile de poser l'appareil."
+      ]
+    },
+    {
+      "heading": "Comment SonicSnap est conçue pour les 1–2 ans",
+      "paragraphs": [
+        "SonicSnap a été pensée pour cet âge dès le départ. Chaque écran montre une grande image. Votre enfant la touche et obtient un vrai son, une vraie vidéo et une voix claire et chaleureuse qui dit le nom. Il peut toucher à nouveau aussi souvent qu'il le veut. Pas de menus, rien à lire et pas de score.",
+        "Elle compte 137 choses du quotidien dans 10 catégories, des animaux de compagnie et animaux de la ferme aux véhicules et instruments, en 24 langues. Elle est Made for Kids, 100 % sans pub, sans compte. Téléchargez-la gratuitement : la catégorie Animaux de compagnie est gratuite pour toujours, et un paiement facultatif débloque le reste."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Existe-t-il de bonnes applications pour bébé d'un an ?",
+      "a": "Oui, si elles sont simples : une grande image, un toucher, un vrai son immédiat, et pas de pub. Utilisez-les brièvement et ensemble, comme le conseille l'AAP."
+    },
+    {
+      "q": "Quelles apps conviennent à un enfant de 18 mois ?",
+      "a": "De simples apps « je touche, j'entends » avec de vraies images et de vrais sons, faites pour les 1–2 ans, sans rien à lire et sans pub. Utilisez-les ensemble, en nommant ce que vous voyez."
+    },
+    {
+      "q": "Un enfant d'un an peut-il utiliser un iPad ?",
+      "a": "Un enfant d'un an sait toucher, ce qui suffit pour une app très simple. Il a besoin de vous à côté, et l'AAP conseille d'éviter les écrans, à part les appels vidéo, avant 18 mois."
+    },
+    {
+      "q": "SonicSnap, c'est trop tôt pour mon enfant d'un an ?",
+      "a": "Non. SonicSnap est conçue pour les 1–2 ans, avec de grandes images, une chose par écran et aucun menu. Elle est faite pour être utilisée avec un parent."
+    }
+  ],
+  "cta": {
+    "heading": "Conçue pour les 1–2 ans",
+    "sub": "Téléchargez SonicSnap gratuitement et découvrez ensemble de vrais sons et de vraies vidéos, un toucher à la fois."
+  }
+}

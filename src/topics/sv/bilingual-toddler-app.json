@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Tvåspråkiga barn: en app på 24 språk | SonicSnap",
+    "description": "En app för tvåspråkiga barn och familjer med två språk: första orden, riktiga ljud och klipp på 24 språk. Idéer för modersmål och mor- och farföräldrar."
+  },
+  "kicker": "Två språk, ett hem",
+  "title": "En app för tvåspråkiga barn i familjer som talar mer än ett språk",
+  "lede": "Kanske talar den ena föräldern spanska och den andra svenska. Kanske talar mor- och farföräldrarna polska, koreanska eller danska, och du vill att ditt barn ska förstå dem. En app för tvåspråkiga barn kan hjälpa ditt barn att höra vardagsord på familjens språk. Den viktigaste delen är ändå människorna som talar det.",
+  "sections": [
+    {
+      "heading": "Att uppfostra tvåspråkiga barn: människor först",
+      "paragraphs": [
+        "Forskningen om tvåspråkiga barn pekar åt samma håll gång på gång: små barn lär sig ett språk främst av människor, genom verkligt samtal fram och tillbaka. Inspelningar och skärmar ensamma gör lite för ett så litet barn.",
+        "Se därför alla appar som ett komplement till att prata tillsammans, inte som en lärare. Appens uppgift är att ge dig fler saker att benämna och prata om på det språk du vill hålla levande. Din röst, sånger, böcker och vardagsrutiner på det språket gör det verkliga jobbet."
+      ]
+    },
+    {
+      "heading": "Därför kan det vara svårt att hitta innehåll för småbarn på ditt språk",
+      "paragraphs": [
+        "Många föräldrar med tvåspråkiga barn märker att det mesta innehållet för småbarn finns på engelska, eller på ett fåtal stora språk. Många språkappar är dessutom gjorda för att lära engelsktalande ett andraspråk, vilket inte är vad du behöver i ett hem där minoritetsspråket är familjens språk.",
+        "Det som hjälper är innehåll där varje ord sägs på ditt språk, som huvudspråk, av en tydlig och naturlig röst."
+      ]
+    },
+    {
+      "heading": "Så hanterar SonicSnap språk",
+      "paragraphs": [
+        "SonicSnap talar 24 språk, bland annat arabiska, kinesiska, danska, nederländska, franska, tyska, grekiska, hebreiska, italienska, japanska, koreanska, polska, portugisiska, spanska, thai och turkiska. Namnen, ljuden och berättarrösten följer enhetens språk.",
+        "Det betyder att du väljer språk i iOS-inställningarna, antingen för hela enheten eller bara för SonicSnap, och appen säger varje namn på det språket. Det finns inget läge med två språk sida vid sida på skärmen samtidigt. I stället använder familjer ofta appen så här:"
+      ],
+      "bullets": [
+        "En förälder, ett språk: varje förälders iPhone eller iPad är inställd på sitt eget språk, så appen talar spanska på den ena och svenska på den andra.",
+        "Två hem: appen följer språket på enheten i varje hem.",
+        "Bara minoritetsspråket: vissa familjer har den gemensamma iPaden på modersmålet, så att all skärmtid för de små sker på det språket.",
+        "Med Family Sharing räcker ett köp av Full Version till hela familjens enheter."
+      ]
+    },
+    {
+      "heading": "Mor- och farföräldrar och modersmålet",
+      "paragraphs": [
+        "För många familjer är det verkliga målet enkelt: att barnet ska kunna prata med sina mor- och farföräldrar. När en familj slutar använda sitt modersmål hemma kan barnen tappa de ord de behöver för att prata med den äldre generationen.",
+        "En benämningslek kan bli en varm bro. Ställ in appen på mor- och farföräldrarnas språk och låt ditt barn trycka på hunden, kon eller brandbilen medan en farförälder eller morförälder säger namnet också, vid bordet eller i ett videosamtal. Mormor säger ordet, ditt barn trycker och hör det igen, och ni får något att skratta åt tillsammans. Det ger ett kort samtal något att göra för ett barn som ännu inte kan föra ett samtal."
+      ]
+    },
+    {
+      "heading": "Tips för ett tvåspråkigt hem",
+      "paragraphs": [
+        "Några små vanor betyder mer än någon app:"
+      ],
+      "bullets": [
+        "Tala det språk du känner dig mest hemma i, så att orden kommer med värme.",
+        "Läs och sjung på minoritetsspråket varje dag, även bara några minuter.",
+        "Sätt ord på saker under rutinerna: badet, måltiderna, påklädningen.",
+        "Att blanda två språk är en normal del av att växa upp tvåspråkig, så oroa dig inte för det.",
+        "Om du är orolig för ditt barns språkutveckling, prata med BVC eller din läkare, och berätta vilka språk ditt barn hör."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Hur lär jag mitt barn två språk?",
+      "a": "Mest genom att tala båda med barnet, ofta och med värme. Många familjer använder en förälder, ett språk, eller ett språk hemma och ett annat utanför. Böcker, sånger och en app på minoritetsspråket kan komplettera, men människor är den viktigaste källan."
+    },
+    {
+      "q": "Kan jag byta språk i SonicSnap?",
+      "a": "Ja. SonicSnap följer enhetens språk, så byt språk i iOS-inställningarna, för hela enheten eller bara för appen, så byter namnen och berättarrösten till det språket. Appen stöder 24 språk."
+    },
+    {
+      "q": "Kan ett litet barn lära sig ett språk av en app?",
+      "a": "Inte på egen hand. Små barn lär sig språk främst av människor. En app kan ge er bilder och ord att prata om tillsammans, och det är så SonicSnap är tänkt att användas."
+    },
+    {
+      "q": "Talar tvåspråkiga barn senare?",
+      "a": "Forskningen tyder på att det att växa upp med två språk inte i sig orsakar försenat tal, även om tvåspråkiga barn ofta blandar språken i början. Om du är orolig, prata med BVC eller din läkare."
+    }
+  ],
+  "cta": {
+    "heading": "Deras ord, på ditt språk",
+    "sub": "Gratis att hämta, på 24 språk, med Husdjur gratis för alltid."
+  }
+}

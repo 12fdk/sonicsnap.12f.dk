@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Tosproget barn: en app til småbørn på 24 sprog | SonicSnap",
+    "description": "En app til det tosprogede barn og familier med to sprog: første ord, rigtige lyde og klip på 24 sprog. Idéer til modersmålet og til bedsteforældrene."
+  },
+  "kicker": "To sprog, ét hjem",
+  "title": "Tosproget barn: en app til familier, der taler mere end ét sprog",
+  "lede": "Måske taler den ene forælder spansk og den anden dansk. Måske taler bedsteforældrene polsk, tyrkisk eller arabisk, og du vil gerne have, at dit barn kan forstå dem. En tosproget app til småbørn kan hjælpe dit barn med at høre hverdagsord på familiens sprog. Det vigtigste er dog de mennesker, der taler sproget.",
+  "sections": [
+    {
+      "heading": "Et tosproget barn: mennesker først",
+      "paragraphs": [
+        "Forskningen i tosprogede børn peger i samme retning igen og igen: Små børn lærer et sprog primært af mennesker, gennem rigtig snak frem og tilbage. Optagelser og skærme alene gør ikke meget for et barn i den alder.",
+        "Så tænk på enhver app som en ledsager til at snakke sammen, ikke som en lærer. Dens opgave er at give jer flere ting at sætte navn på og snakke om på det sprog, I gerne vil holde i live. Din stemme, sange, bøger og hverdagens rutiner på det sprog gør det egentlige arbejde."
+      ]
+    },
+    {
+      "heading": "Hvorfor det kan være svært at finde indhold til småbørn på dit sprog",
+      "paragraphs": [
+        "Mange forældre til tosprogede børn lægger mærke til, at det meste indhold til småbørn er på engelsk eller på en håndfuld store sprog. Mange sprog-apps er også lavet til at lære engelsktalende et andet sprog, og det er ikke det, du har brug for i et hjem, hvor minoritetssproget er familiens sprog.",
+        "Det, der hjælper, er indhold, hvor hvert ord bliver sagt på dit sprog, som hovedsprog, af en klar, naturlig stemme."
+      ]
+    },
+    {
+      "heading": "Sådan håndterer SonicSnap sprog",
+      "paragraphs": [
+        "SonicSnap taler 24 sprog, bl.a. arabisk, kinesisk, dansk, nederlandsk, fransk, tysk, græsk, hebraisk, italiensk, japansk, koreansk, polsk, portugisisk, spansk, thailandsk og tyrkisk. Navne, lyde og tale følger enhedens sprog.",
+        "Det betyder, at du vælger sproget i iOS-indstillingerne, enten for hele enheden eller kun for SonicSnap, og så siger appen hvert navn på det sprog. Der er ingen tilstand med to sprog på skærmen på én gang. I stedet bruger familier den tit sådan her:"
+      ],
+      "bullets": [
+        "Én forælder, ét sprog: Hver forælders iPhone eller iPad er sat til deres eget sprog, så appen taler spansk på den ene og dansk på den anden.",
+        "To hjem: Appen følger enhedens sprog i hvert hjem.",
+        "Kun minoritetssproget: Nogle familier holder den fælles iPad på modersmålet, så al skærmtid for det lille barn foregår på det sprog.",
+        "Med Family Sharing dækker ét køb af den fulde udgave hele familiens enheder."
+      ]
+    },
+    {
+      "heading": "Bedsteforældre og modersmålet",
+      "paragraphs": [
+        "For mange familier er det egentlige mål enkelt: at barnet kan tale med sine bedsteforældre. Når en familie holder op med at bruge sit modersmål derhjemme, kan børn miste de ord, de skal bruge for at tale med den ældre generation.",
+        "En navneleg kan være en varm bro. Sæt appen til bedsteforældrenes sprog, og lad dit barn trykke på hunden, koen eller brandbilen, mens en bedsteforælder også siger navnet, ved bordet eller i et videoopkald. Mormor siger ordet, dit barn trykker og hører det igen, og I har noget at grine af sammen. Det giver et kort opkald noget at lave for et barn, der endnu ikke kan føre en samtale."
+      ]
+    },
+    {
+      "heading": "Tips til et tosproget hjem",
+      "paragraphs": [
+        "Et par små vaner betyder mere end nogen app:"
+      ],
+      "bullets": [
+        "Tal det sprog, du føler dig mest hjemme i, så ordene kommer med varme.",
+        "Læs og syng på minoritetssproget hver dag, også selvom det kun er et par minutter.",
+        "Sæt ord på ting i hverdagens rutiner: badet, måltiderne, påklædningen.",
+        "At blande to sprog er en helt normal del af at vokse op tosproget, så det skal du ikke bekymre dig om.",
+        "Hvis du er bekymret for dit barns sprog, så tal med din læge eller sundhedsplejersken, og fortæl, hvilke sprog dit barn hører."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Hvordan lærer jeg mit lille barn to sprog?",
+      "a": "Mest ved at tale begge sprog med barnet, ofte og varmt. Mange familier bruger én forælder, ét sprog, eller ét sprog derhjemme og et andet ude. Bøger, sange og en app på minoritetssproget kan supplere, men mennesker er den vigtigste kilde."
+    },
+    {
+      "q": "Kan jeg skifte sprog i SonicSnap?",
+      "a": "Ja. SonicSnap følger enhedens sprog, så skift sproget i iOS-indstillingerne, for hele enheden eller kun for appen, og navne og tale skifter til det sprog. Appen understøtter 24 sprog."
+    },
+    {
+      "q": "Kan et lille barn lære et sprog af en app?",
+      "a": "Ikke alene. Små børn lærer primært sprog af mennesker. En app kan give jer billeder og ord at snakke om sammen, og det er sådan, SonicSnap er tænkt til at blive brugt."
+    },
+    {
+      "q": "Begynder et tosproget barn at tale senere?",
+      "a": "Forskningen tyder på, at det at vokse op med to sprog ikke i sig selv giver forsinket sprogudvikling, selvom tosprogede børn ofte blander sprogene i starten. Hvis du er bekymret, så tal med din læge eller sundhedsplejersken."
+    }
+  ],
+  "cta": {
+    "heading": "Deres ord, på jeres sprog",
+    "sub": "Gratis at hente, på 24 sprog, og kæledyr er gratis for altid."
+  }
+}

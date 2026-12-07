@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Biztonságos appok kisgyerekeknek: ellenőrzőlista",
+    "description": "Biztonságos appok kisgyerekeknek: adatvédelem, reklám és meglepetésdíjak nélkül. Plusz a vásárlási engedély és az Irányított hozzáférés beállítása."
+  },
+  "kicker": "Biztonsági ellenőrzőlista",
+  "title": "Biztonságos appok kisgyerekeknek: ellenőrzőlista és a segítő iPhone-beállítások",
+  "lede": "Odaadni a telefonodat egy egyévesnek a bizalom apró gesztusa. Tudni szeretnéd, hogy nem téved reklámokba, nem nyit meg weboldalt, nem oszt meg adatot, és nem vásárol semmit véletlenül. Íme, mire figyelj a biztonságos appoknál kisgyerekeknek, és mely iPhone- vagy iPad-beállítások adnak egy második védelmi réteget.",
+  "sections": [
+    {
+      "heading": "Mit jelent a „biztonságos” 1–2 éves korban",
+      "paragraphs": [
+        "Egy kisgyereknél a biztonság főleg arról szól, hová vezethet egy érintés. Ebben a korban a gyerek mindent megnyom, ezért biztonságos az az app, ahol minden érintés az appon belül marad, és semmi sem kerül pénzbe nélküled."
+      ],
+      "bullets": [
+        "Nincs reklám, így semmi sem viszi a gyerekedet egy áruházba vagy másik appba.",
+        "Nincsenek kivezető linkek a webre vagy a közösségi médiába.",
+        "Nincs fiók, csevegés vagy kapcsolat idegenekkel.",
+        "Nem gyűjt adatot a gyerekedről, és nincs őt követő nyomkövetés.",
+        "Nincsenek meglepetésdíjak: a vásárlások egy felnőtteknek szóló ellenőrzés mögött vannak."
+      ]
+    },
+    {
+      "heading": "Olvasd el az adatvédelmi címkét",
+      "paragraphs": [
+        "Minden App Store-oldalon van egy adatvédelmi rész. Megmutatja, milyen adatokat gyűjt az app, és használja-e bármelyiket arra, hogy más appokban és weboldalakon kövessen. Egy kisgyerekes appnál a kevesebb a jobb. Nézd meg a Gyerekek kategóriát és a korhatár-besorolást is, és olvass el néhány friss értékelést; a szülők gyorsan szóvá teszik a reklámokat és a váratlan terheléseket."
+      ]
+    },
+    {
+      "heading": "Állítsd meg a meglepetésvásárlásokat iPhone-on és iPaden",
+      "paragraphs": [
+        "Az Apple közösségi fórumai tele vannak szülőkkel, akik visszatérítést kérnek, mert a gyerekük vásárolt valamit. Az Apple-nek vannak beépített eszközei, amelyek ezt megelőzik. A menük nevei az iOS-verziók között változtak, így ha valamit nem találsz, keress rá a Beállításokban."
+      ],
+      "bullets": [
+        "Vásárlási engedély kérése (Ask to Buy): ha a gyerekednek saját Apple-fiókja van a Családi megosztás csoportodban, kapcsold be a Beállításokban a Család részben. Ezután a vásárlásaihoz, az appon belüliekhez is, a te jóváhagyásod kell.",
+        "Tiltsd le az appon belüli vásárlásokat: a Képernyőidőben állítsd az appon belüli vásárlásokat Nem engedélyezett állapotra (újabb verziókban Letiltva). iOS 26-on ez a Tartalmi és adatvédelmi korlátozások, majd az iTunes és App Store vásárlások alatt van. Újabb verziókban az Appok és weboldalak, majd az App Store alatt keresd.",
+        "Jelszó mindig: ugyanitt beállíthatod, hogy az eszköz minden vásárlásnál jelszót kérjen.",
+        "Állíts be egy Képernyőidő-kódot, amit a gyereked nem ismer, hogy a beállítások úgy maradjanak, ahogy hagytad."
+      ]
+    },
+    {
+      "heading": "Irányított hozzáférés: zárold a képernyőt egy appra",
+      "paragraphs": [
+        "Az Irányított hozzáférés egy kevéssé ismert iPhone- és iPad-funkció, amely az eszközt egyetlen appban tartja. Kapcsold be a Beállítások, Kisegítő lehetőségek, Irányított hozzáférés menüben, és állíts be egy kódot. Aztán nyisd meg az appot, és nyomd meg háromszor az oldalsó gombot (iPaden a felső gombot, régebbi eszközökön a Kezdőlap gombot) az indításhoz.",
+        "Amíg be van kapcsolva, egy húzás vagy gombnyomás sem viszi ki a gyerekedet az appból. Időkorlátot is beállíthatsz a munkamenetre. A befejezéshez nyomd meg újra háromszor a gombot, és add meg a kódot. Egy kisgyereknél ez a legegyszerűbb módja annak, hogy abban az appban maradjon, amit kapott."
+      ]
+    },
+    {
+      "heading": "Hogyan épül erre a SonicSnap",
+      "paragraphs": [
+        "A SonicSnap az App Store-ban Made for Kids, és 1–2 éveseknek készült. 100% reklámmentes, fiók és harmadik féltől származó adatgyűjtés nélkül. Semmit sem gyűjt, ami a gyerekedet azonosítaná; csak névtelen használati számokat tárol az eszközön.",
+        "Nincs előfizetés. Az app ingyen letölthető, és az egyetlen, nem kötelező vásárlást, a Teljes verziót egy egyszerű, csak felnőtteknek szóló ellenőrzés védi. Benne képernyőnként egy nagy kép van, menük nélkül: a gyereked megnyomja, valódi hangot hall, valódi klipet lát, és hallja a nevet. Párosítsd az Irányított hozzáféréssel, és máris van egy nyugodt, zárt tér, amit együtt fedezhettek fel."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Honnan tudom, hogy egy app biztonságos-e a kisgyerekemnek?",
+      "a": "Nézd meg az adatvédelmi címkét, a korhatár-besorolást, és hogy a Gyerekek kategóriában van-e, olvass el friss értékeléseket, és próbáld ki magad az ingyenes részt. Figyelj a reklámokra, az appból kivezető linkekre és azokra a vásárlás gombokra, amelyeket egy gyerek elérhet."
+    },
+    {
+      "q": "A gyerekem véletlenül vásárolt valamit egy appban. Mit tehetek?",
+      "a": "Visszatérítést kérhetsz az Apple-től a reportaproblem.apple.com oldalon. Hogy legközelebb ne forduljon elő, kapcsold be a vásárlási engedély kérését, vagy tiltsd le az appon belüli vásárlásokat a Képernyőidőben."
+    },
+    {
+      "q": "Gyűjt adatot a SonicSnap a gyerekemről?",
+      "a": "Személyes adatot nem. Nincs fiók és nincs harmadik féltől származó adatgyűjtés; az app csak névtelen használati számokat tárol az eszközön."
+    },
+    {
+      "q": "Hogyan tartsam a kicsit az appban?",
+      "a": "Használd az Irányított hozzáférést. Kapcsold be a Beállításokban a Kisegítő lehetőségek alatt, nyisd meg az appot, és nyomd meg háromszor az oldalsó vagy felső gombot, hogy az eszközt arra az appra zárold."
+    }
+  ],
+  "cta": {
+    "heading": "Nyugodt, zárt tér",
+    "sub": "Reklám, fiók és előfizetés nélkül: töltsd le ingyen a SonicSnapet, és próbáljátok ki együtt."
+  }
+}

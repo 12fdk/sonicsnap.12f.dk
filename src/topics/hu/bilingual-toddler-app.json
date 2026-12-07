@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Kétnyelvű gyerek nevelése: app 24 nyelven | SonicSnap",
+    "description": "App kétnyelvű családoknak: első szavak, valódi hangok és klipek 24 nyelven. Ötletek a kétnyelvű gyerek neveléséhez, az örökölt nyelvhez és a nagyszülőkhöz."
+  },
+  "kicker": "Két nyelv, egy otthon",
+  "title": "Kétnyelvű gyerek nevelése: app családoknak, akik több nyelven beszélnek",
+  "lede": "Lehet, hogy az egyik szülő magyarul beszél, a másik angolul. Lehet, hogy a nagyszülők lengyelül, koreaiul vagy dánul beszélnek, és szeretnéd, ha a gyereked megértené őket. Egy kétnyelvű kisgyerekeknek szóló app segíthet, hogy a gyereked a család nyelvén hallja a hétköznapi szavakat. A legfontosabb azonban azok az emberek, akik ezt a nyelvet beszélik.",
+  "sections": [
+    {
+      "heading": "Kétnyelvű gyerek nevelése: az emberek az elsők",
+      "paragraphs": [
+        "A kétnyelvű gyerekekről szóló kutatások újra meg újra ugyanabba az irányba mutatnak: a kisgyerekek a nyelvet főleg emberektől tanulják, valódi, oda-vissza beszélgetésben. A felvételek és a képernyők magukban keveset adnak egy ilyen kicsi gyereknek.",
+        "Ezért bármelyik appra úgy gondolj, mint a közös beszélgetés kísérőjére, nem tanárra. Az a dolga, hogy több dolgot adjon, amit megnevezhettek és megbeszélhettek azon a nyelven, amelyet életben szeretnél tartani. Az igazi munkát a hangod, a dalok, a könyvek és a mindennapi szokások végzik azon a nyelven."
+      ]
+    },
+    {
+      "heading": "Miért nehéz kisgyerekeknek szóló tartalmat találni a saját nyelveden",
+      "paragraphs": [
+        "Sok kétnyelvű gyereket nevelő szülő észreveszi, hogy a kisgyerekeknek szóló tartalmak többsége angolul vagy néhány nagy nyelv egyikén van. Sok nyelvtanuló app ráadásul arra készült, hogy angolul beszélőknek tanítson egy második nyelvet, és nem erre van szükség egy olyan otthonban, ahol a kisebbségi nyelv a család nyelve.",
+        "Az segít, ha minden szó a te nyelveden hangzik el, fő nyelvként, tiszta, természetes hangon."
+      ]
+    },
+    {
+      "heading": "Hogyan kezeli a SonicSnap a nyelveket",
+      "paragraphs": [
+        "A SonicSnap 24 nyelven beszél, köztük arabul, kínaiul, dánul, hollandul, franciául, németül, görögül, héberül, olaszul, japánul, koreaiul, lengyelül, portugálul, spanyolul, thaiul és törökül. A nevek, a hangok és a narráció az eszköz nyelvét követik.",
+        "Ez azt jelenti, hogy a nyelvet az iOS beállításaiban választod ki, az egész eszközre vagy csak a SonicSnapre, és az app minden nevet azon a nyelven mond ki. Nincs olyan mód, amely egyszerre két nyelvet mutatna a képernyőn. A családok ehelyett gyakran így használják:"
+      ],
+      "bullets": [
+        "Egy szülő, egy nyelv: mindkét szülő iPhone-ja vagy iPadje a saját nyelvére van állítva, így az app az egyiken magyarul, a másikon angolul beszél.",
+        "Két otthon: az app minden otthonban az ottani eszköz nyelvét követi.",
+        "Csak a kisebbségi nyelv: egyes családok a közös iPadet az örökölt nyelven tartják, így a kicsi minden képernyőideje azon a nyelven telik.",
+        "A Családi megosztással a Teljes verzió egyetlen megvásárlása az egész család eszközeire érvényes."
+      ]
+    },
+    {
+      "heading": "Nagyszülők és az örökölt nyelv",
+      "paragraphs": [
+        "Sok családnak a valódi cél egyszerű: hogy a gyerek beszélgetni tudjon a nagyszüleivel. Ha egy család otthon már nem használja az örökölt nyelvét, a gyerekek elveszíthetik azokat a szavakat, amelyekre az idősebb generációval való beszélgetéshez szükségük van.",
+        "Egy megnevezős játék meleg híd lehet. Állítsd az appot a nagyszülők nyelvére, és hagyd, hogy a kicsi megnyomja a kutyát, a tehenet vagy a tűzoltóautót, miközben a nagyszülő is kimondja a nevét, az asztalnál vagy videóhívásban. A nagymama kimondja a szót, a gyereked megnyomja és újra hallja, és van min együtt nevetni. Így egy rövid hívásban is van mit csinálnia egy gyereknek, aki még nem tud beszélgetni."
+      ]
+    },
+    {
+      "heading": "Tippek kétnyelvű otthonhoz",
+      "paragraphs": [
+        "Néhány apró szokás többet számít bármelyik appnál:"
+      ],
+      "bullets": [
+        "Azon a nyelven beszélj, amelyiken a legotthonosabban érzed magad, hogy a szavak melegséggel érkezzenek.",
+        "Olvass és énekelj a kisebbségi nyelven minden nap, akár csak néhány percig.",
+        "Nevezd meg a dolgokat a napi rutinok közben: fürdés, étkezés, öltözködés.",
+        "A két nyelv keverése a kétnyelvű felnövés természetes része, ezért ne aggódj miatta.",
+        "Ha aggódsz a gyereked beszédfejlődése miatt, beszélj a védőnővel vagy a gyermekorvossal, és mondd el, milyen nyelveket hall a gyereked."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Hogyan tanítsam a kisgyerekemet két nyelvre?",
+      "a": "Főleg úgy, hogy mindkettőn beszélsz vele, gyakran és szeretettel. Sok család az egy szülő, egy nyelv módszert követi, vagy otthon az egyik, házon kívül a másik nyelvet használja. Könyvek, dalok és egy app a kisebbségi nyelven kiegészíthetik ezt, de a fő forrás az ember."
+    },
+    {
+      "q": "Át lehet állítani a nyelvet a SonicSnapben?",
+      "a": "Igen. A SonicSnap az eszköz nyelvét követi, ezért állítsd át a nyelvet az iOS beállításaiban, az egész eszközre vagy csak az appra, és a nevek és a narráció átváltanak arra a nyelvre. 24 nyelvet támogat."
+    },
+    {
+      "q": "Megtanulhat egy kisgyerek egy nyelvet egy appból?",
+      "a": "Magától nem. A kisgyerekek főleg emberektől tanulják a nyelvet. Egy app képeket és szavakat adhat, amelyekről együtt beszélgethettek, és a SonicSnapet pontosan erre tervezték."
+    },
+    {
+      "q": "Később kezd beszélni egy kétnyelvű gyerek?",
+      "a": "A kutatások szerint a két nyelvvel való felnövés önmagában nem okoz megkésett beszédfejlődést, bár a kétnyelvű gyerekek eleinte gyakran keverik a nyelveket. Ha aggódsz, beszélj a védőnővel vagy a gyermekorvossal."
+    }
+  ],
+  "cta": {
+    "heading": "Az ő szavaik, a ti nyelveteken",
+    "sub": "Ingyen letölthető, 24 nyelven, a Háziállatok örökre ingyenesek."
+  }
+}

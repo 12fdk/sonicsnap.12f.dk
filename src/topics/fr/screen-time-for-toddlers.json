@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "title": "Écrans avant 3 ans : ce que disent les recommandations",
+    "description": "Temps d'écran bébé : ce que recommandent l'AAP, l'OMS et le carnet de santé, en mots simples, et comment garder l'écran court et partagé."
+  },
+  "kicker": "Un guide honnête",
+  "title": "Écrans avant 3 ans : ce que disent les recommandations, et quoi en faire",
+  "lede": "Peu de questions de parents s'accompagnent d'autant de culpabilité que le temps d'écran de bébé. Les recommandations sont claires : très peu, et les personnes avant les écrans. Mais la vraie vie, ce sont aussi les longs trajets, les jours de maladie et le dîner à préparer. Voici ce que disent les experts, en mots simples, et comment faire du temps d'écran que vous utilisez quand même le meilleur possible.",
+  "sections": [
+    {
+      "heading": "Ce que recommandent l'AAP, l'OMS et le carnet de santé",
+      "paragraphs": [
+        "L'Académie américaine de pédiatrie (AAP) conseille d'éviter les écrans, à part les appels vidéo, avant 18 mois. Entre 18 et 24 mois, si les parents veulent introduire les médias numériques, l'AAP recommande de choisir des programmes de qualité et de les regarder avec l'enfant, car c'est ainsi que les tout-petits apprennent le mieux. Sa déclaration de principe plus récente, de 2026, insiste davantage sur la qualité des contenus, leur conception et les relations autour des écrans, et rappelle que les jeunes enfants apprennent surtout des personnes.",
+        "L'Organisation mondiale de la santé (OMS) va plus loin. Ses lignes directrices pour les moins de 5 ans indiquent que le temps d'écran n'est pas recommandé avant 1 an, et que le temps d'écran sédentaire n'est pas recommandé à 1 an. À 2 ans, il ne devrait pas dépasser 1 heure par jour ; moins, c'est mieux. En France, le carnet de santé de l'enfant est encore plus strict : depuis 2025, il recommande pas d'écran avant 3 ans."
+      ]
+    },
+    {
+      "heading": "Pourquoi les tout-petits sont différents",
+      "paragraphs": [
+        "Les tout-petits apprennent des personnes : les visages, les voix, les échanges, le toucher et le mouvement. La recherche montre que les jeunes enfants ont du mal à transposer dans la vraie vie ce qu'ils voient sur un écran, et qu'ils apprennent beaucoup plus quand un adulte en parle avec eux.",
+        "C'est le cœur des recommandations. Un écran n'est pas un poison, mais à cet âge il prend du temps sur ce qui compte le plus : le jeu, la lecture, la conversation et le sommeil."
+      ]
+    },
+    {
+      "heading": "Quand vous utilisez un écran : court, ensemble, réel",
+      "paragraphs": [
+        "Si vous choisissez d'utiliser un écran avec votre tout-petit, ces habitudes le rapprochent de ce que décrivent les recommandations :"
+      ],
+      "bullets": [
+        "Court : quelques minutes, avec une fin claire. Rangez l'appareil quand c'est fini.",
+        "Ensemble : asseyez-vous avec votre enfant, montrez, nommez les choses et attendez sa réaction.",
+        "Réel : choisissez de vraies images, de vrais sons et de vraies choses que votre enfant rencontrera dans le monde.",
+        "Calme : pas de pub, pas d'enchaînement de vidéos, rien de bruyant ni de rapide.",
+        "Relié : après l'écran, cherchez la vraie chose. Le chat à l'écran, puis le chat sur le canapé.",
+        "Zones sans écran : gardez les repas, le coucher et les moments de jeu sans écran, pour les parents aussi."
+      ]
+    },
+    {
+      "heading": "La place de SonicSnap",
+      "paragraphs": [
+        "SonicSnap a été créée exactement pour ce genre de moment court et partagé. Une grande image par écran et aucun menu. Votre enfant touche, un vrai son se joue, une vraie vidéo s'affiche, et une voix claire dit le nom. Vous le dites aussi, et il essaie à son tour. Elle est 100 % sans pub, sans fil de vidéos et sans compte.",
+        "Nous ne prétendons pas qu'elle apprend à parler à votre enfant, et elle ne remplace pas la conversation, la lecture et le jeu. C'est une option plus calme pour les moments où vous prenez quand même un écran, conçue pour être utilisée avec vous."
+      ]
+    },
+    {
+      "heading": "Soyez indulgent avec vous-même",
+      "paragraphs": [
+        "La plupart des parents utilisent un écran de temps en temps. Les recommandations sont un cap à viser, pas un examen à réussir ou à rater. Si vous restez bref, restez proche et parlez de ce que vous voyez, vous faites déjà ce qui compte. Et si le langage ou le développement de votre enfant vous inquiète, parlez-en à votre médecin ou à votre pédiatre."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Combien de temps d'écran pour un bébé d'un an ?",
+      "a": "L'AAP conseille d'éviter les écrans, à part les appels vidéo, avant 18 mois, et l'OMS ne recommande pas de temps d'écran sédentaire à 1 an. Si vous utilisez un écran, restez bref et faites-le ensemble."
+    },
+    {
+      "q": "Pourquoi éviter les écrans avant 2 ans, et avant 3 ans en France ?",
+      "a": "Les tout-petits apprennent mieux des personnes, du jeu et de la conversation, et les écrans prennent du temps sur tout cela. Les jeunes enfants ont aussi du mal à apprendre d'un écran sans un adulte à côté qui en parle avec eux."
+    },
+    {
+      "q": "Un appel vidéo avec les grands-parents, c'est du temps d'écran ?",
+      "a": "L'AAP fait une exception pour les appels vidéo, parce que c'est une vraie conversation en direct avec une personne qui répond."
+    },
+    {
+      "q": "Quel est le meilleur temps d'écran pour un enfant d'un an ?",
+      "a": "Court, partagé et réel : de vraies images et de vrais sons, sans pub, avec vous à côté pour nommer les choses. Puis rangez l'écran et allez chercher la vraie chose."
+    }
+  ],
+  "cta": {
+    "heading": "Court, partagé, calme",
+    "sub": "Si vous utilisez un écran, SonicSnap vous en offre un calme et sans pub, à partager avec votre tout-petit."
+  }
+}

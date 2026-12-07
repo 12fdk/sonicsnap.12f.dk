@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Dvojjazyčné dieťa: aplikácia v 24 jazykoch | SonicSnap",
+    "description": "Aplikácia pre dvojjazyčné dieťa a rodiny s dvoma jazykmi: prvé slová, skutočné zvuky a klipy v 24 jazykoch. Nápady pre rodný jazyk a starých rodičov."
+  },
+  "kicker": "Dva jazyky, jeden domov",
+  "title": "Dvojjazyčné dieťa: aplikácia pre rodiny, ktoré hovoria viac ako jedným jazykom",
+  "lede": "Možno jeden rodič hovorí po slovensky a druhý po anglicky. Možno starí rodičia hovoria po poľsky, kórejsky alebo dánsky a vy chcete, aby im vaše dieťa rozumelo. Aplikácia pre dvojjazyčné dieťa môže pomôcť, aby počulo každodenné slová v jazyku rodiny. Najdôležitejší sú však ľudia, ktorí tým jazykom hovoria.",
+  "sections": [
+    {
+      "heading": "Výchova dvojjazyčného dieťaťa: ľudia sú na prvom mieste",
+      "paragraphs": [
+        "Výskumy dvojjazyčných detí ukazujú stále rovnakým smerom: malé deti sa jazyk učia hlavne od ľudí, cez skutočný rozhovor tam a späť. Nahrávky a obrazovky samy osebe dieťaťu v tomto veku dajú len málo.",
+        "Každú aplikáciu preto berte ako spoločníka k rozhovoru, nie ako učiteľa. Jej úlohou je dať vám viac vecí na pomenúvanie a rozhovor v jazyku, ktorý chcete udržať živý. Skutočnú prácu robí váš hlas, pesničky, knižky a každodenné rituály v tom jazyku."
+      ]
+    },
+    {
+      "heading": "Prečo je ťažké nájsť obsah pre batoľatá vo vašom jazyku",
+      "paragraphs": [
+        "Mnohí rodičia dvojjazyčných detí si všimnú, že väčšina obsahu pre batoľatá je v angličtine alebo v niekoľkých veľkých jazykoch. Aj keď hľadáte angličtinu pre najmenších, nájdete hlavne aplikácie, ktoré učia druhý jazyk deti hovoriace po anglicky, a to nie je to, čo potrebujete v domácnosti, kde je menšinový jazyk jazykom rodiny.",
+        "Pomáha obsah, v ktorom je každé slovo vyslovené vo vašom jazyku, ako hlavnom jazyku, jasným a prirodzeným hlasom."
+      ]
+    },
+    {
+      "heading": "Ako SonicSnap pracuje s jazykmi",
+      "paragraphs": [
+        "SonicSnap hovorí 24 jazykmi, okrem iného arabsky, čínsky, dánsky, holandsky, francúzsky, nemecky, grécky, hebrejsky, taliansky, japonsky, kórejsky, poľsky, portugalsky, španielsky, thajsky a turecky. Názvy, zvuky a hovorený hlas sa riadia jazykom zariadenia.",
+        "To znamená, že jazyk vyberiete v nastaveniach iOS, buď pre celé zariadenie, alebo len pre SonicSnap, a aplikácia povie každý názov v tom jazyku. Nie je tu režim s dvoma jazykmi na obrazovke naraz. Rodiny ju preto často používajú takto:"
+      ],
+      "bullets": [
+        "Jeden rodič, jeden jazyk: iPhone alebo iPad každého rodiča je nastavený na jeho jazyk, takže aplikácia na jednom hovorí po slovensky a na druhom po anglicky.",
+        "Dve domácnosti: aplikácia sa v každej domácnosti riadi jazykom zariadenia.",
+        "Len menšinový jazyk: niektoré rodiny majú spoločný iPad nastavený na rodný jazyk rodiny, takže všetok čas pred obrazovkou prebieha v tom jazyku.",
+        "Vďaka Zdieľaniu v rodine pokryje jeden nákup Plnej verzie zariadenia celej rodiny."
+      ]
+    },
+    {
+      "heading": "Starí rodičia a rodný jazyk",
+      "paragraphs": [
+        "Pre mnohé rodiny je skutočný cieľ jednoduchý: aby sa dieťa dohovorilo so starými rodičmi. Keď rodina prestane doma používať svoj rodný jazyk, deti môžu stratiť slová, ktoré potrebujú na rozhovor so staršou generáciou.",
+        "Hra na pomenúvanie môže byť vrúcnym mostom. Nastavte aplikáciu na jazyk starých rodičov a nechajte batoľa klepnúť na psa, kravu alebo hasičské auto, kým to pomenuje aj starý rodič, pri stole alebo cez videohovor. Babka povie slovo, dieťa klepne a počuje ho znova a je sa na čom spolu zasmiať. Krátky hovor tak má náplň aj pre dieťa, ktoré ešte nezvládne rozhovor."
+      ]
+    },
+    {
+      "heading": "Tipy pre dvojjazyčnú domácnosť",
+      "paragraphs": [
+        "Pár malých zvykov znamená viac ako akákoľvek aplikácia:"
+      ],
+      "bullets": [
+        "Hovorte jazykom, v ktorom sa cítite najviac doma, aby slová prichádzali s láskou.",
+        "Čítajte a spievajte v menšinovom jazyku každý deň, hoci len pár minút.",
+        "Pomenúvajte veci počas každodenných rituálov: kúpanie, jedlo, obliekanie.",
+        "Miešanie dvoch jazykov je normálnou súčasťou dvojjazyčného vývinu, takže sa netrápte.",
+        "Ak sa obávate o reč svojho dieťaťa, porozprávajte sa s detským lekárom a povedzte mu, aké jazyky dieťa počuje."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ako naučiť batoľa dva jazyky?",
+      "a": "Hlavne tak, že s ním hovoríte oboma, často a s láskou. Mnohé rodiny používajú princíp jeden rodič, jeden jazyk alebo jeden jazyk doma a iný vonku. Knižky, pesničky a aplikácia v menšinovom jazyku to môžu doplniť, ale hlavným zdrojom sú ľudia."
+    },
+    {
+      "q": "Dá sa v SonicSnap zmeniť jazyk?",
+      "a": "Áno. SonicSnap sa riadi jazykom zariadenia, takže zmeňte jazyk v nastaveniach iOS, pre celé zariadenie alebo len pre aplikáciu, a názvy aj hovorený hlas sa prepnú do tohto jazyka. Podporuje 24 jazykov."
+    },
+    {
+      "q": "Môže sa batoľa naučiť jazyk z aplikácie?",
+      "a": "Samo nie. Malé deti sa jazyk učia hlavne od ľudí. Aplikácia vám môže dať obrázky a slová, o ktorých sa spolu rozprávate, a presne tak je SonicSnap navrhnutý."
+    },
+    {
+      "q": "Začne dvojjazyčné dieťa hovoriť neskôr?",
+      "a": "Výskumy naznačujú, že vyrastanie s dvoma jazykmi samo osebe nespôsobuje oneskorený vývoj reči, hoci dvojjazyčné deti spočiatku jazyky často miešajú. Ak máte obavy, porozprávajte sa s detským lekárom."
+    }
+  ],
+  "cta": {
+    "heading": "Ich slová, vo vašom jazyku",
+    "sub": "Stiahnutie zadarmo, v 24 jazykoch, s Domácimi zvieratami zadarmo navždy."
+  }
+}

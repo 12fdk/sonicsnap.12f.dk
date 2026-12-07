@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Aplikacije za djecu bez pretplate: platite jednom",
+    "description": "Dosta vam je obnavljanja za aplikaciju koju će dijete prerasti? Kako pronaći aplikacije bez pretplate i što je besplatno, a što uz jednokratnu kupnju."
+  },
+  "kicker": "Platite jednom, gotovo",
+  "title": "Aplikacije za djecu bez pretplate: što zapravo znači platiti jednom",
+  "lede": "Mališan brzo ide dalje. Aplikacija koja oduševljava dijete od 15 mjeseci može do drugog rođendana već biti zaboravljena, a mjesečna naknada teče i dalje. Zato sve više roditelja traži aplikacije za djecu bez pretplate: besplatno za isprobavanje, a ako želite više, jedna uplata i bez obnavljanja.",
+  "sections": [
+    {
+      "heading": "Zašto su roditelji umorni od pretplata",
+      "paragraphs": [
+        "Mnoge aplikacije za mališane danas stoje nekoliko eura tjedno ili mjesečnu naknadu, a to se zbraja. Roditelji u recenzijama pišu da je aplikacija „malo skupa za aplikaciju za bebe“, da je besplatni dio završio za nekoliko minuta ili da su platili i kasnije ponovno naišli na zaključan sadržaj.",
+        "Na pretplatu treba i misliti. Tiho se obnavlja, možda je treba otkazati prije kraja probnog razdoblja, a neke se ne mogu dijeliti s ostatkom obitelji. Za aplikaciju koju dijete koristi otprilike godinu dana, to je mnogo brige."
+      ]
+    },
+    {
+      "heading": "Besplatno, jednokratno, pretplata: tri modela",
+      "paragraphs": [
+        "Aplikacije za mališane obično spadaju u tri skupine. Pomaže znati o kojoj je riječ prije preuzimanja."
+      ],
+      "bullets": [
+        "Besplatno s reklamama: ništa ne košta, ali reklame prekidaju, a mališan će ih dodirnuti.",
+        "Pretplata: često bez reklama, ali s tjednom, mjesečnom ili godišnjom naknadom koja se obnavlja dok je ne otkažete.",
+        "Besplatno za isprobavanje, zatim jednokratno otključavanje: platite jednom, zadržite i ništa se ne obnavlja."
+      ]
+    },
+    {
+      "heading": "Što provjeriti prije plaćanja",
+      "paragraphs": [
+        "„Jednokratna kupnja“ trebala bi značiti upravo to. Nekoliko pitanja to razjašnjava:"
+      ],
+      "bullets": [
+        "Koliko je besplatno i je li besplatni dio koristan sam po sebi?",
+        "Uključuje li jednokratno otključavanje sve ili ćete kasnije kupovati dodatne pakete?",
+        "Je li novi sadržaj uključen ili se prodaje zasebno?",
+        "Radi li s Obiteljskim dijeljenjem, tako da su pokriveni i drugi uređaj ili brat i sestra?",
+        "Jesu li kupnje iza provjere koju mališan ne može proći?"
+      ]
+    },
+    {
+      "heading": "Koliko košta SonicSnap",
+      "paragraphs": [
+        "SonicSnap nema pretplatu. Besplatan je za preuzimanje, a besplatni dio je pravi: kategorija Kućni ljubimci zauvijek je besplatna, a u svakoj drugoj kategoriji ima nekoliko besplatnih stavki, pa vaše dijete može isprobati životinje s farme, vozila, glazbene instrumente i još mnogo toga.",
+        "Puna verzija jedna je neobavezna kupnja unutar aplikacije, od 1,99 € (cijena ovisi o zemlji). Otključava svih 137 stavki u 10 kategorija, a novi sadržaj dodan kasnije je uključen. Radi s Obiteljskim dijeljenjem, pa jedna kupnja pokriva obitelj. Kupnja je zaštićena jednostavnom provjerom samo za odrasle, pa je mališan ne može slučajno kupiti.",
+        "Nema reklama ni u besplatnom dijelu ni u punoj aplikaciji, i ne treba otvarati račun."
+      ]
+    },
+    {
+      "heading": "Najprije isprobajte besplatni dio",
+      "paragraphs": [
+        "Dajte besplatnom dijelu tjedan dana. Sjednite s djetetom i gledajte za čim poseže. Ako stalno traži psa i mačku i želi još, otključavanje se možda isplati. Ako ne, ništa niste izgubili i ništa se neće obnoviti."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Postoje li edukativne aplikacije za mališane bez pretplate?",
+      "a": "Da. Neke aplikacije umjesto pretplate koriste jednokratnu kupnju. SonicSnap je besplatan za preuzimanje, a jedna neobavezna uplata trajno otključava sve, bez pretplate i bez mjesečne naknade."
+    },
+    {
+      "q": "Ima li SonicSnap kupnje unutar aplikacije?",
+      "a": "Ima jednu: neobaveznu Punu verziju, plaćenu jednom. Sve ostalo je ili besplatno ili uključeno u tu jednu kupnju, a nema ni reklama ni pretplata."
+    },
+    {
+      "q": "Mogu li jednokratnu kupnju dijeliti s obitelji?",
+      "a": "Sa SonicSnapom da. Puna verzija radi s Appleovim Obiteljskim dijeljenjem, pa jedna kupnja pokriva uređaje obitelji."
+    },
+    {
+      "q": "Što je besplatno u SonicSnapu?",
+      "a": "Kategorija Kućni ljubimci zauvijek je besplatna, a nekoliko stavki u svakoj drugoj kategoriji također je besplatno. Besplatni dio možete koristiti koliko god dugo želite."
+    }
+  ],
+  "cta": {
+    "heading": "Besplatan početak. Platite jednom.",
+    "sub": "Preuzmite SonicSnap besplatno i otključajte sve jednom uplatom samo ako vaše dijete želi više."
+  }
+}

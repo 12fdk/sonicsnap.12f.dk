@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Apps sûres pour tout-petits : la check-list des parents",
+    "description": "Apps sûres pour tout-petits : vie privée, zéro pub, aucun achat surprise. Et comment régler Autorisation d'achat et l'Accès guidé sur iPhone et iPad."
+  },
+  "kicker": "Check-list sécurité",
+  "title": "Apps sûres pour tout-petits : une check-list, et les réglages iPhone qui aident",
+  "lede": "Tendre votre téléphone à un enfant d'un an, c'est un petit acte de confiance. Vous voulez être sûr qu'il ne tombera pas sur une pub, n'ouvrira pas une page web, ne partagera pas de données et n'achètera rien par accident. Voici ce qu'il faut chercher dans une app sûre pour tout-petit, et les réglages de votre iPhone ou iPad qui ajoutent une deuxième protection.",
+  "sections": [
+    {
+      "heading": "Ce que « sûre » veut dire à 1–2 ans",
+      "paragraphs": [
+        "Pour un tout-petit, la sécurité, c'est surtout savoir où un toucher peut mener. Un enfant de cet âge touche tout, alors une app sûre est une app où chaque toucher reste dans l'app et où rien ne coûte d'argent sans vous."
+      ],
+      "bullets": [
+        "Pas de pub, donc rien qui entraîne votre enfant vers une boutique ou une autre app.",
+        "Pas de liens vers le web ou les réseaux sociaux.",
+        "Pas de compte, pas de chat, aucun contact avec des inconnus.",
+        "Aucune donnée collectée sur votre enfant, et aucun pistage qui le suit.",
+        "Pas d'achat surprise : les achats sont derrière une vérification faite pour les adultes."
+      ]
+    },
+    {
+      "heading": "Lisez l'étiquette de confidentialité",
+      "paragraphs": [
+        "Chaque fiche de l'App Store a une section Confidentialité de l'app. Elle vous dit quelles données l'app collecte et si certaines servent à vous suivre dans d'autres apps et sites web. Pour une app de tout-petit, moins il y en a, mieux c'est. Regardez aussi la catégorie Enfants et la classification par âge, et lisez quelques avis récents : les parents signalent vite les pubs et les achats inattendus."
+      ]
+    },
+    {
+      "heading": "Bloquer les achats surprises sur iPhone et iPad",
+      "paragraphs": [
+        "La Communauté Apple est pleine de parents qui demandent un remboursement après un achat fait par leur enfant. Apple propose des outils intégrés pour l'éviter. Les noms des menus ont changé d'une version d'iOS à l'autre : si vous n'en trouvez pas un, cherchez-le dans Réglages."
+      ],
+      "bullets": [
+        "Autorisation d'achat : si votre enfant a son propre compte Apple dans votre groupe Partage familial, activez Autorisation d'achat dans Réglages, sous Famille. Ses achats, y compris les achats intégrés, devront alors être approuvés par vous.",
+        "Bloquer les achats intégrés : dans Temps d'écran, réglez Achats intégrés sur Ne pas autoriser (Bloqué dans les versions récentes). Sur iOS 26, c'est dans Restrictions relatives au contenu et à la confidentialité, puis Achats dans l'iTunes Store et l'App Store. Dans les versions plus récentes, regardez sous Apps et sites web, puis App Store.",
+        "Toujours exiger le mot de passe : au même endroit, vous pouvez demander à l'appareil d'exiger un mot de passe pour chaque achat.",
+        "Définissez un code Temps d'écran que votre enfant ne connaît pas, pour que les réglages restent comme vous les avez laissés."
+      ]
+    },
+    {
+      "heading": "Accès guidé : verrouiller l'écran sur une seule app",
+      "paragraphs": [
+        "L'Accès guidé est une fonction peu connue de l'iPhone et de l'iPad qui garde l'appareil dans une seule app. Activez-la dans Réglages, Accessibilité, Accès guidé, et choisissez un code. Ouvrez ensuite l'app et appuyez trois fois sur le bouton latéral (le bouton du haut sur iPad, ou le bouton principal sur les appareils plus anciens) pour démarrer.",
+        "Tant qu'il est actif, un balayage ou une pression sur un bouton ne fera pas sortir votre enfant de l'app. Vous pouvez aussi fixer une durée pour la session. Appuyez de nouveau trois fois et saisissez votre code pour y mettre fin. Pour un tout-petit, c'est le moyen le plus simple de s'assurer que l'app qu'on lui donne est celle dans laquelle il reste."
+      ]
+    },
+    {
+      "heading": "Comment SonicSnap est conçue pour ça",
+      "paragraphs": [
+        "SonicSnap est Made for Kids sur l'App Store et conçue pour les 1–2 ans. Elle est 100 % sans pub, sans compte et sans collecte de données par des tiers. Elle ne collecte rien qui identifie votre enfant ; elle ne conserve que des compteurs d'utilisation anonymes, sur l'appareil.",
+        "Il n'y a pas d'abonnement. L'app est gratuite à télécharger, et le seul achat facultatif, la version complète, est protégé par une simple vérification réservée aux adultes. À l'intérieur, une grande image par écran et aucun menu : votre enfant touche, entend un vrai son, voit une vraie vidéo et entend le nom. Ajoutez l'Accès guidé et vous avez un espace calme et fermé à explorer ensemble."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Comment savoir si une app est sûre pour mon tout-petit ?",
+      "a": "Vérifiez l'étiquette Confidentialité de l'app, la classification par âge et si elle figure dans la catégorie Enfants, lisez les avis récents et essayez vous-même la partie gratuite. Repérez les pubs, les liens qui sortent de l'app et les boutons d'achat qu'un enfant pourrait atteindre."
+    },
+    {
+      "q": "Mon enfant a acheté quelque chose par accident dans une app. Que faire ?",
+      "a": "Vous pouvez demander un remboursement à Apple sur reportaproblem.apple.com. Pour éviter que cela se reproduise, activez Autorisation d'achat ou bloquez les achats intégrés dans Temps d'écran."
+    },
+    {
+      "q": "SonicSnap collecte-t-elle les données de mon enfant ?",
+      "a": "Aucune donnée personnelle. Il n'y a pas de compte et aucune collecte de données par des tiers ; l'app ne conserve que des compteurs d'utilisation anonymes sur l'appareil."
+    },
+    {
+      "q": "Comment empêcher mon tout-petit de quitter l'app ?",
+      "a": "Utilisez l'Accès guidé. Activez-le dans Réglages, sous Accessibilité, ouvrez l'app, puis appuyez trois fois sur le bouton latéral ou le bouton du haut pour verrouiller l'appareil sur cette app."
+    }
+  ],
+  "cta": {
+    "heading": "Un espace calme et fermé",
+    "sub": "Pas de pub, pas de compte, pas d'abonnement : téléchargez SonicSnap gratuitement et essayez-la avec votre enfant."
+  }
+}
