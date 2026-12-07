@@ -119,7 +119,7 @@
       "Suunniteltu käytettäväksi yhdessä sinun kanssasi"
     ],
     "unlockTitle": "Koko versio",
-    "unlockPriceNote": "Aloita 1,99 €:lla · kertamaksu",
+    "unlockPriceNote": "Aloita {price}:lla · kertamaksu",
     "unlockLines": [
       "Kaikki kategoriat ja kaikki 137 esinettä avattu",
       "Uutta sisältöä, kun sitä lisätään – mukana, ikuisesti",

@@ -119,7 +119,7 @@
       "Designet til brug sammen med dig"
     ],
     "unlockTitle": "Fuld udgave",
-    "unlockPriceNote": "Fra 19 kr. · engangsbetaling",
+    "unlockPriceNote": "Fra {price} · engangsbetaling",
     "unlockLines": [
       "Alle kategorier og alle 137 genstande låst op",
       "Nyt indhold, når det tilføjes — med for livet",

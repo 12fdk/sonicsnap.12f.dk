@@ -119,7 +119,7 @@
       "Zaprojektowana, by używać jej razem z Tobą"
     ],
     "unlockTitle": "Pełna wersja",
-    "unlockPriceNote": "Od 9,99 zł · jednorazowa płatność",
+    "unlockPriceNote": "Od {price} · jednorazowa płatność",
     "unlockLines": [
       "Wszystkie kategorie i wszystkie 137 elementów odblokowane",
       "Nowa treść, gdy tylko się pojawia — wliczona, na zawsze",

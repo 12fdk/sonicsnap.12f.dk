@@ -119,7 +119,7 @@
       "Označena za korištenje zajedno s vama"
     ],
     "unlockTitle": "Puna verzija",
-    "unlockPriceNote": "Od 1,99 € · jednokratna naplata",
+    "unlockPriceNote": "Od {price} · jednokratna naplata",
     "unlockLines": [
       "Sve kategorije i svih 137 stavki otključano",
       "Novi sadržaj kako se dodaje — uključen, zauvijek",

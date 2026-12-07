@@ -119,7 +119,7 @@
       "Designad för att användas tillsammans med dig"
     ],
     "unlockTitle": "Full version",
-    "unlockPriceNote": "Från 29 kr · engångsbetalning",
+    "unlockPriceNote": "Från {price} · engångsbetalning",
     "unlockLines": [
       "Varje kategori och alla 137 artiklar låsta upp",
       "Nytt innehåll när det läggs till – ingett, för alltid",

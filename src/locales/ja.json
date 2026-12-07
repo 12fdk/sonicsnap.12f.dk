@@ -119,7 +119,7 @@
       "あなたと二人で、遊ぶために"
     ],
     "unlockTitle": "フルバージョン",
-    "unlockPriceNote": "¥300 から · 買い切り",
+    "unlockPriceNote": "{price} から · 買い切り",
     "unlockLines": [
       "全カテゴリー・全137項目がアンロック",
       "追加される新コンテンツも、ずっと含まれます",

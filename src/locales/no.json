@@ -119,7 +119,7 @@
       "Designet til bruk sammen med deg"
     ],
     "unlockTitle": "Full versjon",
-    "unlockPriceNote": "Fra 29 kr · engangsavgjeld",
+    "unlockPriceNote": "Fra {price} · engangsavgjeld",
     "unlockLines": [
       "Hver kategori og alle 137 ting låst opp",
       "Nytt innhold når det legges til – med, for alltid",

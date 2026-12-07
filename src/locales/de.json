@@ -119,7 +119,7 @@
       "Zum gemeinsamen Nutzen mit dir konzipiert"
     ],
     "unlockTitle": "Volle Version",
-    "unlockPriceNote": "Ab 1,99 € · einmalig",
+    "unlockPriceNote": "Ab {price} · einmalig",
     "unlockLines": [
       "Alle Kategorien und alle 137 Elemente entsperrt",
       "Neuer Inhalt, sobald er dazu kommt — inklusive, für immer",

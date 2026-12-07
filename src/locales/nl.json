@@ -119,7 +119,7 @@
       "Ontworpen om samen met jou te gebruiken"
     ],
     "unlockTitle": "Volledige versie",
-    "unlockPriceNote": "Vanaf € 1,99 · eenmalig",
+    "unlockPriceNote": "Vanaf {price} · eenmalig",
     "unlockLines": [
       "Elke categorie en alle 137 items ontgrendeld",
       "Nieuwe content zodra er is — meegezegd, voor altijd",

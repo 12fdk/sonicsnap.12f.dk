@@ -9,6 +9,7 @@
 //   pages never fall back to English text.
 // `npm run check:topics` (scripts/check-topics.mjs) checks translations against English.
 import { LOCALES } from './content';
+import { fillPrice } from './price';
 
 export interface TopicSection {
   heading: string;
@@ -53,15 +54,15 @@ for (const slug of Object.keys(enRaw)) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error(`topics: slug "${slug}" must be lowercase-kebab-case`);
 }
 
-function merge(slug: string, en: Record<string, any>, loc: Record<string, any>): Topic {
-  return {
+function merge(slug: string, en: Record<string, any>, loc: Record<string, any>, lang: string): Topic {
+  return fillPrice({
     ...en,
     ...loc,
     slug,
     image: en.image,
     related: en.related ?? [],
     updated: en.updated,
-  } as Topic;
+  } as Topic, lang);
 }
 
 // published[lang] = topics in English source order (alphabetical by slug)
@@ -71,7 +72,7 @@ for (const lang of LOCALES) {
   for (const slug of Object.keys(enRaw).sort()) {
     const loc = raw[lang]?.[slug];
     if (!loc) continue;
-    list.push(merge(slug, enRaw[slug], loc));
+    list.push(merge(slug, enRaw[slug], loc, lang));
   }
   published[lang] = list;
 }

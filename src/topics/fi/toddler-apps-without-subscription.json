@@ -42,7 +42,7 @@
       "heading": "SonicSnapin hinnoittelu",
       "paragraphs": [
         "SonicSnapissa ei ole tilausta. Sen lataaminen on ilmaista, ja ilmainen osa on oikeasti käyttökelpoinen: Lemmikit-kategoria on ikuisesti ilmainen, ja jokaisessa muussa kategoriassa on muutama ilmainen kohde, joten lapsesi voi kokeilla maatilan eläimiä, ajoneuvoja, soittimia ja muuta.",
-        "Koko versio on yksi vapaaehtoinen sovelluksen sisäinen ostos alkaen 1,99 € (hinta vaihtelee maittain). Se avaa kaikki 137 kohdetta 10 kategoriassa, ja myöhemmin lisättävä uusi sisältö sisältyy hintaan. Se toimii Perheenjäsenten jakamisen kanssa, joten yksi ostos kattaa perheen. Ostos on suojattu yksinkertaisella aikuisille tarkoitetulla tarkistuksella, joten taapero ei voi ostaa sitä vahingossa.",
+        "Koko versio on yksi vapaaehtoinen sovelluksen sisäinen ostos alkaen {price} (hinta vaihtelee maittain). Se avaa kaikki 137 kohdetta 10 kategoriassa, ja myöhemmin lisättävä uusi sisältö sisältyy hintaan. Se toimii Perheenjäsenten jakamisen kanssa, joten yksi ostos kattaa perheen. Ostos on suojattu yksinkertaisella aikuisille tarkoitetulla tarkistuksella, joten taapero ei voi ostaa sitä vahingossa.",
         "Mainoksia ei ole ilmaisessa osassa eikä koko sovelluksessa, eikä tiliä tarvitse luoda."
       ]
     },

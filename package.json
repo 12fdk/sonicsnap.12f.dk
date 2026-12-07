@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "check:topics": "node scripts/check-topics.mjs"
+    "check:topics": "node scripts/check-topics.mjs",
+    "prices": "node scripts/update-prices.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

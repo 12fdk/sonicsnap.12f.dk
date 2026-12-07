@@ -119,7 +119,7 @@
       "아이와 함께 쓸 수 있도록 만들었습니다"
     ],
     "unlockTitle": "완전판",
-    "unlockPriceNote": "₩3,300 부터 · 일회 구매",
+    "unlockPriceNote": "{price} 부터 · 일회 구매",
     "unlockLines": [
       "모든 카테고리, 전체 137개 항목 잠금 해제",
       "새 콘텐츠가 추가되면 그대로 포함 — 영원히",

@@ -119,7 +119,7 @@
       "Navrhnuté na použitie spoločne s vami"
     ],
     "unlockTitle": "Plná verzia",
-    "unlockPriceNote": "Od 1,99 € · jednorazovo",
+    "unlockPriceNote": "Od {price} · jednorazovo",
     "unlockLines": [
       "Všetky kategórie a všetkých 137 položiek odomknutých",
       "Nový obsah, keď sa pridáva – zahrnuté, navždy",

@@ -119,7 +119,7 @@
       "A tiédet veled együttenre terveztük"
     ],
     "unlockTitle": "Teljes verzió",
-    "unlockPriceNote": "999 Ft-tól · egyszeri díj",
+    "unlockPriceNote": "{price}-tól · egyszeri díj",
     "unlockLines": [
       "Minden kategória és mind a 137 elem feloldva",
       "Új tartalom, ahogy hozzáadják – belefoglalva, örökre",

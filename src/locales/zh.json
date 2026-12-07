@@ -119,7 +119,7 @@
       "设计为和您一起使用"
     ],
     "unlockTitle": "完整版",
-    "unlockPriceNote": "¥15 起 · 一次性购买",
+    "unlockPriceNote": "{price} 起 · 一次性购买",
     "unlockLines": [
       "解锁全部分类和全部 137 个条目",
       "新增内容自动包含在内——永久有效",

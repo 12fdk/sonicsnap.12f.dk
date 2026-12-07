@@ -119,7 +119,7 @@
       "Designed to be used together with you"
     ],
     "unlockTitle": "Full Version",
-    "unlockPriceNote": "From $1.99 · one time",
+    "unlockPriceNote": "From {price} · one time",
     "unlockLines": [
       "Every category and all 137 items unlocked",
       "New content as it is added — included, forever",

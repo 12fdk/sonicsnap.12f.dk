@@ -119,7 +119,7 @@
       "Progettata per essere usata insieme a te"
     ],
     "unlockTitle": "Versione completa",
-    "unlockPriceNote": "Da 1,99 € · pagamento unico",
+    "unlockPriceNote": "Da {price} · pagamento unico",
     "unlockLines": [
       "Tutte le categorie e tutti i 137 articoli sbloccati",
       "Contenuti nuovi man mano che vengono aggiunti — inclusi, per sempre",
