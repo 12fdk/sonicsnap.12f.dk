@@ -49,7 +49,8 @@
     "pricing": "가격",
     "questions": "자주 묻는 질문",
     "download": "앱 받아보기",
-    "aria": "주요 내비게이션"
+    "aria": "주요 내비게이션",
+    "guides": "가이드"
   },
   "hero": {
     "standfirst": "아기들용입니다. 광고 없이, 구독 없이.",
@@ -118,7 +119,7 @@
       "아이와 함께 쓸 수 있도록 만들었습니다"
     ],
     "unlockTitle": "완전판",
-    "unlockPriceNote": "₩4,990 부터 · 일회 구매",
+    "unlockPriceNote": "₩3,300 부터 · 일회 구매",
     "unlockLines": [
       "모든 카테고리, 전체 137개 항목 잠금 해제",
       "새 콘텐츠가 추가되면 그대로 포함 — 영원히",
@@ -272,7 +273,8 @@
       "지원"
     ],
     "storeLabel": "SonicSnap을 App Store에서 다운로드",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "부모님을 위한 가이드"
   },
   "categoryNames": {
     "pets": "애완동물",
@@ -286,5 +288,19 @@
     "items": "물건",
     "fantacy": "환상"
   },
-  "skip": "본문으로 이동"
+  "skip": "본문으로 이동",
+  "topics": {
+    "home": "홈",
+    "guides": "가이드",
+    "hubKicker": "부모님을 위해",
+    "hubTitle": "걸음마기 아이 부모님을 위한 가이드",
+    "hubMetaTitle": "걸음마기 아이 부모님을 위한 가이드 | SonicSnap",
+    "hubMetaDescription": "1~2세 아이의 첫 단어, 소리, 차분한 화면 시간에 관한 짧고 솔직한 가이드. SonicSnap을 만든 작은 가족 스튜디오가 전합니다.",
+    "hubIntro": "1~2세 아이의 첫 단어, 소리, 차분한 화면 시간에 관한 짧고 실용적인 가이드입니다. SonicSnap을 만든 작은 가족 스튜디오가 썼습니다.",
+    "related": "더 읽어보기",
+    "readGuide": "가이드 읽기",
+    "breadcrumbAria": "탐색 경로",
+    "tryTitle": "아이와 함께 사용해 보세요",
+    "toc": "이 가이드의 내용"
+  }
 }

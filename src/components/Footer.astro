@@ -1,11 +1,17 @@
 ---
+import { LOCALES, localePath } from '../data/content';
+import { topicsFor } from '../data/topics';
 interface Props {
   t: Record<string, any>;
   base: string;
   current: string; // current locale code
+  /** per locale: where the language switcher goes (same page in that language, else its home) */
+  langHrefs?: Record<string, string>;
 }
-const { t, base, current } = Astro.props;
-const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
+const { t, base, current, langHrefs = {} } = Astro.props;
+const locales = LOCALES;
+const hrefFor = (l: string) => langHrefs[l] ?? localePath(l);
+const hasGuides = topicsFor(current).length > 0;
 const names: Record<string, string> = t.footer.langNames ?? {};
 const isRtl = current === 'ar' || current === 'he';
 const PRIVACY_URL = 'https://www.12f.dk/sonicsnap/privacy-policy/';
@@ -35,6 +41,7 @@ const ENDONYMS: Record<string, string> = {
         <li><a class="link-plain" href={`${base}/#inside`}>{t.footer.navLinks[0]}</a></li>
         <li><a class="link-plain" href={`${base}/#pricing`}>{t.footer.navLinks[1]}</a></li>
         <li><a class="link-plain" href={`${base}/#questions`}>{t.footer.navLinks[2]}</a></li>
+        {hasGuides && <li><a class="link-plain" href={`${base}/guides/`}>{t.footer.guides}</a></li>}
       </ul>
       <h3 class="foot-nav-title foot-nav-title-legal">{t.footer.legalTitle ?? 'Legal'}</h3>
       <ul class="foot-nav-list foot-nav-list-legal">
@@ -47,7 +54,7 @@ const ENDONYMS: Record<string, string> = {
       <label class="foot-langs-title" for="lang-select">{t.footer.langsTitle}</label>
       <select id="lang-select" class="foot-lang-select" dir={isRtl ? 'rtl' : 'ltr'}>
         {locales.map((l) => (
-          <option value={l === 'en' ? `${base}/` : `${base}/${l}/`} selected={l === current} lang={l}>{ENDONYMS[l] ?? l}</option>
+          <option value={hrefFor(l)} selected={l === current} lang={l}>{ENDONYMS[l] ?? l}</option>
         ))}
       </select>
       <noscript>
@@ -56,7 +63,7 @@ const ENDONYMS: Record<string, string> = {
             <li>
               {l === current
                 ? <span class="foot-lang-current">{ENDONYMS[l] ?? l}</span>
-                : <a class="link-plain foot-lang" href={l === 'en' ? `${base}/` : `${base}/${l}/`}>{ENDONYMS[l] ?? l}</a>}
+                : <a class="link-plain foot-lang" href={hrefFor(l)}>{ENDONYMS[l] ?? l}</a>}
             </li>
           ))}
         </ul>

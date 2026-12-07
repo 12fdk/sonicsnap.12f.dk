@@ -4,17 +4,19 @@ import StoreBadge from './StoreBadge.astro';
 interface Props {
   t: Record<string, any>;
   base: string;
+  /** heading lines (each its own line); default: the landing page's two lines */
+  heading?: string[];
+  sub?: string;
 }
-const { t, base } = Astro.props;
+const { t, base, heading = [t.cta.heading_a, t.cta.heading_b], sub = t.cta.sub } = Astro.props;
 ---
 <section class="cta">
   <div class="wrap cta-grid">
     <div class="cta-copy">
       <h2 class="cta-head">
-        <span>{t.cta.heading_a}</span>
-        <span>{t.cta.heading_b}</span>
+        {heading.map((line) => <span>{line}</span>)}
       </h2>
-      <p class="cta-sub">{t.cta.sub}</p>
+      <p class="cta-sub">{sub}</p>
       <div class="cta-btn-wrap">
         <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="lg" />
       </div>

@@ -49,7 +49,8 @@
     "pricing": "Cenník",
     "questions": "Otázky",
     "download": "Stiahnuť aplikáciu",
-    "aria": "Hlavná navigácia"
+    "aria": "Hlavná navigácia",
+    "guides": "Sprievodcovia"
   },
   "hero": {
     "standfirst": "Pre najmenších. Bez reklám, bez predplatného.",
@@ -118,7 +119,7 @@
       "Navrhnuté na použitie spoločne s vami"
     ],
     "unlockTitle": "Plná verzia",
-    "unlockPriceNote": "Od 4,99 € · jednorazovo",
+    "unlockPriceNote": "Od 1,99 € · jednorazovo",
     "unlockLines": [
       "Všetky kategórie a všetkých 137 položiek odomknutých",
       "Nový obsah, keď sa pridáva – zahrnuté, navždy",
@@ -272,7 +273,8 @@
       "Podpora"
     ],
     "storeLabel": "Stiahnite SonicSnap z App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Sprievodcovia pre rodičov"
   },
   "categoryNames": {
     "pets": "Domáce zvieratá",
@@ -286,5 +288,19 @@
     "items": "Predmety",
     "fantacy": "Fantázia"
   },
-  "skip": "Prejsť na obsah"
+  "skip": "Prejsť na obsah",
+  "topics": {
+    "home": "Domov",
+    "guides": "Sprievodcovia",
+    "hubKicker": "Pre rodičov",
+    "hubTitle": "Sprievodcovia pre rodičov batoliat",
+    "hubMetaTitle": "Sprievodcovia pre rodičov batoliat | SonicSnap",
+    "hubMetaDescription": "Krátki a úprimní sprievodcovia o prvých slovách, zvukoch a pokojnom čase pri obrazovke pre deti od 1 do 2 rokov, od malého rodinného štúdia za SonicSnap.",
+    "hubIntro": "Krátki a praktickí sprievodcovia o prvých slovách, zvukoch a pokojnom čase pri obrazovke pre najmenších od 1 do 2 rokov. Napísalo ich malé rodinné štúdio, ktoré stojí za SonicSnap.",
+    "related": "Čítajte ďalej",
+    "readGuide": "Prečítať sprievodcu",
+    "breadcrumbAria": "Navigačná cesta",
+    "tryTitle": "Vyskúšajte to so svojím drobcom",
+    "toc": "V tomto sprievodcovi"
+  }
 }

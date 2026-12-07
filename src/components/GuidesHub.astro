@@ -1,0 +1,87 @@
+---
+/** The guides hub in one locale: every topic published in that locale.
+ *  Routes: src/pages/guides.astro (/guides/) and src/pages/[lang]/guides.astro. */
+import Base from '../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import TopicCards from './TopicCards.astro';
+import Cta from './Cta.astro';
+import { HAS_SOUND, LANG_MAP, localeBase, localePath, localeUrl } from '../data/content';
+import ToyTile from './ToyTile.astro';
+import { tFor } from '../data/i18n';
+import { hubLocales, topicsFor } from '../data/topics';
+import { breadcrumbLd, graph } from '../lib/schema';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+const t: Record<string, any> = tFor(locale);
+const base = localeBase(locale);
+const topics = topicsFor(locale);
+const url = localeUrl(locale, 'guides/');
+// four tappable items for the head (with a sound and a name), preferring ones the cards below don't show
+const used = new Set(topics.map((tp) => tp.image.match(/items\/([^/]+)\.webp$/)?.[1]));
+const candidates = ['dog', 'cat', 'bunny', 'parrot', 'goat', 'dolphin', 'horse', 'pig', 'lion', 'bear', 'canary', 'ferret']
+  .filter((id) => HAS_SOUND.has(id) && t.showcaseItems?.[id]);
+const tiles = [...candidates.filter((id) => !used.has(id)), ...candidates.filter((id) => used.has(id))].slice(0, 4);
+
+const jsonLd = graph(
+  {
+    '@type': 'CollectionPage',
+    '@id': `${url}#page`,
+    url,
+    name: t.topics.hubTitle,
+    description: t.topics.hubMetaDescription,
+    inLanguage: LANG_MAP[locale] ?? locale,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: topics.map((tp, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        url: localeUrl(locale, `${tp.slug}/`),
+        name: tp.title,
+      })),
+    },
+  },
+  breadcrumbLd([
+    { name: t.topics.home, url: localeUrl(locale) },
+    { name: t.topics.guides, url },
+  ]),
+);
+---
+<Base
+  title={t.topics.hubMetaTitle}
+  description={t.topics.hubMetaDescription}
+  locale={locale}
+  path="guides/"
+  alternates={hubLocales()}
+  noindex={topics.length === 0}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="page-head chapter-sun">
+    <div class="wrap">
+      <Breadcrumb items={[{ name: t.topics.home, href: localePath(locale) }, { name: t.topics.guides }]} label={t.topics.breadcrumbAria} />
+      <div class="page-head-grid">
+        <div class="page-head-copy">
+          <p class="kicker">{t.topics.hubKicker}</p>
+          <h1 class="page-title">{t.topics.hubTitle}</h1>
+          <p class="page-lede">{t.topics.hubIntro}</p>
+        </div>
+        <div class="page-head-visual page-head-mosaic" data-ui>
+          {tiles.map((id) => (
+            <ToyTile id={id} label={t.showcaseItems[id]} src={`/img/items/${id}.webp`} base={base} />
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter chapter-cream hub-list">
+    <div class="wrap">
+      <TopicCards topics={topics} locale={locale} t={t} lede headingLevel="h2" />
+    </div>
+  </section>
+
+  <Cta t={t} base={base} />
+</Base>

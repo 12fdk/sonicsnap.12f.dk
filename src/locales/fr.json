@@ -49,7 +49,8 @@
     "pricing": "Tarifs",
     "questions": "Questions",
     "download": "Obtenir l'app",
-    "aria": "Navigation principale"
+    "aria": "Navigation principale",
+    "guides": "Guides"
   },
   "hero": {
     "standfirst": "Pour les tout-petits. Sans pub, sans abonnement.",
@@ -118,7 +119,7 @@
       "Conçue pour être utilisée avec vous"
     ],
     "unlockTitle": "Version complète",
-    "unlockPriceNote": "À partir de 4,99 € · en une seule fois",
+    "unlockPriceNote": "À partir de 1,99 € · en une seule fois",
     "unlockLines": [
       "Toutes les catégories et les 137 éléments débloqués",
       "Du nouveau contenu à mesure qu'il est ajouté — inclus, pour toujours",
@@ -272,7 +273,8 @@
       "Assistance"
     ],
     "storeLabel": "Téléchargez SonicSnap sur l'App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guides pour les parents"
   },
   "categoryNames": {
     "pets": "Animaux de compagnie",
@@ -286,5 +288,19 @@
     "items": "Objets",
     "fantacy": "Fantaisie"
   },
-  "skip": "Aller au contenu"
+  "skip": "Aller au contenu",
+  "topics": {
+    "home": "Accueil",
+    "guides": "Guides",
+    "hubKicker": "Pour les parents",
+    "hubTitle": "Guides pour les parents de tout-petits",
+    "hubMetaTitle": "Guides pour parents de tout-petits | SonicSnap",
+    "hubMetaDescription": "Des guides courts et honnêtes sur les premiers mots, les sons et un temps d'écran serein pour les 1–2 ans, par le petit studio familial de SonicSnap.",
+    "hubIntro": "Des guides courts et pratiques sur les premiers mots, les sons et un temps d'écran serein pour les petits de 1 à 2 ans. Écrits par le petit studio familial derrière SonicSnap.",
+    "related": "À lire aussi",
+    "readGuide": "Lire le guide",
+    "breadcrumbAria": "Fil d'Ariane",
+    "tryTitle": "Essayez-le avec votre petit",
+    "toc": "Dans ce guide"
+  }
 }

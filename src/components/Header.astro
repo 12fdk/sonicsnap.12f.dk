@@ -1,9 +1,13 @@
 ---
+import { APP_STORE_URL } from '../data/content';
+import { topicsFor } from '../data/topics';
 interface Props {
   t: Record<string, any>;
   base: string;
+  locale: string;
 }
-const { t, base } = Astro.props;
+const { t, base, locale } = Astro.props;
+const hasGuides = topicsFor(locale).length > 0;
 ---
 <header class="site-head">
   <div class="wrap head-row">
@@ -15,8 +19,9 @@ const { t, base } = Astro.props;
       <a class="link" href={`${base}/#inside`}>{t.nav.inside}</a>
       <a class="link" href={`${base}/#pricing`}>{t.nav.pricing}</a>
       <a class="link" href={`${base}/#questions`}>{t.nav.questions}</a>
+      {hasGuides && <a class="link head-nav-guides" href={`${base}/guides/`}>{t.nav.guides}</a>}
     </nav>
-    <a class="button head-cta" href="https://apps.apple.com/app/sonicsnap-toddler-learning/id6739737364">
+    <a class="button head-cta" href={APP_STORE_URL}>
       {t.nav.download}
     </a>
   </div>

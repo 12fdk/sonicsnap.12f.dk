@@ -49,7 +49,8 @@
     "pricing": "Pricing",
     "questions": "Questions",
     "download": "Get the app",
-    "aria": "Main navigation"
+    "aria": "Main navigation",
+    "guides": "Guides"
   },
   "hero": {
     "standfirst": "Made for small children. No ads, no subscriptions.",
@@ -118,7 +119,7 @@
       "Designed to be used together with you"
     ],
     "unlockTitle": "Full Version",
-    "unlockPriceNote": "From $4.99 · one time",
+    "unlockPriceNote": "From $1.99 · one time",
     "unlockLines": [
       "Every category and all 137 items unlocked",
       "New content as it is added — included, forever",
@@ -272,7 +273,8 @@
       "Support"
     ],
     "storeLabel": "Download SonicSnap on the App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guides for parents"
   },
   "categoryNames": {
     "pets": "Pets",
@@ -286,5 +288,19 @@
     "items": "Items",
     "fantacy": "Fantasy"
   },
-  "skip": "Skip to content"
+  "skip": "Skip to content",
+  "topics": {
+    "home": "Home",
+    "guides": "Guides",
+    "hubKicker": "For parents",
+    "hubTitle": "Guides for parents of toddlers",
+    "hubMetaTitle": "Guides for Parents of Toddlers | SonicSnap",
+    "hubMetaDescription": "Short, honest guides on first words, sounds and calm screen time for 1–2 year olds, from the small family studio behind SonicSnap.",
+    "hubIntro": "Short, practical guides about first words, sounds and calm screen time for little ones aged 1–2. Written by the small family studio behind SonicSnap.",
+    "related": "Keep reading",
+    "readGuide": "Read the guide",
+    "breadcrumbAria": "Breadcrumb",
+    "tryTitle": "Try it with your little one",
+    "toc": "In this guide"
+  }
 }

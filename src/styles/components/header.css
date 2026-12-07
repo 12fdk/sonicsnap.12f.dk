@@ -38,3 +38,7 @@
   .brand { font-size: 1.05rem; }
   .brand img { width: 28px; height: 28px; }
 }
+/* the 4th nav link (Guides) only where the bar has room for it */
+@media (max-width: 64em) {
+  .head-nav-guides { display: none; }
+}

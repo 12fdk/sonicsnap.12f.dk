@@ -49,7 +49,8 @@
     "pricing": "料金",
     "questions": "よくある質問",
     "download": "アプリを入手する",
-    "aria": "メインナビゲーション"
+    "aria": "メインナビゲーション",
+    "guides": "ガイド"
   },
   "hero": {
     "standfirst": "小さな子のために。広告なし、サブスクなし。",
@@ -118,7 +119,7 @@
       "あなたと二人で、遊ぶために"
     ],
     "unlockTitle": "フルバージョン",
-    "unlockPriceNote": "¥499 から · 買い切り",
+    "unlockPriceNote": "¥300 から · 買い切り",
     "unlockLines": [
       "全カテゴリー・全137項目がアンロック",
       "追加される新コンテンツも、ずっと含まれます",
@@ -272,7 +273,8 @@
       "サポート"
     ],
     "storeLabel": "SonicSnap を App Store でダウンロード",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "保護者向けガイド"
   },
   "categoryNames": {
     "pets": "ペット",
@@ -286,5 +288,19 @@
     "items": "もののもの",
     "fantacy": "ファンタジー"
   },
-  "skip": "コンテンツへスキップ"
+  "skip": "コンテンツへスキップ",
+  "topics": {
+    "home": "ホーム",
+    "guides": "ガイド",
+    "hubKicker": "保護者の方へ",
+    "hubTitle": "1〜2歳児の保護者向けガイド",
+    "hubMetaTitle": "1〜2歳児の保護者向けガイド | SonicSnap",
+    "hubMetaDescription": "はじめての言葉、音、穏やかなスクリーンタイムについて、1〜2歳児の保護者向けに短く正直にまとめたガイド。SonicSnapを作る小さな家族スタジオより。",
+    "hubIntro": "はじめての言葉、音、穏やかなスクリーンタイムについて、1〜2歳の小さなお子さまの保護者向けに短く実用的にまとめました。SonicSnapを作る小さな家族スタジオが書いています。",
+    "related": "あわせて読みたい",
+    "readGuide": "ガイドを読む",
+    "breadcrumbAria": "パンくずリスト",
+    "tryTitle": "お子さまと一緒に試してみましょう",
+    "toc": "このガイドの内容"
+  }
 }

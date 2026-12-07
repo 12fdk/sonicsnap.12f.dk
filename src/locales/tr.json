@@ -49,7 +49,8 @@
     "pricing": "Fiyatlandırma",
     "questions": "Sorular",
     "download": "Uygulamayı al",
-    "aria": "Ana gezinme"
+    "aria": "Ana gezinme",
+    "guides": "Rehberler"
   },
   "hero": {
     "standfirst": "Küçük çocuklar için. Reklamsız, aboneliksiz.",
@@ -118,7 +119,7 @@
       "Sizinle birlikte kullanmak için tasarlandı"
     ],
     "unlockTitle": "Tam sürüm",
-    "unlockPriceNote": "4,99 ₺'den · tek seferlik",
+    "unlockPriceNote": "119,99 ₺'den · tek seferlik",
     "unlockLines": [
       "Tüm kategoriler ve 137 ürünün tamamı açıldı",
       "Yeni içerik eklendikçe dahil — kalıcı",
@@ -272,7 +273,8 @@
       "Destek"
     ],
     "storeLabel": "SonicSnap'i App Store'dan indirin",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Ebeveynler için rehberler"
   },
   "categoryNames": {
     "pets": "Evcil Hayvanlar",
@@ -286,5 +288,19 @@
     "items": "Eşyalar",
     "fantacy": "Fantazi"
   },
-  "skip": "İçeriğe atla"
+  "skip": "İçeriğe atla",
+  "topics": {
+    "home": "Ana sayfa",
+    "guides": "Rehberler",
+    "hubKicker": "Ebeveynler için",
+    "hubTitle": "Küçük çocuk ebeveynleri için rehberler",
+    "hubMetaTitle": "Küçük çocuk ebeveynleri için rehberler | SonicSnap",
+    "hubMetaDescription": "1–2 yaş için ilk kelimeler, sesler ve sakin ekran süresi üzerine kısa ve dürüst rehberler; SonicSnap'in arkasındaki küçük aile stüdyosundan.",
+    "hubIntro": "1–2 yaşındaki minikler için ilk kelimeler, sesler ve sakin ekran süresi üzerine kısa, pratik rehberler. SonicSnap'in arkasındaki küçük aile stüdyosu tarafından yazıldı.",
+    "related": "Okumaya devam edin",
+    "readGuide": "Rehberi okuyun",
+    "breadcrumbAria": "Gezinti yolu",
+    "tryTitle": "Miniğinizle birlikte deneyin",
+    "toc": "Bu rehberde"
+  }
 }

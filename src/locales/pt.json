@@ -49,7 +49,8 @@
     "pricing": "Preços",
     "questions": "Perguntas",
     "download": "Obter a app",
-    "aria": "Navegação principal"
+    "aria": "Navegação principal",
+    "guides": "Guias"
   },
   "hero": {
     "standfirst": "Para os mais pequenos. Sem anúncios, sem assinaturas.",
@@ -118,7 +119,7 @@
       "Feita para ser usada com você"
     ],
     "unlockTitle": "Versão completa",
-    "unlockPriceNote": "A partir de 4,99 € · pagamento único",
+    "unlockPriceNote": "A partir de 1,99 € · pagamento único",
     "unlockLines": [
       "Todas as categorias e todos os 137 artigos desbloqueados",
       "Novo conteúdo conforme for adicionado — incluído, para sempre",
@@ -272,7 +273,8 @@
       "Suporte"
     ],
     "storeLabel": "Baixe o SonicSnap na App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guias para pais"
   },
   "categoryNames": {
     "pets": "Animais de Estimação",
@@ -286,5 +288,19 @@
     "items": "Objetos",
     "fantacy": "Fantasia"
   },
-  "skip": "Ir para o conteúdo"
+  "skip": "Ir para o conteúdo",
+  "topics": {
+    "home": "Início",
+    "guides": "Guias",
+    "hubKicker": "Para pais",
+    "hubTitle": "Guias para pais de crianças pequenas",
+    "hubMetaTitle": "Guias para pais de crianças pequenas | SonicSnap",
+    "hubMetaDescription": "Guias curtos e honestos sobre primeiras palavras, sons e tempo de ecrã tranquilo para crianças de 1–2 anos, do estúdio familiar do SonicSnap.",
+    "hubIntro": "Guias curtos e práticos sobre primeiras palavras, sons e um tempo de ecrã tranquilo para os pequenos de 1 a 2 anos. Escritos pelo pequeno estúdio familiar por trás do SonicSnap.",
+    "related": "Continue a ler",
+    "readGuide": "Ler o guia",
+    "breadcrumbAria": "Caminho de navegação",
+    "tryTitle": "Experimente com o seu pequeno",
+    "toc": "Neste guia"
+  }
 }

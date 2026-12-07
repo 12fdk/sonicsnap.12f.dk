@@ -163,7 +163,8 @@ what it costs → proof of reach (languages) → doubts (FAQ) → act → who yo
 - Every page gets: unique `<title>`/description in that language, canonical to
   its own URL, `hreflang` to all 24 + `x-default`, og/twitter tags with a
   per-language og image, `lang`/`dir` (RTL for `ar`, `he`), JSON-LD
-  (`MobileApplication` on home, `BreadcrumbList` n/a single page).
+  (`MobileApplication` on home; `Article` + `FAQPage` + `BreadcrumbList` on guide pages,
+  `CollectionPage` + `BreadcrumbList` on the guides hub).
 - Sitemap: `@astrojs/sitemap` emits all 23 URLs; the `ar`/`he` pages are
   crawlable with `dir=rtl`.
 - Copy: `src/locales/<lang>.json` per language (the EN source is the single
@@ -199,6 +200,20 @@ what it costs → proof of reach (languages) → doubts (FAQ) → act → who yo
   `https://sonicsnap.12f.dk`. For local dev: `npm run dev`; build: `npm run build`.
 - **Local git only for now** (the repo is initialized at `/workspace/sonicsnap.12f.dk`);
   the remote is added when the owner publishes.
+
+## 7b. Guides (topic pages) — same system, longer reading
+
+- Routes: `/<slug>/` + `/<lang>/<slug>/` (one JSON file per topic and language in
+  `src/topics/<lang>/`), hub at `/guides/` + `/<lang>/guides/`. A page exists only in
+  the languages that have the file; canonical/hreflang/sitemap/language switcher follow.
+- Chapters, in order: sun page head (breadcrumb, kicker chip, H1, lede, StoreBadge, the
+  item picture as a tappable ToyTile) → cream body (text column lined up with the H1, a
+  sticky "In this guide" contents card lined up with the picture; an inline teal-dark App
+  Store tile after the middle section) → blush FAQ (the landing's Faq) → cream related
+  cards (toy edge, no shadow) → teal-dark Cta band.
+- Article measure: head + body share a centred 72rem measure so wide screens stay
+  balanced; the text column is max 46rem.
+- All styles in `src/styles/components/page.css`; logical properties, so Hebrew mirrors.
 
 ## 8. What is deliberately NOT on the page (and why)
 

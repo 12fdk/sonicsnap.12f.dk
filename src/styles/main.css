@@ -24,3 +24,6 @@
 @import './components/proof-band.css';
 @import './components/faq.css';
 @import './components/cta.css';
+
+/* content pages: guides hub, topic pages and future sub pages */
+@import './components/page.css';

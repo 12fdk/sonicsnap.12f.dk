@@ -2,20 +2,24 @@
 interface Props {
   t: Record<string, any>;
   base: string;
+  /** questions to show; default: the landing page's own (t.faq.items) */
+  items?: { q: string; a: string }[];
+  heading?: string;
+  id?: string;
 }
-const { t, base } = Astro.props;
+const { t, base, items = t.faq.items, heading = t.faq.heading, id = 'questions' } = Astro.props;
 ---
-<section class="faq chapter-blush" id="questions">
+<section class="faq chapter-blush" id={id}>
   <div class="wrap faq-grid">
     <div class="faq-left">
       <div class="faq-left-sticky">
-        <h2 class="faq-head">{t.faq.heading}</h2>
+        <h2 class="faq-head">{heading}</h2>
         <p class="faq-support">{t.faq.support}</p>
         <a class="faq-support-link" href="https://www.12f.dk">{t.faq.supportLink}</a>
       </div>
     </div>
     <div class="faq-right">
-      {t.faq.items.map((item: any, i: number) => (
+      {items.map((item: any, i: number) => (
         <details class="faq-item" open={i === 0 ? true : undefined}>
           <summary>
             <span class="faq-q">{item.q}</span>

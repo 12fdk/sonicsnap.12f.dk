@@ -1,0 +1,20 @@
+---
+/** Breadcrumb trail (Home › Guides › page). The last item is the current page (no link).
+ *  The matching BreadcrumbList JSON-LD is built by the page (see lib/schema.ts). */
+interface Props {
+  items: { name: string; href?: string }[];
+  label: string;
+}
+const { items, label } = Astro.props;
+---
+<nav class="crumbs" aria-label={label}>
+  <ol class="crumbs-list">
+    {items.map((it, i) => (
+      <li class="crumbs-item">
+        {it.href && i < items.length - 1
+          ? <a class="link-plain crumbs-link" href={it.href}>{it.name}</a>
+          : <span class="crumbs-current" aria-current="page">{it.name}</span>}
+      </li>
+    ))}
+  </ol>
+</nav>

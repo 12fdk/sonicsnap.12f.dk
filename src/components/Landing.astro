@@ -1,27 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import Hero from '../components/Hero.astro';
-import Features from '../components/Features.astro';
-import Showcase from '../components/Showcase.astro';
-import Pricing from '../components/Pricing.astro';
-import ProofBand from '../components/ProofBand.astro';
-import Faq from '../components/Faq.astro';
-import Cta from '../components/Cta.astro';
-import { APP_STORE_URL, LOCALES, LANG_MAP, SITE } from '../data/content';
+import Hero from './Hero.astro';
+import Features from './Features.astro';
+import Showcase from './Showcase.astro';
+import Pricing from './Pricing.astro';
+import ProofBand from './ProofBand.astro';
+import Faq from './Faq.astro';
+import Cta from './Cta.astro';
+import { APP_STORE_URL, SITE, localeBase, localeUrl } from '../data/content';
 import { tFor } from '../data/i18n';
 
-const DIR: Record<string, string> = { ar: 'rtl', he: 'rtl' };
-
-export function getStaticPaths() {
-  return LOCALES.map((l) => ({ params: { lang: l } }));
+/** The landing page in one locale (src/pages/index.astro = en at /, [lang]/index.astro = /<lang>/). */
+interface Props {
+  locale: string;
 }
-
-const { lang } = Astro.params;
-const code = lang === 'en' ? 'en' : lang;
+const code = Astro.props.locale;
 const t: Record<string, any> = tFor(code);
-const tg = t;
-const base = code === 'en' ? '' : `/${code}`;
-const ogUrl = code === 'en' ? `${SITE}/` : `${SITE}/${code}/`;
+const base = localeBase(code);
+const ogUrl = localeUrl(code);
 
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
@@ -56,9 +52,6 @@ const cleanLd = JSON.stringify(
   title={t.meta.title}
   description={t.meta.description}
   locale={code}
-  lang={LANG_MAP[code] ?? code}
-  dir={DIR[code] ?? 'ltr'}
-  base={base}
   jsonLd={cleanLd}
   t={t}
 >

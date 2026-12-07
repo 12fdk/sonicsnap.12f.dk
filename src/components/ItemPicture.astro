@@ -1,0 +1,26 @@
+---
+/** The picture of a content page: one of the app's own item illustrations.
+ *  When the item has a localized name (t.showcaseItems), it is a real ToyTile — tap to
+ *  hear the item's sound, same as on the landing page. Otherwise a still tile in the same
+ *  toy look (no word, no sound). */
+import ToyTile from './ToyTile.astro';
+interface Props {
+  src: string;          // /img/items/<id>.webp (or any image path)
+  t: Record<string, any>;
+  base: string;
+  alt?: string;
+  eager?: boolean;
+}
+const { src, t, base, alt = '', eager = false } = Astro.props;
+const id = src.match(/\/img\/items\/([^/]+)\.webp$/)?.[1];
+const label: string | undefined = id ? t.showcaseItems?.[id] : undefined;
+---
+{id && label
+  ? <ToyTile id={id} label={label} src={src} base={base} big eager={eager} />
+  : (
+    <figure class="item-still">
+      <span class="item-still-face">
+        <img src={src} alt={alt} width="400" height="400" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+      </span>
+    </figure>
+  )}

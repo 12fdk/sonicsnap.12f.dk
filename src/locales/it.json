@@ -49,7 +49,8 @@
     "pricing": "Prezzi",
     "questions": "Domande",
     "download": "Scarica l'app",
-    "aria": "Navigazione principale"
+    "aria": "Navigazione principale",
+    "guides": "Guide"
   },
   "hero": {
     "standfirst": "Per i più piccoli. Senza pubblicità, senza abbonamenti.",
@@ -118,7 +119,7 @@
       "Progettata per essere usata insieme a te"
     ],
     "unlockTitle": "Versione completa",
-    "unlockPriceNote": "Da 4,99 € · pagamento unico",
+    "unlockPriceNote": "Da 1,99 € · pagamento unico",
     "unlockLines": [
       "Tutte le categorie e tutti i 137 articoli sbloccati",
       "Contenuti nuovi man mano che vengono aggiunti — inclusi, per sempre",
@@ -272,7 +273,8 @@
       "Supporto"
     ],
     "storeLabel": "Scarica SonicSnap sull'App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guide per genitori"
   },
   "categoryNames": {
     "pets": "Animali domestici",
@@ -286,5 +288,19 @@
     "items": "Oggetti",
     "fantacy": "Fantasia"
   },
-  "skip": "Vai al contenuto"
+  "skip": "Vai al contenuto",
+  "topics": {
+    "home": "Home",
+    "guides": "Guide",
+    "hubKicker": "Per i genitori",
+    "hubTitle": "Guide per genitori di bambini piccoli",
+    "hubMetaTitle": "Guide per genitori di bambini piccoli | SonicSnap",
+    "hubMetaDescription": "Guide brevi e oneste su prime parole, suoni e un tempo davanti allo schermo sereno per bimbi di 1–2 anni, dal piccolo studio di famiglia dietro SonicSnap.",
+    "hubIntro": "Guide brevi e pratiche su prime parole, suoni e un tempo davanti allo schermo sereno per i piccoli da 1 a 2 anni. Scritte dal piccolo studio di famiglia dietro SonicSnap.",
+    "related": "Continua a leggere",
+    "readGuide": "Leggi la guida",
+    "breadcrumbAria": "Percorso di navigazione",
+    "tryTitle": "Provalo con il tuo piccolo",
+    "toc": "In questa guida"
+  }
 }
