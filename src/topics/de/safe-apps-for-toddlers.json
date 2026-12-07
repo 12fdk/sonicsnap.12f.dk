@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Sichere Apps für Kleinkinder: die Checkliste | SonicSnap",
+    "description": "Sichere Apps für Kleinkinder: Datenschutz, keine Werbung, keine Überraschungskäufe. Plus Kaufanfrage, Kaufsperre und Geführter Zugriff auf iPhone und iPad."
+  },
+  "kicker": "Sicherheits-Checkliste",
+  "title": "Sichere Apps für Kleinkinder: eine Checkliste und die iPhone-Einstellungen, die helfen",
+  "lede": "Einem einjährigen Kind das Handy zu geben, ist ein kleiner Vertrauensbeweis. Du willst wissen, dass es nicht in Werbung gerät, keine Webseite öffnet, keine Daten teilt und nichts aus Versehen kauft. Hier liest du, worauf du bei sicheren Apps für Kleinkinder achten kannst, und welche Einstellungen auf deinem iPhone oder iPad für eine zweite Schutzschicht sorgen.",
+  "sections": [
+    {
+      "heading": "Was „sicher“ mit 1–2 Jahren bedeutet",
+      "paragraphs": [
+        "Bei einem Kleinkind geht es bei Sicherheit vor allem darum, wohin ein Tippen führen kann. Ein Kind in diesem Alter tippt auf alles. Eine sichere App ist also eine, in der jedes Tippen in der App bleibt und nichts ohne dich Geld kostet."
+      ],
+      "bullets": [
+        "Keine Werbung, damit nichts dein Kind in einen Store oder eine andere App zieht.",
+        "Keine Links ins Internet oder zu sozialen Medien.",
+        "Kein Konto, kein Chat und kein Kontakt mit Fremden.",
+        "Keine Daten über dein Kind und kein Tracking, das es verfolgt.",
+        "Keine Überraschungskäufe: Käufe sind hinter einer Prüfung für Erwachsene."
+      ]
+    },
+    {
+      "heading": "Lies das Datenschutz-Etikett",
+      "paragraphs": [
+        "Jede Seite im App Store hat einen Abschnitt „App-Datenschutz“. Dort steht, welche Daten die App sammelt und ob welche genutzt werden, um dich über andere Apps und Websites hinweg zu verfolgen. Bei einer Kleinkind-App gilt: je weniger, desto besser. Achte auch auf die Kinder-Kategorie und die Altersfreigabe, und lies ein paar aktuelle Bewertungen; Eltern erwähnen Werbung und unerwartete Kosten schnell."
+      ]
+    },
+    {
+      "heading": "Überraschungskäufe auf iPhone und iPad verhindern",
+      "paragraphs": [
+        "In der Apple Community fragen viele Eltern nach einer Rückerstattung, weil ihr Kind etwas gekauft hat. Apple hat eingebaute Werkzeuge, die das verhindern. Die Menünamen haben sich zwischen iOS-Versionen verschoben. Wenn du eine Einstellung nicht findest, suche in den Einstellungen danach."
+      ],
+      "bullets": [
+        "Kaufanfrage: Wenn dein Kind einen eigenen Apple Account in deiner Familienfreigabe-Gruppe hat, aktiviere die Kaufanfrage in den Einstellungen unter „Familie“. Seine Käufe, auch In-App-Käufe, brauchen dann deine Zustimmung.",
+        "In-App-Käufe sperren: Stell in der Bildschirmzeit „In-App-Käufe“ auf „Nicht erlauben“ (in neueren Versionen heißt die Option „gesperrt“ o. ä.). Unter iOS 26 findest du das unter „Beschränkungen“ für Inhalt und Datenschutz und dann „Käufe im iTunes & App Store“. In neueren Versionen schau unter „Apps & Websites“ und dann „App Store“.",
+        "Immer ein Passwort verlangen: An derselben Stelle kannst du einstellen, dass das Gerät bei jedem Kauf ein Passwort verlangt.",
+        "Leg einen Bildschirmzeit-Code fest, den dein Kind nicht kennt, damit die Einstellungen so bleiben, wie du sie eingestellt hast."
+      ]
+    },
+    {
+      "heading": "Geführter Zugriff: den Bildschirm auf eine App sperren",
+      "paragraphs": [
+        "Der Geführte Zugriff ist eine wenig bekannte Funktion auf iPhone und iPad, die das Gerät in einer einzigen App hält. Aktiviere ihn unter Einstellungen, Bedienungshilfen, Geführter Zugriff, und lege einen Code fest. Öffne dann die App und drücke dreimal die Seitentaste (auf dem iPad die obere Taste, auf älteren Geräten die Home-Taste), um zu starten.",
+        "Solange er aktiv ist, bringt ein Wischen oder ein Tastendruck dein Kind nicht aus der App. Du kannst auch ein Zeitlimit für die Sitzung festlegen. Drücke wieder dreimal und gib deinen Code ein, um ihn zu beenden. Für ein Kleinkind ist das der einfachste Weg, dafür zu sorgen, dass es in der App bleibt, die es bekommen hat."
+      ]
+    },
+    {
+      "heading": "Wie SonicSnap dafür gebaut ist",
+      "paragraphs": [
+        "SonicSnap ist Made for Kids im App Store und für Kinder von 1–2 Jahren gestaltet. Die App ist zu 100 % werbefrei, ohne Konto und ohne Datenerhebung durch Dritte. Sie sammelt nichts, was dein Kind identifiziert; sie speichert nur anonyme Nutzungszahlen auf dem Gerät.",
+        "Es gibt kein Abo. Die App ist kostenlos zum Herunterladen, und der eine optionale Kauf, die volle Version, ist durch eine einfache Nur-Erwachsenen-Prüfung geschützt. In der App gibt es ein großes Bild pro Bildschirm und keine Menüs: Dein Kind tippt, hört einen echten Ton, sieht einen echten Clip und hört den Namen. Zusammen mit dem Geführten Zugriff habt ihr einen ruhigen, geschlossenen Raum, den ihr gemeinsam entdecken könnt."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Woran erkenne ich, ob eine App für mein Kleinkind sicher ist?",
+      "a": "Prüfe das Datenschutz-Etikett, die Altersfreigabe und ob die App in der Kinder-Kategorie ist, lies aktuelle Bewertungen und probier den kostenlosen Teil selbst aus. Achte auf Werbung, Links aus der App heraus und Kauf-Buttons, die ein Kind erreichen könnte."
+    },
+    {
+      "q": "Mein Kind hat aus Versehen etwas in einer App gekauft. Was kann ich tun?",
+      "a": "Du kannst bei Apple unter reportaproblem.apple.com eine Rückerstattung anfordern. Damit es nicht wieder passiert, aktiviere die Kaufanfrage oder sperre In-App-Käufe in der Bildschirmzeit."
+    },
+    {
+      "q": "Sammelt SonicSnap Daten über mein Kind?",
+      "a": "Keine personenbezogenen Daten. Es gibt kein Konto und keine Datenerhebung durch Dritte; die App speichert nur anonyme Nutzungszahlen auf dem Gerät."
+    },
+    {
+      "q": "Wie verhindere ich, dass mein Kleinkind die App verlässt?",
+      "a": "Nutze den Geführten Zugriff. Aktiviere ihn in den Einstellungen unter Bedienungshilfen, öffne die App und drücke dreimal die Seitentaste oder obere Taste, um das Gerät auf diese App zu sperren."
+    }
+  ],
+  "cta": {
+    "heading": "Ein ruhiger, geschlossener Raum",
+    "sub": "Keine Werbung, kein Konto, kein Abo: Lade SonicSnap kostenlos herunter und probier es mit deinem Kind aus."
+  }
+}

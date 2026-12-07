@@ -49,7 +49,8 @@
     "pricing": "Árak",
     "questions": "Kérdések",
     "download": "Töltsd le az alkalmazást",
-    "aria": "Fő navigáció"
+    "aria": "Fő navigáció",
+    "guides": "Útmutatók"
   },
   "hero": {
     "standfirst": "Kisgyermeknek. Hirdetésmentes, előfizetés nélkül.",
@@ -118,7 +119,7 @@
       "A tiédet veled együttenre terveztük"
     ],
     "unlockTitle": "Teljes verzió",
-    "unlockPriceNote": "1 650 Ft-tól · egyszeri díj",
+    "unlockPriceNote": "{price}-tól · egyszeri díj",
     "unlockLines": [
       "Minden kategória és mind a 137 elem feloldva",
       "Új tartalom, ahogy hozzáadják – belefoglalva, örökre",
@@ -272,7 +273,8 @@
       "Támogatás"
     ],
     "storeLabel": "Töltse le a SonicSnappet az App Store-ból",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Útmutatók szülőknek"
   },
   "categoryNames": {
     "pets": "Háziállatok",
@@ -286,5 +288,19 @@
     "items": "Együttes",
     "fantacy": "Fantázia"
   },
-  "skip": "Ugrás a tartalomra"
+  "skip": "Ugrás a tartalomra",
+  "topics": {
+    "home": "Kezdőlap",
+    "guides": "Útmutatók",
+    "hubKicker": "Szülőknek",
+    "hubTitle": "Útmutatók kisgyermekes szülőknek",
+    "hubMetaTitle": "Útmutatók kisgyermekes szülőknek | SonicSnap",
+    "hubMetaDescription": "Rövid, őszinte útmutatók az első szavakról, hangokról és a nyugodt képernyőidőről 1–2 éveseknek – a SonicSnap mögött álló kis családi stúdiótól.",
+    "hubIntro": "Rövid, gyakorlati útmutatók az első szavakról, hangokról és a nyugodt képernyőidőről 1–2 éves kicsiknek. A SonicSnap mögött álló kis családi stúdió írta őket.",
+    "related": "Olvass tovább",
+    "readGuide": "Útmutató elolvasása",
+    "breadcrumbAria": "Navigációs útvonal",
+    "tryTitle": "Próbáljátok ki együtt a kicsivel",
+    "toc": "Ebben az útmutatóban"
+  }
 }

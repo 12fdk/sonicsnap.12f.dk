@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Sigurne aplikacije za mališane: popis za roditelje",
+    "description": "Sigurne aplikacije za mališane: privatnost, bez reklama, bez neželjenih troškova. Plus kako na iPhoneu postaviti odobravanje kupnji i Vođeni pristup."
+  },
+  "kicker": "Sigurnosni popis",
+  "title": "Sigurne aplikacije za mališane: popis za provjeru i postavke iPhonea koje pomažu",
+  "lede": "Dati telefon djetetu od godinu dana mali je čin povjerenja. Želite znati da ne može zalutati u reklame, otvoriti web stranicu, dijeliti podatke ili nešto slučajno kupiti. Evo na što paziti kod sigurnih aplikacija za mališane i koje postavke na iPhoneu ili iPadu dodaju drugi sloj zaštite.",
+  "sections": [
+    {
+      "heading": "Što „sigurno“ znači u dobi od 1 do 2 godine",
+      "paragraphs": [
+        "Kod mališana sigurnost je uglavnom pitanje kamo dodir može odvesti. Dijete te dobi dodiruje sve, pa je sigurna aplikacija ona u kojoj svaki dodir ostaje unutar aplikacije i ništa ne košta novac bez vas."
+      ],
+      "bullets": [
+        "Bez reklama, pa ništa ne odvodi dijete u trgovinu ili drugu aplikaciju.",
+        "Bez poveznica na web ili društvene mreže.",
+        "Bez računa, chata ili kontakta s nepoznatim osobama.",
+        "Bez prikupljanja podataka o vašem djetetu i bez praćenja.",
+        "Bez neželjenih troškova: kupnje su iza provjere namijenjene odraslima."
+      ]
+    },
+    {
+      "heading": "Pročitajte oznaku privatnosti",
+      "paragraphs": [
+        "Svaka stranica u App Storeu ima odjeljak o privatnosti aplikacije. Kaže koje podatke aplikacija prikuplja i koriste li se neki za praćenje kroz druge aplikacije i web stranice. Kod aplikacije za mališane manje je bolje. Pogledajte i kategoriju Djeca i dobnu oznaku te pročitajte nekoliko najnovijih recenzija; roditelji brzo spomenu reklame i neočekivane troškove."
+      ]
+    },
+    {
+      "heading": "Spriječite neželjene kupnje na iPhoneu i iPadu",
+      "paragraphs": [
+        "Appleova zajednica puna je roditelja koji traže povrat novca nakon što je dijete nešto kupilo. Apple ima ugrađene alate koji to sprječavaju. Nazivi izbornika mijenjali su se između verzija iOS-a, pa ako nešto ne možete pronaći, potražite to u Postavkama."
+      ],
+      "bullets": [
+        "Zatraži kupnju (Ask to Buy): ako vaše dijete ima vlastiti Apple račun u vašoj grupi Obiteljskog dijeljenja, uključite ovu opciju u Postavkama pod Obitelj. Njegove kupnje, uključujući kupnje unutar aplikacija, tada trebaju vaše odobrenje.",
+        "Blokirajte kupnje unutar aplikacija: u Vremenu uporabe zaslona (Screen Time) postavite Kupnje unutar aplikacija na Ne dopusti (u novijim verzijama Blokirano). Na iOS-u 26 to je pod Ograničenja sadržaja i privatnosti, zatim Kupnje u iTunesu i App Storeu. U novijim verzijama potražite pod Aplikacije i web stranice, zatim App Store.",
+        "Uvijek traži lozinku: na istom mjestu možete postaviti da uređaj traži lozinku za svaku kupnju.",
+        "Postavite šifru za Vrijeme uporabe zaslona koju vaše dijete ne zna, kako bi postavke ostale onakve kakvima ste ih ostavili."
+      ]
+    },
+    {
+      "heading": "Vođeni pristup: zaključajte ekran na jednu aplikaciju",
+      "paragraphs": [
+        "Vođeni pristup (Guided Access) malo je poznata značajka iPhonea i iPada koja drži uređaj unutar jedne aplikacije. Uključite ga u Postavke, Pristupačnost, Vođeni pristup i postavite šifru. Zatim otvorite aplikaciju i triput pritisnite bočnu tipku (na iPadu gornju tipku, a na starijim uređajima tipku Početna) da ga pokrenete.",
+        "Dok je uključen, povlačenje ili pritisak na tipku neće izvesti dijete iz aplikacije. Možete postaviti i vremensko ograničenje sesije. Za kraj ponovno triput pritisnite tipku i unesite šifru. Za mališana je to najjednostavniji način da ostane u aplikaciji koju je dobio."
+      ]
+    },
+    {
+      "heading": "Kako je SonicSnap izgrađen za to",
+      "paragraphs": [
+        "SonicSnap u App Storeu nosi oznaku Made for Kids i osmišljen je za djecu od 1 do 2 godine. 100% je bez reklama, bez računa i bez prikupljanja podataka od trećih strana. Ne prikuplja ništa što identificira vaše dijete; čuva samo anonimne brojeve korištenja na uređaju.",
+        "Nema pretplate. Aplikacija je besplatna za preuzimanje, a jedina neobavezna kupnja, Puna verzija, zaštićena je jednostavnom provjerom samo za odrasle. Unutra je jedna velika slika po ekranu i nema izbornika: dijete dodirne, čuje pravi zvuk, vidi pravi isječak i čuje ime. Kombinirajte je s Vođenim pristupom i imate miran, zatvoren prostor za zajedničko istraživanje."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kako znati je li aplikacija sigurna za mog mališana?",
+      "a": "Provjerite oznaku privatnosti, dobnu oznaku i je li aplikacija u kategoriji Djeca, pročitajte najnovije recenzije i sami isprobajte besplatni dio. Pazite na reklame, poveznice izvan aplikacije i gumbe za kupnju do kojih bi dijete moglo doći."
+    },
+    {
+      "q": "Moje je dijete slučajno nešto kupilo u aplikaciji. Što mogu učiniti?",
+      "a": "Povrat novca možete zatražiti od Applea na reportaproblem.apple.com. Da se ne ponovi, uključite Zatraži kupnju ili blokirajte kupnje unutar aplikacija u Vremenu uporabe zaslona."
+    },
+    {
+      "q": "Prikuplja li SonicSnap podatke o mom djetetu?",
+      "a": "Nikakve osobne podatke. Nema računa ni prikupljanja podataka od trećih strana; aplikacija čuva samo anonimne brojeve korištenja na uređaju."
+    },
+    {
+      "q": "Kako spriječiti da mališan izađe iz aplikacije?",
+      "a": "Koristite Vođeni pristup. Uključite ga u Postavkama pod Pristupačnost, otvorite aplikaciju i triput pritisnite bočnu ili gornju tipku da zaključate uređaj na tu aplikaciju."
+    }
+  ],
+  "cta": {
+    "heading": "Miran, zatvoren prostor",
+    "sub": "Bez reklama, bez računa, bez pretplate: preuzmite SonicSnap besplatno i isprobajte ga s djetetom."
+  }
+}

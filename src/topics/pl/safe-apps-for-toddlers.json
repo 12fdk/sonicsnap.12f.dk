@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Bezpieczne aplikacje dla dzieci: lista dla rodziców",
+    "description": "Bezpieczne aplikacje dla maluchów: prywatność, brak reklam, brak niespodziewanych opłat. Plus jak ustawić zgodę na zakupy i Dostęp nadzorowany na iPhonie."
+  },
+  "kicker": "Lista bezpieczeństwa",
+  "title": "Bezpieczne aplikacje dla maluchów: lista kontrolna i ustawienia iPhone’a, które pomagają",
+  "lede": "Podanie telefonu rocznemu dziecku to mały akt zaufania. Chcesz mieć pewność, że nie trafi na reklamy, nie otworzy strony internetowej, nie udostępni danych i niczego nie kupi przypadkiem. Oto, na co zwrócić uwagę w bezpiecznych aplikacjach dla maluchów, i ustawienia iPhone’a lub iPada, które dodają drugą warstwę ochrony.",
+  "sections": [
+    {
+      "heading": "Co znaczy „bezpieczna” w wieku 1–2 lat",
+      "paragraphs": [
+        "W przypadku malucha bezpieczeństwo dotyczy głównie tego, dokąd może prowadzić dotknięcie. Dziecko w tym wieku dotyka wszystkiego, więc bezpieczna aplikacja to taka, w której każde dotknięcie zostaje w aplikacji i nic nie kosztuje pieniędzy bez Ciebie."
+      ],
+      "bullets": [
+        "Brak reklam, więc nic nie przeniesie dziecka do sklepu ani innej aplikacji.",
+        "Brak linków do internetu i mediów społecznościowych.",
+        "Brak konta, czatu i kontaktu z obcymi.",
+        "Brak zbierania danych o dziecku i brak śledzenia, które za nim podąża.",
+        "Brak niespodziewanych opłat: zakupy są chronione sprawdzianem dla dorosłych."
+      ]
+    },
+    {
+      "heading": "Przeczytaj etykietę prywatności",
+      "paragraphs": [
+        "Każda strona aplikacji w App Store ma sekcję Prywatność w aplikacji. Mówi, jakie dane aplikacja zbiera i czy któreś z nich służą do śledzenia Cię w innych aplikacjach i witrynach. W aplikacji dla malucha im mniej, tym lepiej. Sprawdź też kategorię Dzieci i ograniczenie wiekowe oraz przeczytaj kilka najnowszych recenzji; rodzice szybko wspominają o reklamach i niespodziewanych opłatach."
+      ]
+    },
+    {
+      "heading": "Zablokuj niespodziewane zakupy na iPhonie i iPadzie",
+      "paragraphs": [
+        "Społeczność Apple jest pełna rodziców, którzy proszą o zwrot pieniędzy, bo dziecko coś kupiło. Apple ma wbudowane narzędzia, które temu zapobiegają. Nazwy menu zmieniały miejsce między wersjami iOS, więc jeśli czegoś nie możesz znaleźć, wyszukaj to w Ustawieniach."
+      ],
+      "bullets": [
+        "Prośba o zakup (Ask to Buy): jeśli dziecko ma własne Konto Apple w Twojej grupie Chmury rodzinnej, włącz prośbę o zakup w Ustawieniach, w sekcji Rodzina. Jego zakupy, także w aplikacjach, będą wtedy wymagały Twojej zgody.",
+        "Zablokuj zakupy w aplikacjach: w Czasie przed ekranem ustaw Zakupy w aplikacjach na Nie pozwalaj (w nowszych wersjach: Zablokowane). W iOS 26 znajdziesz to w Ograniczeniach zawartości i prywatności, a potem w Zakupach w iTunes i App Store. W nowszych wersjach szukaj w Aplikacjach i witrynach, a potem w App Store.",
+        "Zawsze wymagaj hasła: w tym samym miejscu możesz ustawić, żeby urządzenie prosiło o hasło przy każdym zakupie.",
+        "Ustaw kod Czasu przed ekranem, którego dziecko nie zna, żeby ustawienia zostały tak, jak je zostawiłeś."
+      ]
+    },
+    {
+      "heading": "Dostęp nadzorowany: zablokuj ekran na jednej aplikacji",
+      "paragraphs": [
+        "Dostęp nadzorowany to mało znana funkcja iPhone’a i iPada, która utrzymuje urządzenie w jednej aplikacji. Włącz go w Ustawieniach, w sekcji Dostępność, Dostęp nadzorowany, i ustaw kod. Potem otwórz aplikację i naciśnij trzy razy przycisk boczny (na iPadzie górny, a na starszych urządzeniach przycisk Początek), żeby go uruchomić.",
+        "Gdy jest włączony, przesunięcie palcem ani naciśnięcie przycisku nie wyprowadzą dziecka z aplikacji. Możesz też ustawić limit czasu sesji. Naciśnij przycisk trzy razy ponownie i wpisz kod, żeby zakończyć. Dla malucha to najprostszy sposób, by aplikacja, którą dostał, była aplikacją, w której zostanie."
+      ]
+    },
+    {
+      "heading": "Jak SonicSnap jest do tego przygotowany",
+      "paragraphs": [
+        "SonicSnap to aplikacja Made for Kids w App Store, zaprojektowana dla dzieci w wieku 1–2 lat. Jest w 100% bez reklam, bez konta i bez zbierania danych przez strony trzecie. Nie zbiera niczego, co identyfikuje Twoje dziecko; przechowuje tylko anonimowe liczniki użycia na urządzeniu.",
+        "Nie ma subskrypcji. Aplikację pobierasz za darmo, a jedyny opcjonalny zakup, Wersja pełna, jest chroniony prostym sprawdzianem tylko dla dorosłych. W środku na każdym ekranie jest jeden duży obrazek i nie ma menu: dziecko dotyka, słyszy prawdziwy dźwięk, widzi prawdziwy klip i słyszy nazwę. Połącz to z Dostępem nadzorowanym, a masz spokojną, zamkniętą przestrzeń do wspólnego odkrywania."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Skąd mam wiedzieć, czy aplikacja jest bezpieczna dla mojego malucha?",
+      "a": "Sprawdź etykietę Prywatność w aplikacji, ograniczenie wiekowe i to, czy aplikacja jest w kategorii Dzieci, przeczytaj najnowsze recenzje i sam wypróbuj darmową część. Uważaj na reklamy, linki poza aplikację i przyciski zakupu, do których dziecko może dosięgnąć."
+    },
+    {
+      "q": "Moje dziecko przypadkiem coś kupiło w aplikacji. Co mogę zrobić?",
+      "a": "Możesz poprosić Apple o zwrot pieniędzy na stronie reportaproblem.apple.com. Żeby zapobiec temu następnym razem, włącz prośbę o zakup albo zablokuj zakupy w aplikacjach w Czasie przed ekranem."
+    },
+    {
+      "q": "Czy SonicSnap zbiera dane mojego dziecka?",
+      "a": "Żadnych danych osobowych. Nie ma konta ani zbierania danych przez strony trzecie; aplikacja przechowuje tylko anonimowe liczniki użycia na urządzeniu."
+    },
+    {
+      "q": "Jak sprawić, żeby maluch nie wychodził z aplikacji?",
+      "a": "Użyj Dostępu nadzorowanego. Włącz go w Ustawieniach, w sekcji Dostępność, otwórz aplikację i naciśnij trzy razy przycisk boczny lub górny, żeby zablokować urządzenie na tej aplikacji."
+    }
+  ],
+  "cta": {
+    "heading": "Spokojna, zamknięta przestrzeń",
+    "sub": "Bez reklam, bez konta, bez subskrypcji: pobierz SonicSnap za darmo i wypróbuj go razem z dzieckiem."
+  }
+}

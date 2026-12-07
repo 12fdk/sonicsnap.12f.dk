@@ -1,0 +1,11 @@
+---
+// English topic pages at the root: /<slug>/.
+import TopicPage from '../components/TopicPage.astro';
+import { topicsFor, type Topic } from '../data/topics';
+
+export function getStaticPaths() {
+  return topicsFor('en').map((topic) => ({ params: { slug: topic.slug }, props: { topic } }));
+}
+const { topic } = Astro.props as { topic: Topic };
+---
+<TopicPage locale="en" topic={topic} />

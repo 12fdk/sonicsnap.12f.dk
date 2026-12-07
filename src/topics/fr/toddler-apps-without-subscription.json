@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Application enfant sans abonnement : payer une fois",
+    "description": "Marre des renouvellements pour une app vite dépassée ? Trouver une application enfant sans abonnement, et ce qui est gratuit ou payant une fois."
+  },
+  "kicker": "Payé une fois, c'est réglé",
+  "title": "Application enfant sans abonnement : ce que « payer une fois » veut vraiment dire",
+  "lede": "Un tout-petit passe vite à autre chose. L'app qui fascine un enfant de 15 mois peut être oubliée avant son deuxième anniversaire, et un abonnement mensuel continue de tourner bien après. C'est pour cela que de plus en plus de parents cherchent une application enfant sans abonnement : gratuite à essayer et, si vous en voulez plus, un seul paiement, sans renouvellement.",
+  "sections": [
+    {
+      "heading": "Pourquoi les parents en ont assez des abonnements",
+      "paragraphs": [
+        "Beaucoup d'apps pour tout-petits coûtent maintenant quelques euros par semaine ou un abonnement mensuel, et ça s'additionne. Dans les avis, les parents écrivent qu'une app est « un peu chère pour une app pour bébé », que la partie gratuite était finie en quelques minutes, ou qu'ils ont payé puis trouvé du contenu à nouveau verrouillé plus tard.",
+        "Un abonnement, il faut aussi y penser. Il se renouvelle discrètement, il faut parfois l'annuler avant la fin d'un essai, et certains ne peuvent pas être partagés avec le reste de la famille. Pour une app qu'un enfant utilise un an environ, cela fait beaucoup de gestion."
+      ]
+    },
+    {
+      "heading": "Gratuite, achat unique, abonnement : les trois modèles",
+      "paragraphs": [
+        "Les apps pour tout-petits se rangent en général dans trois groupes. Mieux vaut savoir lequel vous avez sous les yeux avant de télécharger."
+      ],
+      "bullets": [
+        "Gratuite avec pub : rien à payer, mais les pubs interrompent et un tout-petit va les toucher.",
+        "Abonnement : souvent sans pub, mais un paiement hebdomadaire, mensuel ou annuel qui se renouvelle jusqu'à ce que vous résiliiez.",
+        "Gratuite à essayer, puis un déblocage unique : vous payez une fois, vous gardez tout, et rien ne se renouvelle."
+      ]
+    },
+    {
+      "heading": "Ce qu'il faut vérifier avant de payer",
+      "paragraphs": [
+        "« Achat unique » doit vouloir dire exactement ça. Quelques questions permettent d'y voir clair :"
+      ],
+      "bullets": [
+        "Quelle part est gratuite, et la partie gratuite est-elle utile en elle-même ?",
+        "Le déblocage unique inclut-il tout, ou y a-t-il d'autres packs à acheter plus tard ?",
+        "Le nouveau contenu est-il inclus, ou vendu à part ?",
+        "Fonctionne-t-il avec le Partage familial, pour couvrir un deuxième appareil ou un frère ou une sœur ?",
+        "Les achats sont-ils protégés par une vérification qu'un tout-petit ne peut pas passer ?"
+      ]
+    },
+    {
+      "heading": "Le prix de SonicSnap",
+      "paragraphs": [
+        "SonicSnap n'a pas d'abonnement. Elle est gratuite à télécharger, et la partie gratuite est réelle : la catégorie Animaux de compagnie est gratuite pour toujours, et il y a quelques éléments gratuits dans chaque autre catégorie, pour que votre enfant puisse essayer les animaux de la ferme, les véhicules, les instruments et plus encore.",
+        "La version complète est un achat intégré unique et facultatif, à partir de {price} (le prix varie selon le pays). Elle débloque les 137 éléments des 10 catégories, et le contenu ajouté plus tard est inclus. Elle fonctionne avec le Partage familial : un seul achat couvre la famille. L'achat est protégé par une simple vérification réservée aux adultes, pour qu'un tout-petit ne puisse pas l'acheter par accident.",
+        "Il n'y a pas de pub, ni dans la partie gratuite ni dans l'app complète, et pas de compte à créer."
+      ]
+    },
+    {
+      "heading": "Essayez d'abord la partie gratuite",
+      "paragraphs": [
+        "Laissez une semaine à la partie gratuite. Asseyez-vous avec votre enfant et regardez vers quoi il tend la main. S'il réclame sans cesse le chien et le chat et en veut davantage, le déblocage vaut peut-être le coup. Sinon, vous n'avez rien perdu, et rien ne se renouvellera."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Existe-t-il des apps éducatives pour tout-petits sans abonnement ?",
+      "a": "Oui. Certaines apps proposent un achat unique à la place. SonicSnap est gratuite à télécharger, et un seul paiement facultatif débloque tout pour de bon, sans abonnement ni frais mensuels."
+    },
+    {
+      "q": "SonicSnap a-t-elle des achats intégrés ?",
+      "a": "Un seul : la version complète facultative, payée une fois. Tout le reste est soit gratuit, soit inclus dans cet achat, et il n'y a ni pub ni abonnement."
+    },
+    {
+      "q": "Puis-je partager un achat unique avec ma famille ?",
+      "a": "Avec SonicSnap, oui. La version complète fonctionne avec le Partage familial d'Apple : les appareils de la famille sont couverts par un seul achat."
+    },
+    {
+      "q": "Qu'est-ce qui est gratuit dans SonicSnap ?",
+      "a": "La catégorie Animaux de compagnie est gratuite pour toujours, et quelques éléments de chaque autre catégorie sont gratuits aussi. Vous pouvez utiliser la partie gratuite aussi longtemps que vous le voulez."
+    }
+  ],
+  "cta": {
+    "heading": "Gratuit pour commencer. Un seul paiement.",
+    "sub": "Téléchargez SonicSnap gratuitement, et débloquez tout en un seul paiement, seulement si votre enfant en veut plus."
+  }
+}

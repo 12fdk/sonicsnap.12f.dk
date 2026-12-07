@@ -1,0 +1,116 @@
+{
+  "source": "App Store Connect, IAP 6749487824",
+  "fetched": "2026-12-07",
+  "prices": {
+    "en": {
+      "territory": "USA",
+      "currency": "USD",
+      "amount": 1.99
+    },
+    "da": {
+      "territory": "DNK",
+      "currency": "DKK",
+      "amount": 19
+    },
+    "de": {
+      "territory": "DEU",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "fr": {
+      "territory": "FRA",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "es": {
+      "territory": "ESP",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "nl": {
+      "territory": "NLD",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "pl": {
+      "territory": "POL",
+      "currency": "PLN",
+      "amount": 9.99
+    },
+    "sv": {
+      "territory": "SWE",
+      "currency": "SEK",
+      "amount": 29
+    },
+    "no": {
+      "territory": "NOR",
+      "currency": "NOK",
+      "amount": 29
+    },
+    "fi": {
+      "territory": "FIN",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "cs": {
+      "territory": "CZE",
+      "currency": "CZK",
+      "amount": 49
+    },
+    "sk": {
+      "territory": "SVK",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "hu": {
+      "territory": "HUN",
+      "currency": "HUF",
+      "amount": 999
+    },
+    "it": {
+      "territory": "ITA",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "pt": {
+      "territory": "PRT",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "el": {
+      "territory": "GRC",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "hr": {
+      "territory": "HRV",
+      "currency": "EUR",
+      "amount": 1.99
+    },
+    "tr": {
+      "territory": "TUR",
+      "currency": "TRY",
+      "amount": 119.99
+    },
+    "ja": {
+      "territory": "JPN",
+      "currency": "JPY",
+      "amount": 300
+    },
+    "ko": {
+      "territory": "KOR",
+      "currency": "KRW",
+      "amount": 3300
+    },
+    "zh": {
+      "territory": "CHN",
+      "currency": "CNY",
+      "amount": 15
+    },
+    "he": {
+      "territory": "ISR",
+      "currency": "ILS",
+      "amount": 4.9
+    }
+  }
+}

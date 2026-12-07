@@ -1,0 +1,34 @@
+---
+/** Grid of topic cards (guides hub, "Keep reading" on topic pages). */
+import type { Topic } from '../data/topics';
+import { localePath } from '../data/content';
+interface Props {
+  topics: Topic[];
+  locale: string;
+  t: Record<string, any>;
+  /** show the lede under the title (hub) */
+  lede?: boolean;
+  headingLevel?: 'h2' | 'h3';
+  /** few cards: stretch them over the row (related guides) */
+  fit?: boolean;
+}
+const { topics, locale, t, lede = false, headingLevel = 'h3', fit = false } = Astro.props;
+const H = headingLevel;
+---
+<ul class={`card-grid${fit ? ' card-grid-fit' : ''}`}>
+  {topics.map((tp) => (
+    <li class="card-grid-item">
+      <a class="topic-card" href={localePath(locale, `${tp.slug}/`)}>
+        <div class="topic-card-img">
+          <img src={tp.image} alt="" width="400" height="400" loading="lazy" decoding="async" />
+        </div>
+        <div class="topic-card-body">
+          <span class="topic-card-kicker">{tp.kicker}</span>
+          <H class="topic-card-title">{tp.title}</H>
+          {lede && <p class="topic-card-lede">{tp.lede}</p>}
+          <span class="topic-card-more">{t.topics.readGuide}</span>
+        </div>
+      </a>
+    </li>
+  ))}
+</ul>

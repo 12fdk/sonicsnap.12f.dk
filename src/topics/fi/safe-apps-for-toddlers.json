@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Turvalliset sovellukset taaperolle: tarkistuslista",
+    "description": "Turvalliset sovellukset taaperolle: tietosuoja, ei mainoksia, ei yllätysostoja. Lisäksi ostorajat ja Ohjattu käyttö iPhonessa ja iPadissa."
+  },
+  "kicker": "Turvallisuuden tarkistuslista",
+  "title": "Turvalliset sovellukset taaperolle: tarkistuslista ja auttavat iPhonen asetukset",
+  "lede": "Puhelimen ojentaminen yksivuotiaalle on pieni luottamuksen osoitus. Haluat tietää, ettei hän voi eksyä mainoksiin, avata verkkosivua, jakaa tietoja tai ostaa jotain vahingossa. Tässä on, mitä turvallisilta taaperon sovelluksilta kannattaa vaatia, ja iPhonen tai iPadin asetukset, jotka tuovat toisen suojakerroksen.",
+  "sections": [
+    {
+      "heading": "Mitä ”turvallinen” tarkoittaa 1–2-vuotiaalle",
+      "paragraphs": [
+        "Taaperolle turvallisuus on enimmäkseen sitä, minne kosketus voi viedä. Tämän ikäinen lapsi koskettaa kaikkea, joten turvallinen sovellus on sellainen, jossa jokainen kosketus pysyy sovelluksen sisällä eikä mikään maksa ilman sinua."
+      ],
+      "bullets": [
+        "Ei mainoksia, joten mikään ei vie lasta kauppaan tai toiseen sovellukseen.",
+        "Ei linkkejä verkkoon tai sosiaaliseen mediaan.",
+        "Ei tiliä, chattia eikä yhteyttä vieraisiin.",
+        "Lapsesta ei kerätä tietoja, eikä häntä seurata.",
+        "Ei yllätysmaksuja: ostokset ovat aikuisille tehdyn tarkistuksen takana."
+      ]
+    },
+    {
+      "heading": "Lue tietosuojaseloste",
+      "paragraphs": [
+        "Jokaisella App Store -sivulla on sovelluksen tietosuojaa koskeva osio. Siitä näet, mitä tietoja sovellus kerää ja käytetäänkö niitä seuraamaan sinua muissa sovelluksissa ja verkkosivustoilla. Taaperosovelluksessa vähemmän on parempi. Katso myös lasten kategoria ja ikäraja, ja lue muutama tuore arvostelu; vanhemmat mainitsevat nopeasti mainokset ja odottamattomat maksut."
+      ]
+    },
+    {
+      "heading": "Estä yllätysostot iPhonessa ja iPadissa",
+      "paragraphs": [
+        "Applen keskustelupalstat ovat täynnä vanhempia, jotka pyytävät hyvitystä lapsen tekemän ostoksen jälkeen. Applella on sisäänrakennetut työkalut, jotka estävät sen. Valikoiden nimet ovat vaihdelleet iOS-versioiden välillä, joten jos et löydä jotain, hae sitä Asetuksista."
+      ],
+      "bullets": [
+        "Ostoluvan pyytäminen (Ask to Buy): jos lapsellasi on oma Apple-tili perheesi Perheenjäsenten jakamisen ryhmässä, ota ostoluvan pyytäminen käyttöön Asetuksissa kohdassa Perhe. Lapsen ostokset, myös sovelluksen sisäiset ostot, vaativat silloin hyväksyntäsi.",
+        "Estä sovelluksen sisäiset ostot: aseta Ruutuajassa sovelluksen sisäiset ostot tilaan Älä salli (uudemmissa versioissa Estetty). iOS 26:ssa tämä löytyy kohdasta Sisältö- ja tietosuojarajoitukset ja sitten iTunes- ja App Store -ostot. Uudemmissa versioissa katso kohtaa Apit ja verkkosivustot ja sitten App Store.",
+        "Vaadi aina salasana: samassa paikassa voit pyytää laitetta vaatimaan salasanan jokaiseen ostokseen.",
+        "Aseta Ruutuajalle pääsykoodi, jota lapsesi ei tiedä, jotta asetukset pysyvät sellaisina kuin jätit ne."
+      ]
+    },
+    {
+      "heading": "Ohjattu käyttö: lukitse näyttö yhteen sovellukseen",
+      "paragraphs": [
+        "Ohjattu käyttö on vähän tunnettu iPhonen ja iPadin ominaisuus, joka pitää laitteen yhdessä sovelluksessa. Ota se käyttöön kohdassa Asetukset, Käyttöapu, Ohjattu käyttö, ja aseta pääsykoodi. Avaa sitten sovellus ja aloita painamalla sivupainiketta kolme kertaa (iPadissa yläpainiketta tai vanhemmissa laitteissa kotipainiketta).",
+        "Kun se on päällä, pyyhkäisy tai painikkeen painallus ei vie lasta pois sovelluksesta. Voit myös asettaa istunnolle aikarajan. Lopeta painamalla kolme kertaa uudelleen ja syöttämällä pääsykoodisi. Taaperolle se on yksinkertaisin tapa varmistaa, että hän pysyy siinä sovelluksessa, jonka hän sai."
+      ]
+    },
+    {
+      "heading": "Näin SonicSnap on rakennettu tätä varten",
+      "paragraphs": [
+        "SonicSnap on App Storessa Made for Kids ja suunniteltu 1–2-vuotiaille. Se on 100 % mainokseton, ei vaadi tiliä, eivätkä kolmannet osapuolet kerää tietoja. Se ei kerää mitään, mikä tunnistaisi lapsesi; se tallentaa vain anonyymejä käyttömääriä paikallisesti laitteelle.",
+        "Tilausta ei ole. Sovelluksen lataaminen on ilmaista, ja ainoa vapaaehtoinen ostos, Koko versio, on suojattu yksinkertaisella aikuisille tarkoitetulla tarkistuksella. Sisällä on yksi iso kuva ruudulla kerrallaan eikä valikoita: lapsesi koskettaa, kuulee aidon äänen, näkee aidon videonpätkän ja kuulee nimen. Yhdistä se Ohjattuun käyttöön, niin teillä on rauhallinen, suljettu tila tutkia yhdessä."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Mistä tiedän, onko sovellus turvallinen taaperolleni?",
+      "a": "Tarkista sovelluksen tietosuojaseloste, ikäraja ja se, onko sovellus lasten kategoriassa, lue tuoreita arvosteluja ja kokeile ilmaista osaa itse. Katso, onko mainoksia, linkkejä ulos sovelluksesta tai ostopainikkeita, joihin lapsi ylettyy."
+    },
+    {
+      "q": "Lapseni osti vahingossa jotain sovelluksessa. Mitä voin tehdä?",
+      "a": "Voit pyytää Applelta hyvitystä osoitteessa reportaproblem.apple.com. Estääksesi saman ensi kerralla ota käyttöön ostoluvan pyytäminen tai estä sovelluksen sisäiset ostot Ruutuajassa."
+    },
+    {
+      "q": "Kerääkö SonicSnap tietoja lapsestani?",
+      "a": "Ei henkilötietoja. Tiliä ei ole, eivätkä kolmannet osapuolet kerää tietoja; sovellus tallentaa vain anonyymejä käyttömääriä laitteelle."
+    },
+    {
+      "q": "Miten estän taaperoa poistumasta sovelluksesta?",
+      "a": "Käytä Ohjattua käyttöä. Ota se käyttöön Asetuksissa kohdassa Käyttöapu, avaa sovellus ja paina sivu- tai yläpainiketta kolme kertaa lukitaksesi laitteen kyseiseen sovellukseen."
+    }
+  ],
+  "cta": {
+    "heading": "Rauhallinen, suljettu tila",
+    "sub": "Ei mainoksia, ei tiliä, ei tilausta: lataa SonicSnap ilmaiseksi ja kokeile sitä lapsesi kanssa."
+  }
+}

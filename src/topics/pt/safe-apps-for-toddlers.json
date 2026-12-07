@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Apps seguras para crianças: a lista dos pais | SonicSnap",
+    "description": "Apps seguras para crianças pequenas: privacidade, sem anúncios, sem cobranças surpresa. Como ativar Pedir para comprar e o Acesso guiado no iPhone."
+  },
+  "kicker": "Lista de segurança",
+  "title": "Apps seguras para crianças pequenas: uma lista e as definições do iPhone que ajudam",
+  "lede": "Dar o telemóvel a uma criança de um ano é um pequeno ato de confiança. Quer ter a certeza de que ela não vai parar a anúncios, abrir uma página web, partilhar dados ou comprar algo por engano. Eis o que procurar em apps seguras para crianças pequenas, e as definições do iPhone ou iPad que acrescentam uma segunda camada de proteção.",
+  "sections": [
+    {
+      "heading": "O que quer dizer «segura» aos 1–2 anos",
+      "paragraphs": [
+        "Para uma criança pequena, segurança tem sobretudo a ver com onde um toque pode levar. Uma criança desta idade toca em tudo, por isso uma app segura é aquela em que cada toque fica dentro da app e nada custa dinheiro sem si."
+      ],
+      "bullets": [
+        "Sem anúncios, para que nada leve o seu filho a uma loja ou a outra app.",
+        "Sem ligações para a web ou para as redes sociais.",
+        "Sem conta, sem chat e sem contacto com desconhecidos.",
+        "Sem recolha de dados sobre o seu filho, e sem rastreamento que o siga.",
+        "Sem cobranças surpresa: as compras estão protegidas por uma verificação feita para adultos."
+      ]
+    },
+    {
+      "heading": "Leia a etiqueta de privacidade",
+      "paragraphs": [
+        "Cada página da App Store tem uma secção Privacidade da app. Indica que dados a app recolhe e se algum é usado para o seguir noutras apps e sites. Numa app para crianças pequenas, quanto menos, melhor. Veja também a categoria Crianças e a classificação etária, e leia algumas avaliações recentes; os pais falam logo de anúncios e cobranças inesperadas."
+      ]
+    },
+    {
+      "heading": "Evitar compras surpresa no iPhone e iPad",
+      "paragraphs": [
+        "A Comunidade da Apple está cheia de pais a pedir reembolsos depois de um filho ter comprado alguma coisa. A Apple tem ferramentas integradas que o evitam. Os nomes dos menus mudaram de lugar entre versões do iOS, por isso, se não encontrar uma opção, pesquise-a nas Definições."
+      ],
+      "bullets": [
+        "Pedir para comprar: se o seu filho tem a sua própria Conta Apple no seu grupo de Partilha Familiar, ative Pedir para comprar em Definições, na secção Família. As compras dele, incluindo as compras dentro de apps, passam a precisar da sua aprovação.",
+        "Bloquear compras dentro de apps: em Tempo de ecrã, defina Compras dentro de apps como Não permitir (Bloqueado nas versões mais recentes). No iOS 26 está em Restrições de conteúdo e privacidade, depois Compras na iTunes Store e App Store. Nas versões mais recentes, procure em Apps e sites, depois App Store.",
+        "Pedir sempre a palavra-passe: no mesmo sítio, pode fazer com que o dispositivo peça a palavra-passe em todas as compras.",
+        "Defina um código do Tempo de ecrã que o seu filho não conheça, para que as definições fiquem como as deixou."
+      ]
+    },
+    {
+      "heading": "Acesso guiado: prender o ecrã a uma só app",
+      "paragraphs": [
+        "O Acesso guiado é uma função pouco conhecida do iPhone e do iPad que mantém o dispositivo dentro de uma só app. Ative-o em Definições, Acessibilidade, Acesso guiado, e defina um código. Depois abra a app e prima três vezes o botão lateral (o botão superior no iPad, ou o botão principal nos dispositivos mais antigos) para começar.",
+        "Enquanto está ativo, um deslizar do dedo ou um botão não tiram o seu filho da app. Também pode definir um limite de tempo para a sessão. Prima outra vez três vezes e introduza o código para terminar. Para uma criança pequena, é a forma mais simples de garantir que a app que tem é a app onde fica."
+      ]
+    },
+    {
+      "heading": "Como o SonicSnap foi feito para isto",
+      "paragraphs": [
+        "O SonicSnap é Made for Kids na App Store e foi pensado para crianças de 1–2 anos. É 100% sem anúncios, sem conta e sem recolha de dados por terceiros. Não recolhe nada que identifique o seu filho; guarda apenas contagens de utilização anónimas, no próprio dispositivo.",
+        "Não há subscrição. A app é gratuita para descarregar, e a única compra opcional, a Versão Completa, está protegida por uma verificação simples, só para adultos. Lá dentro, há uma imagem grande por ecrã e nenhum menu: o seu filho toca, ouve um som real, vê um clip real e ouve o nome. Junte-lhe o Acesso guiado e tem um espaço calmo e fechado para explorarem juntos."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como sei se uma app é segura para o meu filho pequeno?",
+      "a": "Veja a etiqueta Privacidade da app, a classificação etária e se está na categoria Crianças, leia avaliações recentes e experimente a parte gratuita. Esteja atento a anúncios, ligações para fora da app e botões de compra ao alcance de uma criança."
+    },
+    {
+      "q": "O meu filho comprou algo numa app sem querer. O que posso fazer?",
+      "a": "Pode pedir um reembolso à Apple em reportaproblem.apple.com. Para evitar que volte a acontecer, ative Pedir para comprar ou bloqueie as compras dentro de apps em Tempo de ecrã."
+    },
+    {
+      "q": "O SonicSnap recolhe os dados do meu filho?",
+      "a": "Nenhum dado pessoal. Não há conta nem recolha de dados por terceiros; a app guarda apenas contagens de utilização anónimas no dispositivo."
+    },
+    {
+      "q": "Como impeço o meu filho de sair da app?",
+      "a": "Use o Acesso guiado. Ative-o em Definições, em Acessibilidade, abra a app e prima três vezes o botão lateral ou superior para prender o dispositivo a essa app."
+    }
+  ],
+  "cta": {
+    "heading": "Um espaço calmo e fechado",
+    "sub": "Sem anúncios, sem conta, sem subscrição: descarregue o SonicSnap gratuitamente e experimente-o com o seu filho."
+  }
+}

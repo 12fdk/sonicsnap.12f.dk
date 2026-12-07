@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SeoHead from '../components/SeoHead.astro';
-import '../styles/global.css';
+import '../styles/main.css';
 import '@fontsource/nunito/400.css';
 import '@fontsource/nunito/600.css';
 import '@fontsource/nunito/700.css';
@@ -29,21 +29,30 @@ import '@fontsource/noto-sans-hebrew/400.css';
 import '@fontsource/noto-sans-hebrew/600.css';
 import '@fontsource/noto-sans-hebrew/900.css';
 
-import { SITE } from '../data/content';
+import { DIR, LANG_MAP, LOCALES, localeBase, localePath } from '../data/content';
 
 interface Props {
   title: string;
   description: string;
   locale: string;
-  lang: string;
-  dir: string;
-  base: string;
+  /** locale-independent page path: '' (home), 'guides/', '<slug>/' */
+  path?: string;
+  /** locales in which this same page exists; default: all (the landing page) */
+  alternates?: string[];
   jsonLd?: string;
   image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
   t: Record<string, any>;
 }
-const { title, description, locale, lang, dir, base, jsonLd, image, t: tg } = Astro.props;
-const canonical = locale === 'en' ? `${SITE}/` : `${SITE}/${locale}/`;
+const { title, description, locale, path = '', alternates = LOCALES, jsonLd, image, type, noindex, t: tg } = Astro.props;
+const lang = LANG_MAP[locale] ?? locale;
+const dir = DIR[locale] ?? 'ltr';
+const base = localeBase(locale);
+// footer language switcher: the same page in each language when it exists, else that language's home
+const langHrefs: Record<string, string> = Object.fromEntries(
+  LOCALES.map((l) => [l, alternates.includes(l) ? localePath(l, path) : localePath(l)])
+);
 ---
 <!doctype html>
 <html lang={lang} dir={dir} class="js">
@@ -52,8 +61,11 @@ const canonical = locale === 'en' ? `${SITE}/` : `${SITE}/${locale}/`;
       title={title}
       description={description}
       locale={locale}
-      canonical={canonical}
+      path={path}
+      alternates={alternates}
       image={image}
+      type={type}
+      noindex={noindex}
       jsonLd={jsonLd}
     />
     <link rel="icon" type="image/png" sizes="32x32" href={`/favicon-32.png`} />
@@ -71,11 +83,11 @@ const canonical = locale === 'en' ? `${SITE}/` : `${SITE}/${locale}/`;
   </head>
   <body>
     <a class="skip" href="#main">{tg.skip ?? 'Skip to content'}</a>
-    <Header t={tg} base={base} />
+    <Header t={tg} base={base} locale={locale} />
     <main id="main">
       <slot />
     </main>
-    <Footer t={tg} base={base} current={locale} />
+    <Footer t={tg} base={base} current={locale} langHrefs={langHrefs} />
     <script>
       import { bindTiles } from '../lib/sound';
       bindTiles();

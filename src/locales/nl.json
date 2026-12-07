@@ -49,7 +49,8 @@
     "pricing": "Prijs",
     "questions": "Vragen",
     "download": "Haal de app",
-    "aria": "Hoofdnavigatie"
+    "aria": "Hoofdnavigatie",
+    "guides": "Gidsen"
   },
   "hero": {
     "standfirst": "Voor de kleintjes. Geen advertenties, geen abonnementen.",
@@ -118,7 +119,7 @@
       "Ontworpen om samen met jou te gebruiken"
     ],
     "unlockTitle": "Volledige versie",
-    "unlockPriceNote": "Vanaf € 4,99 · eenmalig",
+    "unlockPriceNote": "Vanaf {price} · eenmalig",
     "unlockLines": [
       "Elke categorie en alle 137 items ontgrendeld",
       "Nieuwe content zodra er is — meegezegd, voor altijd",
@@ -272,7 +273,8 @@
       "Ondersteuning"
     ],
     "storeLabel": "Download SonicSnap in de App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Gidsen voor ouders"
   },
   "categoryNames": {
     "pets": "Huisdieren",
@@ -286,5 +288,19 @@
     "items": "Voorwerpen",
     "fantacy": "Fantasie"
   },
-  "skip": "Naar inhoud"
+  "skip": "Naar inhoud",
+  "topics": {
+    "home": "Home",
+    "guides": "Gidsen",
+    "hubKicker": "Voor ouders",
+    "hubTitle": "Gidsen voor ouders van peuters",
+    "hubMetaTitle": "Gidsen voor ouders van peuters | SonicSnap",
+    "hubMetaDescription": "Korte, eerlijke gidsen over eerste woordjes, geluiden en rustige schermtijd voor kinderen van 1–2 jaar, van de kleine familiestudio achter SonicSnap.",
+    "hubIntro": "Korte, praktische gidsen over eerste woordjes, geluiden en rustige schermtijd voor kleintjes van 1 tot 2 jaar. Geschreven door de kleine familiestudio achter SonicSnap.",
+    "related": "Lees verder",
+    "readGuide": "Lees de gids",
+    "breadcrumbAria": "Kruimelpad",
+    "tryTitle": "Probeer het samen met je kleintje",
+    "toc": "In deze gids"
+  }
 }

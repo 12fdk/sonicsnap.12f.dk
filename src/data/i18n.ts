@@ -22,10 +22,12 @@ import ko from '../locales/ko.json';
 import zh from '../locales/zh.json';
 import he from '../locales/he.json';
 
+import { fillPrice } from './price';
+
 export const DICTS: Record<string, Record<string, any>> = {
   en, da, de, fr, es, nl, pl, sv, no, fi, cs, sk, hu, it, pt, el, hr, tr, ja, ko, zh, he,
 };
 
 export function tFor(code: string): Record<string, any> {
-  return DICTS[code] ?? en;
+  return fillPrice(DICTS[code] ?? en, DICTS[code] ? code : 'en');
 }

@@ -49,7 +49,8 @@
     "pricing": "Hinnat",
     "questions": "Kysymykset",
     "download": "Hanki sovellus",
-    "aria": "Päänavigointi"
+    "aria": "Päänavigointi",
+    "guides": "Oppaat"
   },
   "hero": {
     "standfirst": "Pienille. Ei mainoksia, ei tilauksia.",
@@ -118,7 +119,7 @@
       "Suunniteltu käytettäväksi yhdessä sinun kanssasi"
     ],
     "unlockTitle": "Koko versio",
-    "unlockPriceNote": "Aloita 4,99 €:lla · kertamaksu",
+    "unlockPriceNote": "Aloita {price}:lla · kertamaksu",
     "unlockLines": [
       "Kaikki kategoriat ja kaikki 137 esinettä avattu",
       "Uutta sisältöä, kun sitä lisätään – mukana, ikuisesti",
@@ -272,7 +273,8 @@
       "Tuki"
     ],
     "storeLabel": "Lataa SonicSnap App Storesta",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Oppaat vanhemmille"
   },
   "categoryNames": {
     "pets": "Lemmikit",
@@ -286,5 +288,19 @@
     "items": "Esineet",
     "fantacy": "Fantasia"
   },
-  "skip": "Siirry sisältöön"
+  "skip": "Siirry sisältöön",
+  "topics": {
+    "home": "Etusivu",
+    "guides": "Oppaat",
+    "hubKicker": "Vanhemmille",
+    "hubTitle": "Oppaat taaperoiden vanhemmille",
+    "hubMetaTitle": "Oppaat taaperoiden vanhemmille | SonicSnap",
+    "hubMetaDescription": "Lyhyitä, rehellisiä oppaita ensisanoista, äänistä ja rauhallisesta ruutuajasta 1–2-vuotiaille – SonicSnapin takana olevalta pieneltä perhestudiolta.",
+    "hubIntro": "Lyhyitä, käytännöllisiä oppaita ensisanoista, äänistä ja rauhallisesta ruutuajasta 1–2-vuotiaille pienille. Kirjoittanut SonicSnapin takana oleva pieni perhestudio.",
+    "related": "Lue lisää",
+    "readGuide": "Lue opas",
+    "breadcrumbAria": "Murupolku",
+    "tryTitle": "Kokeilkaa yhdessä pienen kanssa",
+    "toc": "Tässä oppaassa"
+  }
 }

@@ -1,0 +1,11 @@
+---
+// Guides hub per non-English locale (/<lang>/guides/), only for locales with ≥ 1 topic.
+import GuidesHub from '../../components/GuidesHub.astro';
+import { hubLocales } from '../../data/topics';
+
+export function getStaticPaths() {
+  return hubLocales().filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<GuidesHub locale={lang!} />

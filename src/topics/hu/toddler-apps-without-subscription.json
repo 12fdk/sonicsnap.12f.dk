@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Gyerek appok előfizetés nélkül: fizess egyszer",
+    "description": "Eleged van a megújuló díjakból egy appért, amit a kicsi kinő? Hogyan találj előfizetés nélküli gyerek appot, és mi jár ingyen, mi egyszeri feloldással."
+  },
+  "kicker": "Egyszer fizetsz, kész",
+  "title": "Gyerek appok előfizetés nélkül: mit jelent valójában az egyszeri fizetés",
+  "lede": "A kisgyerek gyorsan továbblép. Az app, amely egy 15 hónapost elbűvöl, a második születésnapra feledésbe merülhet, a havidíj viszont fut tovább. Ezért keres egyre több szülő gyerek appot előfizetés nélkül: ingyen kipróbálható, és ha többet szeretnél, egyetlen fizetés, megújulás nélkül.",
+  "sections": [
+    {
+      "heading": "Miért unják a szülők az előfizetéseket",
+      "paragraphs": [
+        "Sok kisgyerekes app ma heti vagy havi díjba kerül, és ez összeadódik. A szülők az értékelésekben azt írják, hogy az app „kicsit drága egy babaapphoz”, hogy az ingyenes rész percek alatt elfogyott, vagy hogy fizettek, és később újra zárolt tartalmat találtak.",
+        "Egy előfizetésre emlékezni is kell. Csendben megújul, lehet, hogy a próbaidő vége előtt le kell mondani, és némelyiket nem lehet megosztani a család többi tagjával. Egy appnál, amit a gyerek nagyjából egy évig használ, ez sok macera."
+      ]
+    },
+    {
+      "heading": "Ingyenes, egyszeri, előfizetéses: a három modell",
+      "paragraphs": [
+        "A kisgyerekes appok általában három csoportba sorolhatók. Segít, ha letöltés előtt tudod, melyikkel van dolgod."
+      ],
+      "bullets": [
+        "Ingyenes reklámokkal: nem kerül semmibe, de a reklámok megszakítják, és a kicsi rájuk fog nyomni.",
+        "Előfizetés: gyakran reklámmentes, de heti, havi vagy éves díjjal, amely megújul, amíg le nem mondod.",
+        "Ingyen kipróbálható, aztán egyszeri feloldás: egyszer fizetsz, megtartod, és semmi sem újul meg."
+      ]
+    },
+    {
+      "heading": "Mit ellenőrizz fizetés előtt",
+      "paragraphs": [
+        "Az „egyszeri vásárlás” pontosan ezt kell, hogy jelentse. Néhány kérdés tisztázza:"
+      ],
+      "bullets": [
+        "Mennyi ingyenes, és önmagában is hasznos az ingyenes rész?",
+        "Az egyszeri feloldás mindent tartalmaz, vagy később további csomagokat kell venni?",
+        "Az új tartalom benne van, vagy külön kell megvenni?",
+        "Működik a Családi megosztással, hogy egy második eszköz vagy egy testvér is benne legyen?",
+        "A vásárlások mögött van olyan ellenőrzés, amin egy kisgyerek nem jut át?"
+      ]
+    },
+    {
+      "heading": "Mennyibe kerül a SonicSnap",
+      "paragraphs": [
+        "A SonicSnapben nincs előfizetés. Ingyen letölthető, és az ingyenes rész valódi: a Háziállatok kategória örökre ingyenes, és minden más kategóriában van néhány ingyenes elem, így a gyereked kipróbálhatja a tanyasi állatokat, a járműveket, a hangszereket és még többet.",
+        "A Teljes verzió egyetlen, nem kötelező alkalmazáson belüli vásárlás, {price}-tól (az ár országonként eltér). Feloldja mind a 137 elemet 10 kategóriában, és a később hozzáadott új tartalom is benne van. Működik a Családi megosztással, így egy vásárlás az egész családra érvényes. A vásárlást egy egyszerű, csak felnőtteknek szóló ellenőrzés védi, így a kicsi véletlenül sem veheti meg.",
+        "Sem az ingyenes részben, sem a teljes appban nincs reklám, és nem kell fiókot létrehozni."
+      ]
+    },
+    {
+      "heading": "Előbb próbáld ki az ingyenes részt",
+      "paragraphs": [
+        "Adj egy hetet az ingyenes résznek. Ülj a gyereked mellé, és figyeld, mi után nyúl. Ha folyton a kutyát és a macskát kéri, és többet szeretne, megérheti a feloldás. Ha nem, nem veszítettél semmit, és semmi sem újul meg."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Vannak fejlesztő appok kisgyerekeknek előfizetés nélkül?",
+      "a": "Igen. Egyes appok előfizetés helyett egyszeri vásárlást használnak. A SonicSnap ingyen letölthető, és egyetlen, nem kötelező fizetés végleg mindent felold, előfizetés és havidíj nélkül."
+    },
+    {
+      "q": "Vannak alkalmazáson belüli vásárlások a SonicSnapben?",
+      "a": "Egy van: a nem kötelező Teljes verzió, egyszer kifizetve. Minden más vagy ingyenes, vagy benne van ebben az egy vásárlásban, és nincs se reklám, se előfizetés."
+    },
+    {
+      "q": "Megoszthatok egy egyszeri vásárlást a családommal?",
+      "a": "A SonicSnapnél igen. A Teljes verzió működik az Apple Családi megosztásával, így a család eszközeire egyetlen vásárlás érvényes."
+    },
+    {
+      "q": "Mi ingyenes a SonicSnapben?",
+      "a": "A Háziállatok kategória örökre ingyenes, és minden más kategóriában is van néhány ingyenes elem. Az ingyenes részt annyi ideig használhatod, ameddig csak akarod."
+    }
+  ],
+  "cta": {
+    "heading": "Ingyen kezded. Egyszer fizetsz.",
+    "sub": "Töltsd le ingyen a SonicSnapet, és csak akkor oldj fel mindent egyetlen fizetéssel, ha a gyereked többet szeretne."
+  }
+}

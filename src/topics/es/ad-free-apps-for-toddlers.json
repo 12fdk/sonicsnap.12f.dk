@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Juegos sin anuncios para niños: cómo reconocerlos",
+    "description": "Cómo encontrar juegos y apps para niños de verdad sin anuncios, qué esconde «sin anuncios» y cómo revisar una app antes de dársela a tu peque."
+  },
+  "kicker": "Sin anuncios, de verdad",
+  "title": "Juegos sin anuncios para niños: cómo encontrar los de verdad",
+  "lede": "Un peque lo toca todo. En una app con anuncios, eso significa tocar también el anuncio y acabar en una tienda, un vídeo u otra app. Por eso tantos padres buscan juegos sin anuncios para niños. Así puedes distinguir las apps realmente libres de anuncios de las que solo lo dicen.",
+  "sections": [
+    {
+      "heading": "Por qué los anuncios y los peques no combinan",
+      "paragraphs": [
+        "Los anuncios son la queja más habitual en las reseñas de apps para peques. Los padres escriben que tienen que cerrar un anuncio cada minuto, que no paran de salir anuncios o que la app parece «un 80 % anuncios y un 20 % juego».",
+        "Para un niño de uno o dos años es peor que una molestia. Un niño pequeño no distingue un anuncio del juego. Lo toca, y la app lo lleva a un sitio que tú nunca elegiste: una página de tienda, un tráiler, otra app para descargar. El rato tranquilo que habías planeado se esfuma, y te toca a ti arreglarlo."
+      ]
+    },
+    {
+      "heading": "«Sin anuncios» no siempre significa sin anuncios",
+      "paragraphs": [
+        "Lee la ficha con atención. Algunas apps solo son sin anuncios si te suscribes, y los anuncios vuelven cuando termina la suscripción. Otras se descargan gratis pero muestran anuncios hasta que pagas. Algunas cambian los banners por botones de «mira un vídeo para desbloquear», que también son anuncios.",
+        "Preguntas que conviene hacerse antes de descargar:"
+      ],
+      "bullets": [
+        "¿La parte gratis también está libre de anuncios, o solo la de pago?",
+        "¿Que no haya anuncios depende de una suscripción que puede caducar?",
+        "¿Hay vídeos de «mira para desbloquear»?",
+        "¿La app está en la categoría Niños de la App Store, hecha para niños de esta edad?",
+        "¿Qué dicen las reseñas recientes? Los padres mencionan los anuncios enseguida."
+      ]
+    },
+    {
+      "heading": "Cómo revisar una app en dos minutos",
+      "paragraphs": [
+        "Abre la ficha de la App Store y desplázate hacia abajo. La sección Privacidad de la app muestra qué datos recopila, y las apps que recopilan datos para publicidad tienen que decirlo. Mira la clasificación por edades y, para los más pequeños, si la app está en la categoría Niños.",
+        "Después prueba la app tú antes de dársela. Toca por la parte gratis durante unos minutos, como lo haría tu peque. Si aparece un anuncio, ya tienes la respuesta. Si un botón lleva a una web o a una tienda, tu hijo también lo encontrará."
+      ]
+    },
+    {
+      "heading": "Qué hace SonicSnap",
+      "paragraphs": [
+        "SonicSnap es 100 % sin anuncios, tanto en la parte gratis como en la de pago. No hay banners, ni ventanas emergentes, ni vídeos que ver a cambio de una recompensa. Es Made for Kids en la App Store, no hay que crear ninguna cuenta y no hay recopilación de datos de terceros.",
+        "La app está hecha para niños de 1–2 años: imágenes grandes, una cosa por pantalla y ningún menú que explorar. Tu peque toca una imagen y recibe un sonido real, un vídeo real y una voz clara y amable que dice el nombre.",
+        "Se descarga gratis. La categoría Mascotas es gratis para siempre, y algunos elementos de cada una de las demás categorías también son gratis. Si lo quieres todo, la versión completa es una compra opcional que se paga una sola vez. Sin suscripción, y sin anuncios en ningún caso."
+      ]
+    },
+    {
+      "heading": "Sin anuncios es un comienzo, no toda la respuesta",
+      "paragraphs": [
+        "Sin anuncios, una app es más tranquila, pero la mejor forma de usar cualquier app para peques sigue siendo juntos. Siéntate con tu hijo, nombra lo que veis y repetid los sonidos. Que sea breve, y luego guardadla para jugar, leer y saludar al perro de verdad del vecino. Una app sin anuncios simplemente significa que nada se interpone entre vosotros y ese momento."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Hay apps para niños sin ningún anuncio?",
+      "a": "Sí. Busca apps sin anuncios también en la parte gratis, no solo después de suscribirte. SonicSnap no tiene anuncios en ninguna parte de la app, compres o no la versión completa."
+    },
+    {
+      "q": "¿Por qué los juegos gratis para niños tienen tantos anuncios?",
+      "a": "Los anuncios son la forma en que muchas apps gratis se pagan. Eso funciona con adultos, pero un peque no distingue un anuncio del juego, así que lo toca y sale de la app."
+    },
+    {
+      "q": "¿YouTube Kids no tiene anuncios?",
+      "a": "YouTube Kids puede mostrar anuncios de pago a menos que pagues YouTube Premium. Si el problema son los anuncios, una app cerrada y sin ningún anuncio es una opción más sencilla para un niño de 1–2 años."
+    },
+    {
+      "q": "¿Cómo evito que mi peque toque los anuncios?",
+      "a": "Lo más seguro es elegir apps sin anuncios. Antes de darle una app, prueba tú la parte gratis y mira si sale algo o si algo lleva fuera de la app."
+    }
+  ],
+  "cta": {
+    "heading": "Sin anuncios. Ni uno.",
+    "sub": "Descarga SonicSnap gratis: Mascotas es gratis para siempre y no hay anuncios en ninguna parte de la app."
+  }
+}

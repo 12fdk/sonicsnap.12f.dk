@@ -1,0 +1,15 @@
+---
+// Translated topic pages: /<lang>/<slug>/ — only where src/topics/<lang>/<slug>.json exists.
+import TopicPage from '../../components/TopicPage.astro';
+import { LOCALES } from '../../data/content';
+import { topicsFor, type Topic } from '../../data/topics';
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== 'en').flatMap((lang) =>
+    topicsFor(lang).map((topic) => ({ params: { lang, slug: topic.slug }, props: { topic } }))
+  );
+}
+const { lang } = Astro.params;
+const { topic } = Astro.props as { topic: Topic };
+---
+<TopicPage locale={lang!} topic={topic} />

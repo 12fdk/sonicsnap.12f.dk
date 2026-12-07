@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Bilinguismo infantil: uma app em 24 línguas | SonicSnap",
+    "description": "Uma app para crianças bilingues de famílias com duas línguas: primeiras palavras, sons e clips reais em 24 línguas. Ideias para a língua dos avós."
+  },
+  "kicker": "Duas línguas, uma casa",
+  "title": "Bilinguismo infantil: uma app para famílias que falam mais do que uma língua",
+  "lede": "Talvez um dos pais fale português e o outro inglês. Talvez os avós falem polaco, coreano ou dinamarquês, e queira que o seu filho os compreenda. Uma app para uma criança bilingue pode ajudá-la a ouvir palavras do dia a dia na língua da família. O mais importante, porém, são as pessoas que falam essa língua.",
+  "sections": [
+    {
+      "heading": "Criar uma criança bilingue: primeiro, as pessoas",
+      "paragraphs": [
+        "A investigação sobre o bilinguismo infantil aponta sempre no mesmo sentido: as crianças pequenas aprendem uma língua sobretudo com pessoas, através de conversas reais, de ida e volta. Gravações e ecrãs, por si só, fazem pouco por uma criança tão pequena.",
+        "Por isso, veja qualquer app como uma companheira da conversa, não como uma professora. A sua função é dar-lhe mais coisas para nomear e conversar na língua que quer manter viva. A sua voz, as canções, os livros e as rotinas diárias nessa língua fazem o verdadeiro trabalho."
+      ]
+    },
+    {
+      "heading": "Porque é difícil encontrar conteúdos para os mais pequenos na sua língua",
+      "paragraphs": [
+        "Muitos pais que criam filhos bilingues reparam que a maior parte dos conteúdos para crianças pequenas está em inglês, ou numa mão-cheia de línguas grandes. Muitas apps de línguas também são feitas para ensinar uma segunda língua a quem fala inglês, o que não é o que precisa numa casa onde a língua minoritária é a língua da família.",
+        "O que ajuda são conteúdos em que cada palavra é dita na sua língua, como língua principal, por uma voz clara e natural."
+      ]
+    },
+    {
+      "heading": "Como o SonicSnap lida com as línguas",
+      "paragraphs": [
+        "O SonicSnap fala 24 línguas, incluindo árabe, chinês, dinamarquês, neerlandês, francês, alemão, grego, hebraico, italiano, japonês, coreano, polaco, português, espanhol, tailandês e turco. Os nomes, os sons e a narração seguem a língua do dispositivo.",
+        "Isto significa que escolhe a língua nas definições do iOS, para todo o dispositivo ou só para o SonicSnap, e a app diz cada nome nessa língua. Não há um modo lado a lado com duas línguas no ecrã ao mesmo tempo. Em vez disso, muitas famílias usam-na assim:"
+      ],
+      "bullets": [
+        "Um pai, uma língua: o iPhone ou iPad de cada um dos pais está na sua própria língua, por isso a app fala espanhol num e português no outro.",
+        "Duas casas: a app segue a língua do dispositivo em cada casa.",
+        "Só a língua minoritária: algumas famílias deixam o iPad partilhado na língua de herança, para que todo o tempo de ecrã da criança aconteça nessa língua.",
+        "A Partilha Familiar permite que uma única compra da Versão Completa cubra os dispositivos de toda a família."
+      ]
+    },
+    {
+      "heading": "Os avós e a língua de herança",
+      "paragraphs": [
+        "Para muitas famílias, o verdadeiro objetivo é simples: que a criança consiga conversar com os avós. Quando uma família deixa de usar a sua língua de herança em casa, as crianças podem perder as palavras de que precisam para falar com a geração mais velha.",
+        "Um jogo de dar nomes pode ser uma ponte calorosa. Ponha a app na língua dos avós e deixe o seu filho tocar no cão, na vaca ou no carro dos bombeiros enquanto um avô ou uma avó também diz o nome, à mesa ou numa videochamada. A avó diz a palavra, a criança toca e volta a ouvi-la, e há algo para rirem juntos. Dá a uma chamada curta algo para fazer, para uma criança que ainda não consegue manter uma conversa."
+      ]
+    },
+    {
+      "heading": "Dicas para uma casa bilingue",
+      "paragraphs": [
+        "Alguns pequenos hábitos contam mais do que qualquer app:"
+      ],
+      "bullets": [
+        "Fale a língua em que se sente mais em casa, para que as palavras venham com carinho.",
+        "Leia e cante na língua minoritária todos os dias, nem que sejam poucos minutos.",
+        "Dê nome às coisas durante as rotinas: o banho, as refeições, a hora de vestir.",
+        "Misturar duas línguas faz parte de crescer bilingue, por isso não se preocupe.",
+        "Se está preocupado com a fala do seu filho, fale com o médico de família ou com o pediatra e diga-lhes que línguas a criança ouve."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Como ensino duas línguas ao meu filho pequeno?",
+      "a": "Sobretudo falando as duas com ele, muitas vezes e com carinho. Muitas famílias usam a regra um pai, uma língua, ou uma língua em casa e outra fora. Livros, canções e uma app na língua minoritária podem juntar-se a isso, mas as pessoas são a fonte principal."
+    },
+    {
+      "q": "Posso mudar a língua no SonicSnap?",
+      "a": "Sim. O SonicSnap segue a língua do dispositivo, por isso mude a língua nas definições do iOS, para todo o dispositivo ou só para a app, e os nomes e a narração passam para essa língua. Suporta 24 línguas."
+    },
+    {
+      "q": "Uma criança pequena pode aprender uma língua com uma app?",
+      "a": "Sozinha, não. As crianças pequenas aprendem a língua sobretudo com pessoas. Uma app pode dar-lhe imagens e palavras para conversarem juntos, e é assim que o SonicSnap foi pensado para ser usado."
+    },
+    {
+      "q": "Uma criança bilingue começa a falar mais tarde?",
+      "a": "A investigação sugere que crescer com duas línguas não causa, por si só, um atraso na fala, embora as crianças bilingues misturem muitas vezes as línguas no início. Se está preocupado, fale com o médico de família ou com o pediatra."
+    }
+  ],
+  "cta": {
+    "heading": "As palavras dele, na sua língua",
+    "sub": "Gratuita para descarregar, em 24 línguas, com Animais de Estimação gratuitos para sempre."
+  }
+}

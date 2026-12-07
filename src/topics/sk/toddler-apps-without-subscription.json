@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Aplikácie pre deti bez predplatného: zaplaťte raz",
+    "description": "Už vás nebaví obnovovanie predplatného za aplikáciu, z ktorej dieťa vyrastie? Ako nájsť aplikácie bez predplatného a čo dostanete zadarmo a čo jednorazovo."
+  },
+  "kicker": "Zaplatiť raz a hotovo",
+  "title": "Aplikácie pre deti bez predplatného: čo naozaj znamená zaplatiť raz",
+  "lede": "Batoľa sa posúva rýchlo. Aplikácia, ktorá fascinuje 15-mesačné dieťa, môže byť do druhých narodenín zabudnutá, a mesačný poplatok beží ďalej. Preto čoraz viac rodičov hľadá aplikácie pre deti bez predplatného: vyskúšať zadarmo, a ak chcete viac, jedna platba a žiadne obnovovanie.",
+  "sections": [
+    {
+      "heading": "Prečo sú rodičia unavení z predplatného",
+      "paragraphs": [
+        "Mnohé aplikácie pre batoľatá dnes stoja pár eur týždenne alebo mesačný poplatok a to sa sčíta. Rodičia v recenziách píšu, že aplikácia je „trochu drahá na aplikáciu pre bábätko“, že bezplatná časť skončila za pár minút alebo že zaplatili a neskôr našli obsah znova zamknutý.",
+        "Na predplatné treba aj myslieť. Potichu sa obnovuje, možno ho treba zrušiť pred koncom skúšobnej doby a niektoré sa nedajú zdieľať so zvyškom rodiny. Pri aplikácii, ktorú dieťa používa asi rok, je to veľa starostí."
+      ]
+    },
+    {
+      "heading": "Zadarmo, jednorazovo, predplatné: tri modely",
+      "paragraphs": [
+        "Aplikácie pre batoľatá spadajú zvyčajne do troch skupín. Pomôže vedieť, na ktorú sa pozeráte, skôr ako ju stiahnete."
+      ],
+      "bullets": [
+        "Zadarmo s reklamami: nič nestojí, ale reklamy prerušujú a batoľa na ne klepne.",
+        "Predplatné: často bez reklám, ale s týždenným, mesačným alebo ročným poplatkom, ktorý sa obnovuje, kým ho nezrušíte.",
+        "Vyskúšať zadarmo, potom jednorazové odomknutie: zaplatíte raz, máte to navždy a nič sa neobnovuje."
+      ]
+    },
+    {
+      "heading": "Čo skontrolovať pred platbou",
+      "paragraphs": [
+        "„Jednorazový nákup“ by mal znamenať presne to. Pár otázok to vyjasní:"
+      ],
+      "bullets": [
+        "Koľko je zadarmo a je bezplatná časť užitočná aj sama osebe?",
+        "Zahŕňa jednorazové odomknutie všetko, alebo budete neskôr kupovať ďalšie balíky?",
+        "Je nový obsah zahrnutý, alebo sa predáva zvlášť?",
+        "Funguje so Zdieľaním v rodine, takže je pokryté aj druhé zariadenie alebo súrodenec?",
+        "Sú nákupy chránené kontrolou, ktorú batoľa nezvládne?"
+      ]
+    },
+    {
+      "heading": "Koľko stojí SonicSnap",
+      "paragraphs": [
+        "SonicSnap nemá predplatné. Stiahnutie je zadarmo a bezplatná časť je skutočná: kategória Domáce zvieratá je zadarmo navždy a v každej ďalšej kategórii je niekoľko položiek zadarmo, takže vaše dieťa môže vyskúšať zvieratá na farme, dopravné prostriedky, hudobné nástroje a ďalšie.",
+        "Plná verzia je jediný dobrovoľný nákup v aplikácii, od {price} (cena sa líši podľa krajiny). Odomkne všetkých 137 položiek v 10 kategóriách a nový obsah pridaný neskôr je zahrnutý. Funguje so Zdieľaním v rodine, takže jeden nákup pokryje rodinu. Nákup je chránený jednoduchou kontrolou len pre dospelých, takže ho batoľa nemôže kúpiť omylom.",
+        "V bezplatnej časti ani v plnej aplikácii nie sú žiadne reklamy a netreba vytvárať účet."
+      ]
+    },
+    {
+      "heading": "Najprv vyskúšajte bezplatnú časť",
+      "paragraphs": [
+        "Dajte bezplatnej časti týždeň. Seďte s dieťaťom a sledujte, po čom siaha. Ak stále chce psa a mačku a pýta si viac, odomknutie sa môže oplatiť. Ak nie, nič ste nestratili a nič sa neobnoví."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Existujú vzdelávacie aplikácie pre batoľatá bez predplatného?",
+      "a": "Áno. Niektoré aplikácie používajú namiesto predplatného jednorazový nákup. SonicSnap je zadarmo na stiahnutie a jedna dobrovoľná platba odomkne všetko natrvalo, bez predplatného a bez mesačného poplatku."
+    },
+    {
+      "q": "Má SonicSnap nákupy v aplikácii?",
+      "a": "Má jeden: dobrovoľnú Plnú verziu, zaplatenú raz. Všetko ostatné je buď zadarmo, alebo zahrnuté v tomto jednom nákupe a nie sú tu reklamy ani predplatné."
+    },
+    {
+      "q": "Môžem jednorazový nákup zdieľať s rodinou?",
+      "a": "So SonicSnap áno. Plná verzia funguje so Zdieľaním v rodine od Apple, takže zariadenia rodiny pokryje jeden nákup."
+    },
+    {
+      "q": "Čo je v SonicSnap zadarmo?",
+      "a": "Kategória Domáce zvieratá je zadarmo navždy a niekoľko položiek v každej ďalšej kategórii je tiež zadarmo. Bezplatnú časť môžete používať, ako dlho chcete."
+    }
+  ],
+  "cta": {
+    "heading": "Začnite zadarmo. Zaplaťte raz.",
+    "sub": "Stiahnite si SonicSnap zadarmo a všetko odomknite jednou platbou, len ak vaše dieťa chce viac."
+  }
+}

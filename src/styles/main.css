@@ -1,0 +1,29 @@
+/* SonicSnap — the one stylesheet entry. Base.astro imports this file and nothing else
+   imports CSS: every page (landing, guides, topic pages) gets the whole system.
+
+   Order matters only where two rules tie on specificity: tokens → base → components.
+   Component files style their own class prefix (.hero-*, .foot-*, .faq-*, …), so no
+   component rule reaches into another component's markup. */
+
+@import './tokens.css';
+@import './base.css';
+
+/* site chrome */
+@import './components/header.css';
+@import './components/footer.css';
+
+/* shared controls */
+@import './components/store-badge.css';
+@import './components/toy-tile.css';
+
+/* landing-page chapters */
+@import './components/hero.css';
+@import './components/features.css';
+@import './components/showcase.css';
+@import './components/pricing.css';
+@import './components/proof-band.css';
+@import './components/faq.css';
+@import './components/cta.css';
+
+/* content pages: guides hub, topic pages and future sub pages */
+@import './components/page.css';

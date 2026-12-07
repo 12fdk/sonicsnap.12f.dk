@@ -1,0 +1,85 @@
+{
+  "slug": "safe-apps-for-toddlers",
+  "image": "/img/items/bear.webp",
+  "related": [
+    "ad-free-apps-for-toddlers",
+    "toddler-apps-without-subscription",
+    "screen-time-for-toddlers"
+  ],
+  "meta": {
+    "title": "Safe Apps for Toddlers: A Parent's Checklist | SonicSnap",
+    "description": "Safe apps for toddlers: privacy, no ads, no surprise charges. Plus how to set up Ask to Buy, purchase limits and Guided Access on iPhone and iPad."
+  },
+  "kicker": "Safety checklist",
+  "title": "Safe apps for toddlers: a checklist, and the iPhone settings that help",
+  "lede": "Handing your phone to a one-year-old is a small act of trust. You want to know they can't wander into ads, open a web page, share data or buy something by accident. Here is what to look for in safe apps for toddlers, and the settings on your iPhone or iPad that add a second layer.",
+  "sections": [
+    {
+      "heading": "What \"safe\" means at 1–2",
+      "paragraphs": [
+        "For a toddler, safe is mostly about where a tap can lead. A child this age taps everything, so a safe app is one where every tap stays inside the app and nothing costs money without you."
+      ],
+      "bullets": [
+        "No ads, so nothing pulls your child to a store or another app.",
+        "No links out to the web or social media.",
+        "No account, chat or contact with strangers.",
+        "No data collected about your child, and no tracking that follows them.",
+        "No surprise charges: purchases are behind a check made for adults."
+      ]
+    },
+    {
+      "heading": "Read the privacy label",
+      "paragraphs": [
+        "Every App Store listing has an App Privacy section. It tells you what data the app collects and whether any is used to track you across other apps and websites. For a toddler app, less is better. Look too for the Kids category and the age rating, and read a few recent reviews; parents are quick to mention ads and unexpected charges."
+      ]
+    },
+    {
+      "heading": "Stop surprise purchases on iPhone and iPad",
+      "paragraphs": [
+        "Apple Community is full of parents asking for refunds after a child bought something. Apple has built-in tools that prevent it. The menu names have moved around between iOS versions, so if you can't find one, search for it in Settings."
+      ],
+      "bullets": [
+        "Ask to Buy: if your child has their own Apple Account in your Family Sharing group, turn on Ask to Buy in Settings under Family. Their purchases, including in-app purchases, then need your approval.",
+        "Block in-app purchases: in Screen Time, set In-app Purchases to Don't Allow (Blocked in newer versions). On iOS 26 this is under Content & Privacy Restrictions, then iTunes & App Store Purchases. On newer versions, look under Apps & Websites, then App Store.",
+        "Always require a password: in the same place, you can ask the device to require a password for every purchase.",
+        "Set a Screen Time passcode that your child doesn't know, so the settings stay as you left them."
+      ]
+    },
+    {
+      "heading": "Guided Access: lock the screen to one app",
+      "paragraphs": [
+        "Guided Access is a little-known iPhone and iPad feature that keeps the device inside one app. Turn it on in Settings, Accessibility, Guided Access, and set a passcode. Then open the app and triple-click the side button (the top button on iPad, or the Home button on older devices) to start.",
+        "While it is on, a swipe or a button press won't take your child out of the app. You can also set a time limit for the session. Triple-click again and enter your passcode to end it. For a toddler, it is the simplest way to make sure the app they have is the app they stay in."
+      ]
+    },
+    {
+      "heading": "How SonicSnap is built for this",
+      "paragraphs": [
+        "SonicSnap is Made for Kids on the App Store and designed for ages 1–2. It is 100% ad-free, with no account and no third-party data collection. It doesn't collect anything that identifies your child; it only keeps anonymous, on-device usage counts.",
+        "There is no subscription. The app is free to download, and the one optional purchase, the Full Version, is guarded by a simple adult-only check. Inside, there is one big picture per screen and no menus: your child taps, hears a real sound, sees a real clip and hears the name. Pair it with Guided Access and you have a calm, closed space to explore together."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I know if an app is safe for my toddler?",
+      "a": "Check the App Privacy label, the age rating and whether it is in the Kids category, read recent reviews, and try the free part yourself. Watch for ads, links out of the app and purchase buttons a child could reach."
+    },
+    {
+      "q": "My child accidentally bought something in an app. What can I do?",
+      "a": "You can request a refund from Apple at reportaproblem.apple.com. To prevent it next time, turn on Ask to Buy or block in-app purchases in Screen Time."
+    },
+    {
+      "q": "Does SonicSnap collect my child's data?",
+      "a": "No personal data. There is no account and no third-party data collection; the app only keeps anonymous usage counts on the device."
+    },
+    {
+      "q": "How do I keep my toddler from leaving the app?",
+      "a": "Use Guided Access. Turn it on in Settings under Accessibility, open the app, and triple-click the side or top button to lock the device to that app."
+    }
+  ],
+  "cta": {
+    "heading": "A calm, closed space",
+    "sub": "No ads, no account, no subscription: download SonicSnap free and try it with your child."
+  }
+}

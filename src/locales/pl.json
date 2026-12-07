@@ -49,7 +49,8 @@
     "pricing": "Cennik",
     "questions": "Pytania",
     "download": "Pobierz aplikację",
-    "aria": "Nawigacja główna"
+    "aria": "Nawigacja główna",
+    "guides": "Poradniki"
   },
   "hero": {
     "standfirst": "Dla maluchów. Bez reklam, bez subskrypcji.",
@@ -118,7 +119,7 @@
       "Zaprojektowana, by używać jej razem z Tobą"
     ],
     "unlockTitle": "Pełna wersja",
-    "unlockPriceNote": "Od 4,99 zł · jednorazowa płatność",
+    "unlockPriceNote": "Od {price} · jednorazowa płatność",
     "unlockLines": [
       "Wszystkie kategorie i wszystkie 137 elementów odblokowane",
       "Nowa treść, gdy tylko się pojawia — wliczona, na zawsze",
@@ -272,7 +273,8 @@
       "Wsparcie"
     ],
     "storeLabel": "Pobierz SonicSnap w App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Poradniki dla rodziców"
   },
   "categoryNames": {
     "pets": "Zwierzęta domowe",
@@ -286,5 +288,19 @@
     "items": "Przedmioty",
     "fantacy": "Fantazja"
   },
-  "skip": "Przejdź do treści"
+  "skip": "Przejdź do treści",
+  "topics": {
+    "home": "Strona główna",
+    "guides": "Poradniki",
+    "hubKicker": "Dla rodziców",
+    "hubTitle": "Poradniki dla rodziców maluchów",
+    "hubMetaTitle": "Poradniki dla rodziców maluchów | SonicSnap",
+    "hubMetaDescription": "Krótkie, szczere poradniki o pierwszych słowach, dźwiękach i spokojnym czasie przed ekranem dla dzieci 1–2 lat, od rodzinnego studia SonicSnap.",
+    "hubIntro": "Krótkie, praktyczne poradniki o pierwszych słowach, dźwiękach i spokojnym czasie przed ekranem dla maluchów w wieku 1–2 lat. Napisane przez małe rodzinne studio, które stworzyło SonicSnap.",
+    "related": "Czytaj dalej",
+    "readGuide": "Przeczytaj poradnik",
+    "breadcrumbAria": "Ścieżka nawigacji",
+    "tryTitle": "Wypróbujcie to razem z maluchem",
+    "toc": "W tym poradniku"
+  }
 }

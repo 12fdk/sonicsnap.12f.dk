@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Enfant bilingue : une app en 24 langues",
+    "description": "Une app pour enfant bilingue : premiers mots, vrais sons et vidéos en 24 langues. Idées pour la langue d'origine et les grands-parents."
+  },
+  "kicker": "Deux langues, une maison",
+  "title": "Enfant bilingue : une app pour les familles qui parlent plus d'une langue",
+  "lede": "Peut-être que l'un de vous parle français et l'autre espagnol. Peut-être que les grands-parents parlent polonais, coréen ou danois, et que vous voulez que votre enfant les comprenne. Une app pour tout-petit bilingue peut aider votre enfant à entendre les mots du quotidien dans la langue de la famille. L'essentiel, pourtant, ce sont les personnes qui la parlent.",
+  "sections": [
+    {
+      "heading": "Élever un enfant bilingue : les personnes d'abord",
+      "paragraphs": [
+        "La recherche sur les enfants bilingues va toujours dans le même sens : les petits apprennent une langue surtout auprès des personnes, par de vrais échanges. Les enregistrements et les écrans seuls apportent peu à un enfant aussi jeune.",
+        "Voyez donc toute app comme un complément aux conversations, pas comme un professeur. Son rôle est de vous donner plus de choses à nommer et à commenter dans la langue que vous voulez faire vivre. Votre voix, les chansons, les livres et les routines du quotidien dans cette langue font le vrai travail."
+      ]
+    },
+    {
+      "heading": "Pourquoi il est difficile de trouver des contenus dans votre langue",
+      "paragraphs": [
+        "Beaucoup de parents qui élèvent un bébé bilingue remarquent que la plupart des contenus pour tout-petits sont en anglais, ou dans quelques grandes langues. Beaucoup d'apps de langues sont aussi faites pour apprendre une deuxième langue à des anglophones, ce qui n'est pas ce qu'il vous faut quand la langue minoritaire est la langue de la famille.",
+        "Ce qui aide, ce sont des contenus où chaque mot est dit dans votre langue, comme langue principale, par une voix claire et naturelle."
+      ]
+    },
+    {
+      "heading": "Comment SonicSnap gère les langues",
+      "paragraphs": [
+        "SonicSnap parle 24 langues, dont l'allemand, l'arabe, le chinois, le danois, l'espagnol, le français, le grec, l'hébreu, l'italien, le japonais, le coréen, le néerlandais, le polonais, le portugais, le thaï et le turc. Les noms, les sons et la narration suivent la langue de l'appareil.",
+        "Vous choisissez donc la langue dans les réglages d'iOS, pour tout l'appareil ou seulement pour SonicSnap, et l'app dit chaque nom dans cette langue. Il n'y a pas de mode avec deux langues côte à côte à l'écran. À la place, les familles l'utilisent souvent ainsi :"
+      ],
+      "bullets": [
+        "Un parent, une langue : l'iPhone ou l'iPad de chaque parent est réglé sur sa propre langue, et l'app parle français sur l'un et espagnol sur l'autre.",
+        "Deux maisons : l'app suit la langue de l'appareil dans chaque maison.",
+        "Langue minoritaire uniquement : certaines familles laissent l'iPad partagé dans la langue d'origine, pour que tout le temps d'écran du tout-petit se passe dans cette langue.",
+        "Le Partage familial permet à un seul achat de la version complète de couvrir les appareils de toute la famille."
+      ]
+    },
+    {
+      "heading": "Les grands-parents et la langue d'origine",
+      "paragraphs": [
+        "Pour beaucoup de familles, le vrai but est simple : que l'enfant puisse parler avec ses grands-parents. Quand une famille cesse de parler sa langue d'origine à la maison, les enfants peuvent perdre les mots dont ils ont besoin pour échanger avec la génération précédente.",
+        "Un jeu de nommer peut être un pont chaleureux. Réglez l'app sur la langue des grands-parents et laissez votre tout-petit toucher le chien, la vache ou le camion de pompiers pendant qu'un grand-parent les nomme aussi, à table ou en appel vidéo. Mamie dit le mot, votre enfant touche et l'entend à nouveau, et on rit ensemble. Cela donne de quoi faire pendant un court appel à un enfant qui ne sait pas encore tenir une conversation."
+      ]
+    },
+    {
+      "heading": "Conseils pour une maison bilingue",
+      "paragraphs": [
+        "Quelques petites habitudes comptent plus que n'importe quelle app :"
+      ],
+      "bullets": [
+        "Parlez la langue dans laquelle vous êtes le plus à l'aise, pour que les mots viennent avec chaleur.",
+        "Lisez et chantez dans la langue minoritaire chaque jour, même quelques minutes.",
+        "Nommez les choses pendant les routines : le bain, les repas, l'habillage.",
+        "Mélanger deux langues fait normalement partie du bilinguisme, alors ne vous en inquiétez pas.",
+        "Si le langage de votre enfant vous inquiète, parlez-en à votre médecin ou à votre pédiatre, et dites-lui quelles langues votre enfant entend."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Comment apprendre deux langues à mon tout-petit ?",
+      "a": "Surtout en lui parlant les deux, souvent et avec chaleur. Beaucoup de familles pratiquent « un parent, une langue », ou une langue à la maison et une autre à l'extérieur. Livres, chansons et une app dans la langue minoritaire peuvent s'y ajouter, mais les personnes restent la source principale."
+    },
+    {
+      "q": "Puis-je changer la langue dans SonicSnap ?",
+      "a": "Oui. SonicSnap suit la langue de l'appareil : changez la langue dans les réglages d'iOS, pour tout l'appareil ou seulement pour l'app, et les noms et la narration passent dans cette langue. Elle prend en charge 24 langues."
+    },
+    {
+      "q": "Un tout-petit peut-il apprendre une langue avec une app ?",
+      "a": "Pas à elle seule. Les jeunes enfants apprennent le langage surtout auprès des personnes. Une app peut vous donner des images et des mots dont parler ensemble, et c'est ainsi que SonicSnap est conçue pour être utilisée."
+    },
+    {
+      "q": "Un enfant bilingue parle-t-il plus tard ?",
+      "a": "La recherche suggère que grandir avec deux langues ne cause pas en soi de retard de langage, même si les enfants bilingues mélangent souvent les langues au début. Si vous êtes inquiet, parlez-en à votre médecin ou à votre pédiatre."
+    }
+  ],
+  "cta": {
+    "heading": "Leurs mots, dans votre langue",
+    "sub": "Gratuite à télécharger, en 24 langues, avec Animaux de compagnie gratuit pour toujours."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Çocuklar İçin Güvenli Uygulamalar: Kontrol Listesi",
+    "description": "Çocuklar için güvenli uygulamalar: gizlilik, reklamsızlık, sürpriz ödeme yok. iPhone ve iPad'de Satın Almak İçin Sor ve Rehberli Erişim nasıl kurulur."
+  },
+  "kicker": "Güvenlik kontrol listesi",
+  "title": "Küçük çocuklar için güvenli uygulamalar: kontrol listesi ve yardımcı iPhone ayarları",
+  "lede": "Telefonunuzu bir yaşındaki bir çocuğa vermek küçük bir güven işidir. Reklamlara kaçamayacağından, bir web sayfası açamayacağından, veri paylaşamayacağından ya da yanlışlıkla bir şey satın alamayacağından emin olmak istersiniz. Küçük çocuklar için güvenli uygulamalarda nelere bakmanız gerektiği ve iPhone ya da iPad'inizde ikinci bir koruma katmanı ekleyen ayarlar burada.",
+  "sections": [
+    {
+      "heading": "1–2 yaşta “güvenli” ne demek?",
+      "paragraphs": [
+        "Küçük bir çocuk için güvenlik büyük ölçüde bir dokunuşun nereye götürebileceğiyle ilgilidir. Bu yaştaki bir çocuk her şeye dokunur; bu yüzden güvenli bir uygulama, her dokunuşun uygulamanın içinde kaldığı ve siz olmadan hiçbir şeyin para tutmadığı uygulamadır."
+      ],
+      "bullets": [
+        "Reklam yok; böylece hiçbir şey çocuğunuzu bir mağazaya ya da başka bir uygulamaya çekmez.",
+        "Web'e ya da sosyal medyaya giden bağlantı yok.",
+        "Hesap, sohbet ya da yabancılarla temas yok.",
+        "Çocuğunuz hakkında veri toplanmaz ve onu takip eden bir izleme yoktur.",
+        "Sürpriz ödeme yok: satın almalar yetişkinler için yapılmış bir kontrolün arkasındadır."
+      ]
+    },
+    {
+      "heading": "Gizlilik etiketini okuyun",
+      "paragraphs": [
+        "Her App Store sayfasında bir Uygulama Gizliliği bölümü vardır. Uygulamanın hangi verileri topladığını ve bunların sizi başka uygulamalarda ve web sitelerinde izlemek için kullanılıp kullanılmadığını söyler. Küçük çocuk uygulamalarında ne kadar az, o kadar iyi. Çocuklar kategorisine ve yaş sınırına da bakın ve birkaç güncel yorum okuyun; veliler reklamlardan ve beklenmedik ödemelerden hemen bahseder."
+      ]
+    },
+    {
+      "heading": "iPhone ve iPad'de sürpriz satın almaları durdurun",
+      "paragraphs": [
+        "Apple topluluk forumları, çocukları bir şey satın aldıktan sonra para iadesi isteyen ebeveynlerle dolu. Apple'ın bunu önleyen yerleşik araçları var. Menü adları iOS sürümleri arasında yer değiştirdi; birini bulamazsanız Ayarlar'da arayın."
+      ],
+      "bullets": [
+        "Satın Almak İçin Sor: çocuğunuzun Aile Paylaşımı grubunuzda kendi Apple Hesabı varsa, Ayarlar'da Aile altında Satın Almak İçin Sor'u açın. Böylece uygulama içi satın almalar dahil tüm satın almaları sizin onayınızı gerektirir.",
+        "Uygulama içi satın almaları engelleyin: Ekran Süresi'nde Uygulama İçi Satın Almalar'ı İzin Verme (yeni sürümlerde Engellendi) olarak ayarlayın. iOS 26'da bu ayar İçerik ve Gizlilik Sınırlamaları, ardından iTunes ve App Store Satın Almaları altındadır. Daha yeni sürümlerde Uygulamalar ve Web Siteleri, ardından App Store altına bakın.",
+        "Her zaman parola isteyin: aynı yerde, cihazın her satın almada parola istemesini sağlayabilirsiniz.",
+        "Çocuğunuzun bilmediği bir Ekran Süresi parolası belirleyin; böylece ayarlar bıraktığınız gibi kalır."
+      ]
+    },
+    {
+      "heading": "Rehberli Erişim: ekranı tek bir uygulamaya kilitleyin",
+      "paragraphs": [
+        "Rehberli Erişim, cihazı tek bir uygulamanın içinde tutan, pek bilinmeyen bir iPhone ve iPad özelliğidir. Ayarlar > Erişilebilirlik > Rehberli Erişim'den açın ve bir parola belirleyin. Sonra uygulamayı açın ve başlatmak için yan düğmeye (iPad'de üst düğmeye, eski cihazlarda Ana Ekran düğmesine) üç kez basın.",
+        "Açıkken bir kaydırma ya da düğmeye basma çocuğunuzu uygulamadan çıkarmaz. Oturum için bir süre sınırı da belirleyebilirsiniz. Bitirmek için tekrar üç kez basın ve parolanızı girin. Küçük bir çocuk için, verdiğiniz uygulamada kalmasını sağlamanın en basit yolu budur."
+      ]
+    },
+    {
+      "heading": "SonicSnap bunun için nasıl tasarlandı?",
+      "paragraphs": [
+        "SonicSnap, App Store'da Made for Kids etiketine sahiptir ve 1–2 yaş için tasarlanmıştır. %100 reklamsızdır, hesap ve üçüncü taraf veri toplama yoktur. Çocuğunuzu tanımlayan hiçbir şey toplamaz; yalnızca cihazda tutulan anonim kullanım sayılarını kaydeder.",
+        "Abonelik yoktur. Uygulama ücretsiz indirilir ve tek isteğe bağlı satın alma olan Tam Sürüm, basit bir yetişkin doğrulamasıyla korunur. İçeride her ekranda tek bir büyük resim vardır ve menü yoktur: çocuğunuz dokunur, gerçek bir ses duyar, gerçek bir klip görür ve adını işitir. Rehberli Erişim ile birleştirin; birlikte keşfedebileceğiniz sakin, kapalı bir alanınız olsun."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Bir uygulamanın çocuğum için güvenli olup olmadığını nasıl anlarım?",
+      "a": "Uygulama Gizliliği etiketini, yaş sınırını ve Çocuklar kategorisinde olup olmadığını kontrol edin, güncel yorumları okuyun ve ücretsiz kısmı kendiniz deneyin. Reklamlara, uygulamadan dışarı çıkan bağlantılara ve bir çocuğun ulaşabileceği satın alma düğmelerine dikkat edin."
+    },
+    {
+      "q": "Çocuğum bir uygulamada yanlışlıkla bir şey satın aldı. Ne yapabilirim?",
+      "a": "Apple'dan reportaproblem.apple.com adresinden para iadesi isteyebilirsiniz. Bir dahaki sefere önlemek için Satın Almak İçin Sor'u açın ya da Ekran Süresi'nde uygulama içi satın almaları engelleyin."
+    },
+    {
+      "q": "SonicSnap çocuğumun verilerini topluyor mu?",
+      "a": "Kişisel veri toplamaz. Hesap ve üçüncü taraf veri toplama yoktur; uygulama yalnızca cihazda anonim kullanım sayılarını tutar."
+    },
+    {
+      "q": "Çocuğumun uygulamadan çıkmasını nasıl önlerim?",
+      "a": "Rehberli Erişim'i kullanın. Ayarlar'da Erişilebilirlik altından açın, uygulamayı açın ve cihazı o uygulamaya kilitlemek için yan ya da üst düğmeye üç kez basın."
+    }
+  ],
+  "cta": {
+    "heading": "Sakin, kapalı bir alan",
+    "sub": "Reklam yok, hesap yok, abonelik yok: SonicSnap'i ücretsiz indirin ve çocuğunuzla deneyin."
+  }
+}

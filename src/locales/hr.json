@@ -49,7 +49,8 @@
     "pricing": "Cijene",
     "questions": "Pitanja",
     "download": "Preuzmi aplikaciju",
-    "aria": "Glavna navigacija"
+    "aria": "Glavna navigacija",
+    "guides": "Vodiči"
   },
   "hero": {
     "standfirst": "Za najmanje. Bez reklama, bez pretplata.",
@@ -118,7 +119,7 @@
       "Označena za korištenje zajedno s vama"
     ],
     "unlockTitle": "Puna verzija",
-    "unlockPriceNote": "Od 4,99 kn · jednokratna naplata",
+    "unlockPriceNote": "Od {price} · jednokratna naplata",
     "unlockLines": [
       "Sve kategorije i svih 137 stavki otključano",
       "Novi sadržaj kako se dodaje — uključen, zauvijek",
@@ -272,7 +273,8 @@
       "Podrška"
     ],
     "storeLabel": "Preuzmi SonicSnap iz App Storea",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Vodiči za roditelje"
   },
   "categoryNames": {
     "pets": "Ćebadica",
@@ -286,5 +288,19 @@
     "items": "Predmeti",
     "fantacy": "Fantazija"
   },
-  "skip": "Preskoči na sadržaj"
+  "skip": "Preskoči na sadržaj",
+  "topics": {
+    "home": "Početna",
+    "guides": "Vodiči",
+    "hubKicker": "Za roditelje",
+    "hubTitle": "Vodiči za roditelje mališana",
+    "hubMetaTitle": "Vodiči za roditelje mališana | SonicSnap",
+    "hubMetaDescription": "Kratki, iskreni vodiči o prvim riječima, zvukovima i mirnom vremenu pred ekranom za djecu od 1 do 2 godine, od malog obiteljskog studija iza SonicSnapa.",
+    "hubIntro": "Kratki, praktični vodiči o prvim riječima, zvukovima i mirnom vremenu pred ekranom za mališane od 1 do 2 godine. Napisao ih je mali obiteljski studio iza SonicSnapa.",
+    "related": "Čitajte dalje",
+    "readGuide": "Pročitajte vodič",
+    "breadcrumbAria": "Navigacijski put",
+    "tryTitle": "Isprobajte zajedno s mališanom",
+    "toc": "U ovom vodiču"
+  }
 }

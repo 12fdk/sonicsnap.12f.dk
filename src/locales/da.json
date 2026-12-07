@@ -49,7 +49,8 @@
     "pricing": "Priser",
     "questions": "Spørgsmål",
     "download": "Hent appen",
-    "aria": "Hovednavigation"
+    "aria": "Hovednavigation",
+    "guides": "Guides"
   },
   "hero": {
     "standfirst": "Lavet til små børn. Ingen reklamer, ingen abonnementer.",
@@ -118,7 +119,7 @@
       "Designet til brug sammen med dig"
     ],
     "unlockTitle": "Fuld udgave",
-    "unlockPriceNote": "Fra 49,95 kr. · engangsbetaling",
+    "unlockPriceNote": "Fra {price} · engangsbetaling",
     "unlockLines": [
       "Alle kategorier og alle 137 genstande låst op",
       "Nyt indhold, når det tilføjes — med for livet",
@@ -272,7 +273,8 @@
       "Support"
     ],
     "storeLabel": "Download SonicSnap på App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guides til forældre"
   },
   "categoryNames": {
     "pets": "Kæledyr",
@@ -286,5 +288,19 @@
     "items": "Ting",
     "fantacy": "Fantasi"
   },
-  "skip": "Spring til indhold"
+  "skip": "Spring til indhold",
+  "topics": {
+    "home": "Forside",
+    "guides": "Guides",
+    "hubKicker": "Til forældre",
+    "hubTitle": "Guides til forældre til småbørn",
+    "hubMetaTitle": "Guides til forældre til småbørn | SonicSnap",
+    "hubMetaDescription": "Korte, ærlige guides om de første ord, lyde og rolig skærmtid for 1–2-årige, fra det lille familiestudie bag SonicSnap.",
+    "hubIntro": "Korte, praktiske guides om de første ord, lyde og rolig skærmtid for de små på 1–2 år. Skrevet af det lille familiestudie bag SonicSnap.",
+    "related": "Læs videre",
+    "readGuide": "Læs guiden",
+    "breadcrumbAria": "Brødkrumme",
+    "tryTitle": "Prøv det med jeres lille",
+    "toc": "I denne guide"
+  }
 }

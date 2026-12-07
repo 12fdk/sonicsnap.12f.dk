@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Hangszerek hangjai gyerekeknek | SonicSnap",
+    "description": "Hangszerek hangjai gyerekeknek: valódi cselló, dob vagy trombita, videó arról, hogyan szól, és a kimondott név. 14 hangszer, 1–2 éveseknek."
+  },
+  "kicker": "Penget, fúj, dobol",
+  "title": "Hangszerek hangjai gyerekeknek, valódi játékkal",
+  "lede": "Megáll és bámul a kicsid, ha valaki gitározik? A hangszerek hangjai a hallgatás egy egészen új világát nyitják meg a gyerekeknek: a cselló mély zümmögését, a trombita fényes harsogását, a dob dübörgését. Íme, hogyan fedezhetitek fel a valódi hangszereket egy egy- vagy kétévessel, a képernyőn és azon kívül.",
+  "sections": [
+    {
+      "heading": "Miért jó, ha a kicsik valódi hangszereket hallanak",
+      "paragraphs": [
+        "A kisgyerekek született hallgatók. Ringatóznak a zenére, püfölik a lábasokat, és minden új hangot észrevesznek. A valódi hangszerek még többet adnak nekik: magasat és mélyet, hangosat és halkat, pengetettet, fújtat és dobolt.",
+        "Ráadásul szép szavak is. A „dob”, a „zongora” és a „gitár” olyan dolgok, amelyeket a gyerek láthat otthon, a babazenén vagy egy családi videón. Ha ismeri a nevüket, ezek a pillanatok gazdagabbak lesznek."
+      ]
+    },
+    {
+      "heading": "Hangok képekkel és nevekkel",
+      "paragraphs": [
+        "A szülők gyakran keresnek hangszerhangokat képekkel vagy nevekkel. Sok régebbi hangszeres app egy állóképet mutat, és lejátszik egy rövid hangot. Ez kezdetnek jó, de kimarad belőle a legjobb rész: látni, hogyan születik a hang.",
+        "A SonicSnapben minden hangszernek valódi hangja és valódi videóklipje van, és egy barátságos hang kimondja a nevét. A gyereked hallja a csellót, látja, és hallja a „cselló” szót, mindezt egyetlen érintéssel."
+      ]
+    },
+    {
+      "heading": "A SonicSnap 14 hangszere",
+      "paragraphs": [
+        "A Hangszerek kategória az app 10 kategóriájának egyike. Benne van:"
+      ],
+      "bullets": [
+        "Húros hangszerek: gitár, hegedű, cselló, hárfa és bendzsó.",
+        "Fúvós hangszerek: fuvola, pánsíp, klarinét, szaxofon, trombita és tuba.",
+        "Billentyűs és ütőhangszerek: zongora, dob és csörgődob."
+      ]
+    },
+    {
+      "heading": "Zenés játékok együtt",
+      "paragraphs": [
+        "A hangszerhangok tökéletes kezdetet adnak kis zenés játékokhoz, amelyekhez rajtad kívül semmi sem kell:"
+      ],
+      "bullets": [
+        "Játsszatok együtt: nyomjátok meg a dobot, aztán doboljatok együtt egy lábason vagy dobozon.",
+        "Nagy és kicsi: hasonlítsátok össze az apró fuvolát a hatalmas tubával. Melyik szól magasan, melyik mélyen?",
+        "Utánozzátok a mozdulatot: tegyetek úgy, mintha trombitálnátok, gitároznátok vagy vonóval csellóznátok.",
+        "Alapítsatok saját zenekart egy fakanállal, egy doboz rizzsel és egy lábassal.",
+        "Figyeljétek a hangszereket az otthon hallgatott dalokban, és nevezzétek meg, amelyiket halljátok."
+      ]
+    },
+    {
+      "heading": "Hogyan működik a SonicSnap",
+      "paragraphs": [
+        "A SonicSnap iOS-app, Made for Kids, és 1–2 éveseknek készült. Képernyőnként egy nagy kép van, menük nélkül. A gyereked megnyomja, hallja a valódi hangot, látja a klipet, és hallja a nevet az eszközöd nyelvén, 24 nyelven, és annyiszor nyomhatja meg újra, ahányszor csak akarja.",
+        "100% reklámmentes, fiók nélkül. Néhány hangszer ingyen kipróbálható, az egyszeri Teljes verzió pedig mindet feloldja, az állatokkal, járművekkel és minden mással együtt."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Milyen hangszerhangokat tanulhatnak meg a kicsik?",
+      "a": "Kezdjétek tiszta, jól megkülönböztethető hangú hangszerekkel, például a dobbal, a zongorával, a trombitával és a gitárral. A SonicSnapben 14 hangszer van, a csörgődobtól a tubáig, mindegyik valódi hanggal, valódi klippel és a nevével."
+    },
+    {
+      "q": "Valódi felvételek a hangszerhangok?",
+      "a": "Igen. Minden hangszer valódi hangot játszik le egy rövid valódi videóklippel, így a gyereked nemcsak hallja, hanem látja is."
+    },
+    {
+      "q": "Túl kicsi az egyévesem a zenéhez?",
+      "a": "Egyáltalán nem. A babák és a kisgyerekek kezdettől élvezik a zenét. Az éneklés, a tánc és a közös dobolás a legjobb zeneórák ebben a korban, egy app pedig új hangokat adhat a hallgatáshoz."
+    },
+    {
+      "q": "Melyik hangszerek ingyenesek a SonicSnapben?",
+      "a": "Néhány hangszer ingyen kipróbálható, és a Háziállatok kategória örökre ingyenes. A Teljes verzió egyszeri vásárlás, előfizetés nélkül, amely mind a 14 hangszert és minden más kategóriát felold."
+    }
+  ],
+  "cta": {
+    "heading": "Indulhat a zenekar",
+    "sub": "Ingyen letölthető, néhány hangszerrel, amit azonnal kipróbálhattok."
+  }
+}

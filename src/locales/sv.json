@@ -49,7 +49,8 @@
     "pricing": "Priser",
     "questions": "Frågor",
     "download": "Hämta appen",
-    "aria": "Huvudnavigation"
+    "aria": "Huvudnavigation",
+    "guides": "Guider"
   },
   "hero": {
     "standfirst": "För småbarn. Inga reklam, inga prenumerationer.",
@@ -118,7 +119,7 @@
       "Designad för att användas tillsammans med dig"
     ],
     "unlockTitle": "Full version",
-    "unlockPriceNote": "Från 49,95 kr · engångsbetalning",
+    "unlockPriceNote": "Från {price} · engångsbetalning",
     "unlockLines": [
       "Varje kategori och alla 137 artiklar låsta upp",
       "Nytt innehåll när det läggs till – ingett, för alltid",
@@ -272,7 +273,8 @@
       "Support"
     ],
     "storeLabel": "Ladda ner SonicSnap i App Store",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Guider för föräldrar"
   },
   "categoryNames": {
     "pets": "Husdjur",
@@ -286,5 +288,19 @@
     "items": "Saker",
     "fantacy": "Fantasi"
   },
-  "skip": "Hoppa till innehållet"
+  "skip": "Hoppa till innehållet",
+  "topics": {
+    "home": "Start",
+    "guides": "Guider",
+    "hubKicker": "För föräldrar",
+    "hubTitle": "Guider för föräldrar till småbarn",
+    "hubMetaTitle": "Guider för föräldrar till småbarn | SonicSnap",
+    "hubMetaDescription": "Korta, ärliga guider om de första orden, ljud och lugn skärmtid för 1–2-åringar, från den lilla familjestudion bakom SonicSnap.",
+    "hubIntro": "Korta, praktiska guider om de första orden, ljud och lugn skärmtid för de små mellan 1 och 2 år. Skrivna av den lilla familjestudion bakom SonicSnap.",
+    "related": "Läs vidare",
+    "readGuide": "Läs guiden",
+    "breadcrumbAria": "Brödsmulor",
+    "tryTitle": "Prova tillsammans med din lilla",
+    "toc": "I den här guiden"
+  }
 }

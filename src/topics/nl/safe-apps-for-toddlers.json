@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Veilige apps voor peuters: een checklist | SonicSnap",
+    "description": "Veilige apps voor peuters: privacy, geen reclame, geen onverwachte kosten. Plus Vraag om te kopen, aankoopblokkades en Begeleide toegang op iPhone en iPad."
+  },
+  "kicker": "Veiligheidschecklist",
+  "title": "Veilige apps voor peuters: een checklist, en de iPhone-instellingen die helpen",
+  "lede": "Je telefoon aan een eenjarige geven is een klein beetje vertrouwen. Je wilt weten dat je kind niet in reclame belandt, geen webpagina opent, geen gegevens deelt en niets per ongeluk koopt. Hier lees je waar je op let bij veilige apps voor peuters, en welke instellingen op je iPhone of iPad een tweede beschermlaag toevoegen.",
+  "sections": [
+    {
+      "heading": "Wat „veilig” betekent op 1–2 jaar",
+      "paragraphs": [
+        "Bij een peuter gaat veiligheid vooral over waar een tik naartoe kan leiden. Een kind van deze leeftijd tikt op alles, dus een veilige app is een app waarin elke tik in de app blijft en niets geld kost zonder jou."
+      ],
+      "bullets": [
+        "Geen reclame, zodat niets je kind naar een winkel of een andere app trekt.",
+        "Geen links naar het web of sociale media.",
+        "Geen account, geen chat en geen contact met vreemden.",
+        "Geen gegevens over je kind en geen tracking die het volgt.",
+        "Geen onverwachte kosten: aankopen zitten achter een controle voor volwassenen."
+      ]
+    },
+    {
+      "heading": "Lees het privacylabel",
+      "paragraphs": [
+        "Elke pagina in de App Store heeft een onderdeel App-privacy. Daar staat welke gegevens de app verzamelt en of er gegevens worden gebruikt om je te volgen in andere apps en op andere websites. Voor een peuter-app geldt: hoe minder, hoe beter. Kijk ook naar de categorie Kinderen en de leeftijdsclassificatie, en lees een paar recente reviews; ouders noemen reclame en onverwachte kosten snel."
+      ]
+    },
+    {
+      "heading": "Onverwachte aankopen op iPhone en iPad voorkomen",
+      "paragraphs": [
+        "Op Apple Community vragen veel ouders om hun geld terug nadat een kind iets heeft gekocht. Apple heeft ingebouwde hulpmiddelen die dat voorkomen. De menunamen zijn tussen iOS-versies verschoven, dus kun je iets niet vinden, zoek het dan op in Instellingen."
+      ],
+      "bullets": [
+        "Vraag om te kopen: heeft je kind een eigen Apple Account in je Gezinsdeling-groep, zet dan Vraag om te kopen aan in Instellingen onder Gezin. Aankopen van je kind, ook in-app-aankopen, hebben dan jouw goedkeuring nodig.",
+        "In-app-aankopen blokkeren: zet in Schermtijd In-app-aankopen op Sta niet toe (in nieuwere versies heet het geblokkeerd). In iOS 26 vind je dit onder Beperkingen voor inhoud en privacy en dan Aankopen in iTunes en App Store. In nieuwere versies kijk je onder Apps en websites en dan App Store.",
+        "Altijd een wachtwoord vragen: op dezelfde plek kun je instellen dat het apparaat bij elke aankoop om een wachtwoord vraagt.",
+        "Stel een Schermtijd-toegangscode in die je kind niet kent, zodat de instellingen blijven zoals jij ze hebt ingesteld."
+      ]
+    },
+    {
+      "heading": "Begeleide toegang: het scherm vastzetten op één app",
+      "paragraphs": [
+        "Begeleide toegang is een weinig bekende functie op iPhone en iPad die het apparaat in één app houdt. Zet het aan via Instellingen, Toegankelijkheid, Begeleide toegang, en stel een toegangscode in. Open dan de app en druk drie keer op de zijknop (de bovenste knop op een iPad, of de thuisknop op oudere apparaten) om te beginnen.",
+        "Zolang het aan staat, haalt een veeg of een druk op een knop je kind niet uit de app. Je kunt ook een tijdslimiet voor de sessie instellen. Druk opnieuw drie keer en voer je toegangscode in om te stoppen. Voor een peuter is dit de eenvoudigste manier om ervoor te zorgen dat het in de app blijft die het heeft gekregen."
+      ]
+    },
+    {
+      "heading": "Hoe SonicSnap hiervoor gebouwd is",
+      "paragraphs": [
+        "SonicSnap is Made for Kids in de App Store en ontworpen voor kinderen van 1–2 jaar. De app is 100% reclamevrij, zonder account en zonder dataverzameling door derden. Hij verzamelt niets wat je kind identificeert; hij houdt alleen anonieme gebruikscijfers bij op het apparaat.",
+        "Er is geen abonnement. De app is gratis te downloaden, en de ene optionele aankoop, de Volledige versie, is beschermd door een eenvoudige volwassenencontrole. In de app is er één groot plaatje per scherm en zijn er geen menu's: je kind tikt, hoort een echt geluid, ziet een echte clip en hoort de naam. Combineer het met Begeleide toegang en je hebt een rustige, afgesloten plek om samen te ontdekken."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Hoe weet ik of een app veilig is voor mijn peuter?",
+      "a": "Check het privacylabel, de leeftijdsclassificatie en of de app in de categorie Kinderen staat, lees recente reviews en probeer het gratis deel zelf. Let op reclame, links uit de app en aankoopknoppen waar een kind bij kan."
+    },
+    {
+      "q": "Mijn kind heeft per ongeluk iets gekocht in een app. Wat kan ik doen?",
+      "a": "Je kunt bij Apple om je geld terug vragen via reportaproblem.apple.com. Om het de volgende keer te voorkomen, zet je Vraag om te kopen aan of blokkeer je in-app-aankopen in Schermtijd."
+    },
+    {
+      "q": "Verzamelt SonicSnap gegevens over mijn kind?",
+      "a": "Geen persoonsgegevens. Er is geen account en geen dataverzameling door derden; de app houdt alleen anonieme gebruikscijfers bij op het apparaat."
+    },
+    {
+      "q": "Hoe voorkom ik dat mijn peuter de app verlaat?",
+      "a": "Gebruik Begeleide toegang. Zet het aan in Instellingen onder Toegankelijkheid, open de app en druk drie keer op de zijknop of bovenste knop om het apparaat op die app vast te zetten."
+    }
+  ],
+  "cta": {
+    "heading": "Een rustige, afgesloten plek",
+    "sub": "Geen reclame, geen account, geen abonnement: download SonicSnap gratis en probeer het met je kind."
+  }
+}

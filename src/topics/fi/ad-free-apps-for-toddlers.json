@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Lasten pelit ilman mainoksia: näin tunnistat",
+    "description": "Näin löydät aidosti mainoksettomat lasten pelit, mitä ”mainokseton” voi kätkeä ja miten tarkistat sovelluksen ennen kuin taapero koskee siihen."
+  },
+  "kicker": "Ei mainoksia, oikeasti",
+  "title": "Pelit ilman mainoksia taaperoille: näin löydät aidot",
+  "lede": "Taapero koskettaa kaikkea. Sovelluksessa, jossa on mainoksia, se tarkoittaa, että hän koskettaa myös mainosta ja päätyy kauppaan, videoon tai toiseen sovellukseen. Siksi niin moni vanhempi etsii taaperolle pelejä ilman mainoksia. Näin tunnistat sovellukset, jotka ovat oikeasti mainoksettomia, ja ne, jotka vain väittävät olevansa.",
+  "sections": [
+    {
+      "heading": "Miksi mainokset ja taaperot eivät sovi yhteen",
+      "paragraphs": [
+        "Mainokset ovat yleisin valituksen aihe taaperosovellusten arvosteluissa. Vanhemmat kirjoittavat, että mainos pitää sulkea joka minuutti, että mainoksia ponnahtaa jatkuvasti esiin tai että sovellus tuntuu olevan ”80 % mainoksia ja 20 % peliä”.",
+        "Yksi- tai kaksivuotiaalle se on pahempaa kuin harmi. Pieni lapsi ei erota mainosta pelistä. Hän koskettaa sitä, ja sovellus vie hänet paikkaan, jota sinä et koskaan valinnut: kauppasivulle, trailerille, toisen sovelluksen lataukseen. Suunnittelemasi rauhallinen hetki on mennyttä, ja sinä joudut korjaamaan tilanteen."
+      ]
+    },
+    {
+      "heading": "”Mainokseton” ei aina tarkoita mainoksetonta",
+      "paragraphs": [
+        "Lue kuvaus tarkkaan. Jotkin sovellukset ovat mainoksettomia vain, jos tilaat ne, ja mainokset palaavat, kun tilaus päättyy. Toiset ovat ilmaisia ladata mutta näyttävät mainoksia, kunnes maksat. Jotkin vaihtavat bannerit ”katso video avataksesi” -painikkeisiin, jotka nekin ovat mainoksia.",
+        "Kysymyksiä, jotka kannattaa esittää ennen lataamista:"
+      ],
+      "bullets": [
+        "Onko myös ilmainen osa mainokseton, vai vain maksullinen osa?",
+        "Riippuuko mainoksettomuus tilauksesta, joka voi päättyä?",
+        "Onko mukana ”katso avataksesi” -videoita?",
+        "Onko sovellus App Storen lasten kategoriassa ja tehty tämän ikäisille?",
+        "Mitä tuoreet arvostelut sanovat? Vanhemmat mainitsevat mainokset nopeasti."
+      ]
+    },
+    {
+      "heading": "Näin tarkistat sovelluksen kahdessa minuutissa",
+      "paragraphs": [
+        "Avaa sovelluksen App Store -sivu ja vieritä alas. Sovelluksen tietosuojaa koskeva osio näyttää, mitä tietoja sovellus kerää, ja sovellusten, jotka keräävät tietoja mainontaa varten, on kerrottava siitä. Katso ikäraja ja pienempien lasten kohdalla se, onko sovellus lasten kategoriassa.",
+        "Kokeile sitten sovellusta itse ennen kuin annat sen lapselle. Koskettele ilmaisessa osassa muutaman minuutin ajan samaan tapaan kuin lapsesi tekisi. Jos mainos ilmestyy, sait vastauksesi. Jos jokin painike vie verkkosivulle tai kauppaan, lapsesikin löytää sen."
+      ]
+    },
+    {
+      "heading": "Mitä SonicSnap tekee",
+      "paragraphs": [
+        "SonicSnap on 100 % mainokseton niin ilmaisessa kuin maksullisessa osassa. Siinä ei ole bannereita, ponnahdusikkunoita eikä palkintoa vastaan katsottavia videoita. Se on App Storessa Made for Kids, tiliä ei tarvitse luoda, eikä kolmannet osapuolet kerää tietoja.",
+        "Sovellus on tehty 1–2-vuotiaille: isot kuvat, yksi asia ruudulla kerrallaan eikä valikoita. Lapsesi koskettaa kuvaa ja saa aidon äänen, aidon videonpätkän ja selkeän, ystävällisen äänen, joka sanoo nimen.",
+        "Sen lataaminen on ilmaista. Lemmikit-kategoria on ikuisesti ilmainen, ja myös muutama kohde jokaisesta muusta kategoriasta on ilmainen. Jos haluat kaiken, Koko versio on yksi vapaaehtoinen ostos, joka tehdään kerran. Ei tilausta, eikä mainoksia kummassakaan tapauksessa."
+      ]
+    },
+    {
+      "heading": "Mainoksettomuus on alku, ei koko vastaus",
+      "paragraphs": [
+        "Ilman mainoksia sovellus on rauhallisempi, mutta paras tapa käyttää mitä tahansa taaperosovellusta on edelleen yhdessä. Istu lapsesi kanssa, nimeä näkemänne ja matki ääniä takaisin. Pidä hetki lyhyenä ja laita laite sitten pois leikin, kirjojen ja naapurin oikean koiran tieltä. Mainokseton sovellus tarkoittaa yksinkertaisesti, ettei mikään tule teidän ja sen hetken väliin."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Onko olemassa taaperon pelejä täysin ilman mainoksia?",
+      "a": "On. Etsi sovelluksia, jotka ovat mainoksettomia myös ilmaisessa osassa eivätkä vain tilauksen jälkeen. SonicSnapissa ei ole mainoksia missään, ostitpa Koko version tai et."
+    },
+    {
+      "q": "Miksi ilmaisissa lasten sovelluksissa on niin paljon mainoksia?",
+      "a": "Mainoksilla moni ilmainen sovellus rahoittaa itsensä. Se toimii aikuisille, mutta taapero ei erota mainosta pelistä, joten hän koskettaa sitä ja poistuu sovelluksesta."
+    },
+    {
+      "q": "Onko YouTube Kids mainokseton?",
+      "a": "YouTube Kids voi näyttää maksettuja mainoksia, ellet maksa YouTube Premiumista. Jos mainokset ovat ongelma, suljettu sovellus täysin ilman mainoksia on yksinkertaisempi valinta 1–2-vuotiaalle."
+    },
+    {
+      "q": "Miten estän taaperoa koskettamasta mainoksia?",
+      "a": "Varmin tapa on valita sovelluksia ilman mainoksia. Ennen kuin annat sovelluksen lapselle, kokeile ilmaista osaa itse ja katso, ponnahtaako jotain esiin tai viekö jokin ulos sovelluksesta."
+    }
+  ],
+  "cta": {
+    "heading": "Ei mainoksia. Ei yhtäkään.",
+    "sub": "Lataa SonicSnap ilmaiseksi: Lemmikit on aina ilmainen, eikä sovelluksessa ole mainoksia missään."
+  }
+}

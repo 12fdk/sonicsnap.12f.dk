@@ -1,0 +1,89 @@
+{
+  "slug": "baby-flashcards-app",
+  "image": "/img/items/bunny.webp",
+  "related": ["first-words-app-for-toddlers", "animal-sounds-app-for-toddlers", "instrument-sounds-for-toddlers"],
+  "meta": {
+    "title": "Baby Flashcards App That Moves and Talks | SonicSnap",
+    "description": "A baby flashcards app for toddlers 1–2 years: every card plays a real sound and a real video clip and says the word. How to use flashcards without drills."
+  },
+  "kicker": "Flashcards that move",
+  "title": "A baby flashcards app where every card comes to life",
+  "lede": "Picture cards are a classic: a dog, a ball, a bus, and a word to go with each. A baby flashcards app adds what paper can't: the real sound and a moving picture. Here is how digital and paper flashcards compare, and how to use either one with a toddler without turning it into a test.",
+  "sections": [
+    {
+      "heading": "Paper flashcards or a flashcards app?",
+      "paragraphs": [
+        "Both have a place. Paper cards are cheap, you can print them, and a toddler can hold them, chew them and spread them on the floor. They also need you to make the sounds and say the words, which is no bad thing.",
+        "A flashcards app can do things a card can't. The cow can moo, the helicopter can whirr, and the picture can move. For a child who can't read, hearing the word and the sound right away is what makes a card meaningful."
+      ]
+    },
+    {
+      "heading": "Living flashcards: picture, sound, clip and word",
+      "paragraphs": [
+        "In SonicSnap every \"card\" is one big picture. When your child taps it, they hear the real sound, see a real video clip and hear a friendly voice say the word. Then they can tap it again, as often as they like.",
+        "There are 137 cards in 10 categories, so the set grows with your child's interests:"
+      ],
+      "bullets": [
+        "Animals: pets, farm animals, wild animals and sea animals.",
+        "Transport: cars, buses, fire trucks, planes, boats and more.",
+        "Instruments: drums, piano, guitar, trumpet and more.",
+        "Places, sport and everyday items like a doorbell, a phone or an alarm clock.",
+        "A fantasy category with dragons, unicorns and mermaids, for fun."
+      ]
+    },
+    {
+      "heading": "How to use flashcards with a 1 or 2 year old",
+      "paragraphs": [
+        "Flashcards for toddlers work best as a shared game, not a drill. At this age the aim is to enjoy the pictures and hear the words, not to get answers right.",
+        "Some ideas that keep it playful:"
+      ],
+      "bullets": [
+        "Let your child pick the card. Follow their interest, even if it is the bus for the tenth time.",
+        "Name it and say one more thing: \"A dog. The dog is running.\"",
+        "Pause and wait. Give your child a chance to point, make the sound or try the word.",
+        "Don't quiz. Questions like \"What's this?\" are fine now and then, but naming it yourself is kinder and works better at this age.",
+        "Match cards to real things: find the cat card, then go and say hello to the cat."
+      ]
+    },
+    {
+      "heading": "What to look for in a baby flashcards app",
+      "paragraphs": [
+        "There are a lot of flashcard apps, some with hundreds of cards. More is not always better for a one-year-old. A good one has:"
+      ],
+      "bullets": [
+        "Real photos or video rather than drawings.",
+        "A clear voice saying each word, so no reading is needed.",
+        "One card at a time, big enough to tap, with nothing else to distract.",
+        "No ads, no account and nothing your child can buy by accident."
+      ]
+    },
+    {
+      "heading": "About SonicSnap",
+      "paragraphs": [
+        "SonicSnap is an iOS app, Made for Kids and designed for ages 1–2, by 12F, a small family studio in Denmark. It is 100% ad-free and speaks 24 languages, following the device language. The Pets cards are free forever, a few cards in every other category are free, and the one-time Full Version unlocks the whole deck. Purchases are guarded by a simple adult-only check."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are flashcards good for toddlers 1–2 years?",
+      "a": "They can be a nice way to look at pictures and hear words together, as long as it stays a game. Toddlers learn most from talking and playing with you, so use flashcards as a reason to chat, not as a test."
+    },
+    {
+      "q": "What is the difference between a flashcards app and printable flashcards?",
+      "a": "Printable cards are cheap and hands-on, but you supply the sounds and words. An app like SonicSnap plays the real sound, shows a real video clip and says the word, so the card comes to life."
+    },
+    {
+      "q": "How many flashcards does SonicSnap have?",
+      "a": "137 unique items in 10 categories, including animals, vehicles, instruments, places, sport and everyday items. New content is included in the Full Version as it is added."
+    },
+    {
+      "q": "Does my toddler need to read to use it?",
+      "a": "No. No reading is needed: your child taps a picture and a friendly voice says the word."
+    }
+  ],
+  "cta": {
+    "heading": "Flashcards that talk back",
+    "sub": "Free to download, with the Pets cards free forever."
+  }
+}

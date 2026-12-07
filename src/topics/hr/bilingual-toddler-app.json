@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Dvojezično dijete: aplikacija na 24 jezika | SonicSnap",
+    "description": "Aplikacija za dvojezično dijete i obitelji s dva jezika: prve riječi, pravi zvukovi i isječci na 24 jezika. Ideje za jezik predaka i za bake i djedove."
+  },
+  "kicker": "Dva jezika, jedan dom",
+  "title": "Dvojezično dijete: aplikacija za obitelji koje govore više jezika",
+  "lede": "Možda jedan roditelj govori hrvatski, a drugi engleski. Možda bake i djedovi govore poljski, korejski ili danski, a vi želite da ih vaše dijete razumije. Aplikacija za dvojezično dijete može pomoći da dijete čuje svakodnevne riječi na jeziku obitelji. No najvažniji su ljudi koji taj jezik govore.",
+  "sections": [
+    {
+      "heading": "Odgoj dvojezičnog djeteta: ljudi su na prvom mjestu",
+      "paragraphs": [
+        "Istraživanja o dvojezičnoj djeci uvijek iznova pokazuju u istom smjeru: mala djeca uče jezik uglavnom od ljudi, kroz pravi razgovor u kojem se izmjenjuju. Snimke i ekrani sami po sebi tako malom djetetu daju malo.",
+        "Zato svaku aplikaciju shvatite kao pratnju zajedničkom razgovoru, a ne kao učitelja. Njezin je posao dati vam više stvari za imenovanje i razgovor na jeziku koji želite održati živim. Pravi posao obavljaju vaš glas, pjesme, slikovnice i svakodnevne rutine na tom jeziku."
+      ]
+    },
+    {
+      "heading": "Zašto je teško pronaći sadržaj za mališane na vašem jeziku",
+      "paragraphs": [
+        "Mnogi roditelji dvojezične djece primijete da je većina sadržaja za mališane na engleskom ili na nekom od nekoliko velikih jezika. Mnoge jezične aplikacije, poput onih za engleski za djecu, osmišljene su da govornike engleskog nauče drugi jezik, a to nije ono što vam treba u domu u kojem je manjinski jezik jezik obitelji.",
+        "Pomaže sadržaj u kojem je svaka riječ izgovorena na vašem jeziku, kao glavnom jeziku, jasnim i prirodnim glasom."
+      ]
+    },
+    {
+      "heading": "Kako SonicSnap radi s jezicima",
+      "paragraphs": [
+        "SonicSnap govori 24 jezika, među njima arapski, kineski, danski, nizozemski, francuski, njemački, grčki, hebrejski, talijanski, japanski, korejski, poljski, portugalski, španjolski, tajlandski i turski. Imena, zvukovi i naracija prate jezik uređaja.",
+        "To znači da jezik birate u postavkama iOS-a, za cijeli uređaj ili samo za SonicSnap, a aplikacija izgovara svako ime na tom jeziku. Nema načina rada s dva jezika na ekranu istodobno. Umjesto toga obitelji ga često koriste ovako:"
+      ],
+      "bullets": [
+        "Jedan roditelj, jedan jezik: iPhone ili iPad svakog roditelja postavljen je na njegov jezik, pa aplikacija na jednom govori hrvatski, a na drugom engleski.",
+        "Dva doma: aplikacija u svakom domu prati jezik tamošnjeg uređaja.",
+        "Samo manjinski jezik: neke obitelji zajednički iPad drže na jeziku predaka, pa se sve vrijeme pred ekranom odvija na tom jeziku.",
+        "Obiteljsko dijeljenje omogućuje da jedna kupnja Pune verzije pokrije uređaje cijele obitelji."
+      ]
+    },
+    {
+      "heading": "Bake, djedovi i jezik predaka",
+      "paragraphs": [
+        "Mnogim je obiteljima pravi cilj jednostavan: da dijete može razgovarati s bakom i djedom. Kad obitelj prestane kod kuće koristiti jezik predaka, djeca mogu izgubiti riječi koje im trebaju za razgovor sa starijom generacijom.",
+        "Igra imenovanja može biti topao most. Postavite aplikaciju na jezik bake i djeda i pustite mališana da dodiruje psa, kravu ili vatrogasno vozilo dok ih i baka ili djed imenuju, za stolom ili u videopozivu. Baka izgovori riječ, dijete dodirne i ponovno je čuje, i ima se čemu zajedno smijati. Tako kratki poziv dobiva sadržaj i za dijete koje još ne može voditi razgovor."
+      ]
+    },
+    {
+      "heading": "Savjeti za dvojezični dom",
+      "paragraphs": [
+        "Nekoliko malih navika znači više od bilo koje aplikacije:"
+      ],
+      "bullets": [
+        "Govorite jezik u kojem se najviše osjećate kao kod kuće, kako bi riječi dolazile s toplinom.",
+        "Čitajte i pjevajte na manjinskom jeziku svaki dan, makar nekoliko minuta.",
+        "Imenujte stvari tijekom rutina: kupanje, obroci, oblačenje.",
+        "Miješanje dvaju jezika normalan je dio dvojezičnog odrastanja, pa se zbog toga ne brinite.",
+        "Ako ste zabrinuti zbog djetetova govora, razgovarajte s pedijatrom ili patronažnom sestrom i recite im koje jezike vaše dijete čuje."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kako naučiti mališana dva jezika?",
+      "a": "Uglavnom tako da s njim govorite oba, često i s toplinom. Mnoge obitelji koriste pristup jedan roditelj, jedan jezik ili jedan jezik kod kuće, a drugi vani. Slikovnice, pjesme i aplikacija na manjinskom jeziku mogu tome pridonijeti, ali glavni su izvor ljudi."
+    },
+    {
+      "q": "Mogu li promijeniti jezik u SonicSnapu?",
+      "a": "Da. SonicSnap prati jezik uređaja, pa promijenite jezik u postavkama iOS-a, za cijeli uređaj ili samo za aplikaciju, i imena i naracija prebacit će se na taj jezik. Podržava 24 jezika."
+    },
+    {
+      "q": "Može li mališan naučiti jezik iz aplikacije?",
+      "a": "Ne sam. Mala djeca uče jezik uglavnom od ljudi. Aplikacija vam može dati slike i riječi o kojima ćete zajedno razgovarati, a upravo je tako SonicSnap osmišljen."
+    },
+    {
+      "q": "Počinje li dvojezično dijete kasnije govoriti?",
+      "a": "Istraživanja upućuju na to da odrastanje s dva jezika samo po sebi ne uzrokuje kašnjenje u govoru, iako dvojezična djeca na početku često miješaju jezike. Ako ste zabrinuti, razgovarajte s pedijatrom ili patronažnom sestrom."
+    }
+  ],
+  "cta": {
+    "heading": "Njihove riječi, na vašem jeziku",
+    "sub": "Besplatno za preuzimanje, na 24 jezika, a Kućni ljubimci zauvijek su besplatni."
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Kinder-App ohne Abo & In-App-Käufe | SonicSnap",
+    "description": "Keine Lust auf Verlängerungen für eine App, aus der dein Kind bald rauswächst? So findest du Apps ohne Abo, was gratis ist und was ein Einmalkauf bringt."
+  },
+  "kicker": "Einmal zahlen, fertig",
+  "title": "Kinder-Apps ohne Abo: was „einmal zahlen“ wirklich heißt",
+  "lede": "Ein Kleinkind entwickelt sich schnell weiter. Die App, die ein 15 Monate altes Kind fasziniert, ist zum zweiten Geburtstag vielleicht vergessen, und eine monatliche Gebühr läuft noch lange weiter. Deshalb suchen immer mehr Eltern nach einer Kinder-App ohne Abo und ohne laufende In-App-Käufe: kostenlos ausprobieren und, wenn man mehr möchte, eine Zahlung und keine Verlängerung.",
+  "sections": [
+    {
+      "heading": "Warum Eltern Abos satthaben",
+      "paragraphs": [
+        "Viele Kleinkind-Apps kosten inzwischen ein paar Euro pro Woche oder eine monatliche Gebühr, und das summiert sich. Eltern schreiben in Bewertungen, dass eine App „ein bisschen teuer für eine Baby-App“ ist, dass der kostenlose Teil nach Minuten vorbei war oder dass sie bezahlt haben und Inhalte später wieder gesperrt waren.",
+        "An ein Abo muss man außerdem denken. Es verlängert sich still, muss vielleicht vor dem Ende einer Testphase gekündigt werden, und manche lassen sich nicht mit dem Rest der Familie teilen. Für eine App, die ein Kind etwa ein Jahr lang nutzt, ist das ganz schön viel Aufwand."
+      ]
+    },
+    {
+      "heading": "Gratis, Einmalkauf, Abo: die drei Modelle",
+      "paragraphs": [
+        "Kleinkind-Apps fallen meist in drei Gruppen. Es hilft zu wissen, welche du vor dir hast, bevor du herunterlädst."
+      ],
+      "bullets": [
+        "Gratis mit Werbung: kostet nichts, aber Werbung unterbricht, und ein Kleinkind tippt darauf.",
+        "Abo: oft werbefrei, aber mit einer wöchentlichen, monatlichen oder jährlichen Gebühr, die sich verlängert, bis du kündigst.",
+        "Gratis ausprobieren, dann einmal freischalten: Du zahlst einmal, behältst es, und nichts verlängert sich."
+      ]
+    },
+    {
+      "heading": "Was du vor dem Bezahlen prüfen solltest",
+      "paragraphs": [
+        "„Einmalkauf“ sollte genau das heißen. Ein paar Fragen schaffen Klarheit:"
+      ],
+      "bullets": [
+        "Wie viel ist gratis, und ist der kostenlose Teil für sich allein nützlich?",
+        "Enthält das einmalige Freischalten alles, oder gibt es später weitere Pakete zu kaufen?",
+        "Ist neuer Inhalt inklusive oder wird er extra verkauft?",
+        "Funktioniert es mit der Familienfreigabe, sodass ein zweites Gerät oder ein Geschwisterkind abgedeckt ist?",
+        "Sind Käufe hinter einer Prüfung, die ein Kleinkind nicht schafft?"
+      ]
+    },
+    {
+      "heading": "Was SonicSnap kostet",
+      "paragraphs": [
+        "SonicSnap hat kein Abo. Die App ist kostenlos zum Herunterladen, und der kostenlose Teil ist echt: Die Kategorie Haustiere ist für immer gratis, und in jeder anderen Kategorie gibt es ein paar Elemente gratis, sodass dein Kind Bauernhoftiere, Fahrzeuge, Instrumente und mehr ausprobieren kann.",
+        "Die volle Version ist ein einziger, optionaler In-App-Kauf, ab {price} (der Preis hängt vom Land ab). Sie schaltet alle 137 Elemente in 10 Kategorien frei, und später hinzugefügter Inhalt ist inklusive. Sie funktioniert mit der Familienfreigabe, sodass ein Kauf die ganze Familie abdeckt. Der Kauf ist durch eine einfache Nur-Erwachsenen-Prüfung geschützt, damit ein Kleinkind nicht aus Versehen kauft.",
+        "Es gibt keine Werbung, weder im kostenlosen Teil noch in der vollen App, und es muss kein Konto angelegt werden."
+      ]
+    },
+    {
+      "heading": "Probier zuerst den kostenlosen Teil",
+      "paragraphs": [
+        "Gib dem kostenlosen Teil eine Woche. Setz dich zu deinem Kind und schau, wonach es greift. Wenn es immer wieder nach dem Hund und der Katze fragt und mehr möchte, lohnt sich das Freischalten vielleicht. Wenn nicht, hast du nichts verloren, und nichts verlängert sich."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gibt es Lern-Apps für Kleinkinder ohne Abo?",
+      "a": "Ja. Manche Apps setzen stattdessen auf einen Einmalkauf. SonicSnap ist kostenlos zum Herunterladen, und eine optionale Zahlung schaltet alles dauerhaft frei, ohne Abo und ohne monatliche Gebühr."
+    },
+    {
+      "q": "Hat SonicSnap In-App-Käufe?",
+      "a": "Genau einen: die optionale volle Version, einmal bezahlt. Alles andere ist entweder gratis oder in diesem einen Kauf enthalten, und es gibt weder Werbung noch Abos."
+    },
+    {
+      "q": "Kann ich einen Einmalkauf mit meiner Familie teilen?",
+      "a": "Bei SonicSnap ja. Die volle Version funktioniert mit Apples Familienfreigabe, sodass die Geräte der Familie mit einem Kauf abgedeckt sind."
+    },
+    {
+      "q": "Was ist in SonicSnap gratis?",
+      "a": "Die Kategorie Haustiere ist für immer gratis, und auch in jeder anderen Kategorie sind ein paar Elemente gratis. Den kostenlosen Teil kannst du so lange nutzen, wie du möchtest."
+    }
+  ],
+  "cta": {
+    "heading": "Gratis starten. Einmal zahlen.",
+    "sub": "Lade SonicSnap kostenlos herunter und schalte alles mit einer Zahlung frei, nur wenn dein Kind mehr möchte."
+  }
+}

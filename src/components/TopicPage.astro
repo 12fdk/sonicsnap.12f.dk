@@ -1,0 +1,131 @@
+---
+/** One topic (guide) page in one locale. Routes: src/pages/[slug].astro (en, /<slug>/)
+ *  and src/pages/[lang]/[slug].astro (/<lang>/<slug>/). */
+import Base from '../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import ItemPicture from './ItemPicture.astro';
+import InlineCta from './InlineCta.astro';
+import StoreBadge from './StoreBadge.astro';
+import Faq from './Faq.astro';
+import TopicCards from './TopicCards.astro';
+import Cta from './Cta.astro';
+import { LANG_MAP, localeBase, localePath, localeUrl } from '../data/content';
+import { tFor } from '../data/i18n';
+import { relatedTopics, topicLocales, type Topic } from '../data/topics';
+import { articleLd, breadcrumbLd, faqLd, graph } from '../lib/schema';
+
+interface Props {
+  locale: string;
+  topic: Topic;
+}
+const { locale, topic } = Astro.props;
+const t: Record<string, any> = tFor(locale);
+const base = localeBase(locale);
+const path = `${topic.slug}/`;
+const url = localeUrl(locale, path);
+const related = relatedTopics(locale, topic);
+const sections = topic.sections ?? [];
+const faq = topic.faq ?? [];
+// the inline App Store tile sits after the middle section (after the first when there are ≤ 2)
+const ctaAfter = sections.length <= 2 ? 0 : Math.ceil(sections.length / 2) - 1;
+
+const crumbs = [
+  { name: t.topics.home, href: localePath(locale) },
+  { name: t.topics.guides, href: localePath(locale, 'guides/') },
+  { name: topic.title },
+];
+const jsonLd = graph(
+  articleLd({
+    url,
+    headline: topic.title,
+    description: topic.meta.description,
+    image: topic.image,
+    inLanguage: LANG_MAP[locale] ?? locale,
+    updated: topic.updated,
+  }),
+  ...(faq.length ? [faqLd(faq)] : []),
+  breadcrumbLd([
+    { name: t.topics.home, url: localeUrl(locale) },
+    { name: t.topics.guides, url: localeUrl(locale, 'guides/') },
+    { name: topic.title, url },
+  ]),
+);
+---
+<Base
+  title={topic.meta.title}
+  description={topic.meta.description}
+  locale={locale}
+  path={path}
+  alternates={topicLocales(topic.slug)}
+  image={topic.image}
+  type="article"
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="page-head chapter-sun">
+    <div class="wrap"><div class="page-inner">
+      <Breadcrumb items={crumbs} label={t.topics.breadcrumbAria} />
+      <div class="page-head-grid">
+        <div class="page-head-copy">
+          <p class="kicker">{topic.kicker}</p>
+          <h1 class="page-title">{topic.title}</h1>
+          <p class="page-lede">{topic.lede}</p>
+          <div class="page-head-actions">
+            <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
+          </div>
+        </div>
+        <div class="page-head-visual" data-ui>
+          <ItemPicture src={topic.image} t={t} base={base} alt={topic.title} eager />
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="chapter chapter-cream page-body">
+    <div class="wrap"><div class="page-inner page-body-grid">
+      <article class="prose">
+        {sections.map((s, i) => (
+          <Fragment>
+            <section class="prose-section" id={`part-${i + 1}`}>
+              <h2>{s.heading}</h2>
+              {s.paragraphs.map((p) => <p>{p}</p>)}
+              {s.bullets && s.bullets.length > 0 && (
+                <ul>
+                  {s.bullets.map((b) => <li>{b}</li>)}
+                </ul>
+              )}
+            </section>
+            {i === ctaAfter && <InlineCta t={t} />}
+          </Fragment>
+        ))}
+        {sections.length === 0 && <InlineCta t={t} />}
+      </article>
+      {sections.length > 1 && (
+        <aside class="page-aside">
+          <nav class="toc" aria-labelledby="toc-title">
+            <p class="toc-title" id="toc-title">{t.topics.toc}</p>
+            <ol class="toc-list">
+              {sections.map((s, i) => (
+                <li><a class="toc-link" href={`#part-${i + 1}`}>{s.heading}</a></li>
+              ))}
+              {faq.length > 0 && <li><a class="toc-link" href="#faq">{t.faq.heading}</a></li>}
+            </ol>
+          </nav>
+        </aside>
+      )}
+    </div></div>
+  </section>
+
+  {faq.length > 0 && <Faq t={t} base={base} items={faq} id="faq" />}
+
+  {related.length > 0 && (
+    <section class="chapter chapter-cream related">
+      <div class="wrap">
+        <h2 class="section-title">{t.topics.related}</h2>
+        <TopicCards topics={related} locale={locale} t={t} fit />
+      </div>
+    </section>
+  )}
+
+  <Cta t={t} base={base} heading={[topic.cta.heading]} sub={topic.cta.sub} />
+</Base>

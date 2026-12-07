@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "App sicure per bambini piccoli: la checklist",
+    "description": "App sicure per bimbi piccoli: privacy, zero pubblicità, nessun addebito a sorpresa. E come usare Chiedi di acquistare e l'Accesso guidato su iPhone."
+  },
+  "kicker": "Checklist sicurezza",
+  "title": "App sicure per bambini piccoli: una checklist e le impostazioni dell'iPhone che aiutano",
+  "lede": "Passare il telefono a un bimbo di un anno è un piccolo atto di fiducia. Vuoi sapere che non finirà in una pubblicità, non aprirà una pagina web, non condividerà dati e non comprerà nulla per sbaglio. Ecco cosa cercare nelle app sicure per bambini piccoli, e le impostazioni di iPhone o iPad che aggiungono un secondo livello di protezione.",
+  "sections": [
+    {
+      "heading": "Cosa vuol dire «sicura» a 1–2 anni",
+      "paragraphs": [
+        "Per un bimbo piccolo, la sicurezza riguarda soprattutto dove può portare un tocco. Un bambino di questa età tocca tutto, quindi un'app sicura è un'app in cui ogni tocco resta dentro l'app e niente costa denaro senza di te."
+      ],
+      "bullets": [
+        "Niente pubblicità, così niente trascina il bimbo verso uno store o un'altra app.",
+        "Nessun link verso il web o i social network.",
+        "Nessun account, nessuna chat e nessun contatto con sconosciuti.",
+        "Nessun dato raccolto sul tuo bambino e nessun tracciamento che lo segua.",
+        "Nessun addebito a sorpresa: gli acquisti sono dietro una verifica pensata per gli adulti."
+      ]
+    },
+    {
+      "heading": "Leggi l'etichetta sulla privacy",
+      "paragraphs": [
+        "Ogni scheda dell'App Store ha una sezione Privacy dell'app. Ti dice quali dati raccoglie l'app e se qualcuno viene usato per tracciarti su altre app e siti web. Per un'app per bimbi piccoli, meno è meglio. Controlla anche la categoria Bambini e la classificazione per età, e leggi qualche recensione recente: i genitori segnalano subito pubblicità e addebiti inattesi."
+      ]
+    },
+    {
+      "heading": "Blocca gli acquisti a sorpresa su iPhone e iPad",
+      "paragraphs": [
+        "La Community di Apple è piena di genitori che chiedono un rimborso dopo che il figlio ha comprato qualcosa. Apple ha strumenti integrati per evitarlo. I nomi dei menu sono cambiati tra una versione di iOS e l'altra, quindi se non ne trovi uno, cercalo in Impostazioni."
+      ],
+      "bullets": [
+        "Chiedi di acquistare: se il tuo bambino ha un suo account Apple nel tuo gruppo di Condivisione Familiare, attiva Chiedi di acquistare in Impostazioni, alla voce Famiglia. I suoi acquisti, compresi quelli in-app, avranno bisogno della tua approvazione.",
+        "Blocca gli acquisti in-app: in Tempo di utilizzo, imposta Acquisti in-app su Non consentire (Bloccato nelle versioni più recenti). Su iOS 26 si trova in Restrizioni contenuti e privacy, poi Acquisti su iTunes e App Store. Nelle versioni più recenti, cerca nella sezione dedicata ad app e siti web, poi App Store.",
+        "Richiedi sempre la password: nello stesso punto puoi chiedere al dispositivo di richiedere una password per ogni acquisto.",
+        "Imposta un codice per Tempo di utilizzo che il bambino non conosce, così le impostazioni restano come le hai lasciate."
+      ]
+    },
+    {
+      "heading": "Accesso guidato: blocca lo schermo su una sola app",
+      "paragraphs": [
+        "L'Accesso guidato è una funzione poco conosciuta di iPhone e iPad che tiene il dispositivo dentro una sola app. Attivalo in Impostazioni, Accessibilità, Accesso guidato, e imposta un codice. Poi apri l'app e premi tre volte il tasto laterale (il tasto superiore su iPad, o il tasto Home sui dispositivi meno recenti) per iniziare.",
+        "Finché è attivo, uno scorrimento o la pressione di un tasto non faranno uscire il bimbo dall'app. Puoi anche impostare un limite di tempo per la sessione. Premi di nuovo tre volte e inserisci il codice per terminarla. Per un bimbo piccolo, è il modo più semplice per essere sicuri che resti nell'app che gli hai dato."
+      ]
+    },
+    {
+      "heading": "Come SonicSnap è pensata per questo",
+      "paragraphs": [
+        "SonicSnap è Made for Kids sull'App Store e pensata per bambini di 1–2 anni. È 100% senza pubblicità, senza account e senza raccolta di dati da parte di terzi. Non raccoglie nulla che identifichi il tuo bambino; conserva solo contatori di utilizzo anonimi sul dispositivo.",
+        "Non c'è abbonamento. L'app si scarica gratis, e l'unico acquisto facoltativo, la Versione Completa, è protetto da una semplice verifica solo per adulti. Dentro c'è un'immagine grande per schermata e nessun menu: il bimbo tocca, sente un suono vero, vede una clip vera e ascolta il nome. Abbinala all'Accesso guidato e hai uno spazio tranquillo e chiuso da esplorare insieme."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Come faccio a sapere se un'app è sicura per il mio bimbo?",
+      "a": "Controlla l'etichetta Privacy dell'app, la classificazione per età e se è nella categoria Bambini, leggi le recensioni recenti e prova tu la parte gratuita. Fai attenzione a pubblicità, link che escono dall'app e pulsanti d'acquisto che un bambino potrebbe raggiungere."
+    },
+    {
+      "q": "Il mio bambino ha comprato qualcosa per sbaglio in un'app. Cosa posso fare?",
+      "a": "Puoi chiedere un rimborso ad Apple su reportaproblem.apple.com. Per evitarlo la prossima volta, attiva Chiedi di acquistare o blocca gli acquisti in-app in Tempo di utilizzo."
+    },
+    {
+      "q": "SonicSnap raccoglie i dati di mio figlio?",
+      "a": "Nessun dato personale. Non c'è un account né raccolta di dati da parte di terzi; l'app conserva solo contatori di utilizzo anonimi sul dispositivo."
+    },
+    {
+      "q": "Come evito che il mio bimbo esca dall'app?",
+      "a": "Usa l'Accesso guidato. Attivalo in Impostazioni, alla voce Accessibilità, apri l'app e premi tre volte il tasto laterale o superiore per bloccare il dispositivo su quell'app."
+    }
+  ],
+  "cta": {
+    "heading": "Uno spazio tranquillo e chiuso",
+    "sub": "Niente pubblicità, niente account, niente abbonamento: scarica SonicSnap gratis e provala con il tuo bambino."
+  }
+}

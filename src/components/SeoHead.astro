@@ -1,36 +1,44 @@
 ---
+import { LANG_MAP, localeUrl } from '../data/content';
 interface Props {
   title: string;
   description: string;
   locale: string;
-  canonical: string;
+  /** locale-independent page path: '' (home), 'guides/', '<slug>/' */
+  path: string;
+  /** locales in which this same page exists (canonical + hreflang only point to these) */
+  alternates: string[];
   image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
   jsonLd?: string;
 }
-const { title, description, locale, canonical, image = '/img/og.jpg', jsonLd } = Astro.props;
+const { title, description, locale, path, alternates, image = '/img/og.jpg', type = 'website', noindex = false, jsonLd } = Astro.props;
 const SITE = 'https://sonicsnap.12f.dk';
-// hreflang set: 22 site locales (en is x-default and at /)
-const locales = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
-const href = (l: string) => l === 'en' ? `${SITE}/` : `${SITE}/${l}/`;
+const canonical = localeUrl(locale, path);
+// x-default → English when the page exists in English, else the first locale that has it
+const xDefault = alternates.includes('en') ? 'en' : alternates[0];
 ---
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{title}</title>
 <meta name="description" content={description} />
+{noindex && <meta name="robots" content="noindex" />}
 <link rel="canonical" href={canonical} />
-{locales.map((l) => (
-  <link rel="alternate" hreflang={l === 'en' ? 'x-default' : l} href={href(l)} />
+{alternates.map((l) => (
+  <link rel="alternate" hreflang={LANG_MAP[l] ?? l} href={localeUrl(l, path)} />
 ))}
-<meta property="og:type" content="website" />
+{xDefault && <link rel="alternate" hreflang="x-default" href={localeUrl(xDefault, path)} />}
+<meta property="og:type" content={type} />
 <meta property="og:site_name" content="SonicSnap" />
 <meta property="og:locale" content={locale === 'en' ? 'en_US' : locale} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={`${SITE}${image}`} />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary_large_image" />
+{image === '/img/og.jpg' && <meta property="og:image:width" content="1200" />}
+{image === '/img/og.jpg' && <meta property="og:image:height" content="630" />}
+<meta name="twitter:card" content={image === '/img/og.jpg' ? 'summary_large_image' : 'summary'} />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={`${SITE}${image}`} />

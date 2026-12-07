@@ -1,0 +1,21 @@
+---
+/** The App Store tile inside a content page's text: the app icon, one line, the badge.
+ *  A small cousin of the closing Cta band (same field colour, same StoreBadge). */
+import StoreBadge from './StoreBadge.astro';
+interface Props {
+  t: Record<string, any>;
+  title?: string;
+  sub?: string;
+}
+const { t, title = t.topics.tryTitle, sub = t.cta.sub } = Astro.props;
+---
+<aside class="inline-cta">
+  <img class="inline-cta-icon" src="/img/icon.png" alt="" width="72" height="72" loading="lazy" />
+  <div class="inline-cta-copy">
+    <p class="inline-cta-title">{title}</p>
+    <p class="inline-cta-sub">{sub}</p>
+  </div>
+  <div class="inline-cta-action">
+    <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
+  </div>
+</aside>

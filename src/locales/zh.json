@@ -49,7 +49,8 @@
     "pricing": "价格",
     "questions": "常见问题",
     "download": "获取应用",
-    "aria": "主导航"
+    "aria": "主导航",
+    "guides": "指南"
   },
   "hero": {
     "standfirst": "专为宝宝打造。无广告、无订阅。",
@@ -118,7 +119,7 @@
       "设计为和您一起使用"
     ],
     "unlockTitle": "完整版",
-    "unlockPriceNote": "US$4.99 起 · 一次性購買",
+    "unlockPriceNote": "{price} 起 · 一次性购买",
     "unlockLines": [
       "解锁全部分类和全部 137 个条目",
       "新增内容自动包含在内——永久有效",
@@ -272,7 +273,8 @@
       "支持"
     ],
     "storeLabel": "在 App Store 下载 SonicSnap",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "家长指南"
   },
   "categoryNames": {
     "pets": "宠物",
@@ -286,5 +288,19 @@
     "items": "物品",
     "fantacy": "幻想"
   },
-  "skip": "跳转到内容"
+  "skip": "跳转到内容",
+  "topics": {
+    "home": "首页",
+    "guides": "指南",
+    "hubKicker": "写给家长",
+    "hubTitle": "幼儿家长指南",
+    "hubMetaTitle": "幼儿家长指南 | SonicSnap",
+    "hubMetaDescription": "关于 1–2 岁宝宝的第一批词语、声音和安心屏幕时间的简短真诚指南，来自 SonicSnap 背后的小型家庭工作室。",
+    "hubIntro": "关于 1–2 岁宝宝的第一批词语、声音和安心屏幕时间的简短实用指南。由 SonicSnap 背后的小型家庭工作室撰写。",
+    "related": "继续阅读",
+    "readGuide": "阅读指南",
+    "breadcrumbAria": "面包屑导航",
+    "tryTitle": "和宝宝一起试试吧",
+    "toc": "本指南内容"
+  }
 }

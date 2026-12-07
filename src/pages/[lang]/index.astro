@@ -1,0 +1,11 @@
+---
+// Landing page for every non-English locale: /de/, /fr/, … (English lives at /).
+import Landing from '../../components/Landing.astro';
+import { LOCALES } from '../../data/content';
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<Landing locale={lang!} />

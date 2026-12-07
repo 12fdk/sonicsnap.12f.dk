@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Bambino bilingue: un'app in 24 lingue",
+    "description": "Un'app per il bambino bilingue e le famiglie con due lingue: prime parole, suoni e clip veri in 24 lingue. Idee per la lingua d'origine e per i nonni."
+  },
+  "kicker": "Due lingue, una casa",
+  "title": "Bambino bilingue: un'app per le famiglie che parlano più di una lingua",
+  "lede": "Magari uno di voi parla italiano e l'altro inglese. Magari i nonni parlano polacco, coreano o danese, e vuoi che il tuo bambino li capisca. Un'app per bambini bilingui può aiutare il tuo bimbo a sentire le parole di tutti i giorni nella lingua di famiglia. La parte più importante, però, sono le persone che la parlano.",
+  "sections": [
+    {
+      "heading": "Crescere un bambino bilingue: prima le persone",
+      "paragraphs": [
+        "La ricerca sui bambini bilingui va sempre nella stessa direzione: i bambini piccoli imparano una lingua soprattutto dalle persone, attraverso un vero scambio. Registrazioni e schermi da soli servono a poco per un bambino così piccolo.",
+        "Pensa quindi a qualsiasi app come a una compagna della conversazione, non come a un'insegnante. Il suo compito è darti più cose da nominare e di cui parlare nella lingua che vuoi tenere viva. La tua voce, le canzoni, i libri e le routine quotidiane in quella lingua fanno il vero lavoro."
+      ]
+    },
+    {
+      "heading": "Perché è difficile trovare contenuti nella tua lingua",
+      "paragraphs": [
+        "Molti genitori che crescono bambini bilingui notano che la maggior parte dei contenuti per bimbi piccoli è in inglese, o in poche grandi lingue. Molte app di lingue sono poi fatte per insegnare una seconda lingua a chi parla inglese, che non è ciò che ti serve in una casa dove la lingua minoritaria è la lingua di famiglia.",
+        "Quello che aiuta è un contenuto in cui ogni parola è detta nella tua lingua, come lingua principale, da una voce chiara e naturale."
+      ]
+    },
+    {
+      "heading": "Come SonicSnap gestisce le lingue",
+      "paragraphs": [
+        "SonicSnap parla 24 lingue, tra cui arabo, cinese, coreano, danese, ebraico, francese, giapponese, greco, inglese, italiano, olandese, polacco, portoghese, spagnolo, tedesco, thai e turco. Nomi, suoni e narrazione seguono la lingua del dispositivo.",
+        "Questo significa che scegli la lingua nelle impostazioni di iOS, per tutto il dispositivo o solo per SonicSnap, e l'app dice ogni nome in quella lingua. Non c'è una modalità con due lingue affiancate sullo schermo. Molte famiglie la usano invece così:"
+      ],
+      "bullets": [
+        "Un genitore, una lingua: l'iPhone o l'iPad di ciascun genitore è impostato nella propria lingua, così l'app parla italiano sull'uno e inglese sull'altro.",
+        "Due case: l'app segue la lingua del dispositivo in ciascuna casa.",
+        "Solo la lingua minoritaria: alcune famiglie tengono l'iPad condiviso nella lingua d'origine, così tutto il tempo davanti allo schermo del bimbo avviene in quella lingua.",
+        "Condivisione Familiare permette a un solo acquisto della Versione Completa di coprire i dispositivi di tutta la famiglia."
+      ]
+    },
+    {
+      "heading": "I nonni e la lingua d'origine",
+      "paragraphs": [
+        "Per molte famiglie l'obiettivo vero è semplice: che il bambino possa parlare con i nonni. Quando una famiglia smette di usare la lingua d'origine in casa, i bambini possono perdere le parole che servono per parlare con la generazione più anziana.",
+        "Un gioco di nomi può essere un ponte affettuoso. Imposta l'app nella lingua dei nonni e lascia che il tuo bimbo tocchi il cane, la mucca o il camion dei pompieri mentre anche un nonno li nomina, a tavola o in videochiamata. La nonna dice la parola, il bimbo tocca e la sente di nuovo, e c'è qualcosa su cui ridere insieme. Dà qualcosa da fare durante una breve chiamata a un bambino che non sa ancora sostenere una conversazione."
+      ]
+    },
+    {
+      "heading": "Consigli per una casa bilingue",
+      "paragraphs": [
+        "Poche piccole abitudini contano più di qualsiasi app:"
+      ],
+      "bullets": [
+        "Parla la lingua in cui ti senti più a casa, così le parole arrivano con calore.",
+        "Leggi e canta nella lingua minoritaria ogni giorno, anche solo per pochi minuti.",
+        "Nomina le cose durante le routine: il bagnetto, i pasti, quando vi vestite.",
+        "Mescolare due lingue è una parte normale del crescere bilingui, quindi non preoccuparti.",
+        "Se il linguaggio del tuo bambino ti preoccupa, parlane con il tuo pediatra e digli quali lingue sente il bambino."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Come insegno due lingue al mio bimbo?",
+      "a": "Soprattutto parlandogli in entrambe, spesso e con affetto. Molte famiglie usano «un genitore, una lingua», oppure una lingua in casa e un'altra fuori. Libri, canzoni e un'app nella lingua minoritaria possono aggiungersi, ma le persone restano la fonte principale."
+    },
+    {
+      "q": "Posso cambiare la lingua in SonicSnap?",
+      "a": "Sì. SonicSnap segue la lingua del dispositivo: cambia la lingua nelle impostazioni di iOS, per tutto il dispositivo o solo per l'app, e i nomi e la narrazione passano a quella lingua. Supporta 24 lingue."
+    },
+    {
+      "q": "Un bimbo piccolo può imparare una lingua da un'app?",
+      "a": "Non da sola. I bambini piccoli imparano il linguaggio soprattutto dalle persone. Un'app può darti immagini e parole di cui parlare insieme, ed è così che SonicSnap è pensata per essere usata."
+    },
+    {
+      "q": "Un bambino bilingue inizia a parlare più tardi?",
+      "a": "La ricerca suggerisce che crescere con due lingue non causa di per sé un ritardo del linguaggio, anche se all'inizio i bambini bilingui spesso mescolano le lingue. Se sei preoccupato, parlane con il tuo pediatra."
+    }
+  ],
+  "cta": {
+    "heading": "Le loro parole, nella tua lingua",
+    "sub": "Si scarica gratis, in 24 lingue, con Animali domestici gratis per sempre."
+  }
+}

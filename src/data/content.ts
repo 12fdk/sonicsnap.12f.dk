@@ -61,3 +61,22 @@ export const LANG_MAP: Record<string, string> = {
   no: 'no', fi: 'fi', cs: 'cs', sk: 'sk', hu: 'hu', it: 'it', pt: 'pt', el: 'el',
   hr: 'hr', tr: 'tr', ja: 'ja', ko: 'ko', zh: 'zh-Hans', he: 'he',
 };
+
+// Text direction per site locale (RTL: Hebrew; Arabic is listed for when it ships).
+export const DIR: Record<string, 'ltr' | 'rtl'> = { ar: 'rtl', he: 'rtl' };
+
+/** Locale prefix for in-site links: '' for English (served at the root), '/de' etc. */
+export function localeBase(locale: string): string {
+  return locale === 'en' ? '' : `/${locale}`;
+}
+
+/** Site-relative URL of a page in a locale. `path` is the locale-independent part,
+ *  '' for the home page, 'guides/' or '<slug>/' (always with a trailing slash). */
+export function localePath(locale: string, path = ''): string {
+  return `${localeBase(locale)}/${path}`;
+}
+
+/** Absolute URL (for canonical, hreflang, og:url, JSON-LD). */
+export function localeUrl(locale: string, path = ''): string {
+  return `${SITE}${localePath(locale, path)}`;
+}

@@ -49,7 +49,8 @@
     "pricing": "Preise",
     "questions": "Fragen",
     "download": "App holen",
-    "aria": "Hauptnavigation"
+    "aria": "Hauptnavigation",
+    "guides": "Ratgeber"
   },
   "hero": {
     "standfirst": "Für kleine Kinder. Keine Werbung, keine Abos.",
@@ -118,7 +119,7 @@
       "Zum gemeinsamen Nutzen mit dir konzipiert"
     ],
     "unlockTitle": "Volle Version",
-    "unlockPriceNote": "Ab 4,99 € · einmalig",
+    "unlockPriceNote": "Ab {price} · einmalig",
     "unlockLines": [
       "Alle Kategorien und alle 137 Elemente entsperrt",
       "Neuer Inhalt, sobald er dazu kommt — inklusive, für immer",
@@ -272,7 +273,8 @@
       "Support"
     ],
     "storeLabel": "Lade SonicSnap im App Store herunter",
-    "storeText": "App Store"
+    "storeText": "App Store",
+    "guides": "Ratgeber für Eltern"
   },
   "categoryNames": {
     "pets": "Haustiere",
@@ -286,5 +288,19 @@
     "items": "Gegenstände",
     "fantacy": "Fantasie"
   },
-  "skip": "Zum Inhalt springen"
+  "skip": "Zum Inhalt springen",
+  "topics": {
+    "home": "Startseite",
+    "guides": "Ratgeber",
+    "hubKicker": "Für Eltern",
+    "hubTitle": "Ratgeber für Eltern von Kleinkindern",
+    "hubMetaTitle": "Ratgeber für Eltern von Kleinkindern | SonicSnap",
+    "hubMetaDescription": "Kurze, ehrliche Ratgeber zu ersten Wörtern, Geräuschen und ruhiger Bildschirmzeit für 1- bis 2-Jährige – vom kleinen Familienstudio hinter SonicSnap.",
+    "hubIntro": "Kurze, praktische Ratgeber zu ersten Wörtern, Geräuschen und ruhiger Bildschirmzeit für Kleine von 1 bis 2 Jahren. Geschrieben vom kleinen Familienstudio hinter SonicSnap.",
+    "related": "Weiterlesen",
+    "readGuide": "Ratgeber lesen",
+    "breadcrumbAria": "Brotkrümelnavigation",
+    "tryTitle": "Probiert es gemeinsam aus",
+    "toc": "In diesem Ratgeber"
+  }
 }

@@ -1,0 +1,83 @@
+{
+  "slug": "bilingual-toddler-app",
+  "image": "/img/items/parrot.webp",
+  "related": ["first-words-app-for-toddlers", "baby-flashcards-app", "animal-sounds-app-for-toddlers"],
+  "meta": {
+    "title": "Bilingual Toddler App in 24 Languages | SonicSnap",
+    "description": "A bilingual toddler app for families with two languages: first words, real sounds and clips in 24 languages. Ideas for heritage languages and grandparents."
+  },
+  "kicker": "Two languages, one home",
+  "title": "A bilingual toddler app for families who speak more than one language",
+  "lede": "Maybe one parent speaks Spanish and the other English. Maybe the grandparents speak Polish, Korean or Danish, and you want your child to understand them. A bilingual toddler app can help your child hear everyday words in the family's language. The most important part, though, is the people who speak it.",
+  "sections": [
+    {
+      "heading": "Raising a bilingual toddler: people come first",
+      "paragraphs": [
+        "Research on bilingual children points the same way again and again: little children learn a language mainly from people, through real back-and-forth talk. Recordings and screens on their own do little for a child this young.",
+        "So think of any app as a companion to talking together, not a teacher. Its job is to give you more things to name and talk about in the language you want to keep alive. Your voice, songs, books and daily routines in that language do the real work."
+      ]
+    },
+    {
+      "heading": "Why it can be hard to find toddler content in your language",
+      "paragraphs": [
+        "Many parents raising bilingual children notice that most toddler content is in English, or in one of a handful of big languages. Many language apps are also made to teach English speakers a second language, which is not what you need in a home where the minority language is the family language.",
+        "What helps is content where every word is spoken in your language, as the main language, by a clear, natural voice."
+      ]
+    },
+    {
+      "heading": "How SonicSnap handles languages",
+      "paragraphs": [
+        "SonicSnap speaks 24 languages, including Arabic, Chinese, Danish, Dutch, French, German, Greek, Hebrew, Italian, Japanese, Korean, Polish, Portuguese, Spanish, Thai and Turkish. The names, sounds and narration follow the device language.",
+        "That means you choose the language in iOS settings, either for the whole device or just for SonicSnap, and the app says every name in that language. There is no side-by-side mode with two languages on screen at once. Instead, families often use it like this:"
+      ],
+      "bullets": [
+        "One parent, one language: each parent's iPhone or iPad is set to their own language, so the app speaks Spanish on one and English on the other.",
+        "Two homes: the app follows the language of the device in each home.",
+        "Minority language only: some families keep the shared iPad in the heritage language, so all toddler screen time happens in that language.",
+        "Family Sharing lets one purchase of the Full Version cover the whole family's devices."
+      ]
+    },
+    {
+      "heading": "Grandparents and the heritage language",
+      "paragraphs": [
+        "For many families the real goal is simple: that the child can talk with their grandparents. When a family stops using its heritage language at home, children can lose the words they need to talk with the older generation.",
+        "A naming game can be a warm bridge. Set the app to the grandparents' language and let your toddler tap the dog, the cow or the fire truck while a grandparent names it too, at the table or on a video call. Grandma says the word, your child taps and hears it again, and there is something to laugh about together. It gives a short call something to do for a child who can't hold a conversation yet."
+      ]
+    },
+    {
+      "heading": "Tips for a bilingual home",
+      "paragraphs": [
+        "A few small habits matter more than any app:"
+      ],
+      "bullets": [
+        "Speak the language you are most at home in, so the words come with warmth.",
+        "Read and sing in the minority language every day, even for a few minutes.",
+        "Name things during routines: bath, meals, getting dressed.",
+        "Mixing two languages is a normal part of growing up bilingual, so don't worry about it.",
+        "If you are worried about your child's speech, talk to your doctor or health visitor, and tell them which languages your child hears."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How do I teach my toddler two languages?",
+      "a": "Mostly by speaking both with them, often and warmly. Many families use one parent, one language, or one language at home and another outside. Books, songs and an app in the minority language can add to that, but people are the main source."
+    },
+    {
+      "q": "Can I change the language in SonicSnap?",
+      "a": "Yes. SonicSnap follows the device language, so change the language in iOS settings, for the whole device or just for the app, and the names and narration switch to that language. It supports 24 languages."
+    },
+    {
+      "q": "Can a toddler learn a language from an app?",
+      "a": "Not on its own. Young children learn language mainly from people. An app can give you pictures and words to talk about together, which is how SonicSnap is designed to be used."
+    },
+    {
+      "q": "Does a bilingual child start talking later?",
+      "a": "Research suggests that growing up with two languages does not in itself cause a speech delay, though bilingual children often mix languages at first. If you are worried, talk to your doctor or health visitor."
+    }
+  ],
+  "cta": {
+    "heading": "Their words, in your language",
+    "sub": "Free to download, in 24 languages, with Pets free forever."
+  }
+}

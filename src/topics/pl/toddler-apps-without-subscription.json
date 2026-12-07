@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "title": "Aplikacje dla dzieci bez subskrypcji: płać raz | SonicSnap",
+    "description": "Masz dość odnowień za aplikację, z której maluch szybko wyrośnie? Jak znaleźć aplikacje dla dzieci bez subskrypcji i co masz za darmo, a co jednorazowo."
+  },
+  "kicker": "Płacisz raz i gotowe",
+  "title": "Aplikacje dla dzieci bez subskrypcji: co naprawdę znaczy jednorazowy zakup",
+  "lede": "Maluchy szybko idą dalej. Aplikacja, która zachwyca 15-miesięczne dziecko, może zostać zapomniana do drugich urodzin, a miesięczna opłata leci jeszcze długo potem. Dlatego coraz więcej rodziców szuka aplikacji dla dzieci bez subskrypcji: za darmo na próbę, a jeśli chcesz więcej, jedna płatność i żadnych odnowień.",
+  "sections": [
+    {
+      "heading": "Dlaczego rodzice mają dość subskrypcji",
+      "paragraphs": [
+        "Wiele aplikacji dla maluchów kosztuje dziś kilka złotych tygodniowo albo ma miesięczną opłatę, a to się sumuje. Rodzice piszą w recenzjach, że aplikacja jest „trochę droga jak na aplikację dla niemowlaka”, że darmowa część skończyła się po kilku minutach albo że zapłacili, a później znowu znaleźli zablokowane treści.",
+        "O subskrypcji trzeba też pamiętać. Odnawia się po cichu, czasem trzeba ją anulować przed końcem okresu próbnego, a niektórych nie da się udostępnić reszcie rodziny. Przy aplikacji, z której dziecko korzysta mniej więcej rok, to sporo zachodu."
+      ]
+    },
+    {
+      "heading": "Za darmo, jednorazowo, w subskrypcji: trzy modele",
+      "paragraphs": [
+        "Aplikacje dla maluchów dzielą się zwykle na trzy grupy. Warto wiedzieć, z którą masz do czynienia, zanim coś pobierzesz."
+      ],
+      "bullets": [
+        "Za darmo z reklamami: nic nie kosztuje, ale reklamy przerywają, a maluch będzie ich dotykał.",
+        "Subskrypcja: często bez reklam, ale z tygodniową, miesięczną lub roczną opłatą, która odnawia się, dopóki jej nie anulujesz.",
+        "Za darmo na próbę, potem jednorazowe odblokowanie: płacisz raz, masz na zawsze i nic się nie odnawia."
+      ]
+    },
+    {
+      "heading": "Co sprawdzić, zanim zapłacisz",
+      "paragraphs": [
+        "„Jednorazowy zakup” powinien znaczyć dokładnie to. Kilka pytań wszystko wyjaśni:"
+      ],
+      "bullets": [
+        "Ile jest za darmo i czy darmowa część ma sens sama w sobie?",
+        "Czy jednorazowe odblokowanie obejmuje wszystko, czy później trzeba dokupić kolejne pakiety?",
+        "Czy nowa zawartość jest wliczona, czy sprzedawana osobno?",
+        "Czy działa z Rodzinnym dostępem, tak żeby drugie urządzenie albo rodzeństwo też było objęte?",
+        "Czy zakupy są chronione sprawdzianem, którego maluch nie przejdzie?"
+      ]
+    },
+    {
+      "heading": "Ile kosztuje SonicSnap",
+      "paragraphs": [
+        "SonicSnap nie ma subskrypcji. Pobierasz go za darmo, a darmowa część jest prawdziwa: kategoria Zwierzęta domowe jest darmowa na zawsze, a w każdej innej kategorii jest kilka darmowych elementów, więc dziecko może wypróbować zwierzęta gospodarskie, pojazdy, instrumenty i nie tylko.",
+        "Wersja pełna to jeden opcjonalny zakup w aplikacji, od {price} (cena zależy od kraju). Odblokowuje wszystkie 137 elementów w 10 kategoriach, a nowa zawartość dodana później jest wliczona. Działa z Rodzinnym dostępem, więc jeden zakup obejmuje rodzinę. Zakup jest chroniony prostym sprawdzianem tylko dla dorosłych, więc maluch nie kupi go przypadkiem.",
+        "Nie ma reklam ani w darmowej części, ani w pełnej aplikacji, i nie trzeba zakładać konta."
+      ]
+    },
+    {
+      "heading": "Najpierw wypróbuj darmową część",
+      "paragraphs": [
+        "Daj darmowej części tydzień. Usiądź z dzieckiem i patrz, po co sięga. Jeśli ciągle prosi o psa i kota i chce więcej, odblokowanie może być warte swojej ceny. Jeśli nie, nic nie tracisz i nic się nie odnowi."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Czy są edukacyjne aplikacje dla maluchów bez subskrypcji?",
+      "a": "Tak. Niektóre aplikacje zamiast tego mają jednorazowy zakup. SonicSnap pobierasz za darmo, a jedna opcjonalna płatność odblokowuje wszystko na dobre, bez subskrypcji i bez miesięcznej opłaty."
+    },
+    {
+      "q": "Czy SonicSnap ma zakupy w aplikacji?",
+      "a": "Ma jeden: opcjonalną Wersję pełną, płatną raz. Wszystko inne jest albo za darmo, albo wliczone w ten jeden zakup, i nie ma reklam ani subskrypcji."
+    },
+    {
+      "q": "Czy mogę udostępnić jednorazowy zakup rodzinie?",
+      "a": "W SonicSnap tak. Wersja pełna działa z Rodzinnym dostępem Apple, więc urządzenia rodziny są objęte jednym zakupem."
+    },
+    {
+      "q": "Co jest za darmo w SonicSnap?",
+      "a": "Kategoria Zwierzęta domowe jest darmowa na zawsze, a kilka elementów w każdej innej kategorii też jest za darmo. Z darmowej części możesz korzystać, jak długo chcesz."
+    }
+  ],
+  "cta": {
+    "heading": "Za darmo na start. Płacisz raz.",
+    "sub": "Pobierz SonicSnap za darmo i odblokuj wszystko jedną płatnością, tylko jeśli Twoje dziecko będzie chciało więcej."
+  }
+}

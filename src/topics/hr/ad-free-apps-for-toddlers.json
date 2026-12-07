@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "title": "Aplikacije za djecu bez reklama: kako ih prepoznati",
+    "description": "Kako pronaći aplikacije za djecu zaista bez reklama, što „bez reklama“ može skrivati i kako provjeriti aplikaciju prije nego što je dijete dodirne."
+  },
+  "kicker": "Zaista bez reklama",
+  "title": "Aplikacije za djecu bez reklama: kako pronaći prave",
+  "lede": "Mališan dodiruje sve. U aplikaciji s reklamama to znači da dodirne i reklamu te završi u trgovini, videu ili drugoj aplikaciji. Zato toliko roditelja traži aplikacije za djecu bez reklama. Evo kako prepoznati aplikacije koje su zaista bez reklama i one koje to samo tvrde.",
+  "sections": [
+    {
+      "heading": "Zašto reklame i mališani ne idu zajedno",
+      "paragraphs": [
+        "Reklame su najčešća pritužba u recenzijama aplikacija za mališane. Roditelji pišu da svake minute moraju zatvarati reklamu, da reklame stalno iskaču ili da je aplikacija „80% reklama i 20% igre“.",
+        "Za dijete od godinu ili dvije to je gore od puke smetnje. Malo dijete ne razlikuje reklamu od igre. Dodirne je, a aplikacija ga pošalje negdje gdje vi nikad niste odabrali: na stranicu trgovine, najavu, drugu aplikaciju za preuzimanje. Mirni trenutak koji ste planirali je nestao, a popraviti to morate vi."
+      ]
+    },
+    {
+      "heading": "„Bez reklama“ ne znači uvijek bez reklama",
+      "paragraphs": [
+        "Pažljivo pročitajte opis. Neke su aplikacije bez reklama samo uz pretplatu, a reklame se vrate kad pretplata istekne. Druge su besplatne za preuzimanje, ali prikazuju reklame dok ne platite. Neke zamijene bannere gumbima „pogledaj video za otključavanje“, a i to su reklame.",
+        "Pitanja koja se isplati postaviti prije preuzimanja:"
+      ],
+      "bullets": [
+        "Je li i besplatni dio bez reklama ili samo plaćeni?",
+        "Ovisi li „bez reklama“ o pretplati koja može isteći?",
+        "Ima li videa tipa „pogledaj i otključaj“?",
+        "Je li aplikacija u kategoriji Djeca u App Storeu, namijenjena djeci te dobi?",
+        "Što kažu najnovije recenzije? Roditelji brzo spomenu reklame."
+      ]
+    },
+    {
+      "heading": "Kako provjeriti aplikaciju u dvije minute",
+      "paragraphs": [
+        "Otvorite stranicu aplikacije u App Storeu i pomaknite se prema dolje. Odjeljak o privatnosti aplikacije pokazuje koje podatke aplikacija prikuplja, a aplikacije koje prikupljaju podatke za oglašavanje to moraju navesti. Pogledajte dobnu oznaku i, za mlađu djecu, je li aplikacija u kategoriji Djeca.",
+        "Zatim sami isprobajte aplikaciju prije nego što je date djetetu. Nekoliko minuta dodirujte po besplatnom dijelu onako kako bi to radilo vaše dijete. Ako se pojavi reklama, imate odgovor. Ako gumb vodi na web stranicu ili u trgovinu, pronaći će ga i vaše dijete."
+      ]
+    },
+    {
+      "heading": "Što radi SonicSnap",
+      "paragraphs": [
+        "SonicSnap je 100% bez reklama, i u besplatnom i u plaćenom dijelu. Nema bannera, skočnih prozora ni videa koje treba pogledati za nagradu. U App Storeu nosi oznaku Made for Kids, ne treba otvarati račun i nema prikupljanja podataka od trećih strana.",
+        "Aplikacija je izrađena za djecu od 1 do 2 godine: velike slike, jedna stvar po ekranu i bez izbornika. Dijete dodirne sliku i dobije pravi zvuk, pravi video isječak i jasan, prijateljski glas koji izgovara ime.",
+        "Besplatna je za preuzimanje. Kategorija Kućni ljubimci zauvijek je besplatna, a nekoliko stavki u svakoj drugoj kategoriji također je besplatno. Ako želite sve, Puna verzija je jedna neobavezna kupnja, plaćena jednom. Bez pretplate i bez reklama, u svakom slučaju."
+      ]
+    },
+    {
+      "heading": "Bez reklama je početak, ne cijeli odgovor",
+      "paragraphs": [
+        "Bez reklama aplikacija je mirnija, ali svaku aplikaciju za mališane i dalje je najbolje koristiti zajedno. Sjednite s djetetom, imenujte što vidite i oponašajte zvukove. Neka bude kratko, a onda je odložite zbog igre, slikovnica i pravog psa od susjeda. Aplikacija bez reklama jednostavno znači da ništa ne staje između vas i tog trenutka."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Postoje li aplikacije za mališane potpuno bez reklama?",
+      "a": "Da. Tražite aplikacije koje su bez reklama i u besplatnom dijelu, a ne samo nakon pretplate. SonicSnap nigdje u aplikaciji nema reklama, kupili Punu verziju ili ne."
+    },
+    {
+      "q": "Zašto besplatne aplikacije za djecu imaju toliko reklama?",
+      "a": "Reklame su način na koji se mnoge besplatne aplikacije financiraju. Za odrasle to funkcionira, ali mališan ne razlikuje reklamu od igre, pa je dodirne i izađe iz aplikacije."
+    },
+    {
+      "q": "Je li YouTube Kids bez reklama?",
+      "a": "YouTube Kids može prikazivati plaćene reklame ako ne plaćate YouTube Premium. Ako su reklame problem, zatvorena aplikacija potpuno bez reklama jednostavniji je izbor za dijete od 1 do 2 godine."
+    },
+    {
+      "q": "Kako spriječiti da mališan dodiruje reklame?",
+      "a": "Najsigurnije je birati aplikacije bez reklama. Prije nego što djetetu date aplikaciju, sami isprobajte besplatni dio i pogledajte iskače li nešto ili vodi li nešto izvan aplikacije."
+    }
+  ],
+  "cta": {
+    "heading": "Bez reklama. Ni jedne.",
+    "sub": "Preuzmite SonicSnap besplatno: Kućni ljubimci zauvijek su besplatni, a u cijeloj aplikaciji nema reklama."
+  }
+}
