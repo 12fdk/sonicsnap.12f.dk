@@ -1,0 +1,79 @@
+/* Pricing.astro — moved from the component's scoped <style> (now global; class names are unique per component). */
+
+.pricing-head { max-width: 640px; margin-inline: auto; text-align: center; }
+.pricing-head h2 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+.pricing-intro { margin-top: 1rem; font-size: var(--step-lead); line-height: 1.4; color: var(--muted); }
+.pricing-board {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: stretch;
+}
+.price-card {
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.card-free { background: var(--surface); color: var(--ink); }
+.card-full { background: var(--teal-dark); color: var(--bg); }
+.card-free .card-title,
+.card-full .card-title { margin-top: 0; }
+.card-free { color: var(--ink); }
+.card-free .card-title { color: var(--ink); }
+.price-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+.price-note { font-size: var(--step-body); font-weight: 700; color: var(--muted); margin-top: -0.6rem; }
+.card-full .price-note { color: color-mix(in srgb, var(--bg) 75%, var(--teal-dark)); }
+.price-lines li {
+  font-size: var(--step-body);
+  line-height: 1.5;
+  padding-block: 0.5rem;
+  border-bottom: 2px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.price-lines li:last-child { border-bottom: 0; }
+.price-lines { margin-top: 0.2rem; }
+.price-cta {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1.4rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.02rem;
+  white-space: nowrap;
+}
+.cta-free { background: transparent; color: var(--teal-dark); border: 2px solid var(--teal-dark); }
+.cta-full { background: var(--sun); color: var(--ink); }
+.pricing-after {
+  margin-top: 1.8rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.2rem, 1rem + 1.4vw, 1.8rem);
+  max-width: 48ch;
+  line-height: 1.3;
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+.pricing { padding-top: var(--section); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+@media (max-width: 44em) {
+  .pricing-board { grid-template-columns: 1fr; }
+}

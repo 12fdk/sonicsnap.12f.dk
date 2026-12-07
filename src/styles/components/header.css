@@ -1,0 +1,40 @@
+/* Header.astro — moved from the component's scoped <style> (now global; class names are unique per component). */
+
+.site-head {
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 2px solid var(--surface);
+}
+.head-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 3.75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+.brand img { border-radius: 8px; }
+.head-nav {
+  display: flex;
+  gap: 1.4rem;
+  margin-inline-start: auto;
+}
+.head-nav .link { font-size: var(--step-body); }
+.head-cta { min-height: 2.75rem; padding: 0 1.1rem; font-size: var(--step-small); }
+@media (max-width: 40em) {
+  .head-nav { display: none; }
+  .head-cta { margin-inline-start: auto; }
+  .head-row { min-height: 3.25rem; }
+  .brand { font-size: 1.05rem; }
+  .brand img { width: 28px; height: 28px; }
+}

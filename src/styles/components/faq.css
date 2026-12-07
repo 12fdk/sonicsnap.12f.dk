@@ -1,0 +1,87 @@
+/* Faq.astro — moved from the component's scoped <style> (now global; class names are unique per component). */
+
+.faq { padding-block: var(--section); }
+.faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.faq-left-sticky { position: sticky; top: calc(3.5rem + 2rem); display: grid; gap: 0.9rem; }
+.faq-head {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.7rem, 1.15rem + 2.2vw, 2.8rem);
+  line-height: 1.08;
+}
+.faq-support {
+  font-size: var(--step-body);
+  line-height: 1.45;
+  color: color-mix(in srgb, var(--ink) 72%, transparent);
+  max-width: 30ch;
+}
+.faq-support-link {
+  display: inline-flex;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-body);
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.faq-item {
+  background: var(--bg);
+  border: 2px solid color-mix(in srgb, var(--blush) 60%, var(--ink) 8%);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.4rem;
+  margin-bottom: 0.6rem;
+  transition: background-color var(--t-ui) ease, border-color var(--t-ui) ease;
+}
+.faq-item[open] {
+  background: var(--bg);
+  border: 2px solid var(--teal);
+}
+.faq-item[open] .faq-q { color: var(--teal-dark); }
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-plus {
+  position: relative;
+  width: 1.3rem;
+  height: 1.3rem;
+  flex: 0 0 auto;
+  color: var(--teal-dark);
+}
+.faq-plus::before,
+.faq-plus::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: currentColor;
+  transition: transform var(--t-ui) var(--ease-out);
+}
+.faq-plus::before { width: 100%; height: 3px; }
+.faq-plus::after { width: 3px; height: 100%; }
+.faq-item[open] .faq-plus::after { transform: rotate(90deg); opacity: 0; }
+.faq-a {
+  margin-top: 0.8rem;
+  font-size: var(--step-body);
+  line-height: 1.55;
+  max-width: 56ch;
+}
+@media (max-width: 48em) {
+  .faq-grid { grid-template-columns: 1fr; }
+  .faq-left-sticky { position: static; margin-bottom: 1.2rem; }
+}

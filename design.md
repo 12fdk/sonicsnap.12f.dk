@@ -189,7 +189,7 @@ what it costs → proof of reach (languages) → doubts (FAQ) → act → who yo
 
 ## 7. Build / deploy (GitHub Pages-ready now, one-line flip later)
 
-- Astro static build, no framework, no Tailwind. `src/styles/global.css` starts
+- Astro static build, no framework, no Tailwind. `src/styles/main.css` (tokens.css + base.css + components/*.css) starts
   from tasteskill `assets/base.css` (token names kept).
 - `.github/workflows/deploy.yml` (from the website-mirror template) builds on
   push to `main` and deploys to `actions/deploy-pages`.

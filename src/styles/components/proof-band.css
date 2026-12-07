@@ -1,0 +1,42 @@
+/* ProofBand.astro — moved from the component's scoped <style> (now global; class names are unique per component). */
+
+.proof { background: var(--teal-dark); color: var(--cream-on-teal); padding-top: clamp(2.5rem, 5vw, 4rem); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.proof-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+.proof-head {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(1.8rem, 1.2rem + 2.4vw, 3rem);
+  line-height: 1.1;
+}
+.proof-caption {
+  margin-top: 1rem;
+  font-size: var(--step-body);
+  font-weight: 600;
+  color: var(--cream-on-teal);
+  max-width: 34ch;
+}
+.proof-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.7rem;
+  align-content: flex-start;
+}
+.proof-chip {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.02rem;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--cream-on-teal) 12%, transparent);
+  color: var(--cream-on-teal);
+}
+@media (max-width: 44em) {
+  .proof-grid { grid-template-columns: 1fr; }
+}

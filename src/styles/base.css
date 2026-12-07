@@ -1,52 +1,5 @@
-/* SonicSnap landing — tokens from the app's own brand (FoxSplash.swift),
-   foundation from tasteskill base.css. */
-
-/* ---------- tokens ---------- */
-:root {
-  --bg: #FBF3E0;            /* brighter warm cream ground */
-  --surface: #F3E9CF;       /* one step darker, for panels/tiles */
-  --ink: #12141A;           /* the app's ink */
-  --muted: #5A5548;
-  --accent: #1F8983;        /* brand teal (large/bold text only — fails AA for body size) */
-  --accent-ink: #FFFFFF;
-
-  --teal: #1F8983;
-  --teal-dark: #125C58;     /* body-size teal text must use this (4.35:1 on cream) */
-  --sun: #FFC21A;
-  --blush: #F5B396;
-  --orange: #F26B21;
-  --orange-edge: #C2521A;   /* contrast-safe orange (4.21:1 on cream) for button edges / small orange text */
-  --ink-on-cream: #12141A;
-  --cream-on-teal: #FBF3E0;
-  --font-display: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
-
-  --font-text: 'Nunito', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans SC', 'Noto Sans Thai', 'Noto Sans Arabic', 'Noto Sans Hebrew', system-ui, sans-serif;
-
-  --step-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.9375rem);
-  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
-  --step-lead: clamp(1.3125rem, 1.1rem + 0.7vw, 1.75rem);
-  --step-title: clamp(1.35rem, 1.15rem + 0.9vw, 1.9rem);
-  --step-head: clamp(1.85rem, 1.3rem + 2.9vw, 3.3rem);
-  --step-display: clamp(2.1rem, 1.35rem + 3.6vw, 3.7rem);
-
-  --margin: clamp(1rem, 2.4vw, 2.25rem);
-  --content-max: 104rem;
-  --wrap-pad: max(var(--margin), (100vw - var(--content-max)) / 2);
-  --gutter: clamp(0.85rem, 1.8vw, 1.6rem);
-  --section: clamp(3.5rem, 8vw, 8rem);
-  --radius: 18px;           /* legacy — role radii below take over */
-  --r-tile: 30px;           /* tiles, cards */
-  --r-pill: 999px;          /* buttons, chips, badges */
-  --r-ui: 12px;             /* small UI, inputs */
-
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
-  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
-  --t-press: 140ms;
-  --t-hover: 180ms;
-  --t-ui: 240ms;
-  --t-reveal: 800ms;
-}
+/* Base — reset, type, layout, chapters (colour fields), controls (toy buttons, links),
+   motion helpers, skip link. Foundation from tasteskill base.css. */
 
 /* ---------- reset ---------- */
 *, *::before, *::after { box-sizing: border-box; }
