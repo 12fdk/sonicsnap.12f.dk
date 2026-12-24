@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "App för 1-åring: det här fungerar faktiskt | SonicSnap",
-    "description": "Vad en 1-åring verkligen kan göra med en app, från 12 till 18 månader och uppåt, vad du ska titta efter och hur ni använder den ihop, som AAP föreslår."
+    "title": "App för 1-åring på iPad: det här fungerar | SonicSnap",
+    "description": "Kan ett barn på 1 år använda iPad? Se vad en ettåring klarar, vad råden säger före och efter 18 månader och en checklista för att välja rätt app."
   },
   "kicker": "12 till 24 månader",
-  "title": "App för 1-åring: vad en ettåring faktiskt kan använda",
-  "lede": "De flesta appar för små barn är gjorda för 3 år och uppåt. En ettåring kan inte läsa, kan inte följa ett spel och trycker med hela handen. Därför är rätt appar för 1-åringar enklare än du kanske tror. Här är vad som fungerar vid 12 till 18 månader och från 18 månader och uppåt, och hur ni använder det tillsammans.",
+  "title": "App för 1-åring: det här klarar ett barn på 1 år på en iPad",
+  "lede": "En ettåring kan trycka på en iPad, och det räcker för en riktigt enkel app: en stor bild i taget, ett ljud direkt och ingen reklam. De flesta appar för små barn är gjorda för 3 år och uppåt, men en ettåring kan inte läsa, kan inte följa ett spel och trycker med hela handen. Här läser du vad som fungerar före och efter 18 månader, och hur ni använder appen tillsammans.",
   "sections": [
     {
       "heading": "Vad en 1-åring kan göra på en skärm",
@@ -18,7 +18,7 @@
       "heading": "12 till 18 månader: väldigt lite, och alltid tillsammans",
       "paragraphs": [
         "American Academy of Pediatrics avråder från skärmmedier, utom videosamtal, före 18 månader. Det är värt att ta på allvar. I den här åldern gör en bok, en sång eller en promenad för att titta på ankorna mer än någon app.",
-        "Om en skärm ändå kommer fram, på en lång resa eller en sjukdag, håll det kort och gör det till en knäaktivitet. Håll ditt barn, tryck tillsammans och prata om det ni ser. Se det som en bilderbok som låter, inte som något att lämna över."
+        "Om en skärm ändå kommer fram, på en lång resa eller en sjukdag, håll det kort och ha barnet i knät. Tryck tillsammans och prata om det ni ser. Se det som en bilderbok som låter, inte som något att lämna över."
       ]
     },
     {
@@ -28,9 +28,9 @@
       ]
     },
     {
-      "heading": "Det här ska du titta efter",
+      "heading": "Det här ska du titta efter i en app för 1-åringar",
       "paragraphs": [
-        "En kort checklista för en ettåring:"
+        "En kort checklista:"
       ],
       "bullets": [
         "Gjord för åldern: byggd för 1–2 år, inte en app för 3+ med ett lätt läge.",
@@ -60,7 +60,7 @@
       "a": "Enkla appar där man trycker och hör, med riktiga bilder och ljud, gjorda för 1–2 år, utan något att läsa och utan reklam. Använd dem tillsammans och sätt ord på det ni ser."
     },
     {
-      "q": "Kan en 1-åring använda en iPad?",
+      "q": "Kan ett barn på 1 år använda en iPad?",
       "a": "En ettåring kan trycka, vilket räcker för en mycket enkel app. Barnet behöver dig där, och AAP avråder från skärmar utom videosamtal före 18 månader."
     },
     {
