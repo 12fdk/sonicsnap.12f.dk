@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Animal Sounds: Tap to Hear {count} Animals | SonicSnap",
+    "description": "Tap an animal and hear its sound: cow, sheep, lion, duck, owl and {count} in all. Free to play in your browser, with a guess-the-animal game for toddlers."
+  },
+  "kicker": "Moo, baa, roar",
+  "title": "Animal sounds: tap and listen",
+  "lede": "Tap a picture to hear the animal. {count} pets, farm animals, wild animals and sea animals, free and without ads.",
+  "jump": "Jump to a group",
+  "groups": {
+    "pets": "Pets",
+    "farm": "Farm animals",
+    "wild": "Wild animals",
+    "sea": "Sea and water animals"
+  },
+  "guess": {
+    "nav": "Guess the animal",
+    "title": "Guess the animal",
+    "intro": "Play a sound and find the animal that makes it. Make the sound together before you tap.",
+    "start": "Play a sound",
+    "again": "Hear it again",
+    "next": "Next animal",
+    "ask": "Which animal is it?",
+    "wrong": "Not quite. You picked: {name}. Listen again and try another one.",
+    "right": "Yes! {says}."
+  },
+  "facts": "Good to know about animal sounds",
+  "faq": [
+    {
+      "q": "What sound does a giraffe make?",
+      "a": "Giraffes are quiet most of the time, so there is no \"giraffe says\" word. They snort and grunt, calves bleat, and zoo recordings have caught giraffes humming at night. We have no giraffe sound we trust, so it is not on the board."
+    },
+    {
+      "q": "What does the fox say?",
+      "a": "Foxes bark and yap, a bit like a small dog. The famous one is a hoarse scream on winter nights, when foxes look for a mate. We have no fox sound we trust, so the fox is not on the board."
+    },
+    {
+      "q": "What sound does a zebra make?",
+      "a": "A plains zebra makes a quick, high bark that goes up and down, something like \"kwa-ha, kwa-ha\". It sounds more like an excited dog than a horse."
+    },
+    {
+      "q": "What do you call the sound an elephant makes?",
+      "a": "The loud one is called trumpeting. Elephants blow air through the trunk to do it. They also rumble, and part of that rumble is too deep for us to hear."
+    },
+    {
+      "q": "Which animal sounds should a toddler learn first?",
+      "a": "Start with animals your child meets or sees in books: dog, cat, cow, sheep and duck. \"Moo\" and \"baa\" are short and easy to copy, so many children say them before the animal's name."
+    },
+    {
+      "q": "Can I use this page on a phone or tablet?",
+      "a": "Yes. It works in the browser on phones, tablets and computers, with nothing to install. If you hear nothing, turn up the volume and check that the phone is not on silent."
+    }
+  ],
+  "cta": {
+    "heading": "More sounds in the app",
+    "sub": "SonicSnap for iPhone and iPad: ad-free, Pets always free, and one payment for the rest."
+  },
+  "teaser": {
+    "title": "Hear {count} animal sounds",
+    "sub": "Tap the cow, the lion or the owl and listen. Free, right here in your browser.",
+    "action": "Open the animal sounds"
+  },
+  "animals": {
+    "dog": { "name": "Dog", "says": "The dog says woof", "fact": "Dogs bark to say hello, to warn and to ask you to play." },
+    "cat": { "name": "Cat", "says": "The cat says meow", "fact": "Grown cats rarely meow at each other. They mostly do it to talk to people." },
+    "parrot": { "name": "Parrot", "says": "The parrot squawks", "fact": "Parrots can copy other sounds, even words." },
+    "mouse": { "name": "Mouse", "says": "The mouse says squeak", "fact": "Mice also squeak so high that people can't hear it." },
+    "cow": { "name": "Cow", "says": "The cow says moo", "fact": "A cow and her calf know each other's voices." },
+    "sheep": { "name": "Sheep", "says": "The sheep says baa" },
+    "lamb": { "name": "Lamb", "says": "The lamb says maa", "fact": "A lamb and its mother find each other by voice." },
+    "pig": { "name": "Pig", "says": "The pig says oink", "fact": "Pigs have different grunts. A mother pig grunts in a steady rhythm to call her piglets to milk." },
+    "horse": { "name": "Horse", "says": "The horse says neigh", "fact": "A neigh is loud so that horses far away can hear it." },
+    "goat": { "name": "Goat", "says": "The goat says meh" },
+    "rooster": { "name": "Rooster", "says": "The rooster says cock-a-doodle-doo", "fact": "Roosters often crow before sunrise. Their body clock tells them that morning is coming." },
+    "chick": { "name": "Chick", "says": "The chick says cheep", "fact": "Chicks start to cheep while they are still inside the egg." },
+    "duck": { "name": "Duck", "says": "The duck says quack", "fact": "In mallards, the loud quack comes from the female." },
+    "goose": { "name": "Goose", "says": "The goose says honk", "fact": "Geese call to each other as they fly, so the flock stays together." },
+    "turkey": { "name": "Turkey", "says": "The turkey says gobble gobble", "fact": "It is the male turkey that gobbles." },
+    "peacock": { "name": "Peacock", "says": "The peacock screams" },
+    "lion": { "name": "Lion", "says": "The lion roars", "fact": "You can hear a lion roar from up to 5 miles away." },
+    "tiger": { "name": "Tiger", "says": "The tiger roars" },
+    "elephant": { "name": "Elephant", "says": "The elephant trumpets" },
+    "bear": { "name": "Bear", "says": "The bear growls" },
+    "polarbear": { "name": "Polar bear", "says": "The polar bear growls", "fact": "Polar bear cubs hum while they drink milk." },
+    "gorilla": { "name": "Gorilla", "says": "The gorilla grunts" },
+    "camel": { "name": "Camel", "says": "The camel groans" },
+    "moose": { "name": "Moose", "says": "The moose bellows" },
+    "crocodile": { "name": "Crocodile", "says": "The crocodile growls", "fact": "Baby crocodiles call from inside the egg when they are ready to hatch." },
+    "snake": { "name": "Snake", "says": "The snake says hiss", "fact": "A hiss means: stay away from me." },
+    "frog": { "name": "Frog", "says": "The frog says ribbit", "fact": "It is mostly male frogs that croak, to call for a mate." },
+    "owl": { "name": "Owl", "says": "The owl says hoo-hoo", "fact": "Not all owls hoot. A barn owl screeches." },
+    "eagle": { "name": "Eagle", "says": "The eagle calls", "fact": "An eagle's call is thinner and higher than most people expect." },
+    "pigeon": { "name": "Pigeon", "says": "The pigeon says coo" },
+    "nightingale": { "name": "Nightingale", "says": "The nightingale sings", "fact": "Nightingales sing both at night and during the day." },
+    "robin": { "name": "Robin", "says": "The robin sings", "fact": "The European robin sings in winter too, when most birds are quiet." },
+    "cricket": { "name": "Cricket", "says": "The cricket chirps", "fact": "Crickets chirp by rubbing their wings together." },
+    "bee": { "name": "Bee", "says": "The bee says buzz", "fact": "The buzz comes from the wings, which beat about 200 times a second." },
+    "whale": { "name": "Whale", "says": "The whale sings", "fact": "Humpback whales sing long songs that travel far under water." },
+    "dolphin": { "name": "Dolphin", "says": "The dolphin clicks", "fact": "Dolphins click and listen for the echo to find fish." },
+    "penguin": { "name": "Penguin", "says": "The penguin brays", "fact": "Penguin pairs know each other by voice, even in a big colony." },
+    "walrus": { "name": "Walrus", "says": "The walrus growls" },
+    "swan": { "name": "Swan", "says": "The swan honks" },
+    "flamingo": { "name": "Flamingo", "says": "The flamingo honks", "fact": "Flamingos sound a lot like geese." }
+  }
+}

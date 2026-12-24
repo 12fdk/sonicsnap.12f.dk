@@ -21,7 +21,7 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TOPICS = join(root, 'src/topics');
 const LOCALES = ['en','da','de','fr','es','nl','pl','sv','no','fi','cs','sk','hu','it','pt','el','hr','tr','ja','ko','zh','he'];
-const RESERVED = new Set(['guides', 'img', 'audio', 'launch', '_astro', ...LOCALES]);
+const RESERVED = new Set(['guides', 'animal-sounds', 'img', 'audio', 'launch', '_astro', ...LOCALES]);
 const TITLE_MAX = 60;
 const DESC_MAX = 155;
 

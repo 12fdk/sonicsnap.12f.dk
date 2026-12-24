@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Cris des animaux : écoutez {count} animaux | SonicSnap",
+    "description": "Touchez un animal et écoutez son cri : vache, mouton, lion, canard, hibou… {count} bruits d'animaux, gratuits dans le navigateur, avec un jeu de devinette."
+  },
+  "kicker": "Meuh, bêê, grrr",
+  "title": "Les cris des animaux à écouter",
+  "lede": "Touchez une image pour entendre l'animal. {count} animaux de compagnie, de la ferme, sauvages et de la mer, gratuits et sans publicité.",
+  "jump": "Aller à un groupe",
+  "groups": {
+    "pets": "Animaux de compagnie",
+    "farm": "Animaux de la ferme",
+    "wild": "Animaux sauvages",
+    "sea": "Animaux de la mer et de l'eau"
+  },
+  "guess": {
+    "nav": "Devine l'animal",
+    "title": "Devine l'animal",
+    "intro": "Lancez un cri et trouvez l'animal qui le fait. Imitez-le ensemble avant de toucher une image.",
+    "start": "Écouter un cri",
+    "again": "Réécouter",
+    "next": "Animal suivant",
+    "ask": "Quel animal fait ce cri ?",
+    "wrong": "Pas tout à fait. Vous avez choisi : {name}. Réécoutez et essayez un autre animal.",
+    "right": "Oui ! {says}."
+  },
+  "facts": "Le saviez-vous ?",
+  "faq": [
+    {
+      "q": "Quel est le cri de la girafe ?",
+      "a": "La girafe est presque toujours silencieuse. Elle souffle et grogne, le girafon peut bêler, et des enregistrements faits dans des zoos ont capté des girafes qui fredonnent la nuit. Nous n'avons pas de son de girafe fiable, elle n'est donc pas sur cette page."
+    },
+    {
+      "q": "Quel est le cri du renard ?",
+      "a": "Le renard glapit. Il aboie aussi, un peu comme un petit chien, et pousse un cri rauque les nuits d'hiver, quand il cherche un partenaire."
+    },
+    {
+      "q": "Quel est le cri du lapin ?",
+      "a": "On dit que le lapin clapit. En vrai, on l'entend très peu : il tape du pied pour prévenir d'un danger et ne crie que s'il a très peur."
+    },
+    {
+      "q": "Comment s'appellent les cris des animaux ?",
+      "a": "Le chien aboie, le chat miaule, la vache meugle, le mouton bêle, le cheval hennit, le cochon grogne, le coq chante, le canard cancane, le lion rugit, l'éléphant barrit et le cerf brame."
+    },
+    {
+      "q": "Par quels cris d'animaux commencer avec un tout-petit ?",
+      "a": "Par les animaux qu'il croise ou qu'il voit dans ses livres : le chien, le chat, la vache, le mouton et le canard. « Meuh » et « bêê » sont courts et faciles à imiter. Beaucoup d'enfants les disent avant le nom de l'animal."
+    },
+    {
+      "q": "Pourquoi n'y a-t-il pas de son sur mon téléphone ?",
+      "a": "Montez le volume et vérifiez que le téléphone n'est pas en mode silencieux. La page marche dans le navigateur, sur téléphone, tablette et ordinateur, sans rien installer."
+    }
+  ],
+  "cta": {
+    "heading": "Plus de sons dans l'app",
+    "sub": "SonicSnap pour iPhone et iPad : sans pub, Animaux de compagnie toujours gratuit, et un seul paiement pour tout le reste."
+  },
+  "teaser": {
+    "title": "Écoutez {count} cris d'animaux",
+    "sub": "Touchez la vache, le lion ou le hibou et écoutez. Gratuit, ici dans votre navigateur.",
+    "action": "Écouter les animaux"
+  },
+  "animals": {
+    "dog": { "name": "Chien", "says": "Le chien fait ouaf", "fact": "Le chien aboie pour saluer, prévenir ou inviter à jouer." },
+    "cat": { "name": "Chat", "says": "Le chat fait miaou", "fact": "Les chats adultes miaulent rarement entre eux. Ils le font surtout pour parler aux humains." },
+    "parrot": { "name": "Perroquet", "says": "Le perroquet jacasse", "fact": "Le perroquet sait imiter d'autres sons, même des mots." },
+    "mouse": { "name": "Souris", "says": "La souris fait couic", "fact": "La souris pousse aussi des cris si aigus que nous ne les entendons pas." },
+    "cow": { "name": "Vache", "says": "La vache fait meuh", "fact": "La vache et son veau se reconnaissent à la voix." },
+    "sheep": { "name": "Mouton", "says": "Le mouton fait bêê" },
+    "lamb": { "name": "Agneau", "says": "L'agneau fait bêê", "fact": "L'agneau et sa mère se retrouvent grâce à leur voix." },
+    "pig": { "name": "Cochon", "says": "Le cochon fait groin groin", "fact": "Le cochon a plusieurs grognements. La truie grogne en rythme pour appeler ses petits à téter." },
+    "horse": { "name": "Cheval", "says": "Le cheval hennit", "fact": "Le hennissement est fort pour que les chevaux au loin l'entendent." },
+    "goat": { "name": "Chèvre", "says": "La chèvre fait mêê" },
+    "rooster": { "name": "Coq", "says": "Le coq fait cocorico", "fact": "Le coq chante souvent avant le lever du soleil. Son horloge interne lui dit que le matin arrive." },
+    "chick": { "name": "Poussin", "says": "Le poussin fait piou piou", "fact": "Les poussins commencent à piailler dans l'œuf, avant d'éclore." },
+    "duck": { "name": "Canard", "says": "Le canard fait coin coin", "fact": "Chez le colvert, c'est la femelle qui cancane fort." },
+    "goose": { "name": "Oie", "says": "L'oie cacarde", "fact": "Les oies s'appellent en vol pour garder le groupe ensemble." },
+    "turkey": { "name": "Dindon", "says": "Le dindon glougloute", "fact": "C'est surtout le mâle qui glougloute." },
+    "peacock": { "name": "Paon", "says": "Le paon braille", "fact": "Dans les livres, on dit aussi que le paon criaille." },
+    "lion": { "name": "Lion", "says": "Le lion rugit", "fact": "On peut entendre un lion rugir jusqu'à 8 kilomètres." },
+    "tiger": { "name": "Tigre", "says": "Le tigre feule" },
+    "elephant": { "name": "Éléphant", "says": "L'éléphant barrit", "fact": "L'éléphant gronde aussi si grave que nous n'entendons pas tout." },
+    "bear": { "name": "Ours", "says": "L'ours grogne" },
+    "polarbear": { "name": "Ours polaire", "says": "L'ours polaire grogne", "fact": "Les oursons polaires fredonnent en tétant." },
+    "gorilla": { "name": "Gorille", "says": "Le gorille grogne" },
+    "camel": { "name": "Dromadaire", "says": "Le dromadaire blatère" },
+    "moose": { "name": "Élan", "says": "L'élan brame" },
+    "crocodile": { "name": "Crocodile", "says": "Le crocodile grogne", "fact": "Les bébés crocodiles appellent depuis l'œuf quand ils sont prêts à sortir." },
+    "snake": { "name": "Serpent", "says": "Le serpent fait sss", "fact": "Le serpent siffle pour dire : ne t'approche pas." },
+    "frog": { "name": "Grenouille", "says": "La grenouille fait coâ coâ", "fact": "Ce sont surtout les mâles qui coassent, pour attirer une femelle." },
+    "owl": { "name": "Hibou", "says": "Le hibou fait hou hou", "fact": "Le hibou hulule. La chouette effraie, elle, pousse un cri strident." },
+    "eagle": { "name": "Aigle", "says": "L'aigle glatit", "fact": "Son cri est plus fin et plus aigu qu'on ne l'imagine." },
+    "pigeon": { "name": "Pigeon", "says": "Le pigeon roucoule" },
+    "nightingale": { "name": "Rossignol", "says": "Le rossignol chante", "fact": "Le rossignol chante la nuit, mais aussi le jour." },
+    "robin": { "name": "Rouge-gorge", "says": "Le rouge-gorge chante", "fact": "Le rouge-gorge chante même en hiver, quand la plupart des oiseaux se taisent." },
+    "cricket": { "name": "Grillon", "says": "Le grillon fait cri-cri", "fact": "Le grillon fait ce bruit en frottant ses ailes l'une contre l'autre." },
+    "bee": { "name": "Abeille", "says": "L'abeille fait bzzz", "fact": "Le bourdonnement vient des ailes, qui battent environ 200 fois par seconde." },
+    "whale": { "name": "Baleine", "says": "La baleine chante", "fact": "Les baleines à bosse chantent de longs chants qui portent loin sous l'eau." },
+    "dolphin": { "name": "Dauphin", "says": "Le dauphin fait des clics", "fact": "Le dauphin fait des clics et écoute l'écho pour trouver les poissons." },
+    "penguin": { "name": "Manchot", "says": "Le manchot brait", "fact": "Les couples de manchots se reconnaissent à la voix, même dans une grande colonie." },
+    "walrus": { "name": "Morse", "says": "Le morse grogne" },
+    "swan": { "name": "Cygne", "says": "Le cygne trompette" },
+    "flamingo": { "name": "Flamant rose", "says": "Le flamant rose cacarde", "fact": "Le flamant rose a un cri proche de celui de l'oie." }
+  }
+}

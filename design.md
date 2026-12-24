@@ -218,6 +218,22 @@ what it costs → proof of reach (languages) → doubts (FAQ) → act → who yo
   balanced; the text column is max 46rem.
 - All styles in `src/styles/components/page.css`; logical properties, so Hebrew mirrors.
 
+## 7c. Animal sounds (free soundboard)
+
+- Routes: `/animal-sounds/` + `/<lang>/animal-sounds/` for the languages with a file in
+  `src/animal-sounds/`. Same slug in every language: the language switcher and the sitemap's
+  hreflang groups match pages by path. Animals and sound sources: `src/data/animal-sounds.json`;
+  media: `uv run scripts/export-animal-sounds.py`.
+- Chapters: sun head (copy + the four pets, so there is something to tap on the first screen) →
+  cream farm → blush wild → cream sea → teal-dark guessing game → cream facts → blush FAQ → Cta.
+  12, 18 and 6 animals per group: 2, 3 and 6 columns always fill the last row.
+- A new tap stops the sound before it (`data-sound-solo`): clips are up to 4.5 s, and two animals
+  at once make both hard to recognise. Everywhere else quick taps overlap.
+- A playing tile turns orange (state without motion) and its picture bobs (only when motion is
+  allowed). The speaker badges on the board do not pulse: 40 of them would be noise.
+- Left out on purpose: animals whose sound in the app is AI-generated, silent, unrecognisable or
+  odd (fox, wolf, giraffe, monkey, donkey, seal, …). The page never says "real recording".
+
 ## 8. What is deliberately NOT on the page (and why)
 
 - **No invented price.** The Full Version price varies by country and is only

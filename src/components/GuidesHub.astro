@@ -4,6 +4,7 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumb from './Breadcrumb.astro';
 import TopicCards from './TopicCards.astro';
+import AnimalSoundsLink from './AnimalSoundsLink.astro';
 import Cta from './Cta.astro';
 import { HAS_SOUND, LANG_MAP, localeBase, localePath, localeUrl } from '../data/content';
 import ToyTile from './ToyTile.astro';
@@ -79,6 +80,7 @@ const jsonLd = graph(
 
   <section class="chapter chapter-cream hub-list">
     <div class="wrap">
+      <AnimalSoundsLink locale={locale} />
       <TopicCards topics={topics} locale={locale} t={t} lede headingLevel="h2" />
     </div>
   </section>

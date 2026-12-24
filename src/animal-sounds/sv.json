@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Djurläten: lyssna på {count} djur | SonicSnap",
+    "description": "Lyssna på djurläten: tryck på kon, lejonet, ankan eller ugglan och hör hur de låter. {count} djur, gratis i webbläsaren, med gissa djuret-lek."
+  },
+  "kicker": "Mu, bä, vrål",
+  "title": "Djurläten: tryck och lyssna",
+  "lede": "Tryck på en bild och hör hur djuret låter. {count} husdjur, bondgårdsdjur, vilda djur och havsdjur, gratis och utan reklam.",
+  "jump": "Hoppa till en grupp",
+  "groups": {
+    "pets": "Husdjur",
+    "farm": "Djur på bondgården",
+    "wild": "Vilda djur",
+    "sea": "Djur i och vid vattnet"
+  },
+  "guess": {
+    "nav": "Gissa djuret",
+    "title": "Gissa djuret",
+    "intro": "Spela upp ett läte och hitta djuret som låter så. Härma lätet tillsammans innan ni trycker.",
+    "start": "Spela ett läte",
+    "again": "Hör det igen",
+    "next": "Nästa djur",
+    "ask": "Vilket djur är det?",
+    "wrong": "Inte riktigt. Du valde: {name}. Lyssna igen och prova ett annat djur.",
+    "right": "Ja! {says}."
+  },
+  "facts": "Bra att veta om djurläten",
+  "faq": [
+    {
+      "q": "Hur låter en räv?",
+      "a": "Räven skäller och gläfser, lite som en liten hund. Mest känt är det hesa skriket på vinternätterna, när rävarna söker en partner. Vi har inget rävläte som vi litar på, så räven är inte med här."
+    },
+    {
+      "q": "Hur låter ett rådjur?",
+      "a": "Ett rådjur skäller när det blir skrämt, ett kort och hest läte som många tar för en hund. Kiden piper när de ropar på sin mamma."
+    },
+    {
+      "q": "Hur låter en giraff?",
+      "a": "Giraffer är tysta för det mesta. De frustar och grymtar, kalvarna kan bräka, och inspelningar från djurparker har fångat giraffer som nynnar på natten."
+    },
+    {
+      "q": "Vad heter djurens läten på svenska?",
+      "a": "Hunden skäller, katten jamar, kon råmar, fåret bräker, hästen gnäggar, grisen grymtar, tuppen gal, ankan snattrar och lejonet ryter."
+    },
+    {
+      "q": "Vilka djurläten passar bäst att börja med för små barn?",
+      "a": "Börja med djur som barnet träffar eller känner igen från böcker: hund, katt, ko, får och anka. ”Mu” och ”bä” är korta och lätta att härma, så många barn säger dem före djurets namn."
+    },
+    {
+      "q": "Varför hör jag inget ljud i mobilen?",
+      "a": "Höj volymen och kontrollera att mobilen inte står på ljudlöst. Sidan fungerar i webbläsaren på mobil, surfplatta och dator, och du behöver inte installera något."
+    }
+  ],
+  "cta": {
+    "heading": "Fler läten i appen",
+    "sub": "SonicSnap för iPhone och iPad: reklamfri, Husdjur är alltid gratis och en enda betalning låser upp resten."
+  },
+  "teaser": {
+    "title": "Lyssna på {count} djurläten",
+    "sub": "Tryck på kon, lejonet eller ugglan och lyssna. Gratis, direkt i webbläsaren.",
+    "action": "Öppna djurlätena"
+  },
+  "animals": {
+    "dog": { "name": "Hund", "says": "Hunden säger vov", "fact": "Hundar skäller för att hälsa, varna och bjuda in till lek." },
+    "cat": { "name": "Katt", "says": "Katten säger mjau", "fact": "Vuxna katter jamar sällan åt varandra. De gör det mest åt människor." },
+    "parrot": { "name": "Papegoja", "says": "Papegojan skriker", "fact": "Papegojor kan härma andra ljud, även ord." },
+    "mouse": { "name": "Mus", "says": "Musen säger pip", "fact": "Möss piper också så högt upp att människor inte hör det." },
+    "cow": { "name": "Ko", "says": "Kon säger mu", "fact": "Kon och kalven känner igen varandras röster." },
+    "sheep": { "name": "Får", "says": "Fåret säger bä" },
+    "lamb": { "name": "Lamm", "says": "Lammet säger bä", "fact": "Lammet och mamman hittar varandra med rösten." },
+    "pig": { "name": "Gris", "says": "Grisen säger nöff", "fact": "Grisar har flera sorters grymtningar. Suggan grymtar i jämn takt när kultingarna ska dia." },
+    "horse": { "name": "Häst", "says": "Hästen gnäggar", "fact": "Hästen gnäggar högt så att andra hästar hör den på långt håll." },
+    "goat": { "name": "Get", "says": "Geten säger mä" },
+    "rooster": { "name": "Tupp", "says": "Tuppen säger kuckeliku", "fact": "Tuppen gal ofta före soluppgången. Hans inre klocka säger att morgonen är på väg." },
+    "chick": { "name": "Kyckling", "says": "Kycklingen säger pip", "fact": "Kycklingar börjar pipa redan inne i ägget." },
+    "duck": { "name": "Anka", "says": "Ankan säger kvack", "fact": "Hos gräsänder är det honan som kvackar högt." },
+    "goose": { "name": "Gås", "says": "Gåsen kacklar", "fact": "Gäss ropar till varandra när de flyger, så att flocken håller ihop." },
+    "turkey": { "name": "Kalkon", "says": "Kalkonen klockar", "fact": "Det är hanen som gör det bubblande lätet." },
+    "peacock": { "name": "Påfågel", "says": "Påfågeln skriker" },
+    "lion": { "name": "Lejon", "says": "Lejonet ryter", "fact": "Ett lejons rytande kan höras på upp till 8 kilometers håll." },
+    "tiger": { "name": "Tiger", "says": "Tigern ryter" },
+    "elephant": { "name": "Elefant", "says": "Elefanten trumpetar" },
+    "bear": { "name": "Björn", "says": "Björnen brummar" },
+    "polarbear": { "name": "Isbjörn", "says": "Isbjörnen brummar", "fact": "Isbjörnsungar nynnar medan de diar." },
+    "gorilla": { "name": "Gorilla", "says": "Gorillan grymtar" },
+    "camel": { "name": "Kamel", "says": "Kamelen vrålar" },
+    "moose": { "name": "Älg", "says": "Älgen brölar" },
+    "crocodile": { "name": "Krokodil", "says": "Krokodilen morrar", "fact": "Krokodilungar ropar inifrån ägget när de är redo att kläckas." },
+    "snake": { "name": "Orm", "says": "Ormen väser", "fact": "Ormen väser för att säga: håll dig borta från mig." },
+    "frog": { "name": "Groda", "says": "Grodan säger kvack", "fact": "Det är mest hanarna som kväker, för att locka till sig en hona." },
+    "owl": { "name": "Uggla", "says": "Ugglan säger hoho", "fact": "Alla ugglor hoar inte. Tornugglan skriker." },
+    "eagle": { "name": "Örn", "says": "Örnen ropar", "fact": "Örnens läte är tunnare och ljusare än de flesta tror." },
+    "pigeon": { "name": "Duva", "says": "Duvan kuttrar" },
+    "nightingale": { "name": "Näktergal", "says": "Näktergalen sjunger", "fact": "Näktergalen sjunger både på natten och på dagen." },
+    "robin": { "name": "Rödhake", "says": "Rödhaken sjunger", "fact": "Rödhaken kan sjunga även på vintern, när de flesta fåglar är tysta." },
+    "cricket": { "name": "Syrsa", "says": "Syrsan spelar", "fact": "Syrsor spelar genom att gnida vingarna mot varandra." },
+    "bee": { "name": "Bi", "says": "Biet surrar", "fact": "Surret kommer från vingarna, som slår ungefär 200 gånger i sekunden." },
+    "whale": { "name": "Val", "says": "Valen sjunger", "fact": "Knölvalar sjunger långa sånger som hörs långt under vattnet." },
+    "dolphin": { "name": "Delfin", "says": "Delfinen klickar", "fact": "Delfiner klickar och lyssnar på ekot för att hitta fisk." },
+    "penguin": { "name": "Pingvin", "says": "Pingvinen skriar", "fact": "Pingvinpar känner igen varandra på rösten, även i en stor koloni." },
+    "walrus": { "name": "Valross", "says": "Valrossen brummar" },
+    "swan": { "name": "Svan", "says": "Svanen trumpetar" },
+    "flamingo": { "name": "Flamingo", "says": "Flamingon kacklar", "fact": "Flamingor låter ungefär som gäss." }
+  }
+}

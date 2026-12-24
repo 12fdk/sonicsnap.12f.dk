@@ -1,0 +1,156 @@
+---
+/** The free animal soundboard in one locale. Routes: src/pages/animal-sounds.astro (en) and
+ *  src/pages/[lang]/animal-sounds.astro. Text and animals: src/data/animals.ts.
+ *  The board is plain ToyTiles in a [data-sound-solo] container: a new tap stops the sound
+ *  before it (src/lib/sound.ts). Nothing is downloaded before the first tap. */
+import Base from '../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import ToyTile from './ToyTile.astro';
+import Faq from './Faq.astro';
+import Cta from './Cta.astro';
+import { ANIMALS_LOCALES, ANIMALS_PATH, GROUPS, animalsFor, animalsText, type Group } from '../data/animals';
+import { LANG_MAP, localeBase, localePath, localeUrl } from '../data/content';
+import { tFor } from '../data/i18n';
+import { breadcrumbLd, faqLd, graph } from '../lib/schema';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+const t: Record<string, any> = tFor(locale);
+const text = animalsText(locale)!;
+const animals = animalsFor(locale);
+const base = localeBase(locale);
+const url = localeUrl(locale, ANIMALS_PATH);
+const inGroup = (g: Group) => animals.filter((a) => a.group === g);
+const chapters: { group: Group; field: string }[] = [
+  { group: 'farm', field: 'chapter-cream' },
+  { group: 'wild', field: 'chapter-blush' },
+  { group: 'sea', field: 'chapter-cream' },
+];
+
+const jsonLd = graph(
+  {
+    '@type': ['WebPage', 'LearningResource'],
+    '@id': `${url}#page`,
+    url,
+    name: text.title,
+    description: text.meta.description,
+    inLanguage: LANG_MAP[locale] ?? locale,
+    isAccessibleForFree: true,
+    interactivityType: 'active',
+    publisher: { '@type': 'Organization', name: '12F ApS', url: 'https://12f.dk' },
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: animals.length,
+      itemListElement: animals.map((a, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: a.name,
+        url: `${url}#${a.id}`,
+      })),
+    },
+  },
+  faqLd(text.faq),
+  breadcrumbLd([
+    { name: t.topics.home, url: localeUrl(locale) },
+    { name: text.title, url },
+  ]),
+);
+---
+<Base
+  title={text.meta.title}
+  description={text.meta.description}
+  locale={locale}
+  path={ANIMALS_PATH}
+  alternates={ANIMALS_LOCALES}
+  image="/img/items/cow.webp"
+  jsonLd={jsonLd}
+  t={t}
+>
+  <div data-sound-solo>
+    <section class="page-head chapter-sun">
+      <div class="wrap">
+        <Breadcrumb items={[{ name: t.topics.home, href: localePath(locale) }, { name: text.title }]} label={t.topics.breadcrumbAria} />
+        <div class="page-head-grid sounds-head">
+          <div class="page-head-copy">
+            <p class="kicker">{text.kicker}</p>
+            <h1 class="page-title">{text.title}</h1>
+            <p class="page-lede">{text.lede}</p>
+            <nav class="sounds-jump" aria-label={text.jump}>
+              {GROUPS.map((g) => <a class="sounds-chip" href={`#${g}`}>{text.groups[g]}</a>)}
+              <a class="sounds-chip sounds-chip-game" href="#guess">{text.guess.nav}</a>
+            </nav>
+          </div>
+          <div id="pets">
+            <h2 class="sounds-group-title">{text.groups.pets}</h2>
+            <ul class="sounds-grid sounds-grid-pets">
+              {inGroup('pets').map((a) => (
+                <li id={a.id} data-animal data-kin={a.kin} data-guess={a.guess ? '' : undefined}>
+                  <ToyTile id={a.id} label={a.name} note={a.says} src={a.image} audio={a.audio} base={base} eager={a.id === 'dog'} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {chapters.map(({ group, field }) => (
+      <section class={`sounds-group ${field}`} id={group}>
+        <div class="wrap">
+          <h2 class="section-title">{text.groups[group]}</h2>
+          <ul class="sounds-grid">
+            {inGroup(group).map((a) => (
+              <li id={a.id} data-animal data-kin={a.kin} data-guess={a.guess ? '' : undefined}>
+                <ToyTile id={a.id} label={a.name} note={a.says} src={a.image} audio={a.audio} base={base} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    ))}
+  </div>
+
+  <section class="guess chapter-teal-dark" id="guess" data-text={JSON.stringify(text.guess)}>
+    <div class="wrap guess-inner">
+      <div class="guess-copy">
+        <h2 class="section-title">{text.guess.title}</h2>
+        <p>{text.guess.intro}</p>
+        <button class="button button-sun guess-play" type="button">{text.guess.start}</button>
+        <p class="guess-status" role="status"></p>
+      </div>
+      <ul class="guess-choices">
+        {[0, 1, 2, 3].map(() => (
+          <li>
+            <button class="guess-choice" type="button" disabled>
+              <span class="guess-mark" aria-hidden="true">?</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="sounds-facts chapter-cream">
+    <div class="wrap">
+      <h2 class="section-title">{text.facts}</h2>
+      <dl class="facts-list">
+        {animals.filter((a) => a.fact).map((a) => (
+          <div>
+            <dt>{a.name}</dt>
+            <dd>{a.fact}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <Faq t={t} base={base} items={text.faq} id="faq" />
+  <Cta t={t} base={base} heading={[text.cta.heading]} sub={text.cta.sub} />
+</Base>
+
+<script>
+  import { initGuess } from '../lib/guess';
+  initGuess();
+</script>

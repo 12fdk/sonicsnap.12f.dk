@@ -1,0 +1,94 @@
+/* The free animal sounds page (AnimalSounds.astro) and the link card to it (AnimalSoundsLink.astro). */
+
+/* ---------- soundboard ---------- */
+/* 12, 18 and 6 animals per chapter: 2, 3 or 6 columns always fill the last row */
+.sounds-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 1.8vw, 1.5rem) clamp(0.7rem, 1.6vw, 1.25rem); }
+.sounds-grid > li { display: flex; scroll-margin-top: 6rem; }
+@media (min-width: 40em) { .sounds-grid:not(.sounds-grid-pets) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 64em) { .sounds-grid:not(.sounds-grid-pets) { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.sounds-group { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.sounds-group-title { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem); line-height: 1.1; margin-bottom: 1rem; }
+
+/* head: the copy and the first four animals share the first screen */
+.sounds-head { grid-template-columns: minmax(0, 1fr) minmax(0, clamp(24rem, 38vw, 34rem)); gap: clamp(1.5rem, 4vw, 4rem); margin-top: 1rem; }
+.sounds-head .page-title { font-size: clamp(2.1rem, 1.2rem + 3.9vw, 4.75rem); }
+@media (max-width: 48em) { .sounds-head { grid-template-columns: minmax(0, 1fr); margin-top: 0.75rem; gap: 1.4rem; } }
+.sounds-jump { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+.sounds-chip {
+  display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0.3rem 1rem;
+  border-radius: var(--r-pill); background: var(--bg); font-weight: 800; font-size: 1rem; line-height: 1.2; text-decoration: none;
+}
+.sounds-chip-game { background: var(--ink); color: var(--bg); }
+@media (hover: hover) and (pointer: fine) { .sounds-chip:hover { text-decoration: underline; text-underline-offset: 0.2em; } }
+
+/* the tile with a second line */
+.toptile-note {
+  display: block; margin: -0.35rem 0.5rem 0.75rem; min-height: 2.5em;
+  font-size: 0.95rem; font-weight: 700; line-height: 1.25; text-wrap: balance;
+}
+/* small bold text on the teal edge: ink is 4.4:1 there, black is 5:1 */
+.sounds-grid :is(.toptile-word, .toptile-note) { color: #000; }
+
+/* while a sound plays: the tile's edge and speaker turn sun/orange (state shown without motion too) */
+.toptile.is-playing::before { background: var(--orange); }
+.toptile.is-playing { background: var(--orange-edge); }
+.toptile.is-playing .toptile-speaker { background: var(--orange); }
+@media (prefers-reduced-motion: no-preference) {
+  .toptile.is-playing img { animation: sounds-bob 620ms var(--ease-in-out) infinite; }
+  /* forty pulsing badges are too much; on the board only the playing tile moves */
+  .sounds-grid .toptile-sound:not(.is-playing) .toptile-speaker { animation: none; }
+}
+@keyframes sounds-bob { 0%, 100% { transform: scale(1.02); } 50% { transform: scale(1.07); } }
+
+/* ---------- guess the animal ---------- */
+.guess { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.guess-inner { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.6rem clamp(1.5rem, 5vw, 4.5rem); }
+.guess-copy .section-title { margin-bottom: 0.9rem; }
+.guess-play { margin-top: 1.4rem; min-width: 13rem; color: var(--ink); }
+.guess-play::after { background: color-mix(in srgb, var(--sun) 60%, #000); }
+.guess-play.is-playing { background: var(--orange); }
+.guess-status { margin-top: 1.1rem; min-height: 2.6em; font-size: var(--step-title); font-weight: 800; line-height: 1.3; }
+.guess-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.8rem, 2vw, 1.25rem); align-self: center; }
+.guess-choice {
+  display: grid; place-items: center; width: 100%; aspect-ratio: 1; padding: 0; overflow: hidden;
+  border-radius: var(--r-tile); border: 6px solid var(--bg); background: var(--bg); color: var(--teal-dark);
+  transition: transform var(--t-press) var(--ease-out);
+}
+.guess-choice:disabled { cursor: default; border-color: transparent; background: color-mix(in srgb, var(--bg) 16%, transparent); color: var(--bg); }
+.guess-choice:not(:disabled):active { transform: scale(0.97); }
+.guess-choice img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.guess-choice.is-right { border-color: var(--sun); }
+.guess-choice.is-wrong { border-color: transparent; }
+.guess-choice.is-wrong img { opacity: 0.35; }
+.guess-mark { font-family: var(--font-display); font-weight: 900; font-size: clamp(3rem, 9vw, 5rem); line-height: 1; }
+.guess :focus-visible { outline-color: var(--sun); }
+@media (min-width: 48em) {
+  .guess-inner { grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); align-items: center; }
+}
+@media (prefers-reduced-motion: reduce) { .guess-choice { transition: none; } }
+
+/* ---------- facts ---------- */
+.sounds-facts { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.facts-list { columns: 3 19rem; column-gap: clamp(1.5rem, 4vw, 3.5rem); }
+.facts-list > div { break-inside: avoid; padding-bottom: 1.3rem; }
+.facts-list dt { font-family: var(--font-display); font-weight: 900; font-size: 1.2rem; line-height: 1.25; }
+.facts-list dd { margin-top: 0.15rem; }
+
+/* ---------- link card to the page ---------- */
+.sounds-link-chapter { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.sounds-link {
+  display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); align-items: center; gap: 1.1rem clamp(1.2rem, 4vw, 3rem);
+  padding: clamp(1rem, 2.5vw, 1.6rem); border-radius: var(--r-tile); background: var(--sun); color: var(--ink); text-decoration: none;
+  transition: transform var(--t-press) var(--ease-out);
+}
+.sounds-link-pics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.sounds-link-pics img { border-radius: calc(var(--r-tile) * 0.6); }
+.sounds-link-copy { display: grid; gap: 0.35rem; }
+.sounds-link-title { font-family: var(--font-display); font-weight: 900; font-size: clamp(1.4rem, 1.1rem + 1.3vw, 2.1rem); line-height: 1.1; text-wrap: balance; }
+.sounds-link .topic-card-more { color: var(--ink); text-decoration-color: currentColor; }
+.sounds-link:active { transform: scale(0.99); }
+.sounds-link:focus-visible { outline: 3px solid var(--teal-dark); outline-offset: 4px; }
+.sounds-link + .card-grid { margin-top: clamp(1.2rem, 2.6vw, 2rem); }
+.prose-section + .sounds-link { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.prose .sounds-link { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); }
+@media (max-width: 40em) { .sounds-link, .prose .sounds-link { grid-template-columns: minmax(0, 1fr); } }
