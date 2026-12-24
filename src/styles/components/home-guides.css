@@ -1,0 +1,20 @@
+/* HomeGuides.astro — the landing page's guides chapter. The cards are .card-grid (page.css). */
+
+.home-guides-head { max-width: 46rem; margin-bottom: clamp(1.5rem, 3vw, 2.2rem); }
+.home-guides-head .section-title { margin-bottom: 0; text-wrap: balance; }
+.home-guides-intro { margin-top: 1rem; font-size: var(--step-body); line-height: 1.5; font-weight: 600; text-wrap: pretty; }
+.home-guides-more { margin-top: clamp(1.2rem, 2.6vw, 2rem); }
+.home-guides-more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  min-height: 2.75rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--step-title);
+  line-height: 1.2;
+  color: var(--teal-dark);
+  text-underline-offset: 0.2em;
+}
+.home-guides-more a::after { content: '→'; }
+[dir='rtl'] .home-guides-more a::after { content: '←'; }

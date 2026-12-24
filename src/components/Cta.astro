@@ -1,5 +1,4 @@
 ---
-import { APP_STORE_URL } from '../data/content';
 import StoreBadge from './StoreBadge.astro';
 interface Props {
   t: Record<string, any>;
@@ -18,7 +17,7 @@ const { t, base, heading = [t.cta.heading_a, t.cta.heading_b], sub = t.cta.sub }
       </h2>
       <p class="cta-sub">{sub}</p>
       <div class="cta-btn-wrap">
-        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="lg" />
+        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} placement="closing" size="lg" />
       </div>
       <p class="cta-age">{t.cta.age}</p>
     </div>

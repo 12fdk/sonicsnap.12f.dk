@@ -19,10 +19,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          # the sitemap's lastmod dates come from git history (src/lib/lastmod.mjs)
+          fetch-depth: 0
       # Versions verified on 12fwww/etch-dk-www (2026-10). Builds with the repo's package-lock and uploads dist/ as the Pages artifact.
       - uses: withastro/action@v6
         with:
           node-version: 24
+      - name: Keep the sitemap for IndexNow
+        uses: actions/upload-artifact@v7
+        with:
+          name: sitemap
+          path: dist/sitemap-*.xml
+          if-no-files-found: error
+          retention-days: 1
 
   deploy:
     needs: build
@@ -33,3 +43,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  indexnow:
+    needs: deploy
+    permissions:
+      contents: read
+      actions: write
+    uses: ./.github/workflows/indexnow.yml
+    with:
+      site_url: https://sonicsnap.12f.dk/

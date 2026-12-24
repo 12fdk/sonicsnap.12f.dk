@@ -144,6 +144,7 @@ first category is visible), and never blocks reading.
 | 5 | Pricing (cream) | one payment, yours forever; what's free vs unlocked | the real Free/Full Version split, no invented price | built as a two-field board (not a pricing blueprint: no real price number exists in copy — prices vary by country; the app shows its own price) |
 | 6 | Proof band (teal dark) | the app speaks 24 languages | the 24 language names, in the visitor's language, running off both edges | `proof` names off both edges (kept) |
 | 7 | FAQ (blush field) | the 7 real parent questions | real answers, no invented stats | `faq` accordion of filled tiles (kept) |
+| 7b | Guides (cream) | help for parents, in their language | six guide cards (`TopicCards`, compact) + a link to the hub | the related-guides chapter from the topic pages |
 | 8 | CTA (orange field) | download now, free, what happens after | icon returns large + App Store button + age/trust line | `cta` object returns (redrawn) |
 | 9 | Footer (cream + ink + teal tiles) | who, where, legal, language switch | real links, mailto, © | `footer` of tiles (kept) |
 
@@ -186,7 +187,9 @@ what it costs → proof of reach (languages) → doubts (FAQ) → act → who yo
   has no entrance animation (first screen visible at once).
 - Skip link, visible focus, `alt` text in the page language, `width`/`height`
   on every image, no `loading=lazy` on the hero's film/poster.
-- No trackers, no cookie banner (Made for Kids / privacy-first brand).
+- No cookies, no cookie banner (Made for Kids / privacy-first brand). Visits and App Store
+  clicks are counted with the owner's own cookieless Umami; every App Store link goes
+  through `src/lib/store-link.ts` (Umami event + App Store campaign parameters).
 
 ## 7. Build / deploy (GitHub Pages-ready now, one-line flip later)
 

@@ -86,6 +86,19 @@ export function getTopic(locale: string, slug: string): Topic | undefined {
   return topicsFor(locale).find((t) => t.slug === slug);
 }
 
+/** Guides linked from the home page, in this order: the ones that get search impressions first. */
+const HOME_SLUGS = [
+  'apps-for-1-year-olds',
+  'ad-free-apps-for-toddlers',
+  'apps-for-2-year-olds',
+  'animal-sounds-app-for-toddlers',
+  'first-words-app-for-toddlers',
+  'screen-time-for-toddlers',
+];
+export function homeTopics(locale: string): Topic[] {
+  return HOME_SLUGS.map((s) => getTopic(locale, s)).filter((t): t is Topic => !!t);
+}
+
 /** Locales in which a topic is published (in LOCALES order). */
 export function topicLocales(slug: string): string[] {
   return LOCALES.filter((l) => getTopic(l, slug));

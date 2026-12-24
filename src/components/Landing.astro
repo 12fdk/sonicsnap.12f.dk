@@ -6,6 +6,7 @@ import Showcase from './Showcase.astro';
 import Pricing from './Pricing.astro';
 import ProofBand from './ProofBand.astro';
 import Faq from './Faq.astro';
+import HomeGuides from './HomeGuides.astro';
 import Cta from './Cta.astro';
 import { APP_STORE_URL, SITE, localeBase, localeUrl } from '../data/content';
 import { tFor } from '../data/i18n';
@@ -61,5 +62,6 @@ const cleanLd = JSON.stringify(
   <Pricing t={t} base={base} />
   <ProofBand t={t} base={base} />
   <Faq t={t} base={base} />
+  <HomeGuides t={t} locale={code} />
   <Cta t={t} base={base} />
 </Base>

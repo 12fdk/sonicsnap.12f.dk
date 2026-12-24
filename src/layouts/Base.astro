@@ -79,6 +79,19 @@ const langHrefs: Record<string, string> = Object.fromEntries(
       umami.src = 'https://umami.robert-jensen.dk/script.js';
       umami.setAttribute('data-website-id', '6228ef3b-d310-4bbe-ba5f-f8820fd385c0');
       document.head.appendChild(umami);
+
+      // On a click on a link with data-umami-event, the tracker cancels the navigation and
+      // follows the link itself once its request has finished. If that takes too long
+      // (Umami slow or down), go anyway: the App Store link must always work.
+      document.addEventListener('click', (e) => {
+        const link = e.target instanceof Element && e.target.closest('a[data-umami-event]');
+        if (!link || !e.defaultPrevented) return;
+        const timer = setTimeout(() => { location.href = link.href; }, 1000);
+        // the tracker got there first (on iOS the App Store opens and this page stays behind)
+        const cancel = () => clearTimeout(timer);
+        for (const type of ['beforeunload', 'pagehide']) window.addEventListener(type, cancel, { once: true });
+        document.addEventListener('visibilitychange', cancel, { once: true });
+      });
     </script>
   </head>
   <body>

@@ -1,5 +1,5 @@
 ---
-/** Grid of topic cards (guides hub, "Keep reading" on topic pages). */
+/** Grid of topic cards (guides hub, home page, "Keep reading" on topic pages). */
 import type { Topic } from '../data/topics';
 import { localePath } from '../data/content';
 interface Props {
@@ -9,7 +9,7 @@ interface Props {
   /** show the lede under the title (hub) */
   lede?: boolean;
   headingLevel?: 'h2' | 'h3';
-  /** few cards: stretch them over the row (related guides) */
+  /** compact cards, picture beside the text, stretched over the row (related guides, home page) */
   fit?: boolean;
 }
 const { topics, locale, t, lede = false, headingLevel = 'h3', fit = false } = Astro.props;
