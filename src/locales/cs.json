@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Učení pro batolata — První slova pro děti 1–2",
-    "description": "SonicSnap proměňuje zvídavost vašeho 1–2letého dítěte v první slova: skutečné zvuky, skutečné videoklipy a jasný přátelský hlas v 24 jazycích. 100 % bez reklam, bez předplatného, jednorázové odemčení."
+    "description": "SonicSnap proměňuje zvídavost vašeho 1–2letého dítěte v první slova: zvuky, krátké videoklipy a jasný přátelský hlas v 24 jazycích. 100 % bez reklam, bez předplatného, jednorázové odemčení."
   },
   "nav": {
     "inside": "Uvnitř",
@@ -65,19 +65,19 @@
     "slogan_b": "Spousta prvních slov.",
     "word": "1–2",
     "photoAlt": "Vrabc, jedno ze zvířat, která vaše batole může slyšet a nazvat",
-    "lede": "Většina aplikací pro tento věk je plná reklam, účtů a předplatného, která nejsou určená pro jednoleté dítě. SonicSnap je naopak: skutečné zvuky, skutečné videoklipy a jasný, přátelský hlas, který říká název všemu, co vaše dítě zatlačí – zvířata, dopravní prostředky, hudební nástroje a mnohem více. Žádné reklamy. Žádný účet. Jedna malá platba odemkne vše, navždy a můžete s ní sdílet s celou rodinou. Je navržená pro malé ruce a kategorie Domácí zvířata je zdarma, vždy. Vy rozhodujete, kdy se čas před obrazovkou vyplatí – s SonicSnapem se vyplatí opravdu."
+    "lede": "Většina aplikací pro tento věk je plná reklam, účtů a předplatného, která nejsou určená pro jednoleté dítě. SonicSnap je naopak: zvuky, krátké videoklipy a jasný, přátelský hlas, který říká název všemu, co vaše dítě zatlačí – zvířata, dopravní prostředky, hudební nástroje a mnohem více. Žádné reklamy. Žádný účet. Jedna malá platba odemkne vše, navždy a můžete s ní sdílet s celou rodinou. Je navržená pro malé ruce a kategorie Domácí zvířata je zdarma, vždy. Vy rozhodujete, kdy se čas před obrazovkou vyplatí – s SonicSnapem se vyplatí opravdu."
   },
   "features": {
     "heading": "Vše, čím by měla být aplikace prvních slov",
     "rows": [
       {
-        "title": "Skutečné zvuky, skutečné klipy",
+        "title": "Zvuky, klipy a názvy",
         "lines": [
-          "Každé zvíře, dopravní prostředek a hudební nástroj hraje svůj skutečný zvuk",
+          "Každé zvíře, dopravní prostředek a hudební nástroj hraje svůj vlastní zvuk",
           "Jasný, přátelský hlas říká název",
           "Klepnutím slyšíte znovu, kolikrát chcete"
         ],
-        "alt": "Pes, jedna z věcí, které v aplikaci vydávají pravý zvuk"
+        "alt": "Pes, jedna z věcí, které v aplikaci vydávají zvuk"
       },
       {
         "title": "Deset kategorií běžného světa",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Co vaše batole uvidí v aplikaci",
-    "note": "Toto je skutečná aplikace se skutečným obsahem.",
+    "note": "Takhle aplikaci vidí vaše dítě.",
     "countNote": "Některé položky se objevují v více než jedné kategorii, proto čísla dohromady vyšší než 137 jedinečných.",
     "heading": "V aplikaci",
     "indexAria": "Vyberte kategorii",

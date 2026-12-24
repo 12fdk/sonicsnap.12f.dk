@@ -36,7 +36,7 @@
         "Hecha para esta edad: diseñada para 1–2 años, no una app de +3 con un modo fácil.",
         "Una imagen grande por pantalla y ningún menú que explorar.",
         "Respuesta inmediata: un toque y pasa algo.",
-        "Cosas reales: imágenes y sonidos reales que el niño encontrará en el mundo.",
+        "Cosas conocidas: imágenes realistas y sonidos que el niño encontrará en el mundo.",
         "Nada que leer y nada que ganar o perder.",
         "Sin anuncios, sin cuenta y sin compras sorpresa.",
         "Un final claro, para que sea fácil dejar el dispositivo."
@@ -45,7 +45,7 @@
     {
       "heading": "Cómo está hecha SonicSnap para 1–2 años",
       "paragraphs": [
-        "SonicSnap se diseñó para esta edad desde el principio. Cada pantalla muestra una imagen grande. Tu peque la toca y recibe un sonido real, un vídeo real y una voz clara y amable que dice el nombre. Puede volver a tocar tantas veces como quiera. No hay menús, nada que leer y ninguna puntuación.",
+        "SonicSnap se diseñó para esta edad desde el principio. Cada pantalla muestra una imagen grande. Tu peque la toca y recibe un sonido, un vídeo breve y una voz clara y amable que dice el nombre. Puede volver a tocar tantas veces como quiera. No hay menús, nada que leer y ninguna puntuación.",
         "Tiene 137 cosas cotidianas en 10 categorías, desde mascotas y animales de granja hasta vehículos e instrumentos, en 24 idiomas. Es Made for Kids, 100 % sin anuncios y sin cuenta. Descárgala gratis; la categoría Mascotas es gratis para siempre y un pago opcional desbloquea el resto."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "¿Hay buenas apps para bebés de 1 año?",
-      "a": "Sí, si son sencillas: una imagen grande, un toque, un sonido real al instante y ningún anuncio. Usadlas poco rato y juntos, como sugiere la AAP."
+      "a": "Sí, si son sencillas: una imagen grande, un toque, un sonido al instante y ningún anuncio. Usadlas poco rato y juntos, como sugiere la AAP."
     },
     {
       "q": "¿Qué apps son mejores para un niño de 18 meses?",
-      "a": "Apps sencillas de «toca y escucha» con imágenes y sonidos reales, hechas para 1–2 años, sin nada que leer y sin anuncios. Usadlas juntos, nombrando lo que veis."
+      "a": "Apps sencillas de «toca y escucha» con imágenes realistas y sonidos claros, hechas para 1–2 años, sin nada que leer y sin anuncios. Usadlas juntos, nombrando lo que veis."
     },
     {
       "q": "¿Puede un niño de 1 año usar un iPad?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Hecha para 1–2 años",
-    "sub": "Descarga SonicSnap gratis y descubrid juntos sonidos y vídeos reales, un toque cada vez."
+    "sub": "Descarga SonicSnap gratis y descubrid juntos sonidos y vídeos, un toque cada vez."
   }
 }

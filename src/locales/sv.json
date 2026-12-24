@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Lärande för Småbarn — Första orden för barn 1–2",
-    "description": "SonicSnap förvandlar ditt 1–2 åringar nyfikenhet till första ord: riktiga ljud, riktiga videoclips och en tydlig, vänlig röst på 24 språk. 100% annonsfritt, ingen prenumeration, en engångsaktivering."
+    "description": "SonicSnap förvandlar ditt 1–2 åringar nyfikenhet till första ord: ljud, korta videoklipp och en tydlig, vänlig röst på 24 språk. 100% annonsfritt, ingen prenumeration, en engångsaktivering."
   },
   "nav": {
     "inside": "Inuti",
@@ -65,19 +65,19 @@
     "slogan_b": "Massor av första ord.",
     "word": "1–2",
     "photoAlt": "En valp, ett av de djur din barn kan höra och namnge",
-    "lede": "De flesta appar för den här åldern är fulla av annonser, konton och prenumerationer som inte är gjorda för ettåringar. SonicSnap är motsatsen: riktiga ljud, riktiga videoclips och en tydlig, vänlig röst som säger namnet på allt ditt barn trycker på – djur, fordon, instrument och mer. Inga annonser. Inget konto. En liten engångsbetalning låser upp allt, för alltid, och du kan dela den med hela familjen. Den är gjord för små händer, och kategorin Husdjur är gratis – alltid. Du bestämmer själv när skärmtid är värt det – med SonicSnap är det det verkligen."
+    "lede": "De flesta appar för den här åldern är fulla av annonser, konton och prenumerationer som inte är gjorda för ettåringar. SonicSnap är motsatsen: ljud, korta videoklipp och en tydlig, vänlig röst som säger namnet på allt ditt barn trycker på – djur, fordon, instrument och mer. Inga annonser. Inget konto. En liten engångsbetalning låser upp allt, för alltid, och du kan dela den med hela familjen. Den är gjord för små händer, och kategorin Husdjur är gratis – alltid. Du bestämmer själv när skärmtid är värt det – med SonicSnap är det det verkligen."
   },
   "features": {
     "heading": "Allt som en första‑ord-app bör vara",
     "rows": [
       {
-        "title": "Riktiga ljud, riktiga klipp",
+        "title": "Ljud, klipp och namn",
         "lines": [
-          "Varje djur, fordon och instrument avspelar sitt riktiga ljud",
+          "Varje djur, fordon och instrument avspelar sitt eget ljud",
           "En tydlig, vänlig röst säger namnet",
           "Tryck för att höra igen hur många gånger du vill"
         ],
-        "alt": "En hund, en av sakerna som spelar in en riktig ljud i appen"
+        "alt": "En hund, en av sakerna som spelar upp ett ljud i appen"
       },
       {
         "title": "Tio kategorier från vardagsvärlden",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Det din barn ser i appen",
-    "note": "Det här är den verkliga appen, med verkligt innehåll.",
+    "note": "Så här ser appen ut för ditt barn.",
     "countNote": "Vissa objekt finns i mer än en kategori, därför blir summan högre än de 137 unika.",
     "heading": "I appen",
     "indexAria": "Välj en kategori",

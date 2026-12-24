@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Peuter Leren — Eerste woorden voor 1–2 jaar",
-    "description": "SonicSnap maakt de nieuwsgierigheid van je kind van 1–2 jaar om in eerste woorden: echte geluiden, echte video-clips en een heldere, vriendelijke stem in 24 talen. 100% reclamevrij, zonder abonnement, éénmalige unlock."
+    "description": "SonicSnap maakt de nieuwsgierigheid van je kind van 1–2 jaar om in eerste woorden: geluiden, korte videoclips en een heldere, vriendelijke stem in 24 talen. 100% reclamevrij, zonder abonnement, éénmalige unlock."
   },
   "nav": {
     "inside": "Inhoud",
@@ -65,19 +65,19 @@
     "slogan_b": "Veel eerste woorden.",
     "word": "1–2",
     "photoAlt": "Een pup, één van de dieren die je peuter kan horen en noemen",
-    "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: echte geluiden, echte video-clips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
+    "lede": "De meeste apps voor deze leeftijd zitten vol reclames, accounts en abonnementen die niet voor een eenjarig kind zijn gemaakt. SonicSnap is het tegenovergestelde: geluiden, korte videoclips en een heldere, vriendelijke stem die de naam van alles uitspreekt waar je kind op tikt — dieren, voertuigen, instrumenten en meer. Geen reclames. Geen account. Eén kleine betaling ontgrendelt alles, voor altijd, en je kunt het delen met het hele gezin. Het is gemaakt voor handjes en de categorie Huisdieren is gratis, altijd. Jij beslist wanneer scherm-tijd het waard is — met SonicSnap is het dat écht."
   },
   "features": {
     "heading": "Alles wat een eerste‑woorden-app zou moeten zijn",
     "rows": [
       {
-        "title": "Echte geluiden, echte clips",
+        "title": "Geluiden, clips en namen",
         "lines": [
-          "Elk dier, voertuig en instrument speelt zijn echte geluid",
+          "Elk dier, voertuig en instrument speelt zijn eigen geluid",
           "Een heldere, vriendelijke stem noemt de naam",
           "Tik om het zo vaak te horen als je wilt"
         ],
-        "alt": "Een hond, een van de dingen die een echt geluid afspelt in de app"
+        "alt": "Een hond, een van de dingen die een geluid afspelt in de app"
       },
       {
         "title": "Tien categorieën van de alledaagse wereld",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Wat je peuter in de app ziet",
-    "note": "Dit is de echte app, met echte content.",
+    "note": "Zo ziet je kind de app.",
     "countNote": "Sommige items staan in meer dan één categorie, daarom tellen de aantallen samen meer op dan de 137 unieke.",
     "heading": "In de app",
     "indexAria": "Kies een categorie",

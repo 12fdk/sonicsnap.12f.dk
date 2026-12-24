@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Aprender Niños — Primeras palabras para 1–2 años",
-    "description": "SonicSnap convierte la curiosidad de tu bebé de 1–2 años en primeras palabras: sonidos reales, vídeos reales y una voz clara y amable en 24 idiomas. 100 % sin anuncios, sin suscripción, un solo pago."
+    "description": "SonicSnap convierte la curiosidad de tu bebé de 1–2 años en primeras palabras: sonidos, vídeos breves y una voz clara y amable en 24 idiomas. 100 % sin anuncios, sin suscripción, un solo pago."
   },
   "nav": {
     "inside": "Dentro",
@@ -65,19 +65,19 @@
     "slogan_b": "Muchas primeras palabras.",
     "word": "1–2",
     "photoAlt": "Un cachorro, uno de los animales que tu peque puede oír y nombrar",
-    "lede": "La mayoría de las apps de esta edad están llenas de anuncios, cuentas y suscripciones que no están pensadas para un bebé de un año. SonicSnap es lo contrario: sonidos reales, vídeos reales y una voz clara y amable que dice el nombre de todo lo que tu hijo toca: animales, vehículos, instrumentos y más. Sin anuncios. Sin cuenta. Un pequeño pago único desbloquea todo, para siempre, y puedes compartirlo con toda la familia. Está hecha para manitas pequeñas, y la categoría Mascotas es gratis, siempre. Tú decides cuándo la pantalla merece la pena: con SonicSnap, de verdad que sí."
+    "lede": "La mayoría de las apps de esta edad están llenas de anuncios, cuentas y suscripciones que no están pensadas para un bebé de un año. SonicSnap es lo contrario: sonidos, vídeos breves y una voz clara y amable que dice el nombre de todo lo que tu hijo toca: animales, vehículos, instrumentos y más. Sin anuncios. Sin cuenta. Un pequeño pago único desbloquea todo, para siempre, y puedes compartirlo con toda la familia. Está hecha para manitas pequeñas, y la categoría Mascotas es gratis, siempre. Tú decides cuándo la pantalla merece la pena: con SonicSnap, de verdad que sí."
   },
   "features": {
     "heading": "Todo lo que una app de primeras palabras debería ser",
     "rows": [
       {
-        "title": "Sonidos reales, clips reales",
+        "title": "Sonidos, clips y nombres",
         "lines": [
-          "Cada animal, vehículo e instrumento emite su sonido real",
+          "Cada animal, vehículo e instrumento emite su propio sonido",
           "Una voz clara y amable dice el nombre",
           "Toca para oírlo de nuevo las veces que quieras"
         ],
-        "alt": "Un perro, una de las cosas que reproduce un sonido real en la app"
+        "alt": "Un perro, una de las cosas que reproduce un sonido en la app"
       },
       {
         "title": "Diez categorías del mundo cotidiano",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Lo que tu peque ve en la app",
-    "note": "Esta es la app real, con contenido real.",
+    "note": "Así ve la app tu hijo.",
     "countNote": "Algunos elementos aparecen en más de una categoría, por eso las cifras suman más que las 137 únicas.",
     "heading": "Dentro de la app",
     "indexAria": "Elige una categoría",

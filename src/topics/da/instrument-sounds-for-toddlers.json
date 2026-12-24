@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Musikinstrumenter for børn: rigtige lyde | SonicSnap",
-    "description": "Musikinstrumenter for småbørn: hør en rigtig cello, tromme eller trompet, se den blive spillet, og hør navnet. 14 instrumenter, lavet til 1–2 år."
+    "title": "Musikinstrumenter for børn: hør og se dem | SonicSnap",
+    "description": "Musikinstrumenter for småbørn: hør en cello, tromme eller trompet, se den blive spillet, og hør navnet. 14 instrumenter, lavet til 1–2 år."
   },
   "kicker": "Klimpre, trutte, bum",
-  "title": "Musikinstrumenter for børn, spillet på rigtigt",
-  "lede": "Stopper dit lille barn op og stirrer, når nogen spiller guitar? Lyde af musikinstrumenter åbner en helt ny verden at lytte til for småbørn: celloens dybe brummen, trompetens klare trut, trommens bum. Her kan du læse, hvordan du udforsker rigtige instrumenter med et barn på et eller to år, på skærmen og uden for den.",
+  "title": "Musikinstrumenter for børn: hør, se og sig navnet",
+  "lede": "Stopper dit lille barn op og stirrer, når nogen spiller guitar? Lyde af musikinstrumenter åbner en helt ny verden at lytte til for småbørn: celloens dybe brummen, trompetens klare trut, trommens bum. Her kan du læse, hvordan du udforsker instrumenter med et barn på et eller to år, på skærmen og uden for den.",
   "sections": [
     {
-      "heading": "Hvorfor småbørn skal høre rigtige instrumenter",
+      "heading": "Hvorfor småbørn skal høre forskellige instrumenter",
       "paragraphs": [
-        "Små børn er født lyttere. De vipper i takt til musik, banker på gryder og lægger mærke til hver ny lyd. Rigtige instrumenter giver dem endnu mere at lægge mærke til: høj og dyb, kraftig og svag, klimpret, blæst og trommet.",
+        "Små børn er født lyttere. De vipper i takt til musik, banker på gryder og lægger mærke til hver ny lyd. Forskellige instrumenter giver dem endnu mere at lægge mærke til: høj og dyb, kraftig og svag, klimpret, blæst og trommet.",
         "Det er også en dejlig samling ord. „Tromme“, „klaver“ og „guitar“ er ting, et barn måske ser derhjemme, til musik for de mindste eller i en familievideo. At kende navnene gør de øjeblikke rigere."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Lyde med billeder og navne",
       "paragraphs": [
         "Forældre søger tit efter lyde af musikinstrumenter med billeder eller med navne. Mange ældre instrument-apps viser et stillbillede og spiller en kort tone. Det er en start, men den bedste del mangler: at se, hvordan lyden bliver lavet.",
-        "I SonicSnap har hvert instrument en rigtig lyd og et rigtigt videoklip af instrumentet, og en venlig stemme siger navnet. Dit barn hører celloen, ser den og hører ordet „cello“, alt sammen med ét tryk."
+        "I SonicSnap har hvert instrument sin egen lyd og et kort videoklip, og en venlig stemme siger navnet. Dit barn hører celloen, ser den og hører ordet „cello“, alt sammen med ét tryk."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Sådan fungerer SonicSnap",
       "paragraphs": [
-        "SonicSnap er en iOS-app, Made for Kids og lavet til børn på 1–2 år. Der er ét stort billede pr. skærm og ingen menuer at navigere i. Dit barn trykker, hører den rigtige lyd, ser klippet og hører navnet på din enheds sprog, på 24 sprog, og kan trykke igen, så tit det vil.",
+        "SonicSnap er en iOS-app, Made for Kids og lavet til børn på 1–2 år. Der er ét stort billede pr. skærm og ingen menuer at navigere i. Dit barn trykker, hører lyden, ser klippet og hører navnet på din enheds sprog, på 24 sprog, og kan trykke igen, så tit det vil.",
         "Appen er 100% reklamefri og uden konto. Et par instrumenter er gratis at prøve, og en fuld udgave med engangsbetaling låser dem alle op, sammen med dyrene, køretøjerne og alt det andet."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Hvilke instrumentlyde kan småbørn lære?",
-      "a": "Start med instrumenter med klare, forskellige lyde, som tromme, klaver, trompet og guitar. SonicSnap har 14 instrumenter, fra tamburin til tuba, hver med en rigtig lyd, et rigtigt klip og sit navn."
+      "a": "Start med instrumenter med klare, forskellige lyde, som tromme, klaver, trompet og guitar. SonicSnap har 14 instrumenter, fra tamburin til tuba, hvert med sin egen lyd, et kort klip og sit navn."
     },
     {
-      "q": "Er lydene af instrumenterne rigtige optagelser?",
-      "a": "Ja. Hvert instrument spiller en rigtig lyd med et kort, rigtigt videoklip, så dit barn både kan se og høre det."
+      "q": "Hvad hører og ser mit barn ved hvert instrument?",
+      "a": "Hvert instrument spiller sin egen lyd med et kort videoklip, så dit barn både kan se og høre det."
     },
     {
       "q": "Er mit barn på 1 år for lille til musik?",

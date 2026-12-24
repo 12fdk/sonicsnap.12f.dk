@@ -43,7 +43,7 @@
   "enName": "Türkçe",
   "meta": {
     "title": "SonicSnap: Bebek Öğrenme — 1-2 Yaş Çocuklar için İlk Kelimeler",
-    "description": "SonicSnap, 1-2 yaşındaki çocuğunuzun merakını ilk kelimelere dönüştürür: gerçek sesler, gerçek kısa videolar ve 24 dilde net, samimi bir ses. %100 reklamsız, abonelik yok, tek seferlik kilidi açma."
+    "description": "SonicSnap, 1-2 yaşındaki çocuğunuzun merakını ilk kelimelere dönüştürür: sesler, kısa videolar ve 24 dilde net, samimi bir ses. %100 reklamsız, abonelik yok, tek seferlik kilidi açma."
   },
   "nav": {
     "inside": "İçerik",
@@ -65,19 +65,19 @@
     "slogan_b": "Çok fazla ilk kelime.",
     "word": "1-2",
     "photoAlt": "Bir yavru köpek, bebeğinizin duyup adlandırabileceği hayvanlardan biri",
-    "lede": "Bu yaş grubu için yapılmış çoğu uygulama reklam, hesap ve bir yaşındaki bebek için yapılmamış aboneliklerle dolu. SonicSnap tam tersi: gerçek sesler, gerçek kısa videolar ve çocuğunuzun dokunduğu her şeyin adını söyleyen net, samimi bir ses — hayvanlar, araçlar, enstrümanlar ve daha fazlası. Reklamsız. Hesap gerektirmez. Küçük bir ödeme ile her şeyi kalıcı olarak kilidi açılır ve tüm aile ile paylaşabilirsiniz. Küçük eller için tasarlanmıştır ve Evcil Hayvanlar kategorisi her zaman ücretsizdir. Ekran süresinin ne zaman değeceğini siz belirlersiniz — SonicSnap ile gerçekten değer."
+    "lede": "Bu yaş grubu için yapılmış çoğu uygulama reklam, hesap ve bir yaşındaki bebek için yapılmamış aboneliklerle dolu. SonicSnap tam tersi: sesler, kısa videolar ve çocuğunuzun dokunduğu her şeyin adını söyleyen net, samimi bir ses — hayvanlar, araçlar, enstrümanlar ve daha fazlası. Reklamsız. Hesap gerektirmez. Küçük bir ödeme ile her şeyi kalıcı olarak kilidi açılır ve tüm aile ile paylaşabilirsiniz. Küçük eller için tasarlanmıştır ve Evcil Hayvanlar kategorisi her zaman ücretsizdir. Ekran süresinin ne zaman değeceğini siz belirlersiniz — SonicSnap ile gerçekten değer."
   },
   "features": {
     "heading": "Bir ilk kelimeler uygulamasının olması gereken her şey",
     "rows": [
       {
-        "title": "Gerçek sesler, gerçek klipler",
+        "title": "Sesler, klipler ve adlar",
         "lines": [
-          "Her hayvan, araç ve enstrüman kendi gerçek sesini çalar",
+          "Her hayvan, araç ve enstrüman kendi sesini çalar",
           "Net, samimi bir ses adını söyler",
           "İstediğiniz kadar tekrar duymak için dokunun"
         ],
-        "alt": "Bir köpek, uygulamada gerçek bir ses çalan şeylerden biri"
+        "alt": "Bir köpek, uygulamada bir ses çalan şeylerden biri"
       },
       {
         "title": "Günlük dünyanın on kategorisi",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Bebeğinizin uygulamada gördükleri",
-    "note": "Bu, gerçek içerikli gerçek uygulamadır.",
+    "note": "Çocuğunuz uygulamayı böyle görür.",
     "countNote": "Bazı öğeler birden fazla kategoride göründüğü için, sayılar 137 benzersiz öğeden fazla çıkar.",
     "heading": "Uygulama içinde",
     "indexAria": "Bir kategori seçin",

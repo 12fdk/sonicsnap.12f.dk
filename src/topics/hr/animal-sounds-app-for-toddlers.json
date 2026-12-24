@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Zvukovi životinja za djecu: pravi zvukovi | SonicSnap",
-    "description": "Zvukovi životinja za djecu: pravi zvukovi, pravi isječci i izgovoreno ime. Kućni ljubimci, životinje s farme, divlje i morske, za djecu od 1 do 2 godine."
+    "title": "Zvukovi životinja za djecu: dodirni i slušaj | SonicSnap",
+    "description": "Zvukovi životinja za djecu: zvuk, kratak isječak i izgovoreno ime. Kućni ljubimci, životinje s farme, divlje i morske, za djecu od 1 do 2 godine."
   },
   "kicker": "Mu, vau, rrrr",
-  "title": "Zvukovi životinja za djecu, s pravim životinjama",
-  "lede": "„Kako kaže krava?“ jedna je od prvih igara koje igramo s mališanom. Aplikacija sa zvukovima životinja za djecu može tu igru odvesti dalje od slikovnice o farmi: prava krava, pravo mu, rika lava, dupin u igri i ime jasno izgovoreno svaki put. Evo na što paziti i kako se igrati zajedno.",
+  "title": "Zvukovi životinja za djecu: dodirni, slušaj, imenuj",
+  "lede": "„Kako kaže krava?“ jedna je od prvih igara koje igramo s mališanom. Aplikacija sa zvukovima životinja za djecu može tu igru odvesti dalje od slikovnice o farmi: krava koja muče, lav koji riče, dupin u igri i ime jasno izgovoreno svaki put. Evo na što paziti i kako se igrati zajedno.",
   "sections": [
     {
       "heading": "Zašto mališani vole zvukove životinja",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Pravi zvukovi životinja ili crtani zvukovi?",
+      "heading": "Realistični zvukovi životinja ili crtani zvukovi?",
       "paragraphs": [
-        "Mnoge aplikacije sa životinjama koriste nacrtane životinje i izmišljene zvukove. Mogu biti slatke, ali crtani „mijau“ ne zvuči baš kao mačka na vašem kauču. Roditelji koji traže prave zvukove životinja za djecu obično žele suprotno: pravu snimku prave životinje.",
-        "U SonicSnapu svaka životinja ima svoj pravi zvuk i kratak pravi video isječak, pa dijete vidi kako se konj kreće dok rže ili gleda lava dok riče. Zatim prijateljski glas izgovori ime. Zvuk, pokret i riječ stižu zajedno."
+        "Mnoge aplikacije sa životinjama koriste nacrtane životinje i izmišljene zvukove. Mogu biti slatke, ali crtani „mijau“ ne zvuči baš kao mačka na vašem kauču. Roditelji koji traže realistične zvukove životinja za djecu obično žele suprotno: zvuk koji će dijete prepoznati kad sretne životinju.",
+        "U SonicSnapu svaka životinja ima svoj vlastiti zvuk i kratak video isječak, pa dijete vidi kako se konj kreće dok rže ili gleda lava dok riče. Zatim prijateljski glas izgovori ime. Zvuk, pokret i riječ stižu zajedno."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Koja je dobra aplikacija sa zvukovima životinja za djecu?",
-      "a": "Tražite prave zvukove životinja umjesto crtanih, glas koji izgovara ime životinje, velike slike i nikakve reklame. Aplikacije koje prikazuju pravi video životinje pomažu djetetu povezati zvuk sa životinjom."
+      "a": "Tražite realistične zvukove životinja umjesto crtanih, glas koji izgovara ime životinje, velike slike i nikakve reklame. Aplikacije koje prikazuju video životinje pomažu djetetu povezati zvuk sa životinjom."
     },
     {
       "q": "U kojoj dobi djeca uče zvukove životinja?",
       "a": "Mnoga djeca počnu oponašati zvukove životinja negdje tijekom druge godine, često prije nego što izgovore ime životinje. Svako je dijete drukčije, a zajedničko igranje sa zvukovima zabavan je način vježbanja."
     },
     {
-      "q": "Koristi li SonicSnap prave zvukove životinja?",
-      "a": "Da. Svaka životinja ima svoj pravi zvuk i kratak pravi video isječak, a jasan glas izgovara ime na jeziku vašeg uređaja."
+      "q": "Što moje dijete čuje i vidi u SonicSnapu?",
+      "a": "Svaka životinja ima svoj vlastiti zvuk i kratak video isječak, a jasan glas izgovara ime na jeziku vašeg uređaja."
     },
     {
       "q": "Koje su životinje besplatne?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Čujte pravo mu",
+    "heading": "Poslušajte kako krava muče",
     "sub": "Besplatno za preuzimanje, a svi kućni ljubimci zauvijek su besplatni."
   }
 }

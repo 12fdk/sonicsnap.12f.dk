@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Nauka dla Maluchów — Pierwsze słowa dla dzieci 1–2",
-    "description": "SonicSnap zamienia ciekawość Twojego 1–2 latka na pierwsze słowa: prawdziwe dźwięki, prawdziwe klipy wideo i wyraźny, przyjazny głos w 24 językach. 100% bez reklam, bez subskrypcji, jednorazowy zakup."
+    "description": "SonicSnap zamienia ciekawość Twojego 1–2 latka na pierwsze słowa: dźwięki, krótkie klipy wideo i wyraźny, przyjazny głos w 24 językach. 100% bez reklam, bez subskrypcji, jednorazowy zakup."
   },
   "nav": {
     "inside": "W aplikacji",
@@ -65,19 +65,19 @@
     "slogan_b": "Wiele pierwszych słów.",
     "word": "1–2",
     "photoAlt": "Szczeniak, jedno ze zwierząt, które Twoje dziecko może posłuchać i nazwać",
-    "lede": "Większość aplikacji dla tego wieku jest pełna reklam, kont i subskrypcji, których nie stworzy się dla rocznego dziecka. SonicSnap jest odwrotnością: prawdziwe dźwięki, prawdziwe klipy wideo i wyraźny, przyjazny głos, który mówi nazwę wszystkiego, na co Twoje dziecko stuknie — zwierząt, pojazdów, instrumentów i nie tylko. Bez reklam. Bez konta. Jedna niewielka opłata odblokowuje wszystko, na zawsze, a możesz nią podzielić się z całą rodziną. Jest stworzona dla małych rączek, a kategoria Zwierzaki jest zawsze za darmo. To Ty decydujesz, kiedy czas przy ekranie się opłaca — z SonicSnap naprawdę się opłaca."
+    "lede": "Większość aplikacji dla tego wieku jest pełna reklam, kont i subskrypcji, których nie stworzy się dla rocznego dziecka. SonicSnap jest odwrotnością: dźwięki, krótkie klipy wideo i wyraźny, przyjazny głos, który mówi nazwę wszystkiego, na co Twoje dziecko stuknie — zwierząt, pojazdów, instrumentów i nie tylko. Bez reklam. Bez konta. Jedna niewielka opłata odblokowuje wszystko, na zawsze, a możesz nią podzielić się z całą rodziną. Jest stworzona dla małych rączek, a kategoria Zwierzaki jest zawsze za darmo. To Ty decydujesz, kiedy czas przy ekranie się opłaca — z SonicSnap naprawdę się opłaca."
   },
   "features": {
     "heading": "Wszystko, czym powinna być aplikacja pierwszych słów",
     "rows": [
       {
-        "title": "Prawdziwe dźwięki, prawdziwe klipy",
+        "title": "Dźwięki, klipy i nazwy",
         "lines": [
-          "Każde zwierzę, pojazd i instrument odtwarza swój prawdziwy dźwięk",
+          "Każde zwierzę, pojazd i instrument odtwarza swój własny dźwięk",
           "Wyraźny, przyjazny głos mówi nazwę",
           "Stuknij, żeby posłuchać ponownie — tyle razy, ile chcesz"
         ],
-        "alt": "Pies, jedna z rzeczy, które odtwarzają prawdziwy dźwięk w aplikacji"
+        "alt": "Pies, jedna z rzeczy, które odtwarzają dźwięk w aplikacji"
       },
       {
         "title": "Dziesięć kategorii codziennego świata",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Co Twoje dziecko widzi w aplikacji",
-    "note": "To prawdziwa aplikacja, z prawdziwą treścią.",
+    "note": "Tak widzi aplikację Twoje dziecko.",
     "countNote": "Niektóre elementy pojawiają się w więcej niż jednej kategorii, dlatego w sumie jest ich więcej niż 137 unikalnych.",
     "heading": "W aplikacji",
     "indexAria": "Wybierz kategorię",

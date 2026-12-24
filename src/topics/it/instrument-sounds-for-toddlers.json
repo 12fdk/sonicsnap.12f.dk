@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Strumenti musicali per bambini: i suoni veri",
-    "description": "I suoni degli strumenti musicali per bambini: violoncello, tamburo o tromba veri, da vedere e ascoltare, con il nome. 14 strumenti, per 1–2 anni."
+    "title": "Strumenti musicali per bambini: suoni e clip",
+    "description": "I suoni degli strumenti musicali per bambini: violoncello, tamburo o tromba, da vedere e ascoltare, con il nome. 14 strumenti, per 1–2 anni."
   },
   "kicker": "Strum, tu-tu, bum",
-  "title": "Strumenti musicali per bambini, suonati davvero",
-  "lede": "Il tuo bimbo si ferma incantato quando qualcuno suona la chitarra? I suoni degli strumenti musicali aprono un mondo nuovo di ascolto: il ronzio profondo del violoncello, lo squillo brillante della tromba, il bum del tamburo. Ecco come scoprire strumenti veri con un bimbo di uno o due anni, sullo schermo e lontano dallo schermo.",
+  "title": "Strumenti musicali per bambini: ascoltare, vedere, nominare",
+  "lede": "Il tuo bimbo si ferma incantato quando qualcuno suona la chitarra? I suoni degli strumenti musicali aprono un mondo nuovo di ascolto: il ronzio profondo del violoncello, lo squillo brillante della tromba, il bum del tamburo. Ecco come scoprire gli strumenti con un bimbo di uno o due anni, sullo schermo e lontano dallo schermo.",
   "sections": [
     {
-      "heading": "Perché far ascoltare strumenti veri ai bimbi",
+      "heading": "Perché far ascoltare strumenti diversi ai bimbi",
       "paragraphs": [
-        "I bambini piccoli sono ascoltatori nati. Ondeggiano a ritmo, battono sulle pentole e notano ogni suono nuovo. Ascoltare strumenti veri dà loro ancora più cose da notare: acuto e grave, forte e piano, pizzicato, soffiato e percosso.",
+        "I bambini piccoli sono ascoltatori nati. Ondeggiano a ritmo, battono sulle pentole e notano ogni suono nuovo. Ascoltare strumenti diversi dà loro ancora più cose da notare: acuto e grave, forte e piano, pizzicato, soffiato e percosso.",
         "È anche un bel gruppo di parole. «Tamburo», «pianoforte» e «chitarra» sono cose che un bambino può vedere a casa, a un corso di musica o in un video di famiglia. Conoscerne il nome rende quei momenti più ricchi."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Suoni con immagini e nomi",
       "paragraphs": [
         "I genitori cercano spesso i suoni degli strumenti musicali con le immagini, o con i nomi. Molte app di strumenti più vecchie mostrano una foto fissa e suonano una nota breve. È un inizio, ma manca la parte migliore: vedere come nasce il suono.",
-        "In SonicSnap ogni strumento ha un suono vero e una clip video vera dello strumento, e una voce amichevole dice il suo nome. Il bimbo sente il violoncello, lo vede e ascolta la parola «violoncello», tutto con un solo tocco."
+        "In SonicSnap ogni strumento ha il suo suono e una breve clip video, e una voce amichevole dice il suo nome. Il bimbo sente il violoncello, lo vede e ascolta la parola «violoncello», tutto con un solo tocco."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Come funziona SonicSnap",
       "paragraphs": [
-        "SonicSnap è un'app per iOS, Made for Kids e pensata per bambini di 1–2 anni. C'è un'immagine grande per schermata e nessun menu da navigare. Il bimbo tocca, sente il suono vero, vede la clip e ascolta il nome nella lingua del tuo dispositivo, tra 24 lingue, e può toccare di nuovo tutte le volte che vuole.",
+        "SonicSnap è un'app per iOS, Made for Kids e pensata per bambini di 1–2 anni. C'è un'immagine grande per schermata e nessun menu da navigare. Il bimbo tocca, sente il suono, vede la clip e ascolta il nome nella lingua del tuo dispositivo, tra 24 lingue, e può toccare di nuovo tutte le volte che vuole.",
         "È 100% senza pubblicità e senza account. Alcuni strumenti sono gratis da provare, e una Versione Completa con pagamento una tantum li sblocca tutti, insieme agli animali, ai veicoli e a tutto il resto."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Quali suoni di strumenti possono imparare i bimbi piccoli?",
-      "a": "Inizia da strumenti con suoni chiari e diversi tra loro, come il tamburo, il pianoforte, la tromba e la chitarra. SonicSnap ha 14 strumenti, dal tamburello alla tuba, ognuno con un suono vero, una clip vera e il suo nome."
+      "a": "Inizia da strumenti con suoni chiari e diversi tra loro, come il tamburo, il pianoforte, la tromba e la chitarra. SonicSnap ha 14 strumenti, dal tamburello alla tuba, ognuno con il suo suono, una breve clip e il suo nome."
     },
     {
-      "q": "I suoni degli strumenti sono registrazioni vere?",
-      "a": "Sì. Ogni strumento fa sentire un suono vero con una breve clip video vera, così il bimbo può vederlo oltre che sentirlo."
+      "q": "Cosa sente e vede il mio bambino per ogni strumento?",
+      "a": "Ogni strumento fa sentire il suo suono con una breve clip video, così il bimbo può vederlo oltre che sentirlo."
     },
     {
       "q": "Il mio bimbo di 1 anno è troppo piccolo per la musica?",

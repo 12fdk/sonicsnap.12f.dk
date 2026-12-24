@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Fordonsljud för barn: sirener och motorer | SonicSnap",
-    "description": "Fordonsljud för barn som älskar brandbilar, bussar och flygplan: riktiga ljud, riktiga videoklipp och namnet uppläst. Tips för fordonsälskande småbarn."
+    "description": "Fordonsljud för barn som älskar brandbilar, bussar och flygplan: ljud, korta videoklipp och namnet uppläst. Tips för fordonsälskande småbarn."
   },
   "kicker": "Ii-oo, brum brum",
   "title": "Fordonsljud för barn som älskar allt med hjul",
-  "lede": "Vissa småbarn tvärstannar för varje buss, pekar på varje flygplan och ropar när en brandbil åker förbi. Om det låter som ditt barn är fordonsljud ett härligt sätt att mata passionen: den riktiga sirenen, den riktiga motorn, ett kort klipp av fordonet i rörelse och namnet tydligt uttalat.",
+  "lede": "Vissa småbarn tvärstannar för varje buss, pekar på varje flygplan och ropar när en brandbil åker förbi. Om det låter som ditt barn är fordonsljud ett härligt sätt att mata passionen: sirenen, motorn, ett kort klipp av fordonet i rörelse och namnet tydligt uttalat.",
   "sections": [
     {
       "heading": "Därför är småbarn så förtjusta i lastbilar och sirener",
@@ -17,7 +17,7 @@
     {
       "heading": "Vilka fordon finns i SonicSnap",
       "paragraphs": [
-        "Kategorin Fordon i SonicSnap har 18 saker, var och en med sitt riktiga ljud, ett riktigt videoklipp och namnet uppläst:"
+        "Kategorin Fordon i SonicSnap har 18 saker, var och en med sitt eget ljud, ett kort videoklipp och namnet uppläst:"
       ],
       "bullets": [
         "På vägen: bil, buss, lastbil, motorcykel, moped, racerbil och cykel.",
@@ -50,15 +50,15 @@
     {
       "heading": "Så fungerar det",
       "paragraphs": [
-        "SonicSnap är en iOS-app, Made for Kids och designad för 1–2 år. Ditt barn trycker på en stor bild och fordonet vaknar till liv med sitt riktiga ljud och klipp, och en vänlig röst säger namnet på enhetens språk, på 24 språk. Barnet kan trycka igen så många gånger det vill.",
+        "SonicSnap är en iOS-app, Made for Kids och designad för 1–2 år. Ditt barn trycker på en stor bild och fordonet vaknar till liv med sitt ljud och klipp, och en vänlig röst säger namnet på enhetens språk, på 24 språk. Barnet kan trycka igen så många gånger det vill.",
         "Appen är 100% annonsfri och kräver inget konto. Några fordon är gratis att prova, och Full Version med engångsköp låser upp alla, tillsammans med alla andra kategorier."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Är fordonsljuden riktiga?",
-      "a": "Ja. Varje fordon i SonicSnap spelar ett riktigt ljud, som en riktig siren eller motor, tillsammans med ett kort, riktigt videoklipp, och en tydlig röst säger namnet."
+      "q": "Vad hör och ser mitt barn för varje fordon?",
+      "a": "Varje fordon i SonicSnap spelar sitt eget ljud, som en siren eller en motor, tillsammans med ett kort videoklipp, och en tydlig röst säger namnet."
     },
     {
       "q": "Mitt barn är helt besatt av brandbilar. Är det normalt?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Hör den riktiga sirenen",
+    "heading": "Hör sirenen",
     "sub": "Gratis att hämta, med några fordon att prova direkt."
   }
 }

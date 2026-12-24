@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Hayvan Sesleri Uygulaması: Gerçek Sesler | SonicSnap",
-    "description": "Küçük çocuklar için gerçek hayvan sesleri, gerçek video klipler ve sesli söylenen adlar. Evcil, çiftlik, vahşi ve deniz hayvanları; 1–2 yaş için."
+    "title": "Hayvan Sesleri Uygulaması: Dokun ve Dinle | SonicSnap",
+    "description": "Küçük çocuklar için hayvan sesleri, kısa video klipler ve sesli söylenen adlar. Evcil, çiftlik, vahşi ve deniz hayvanları; 1–2 yaş için."
   },
   "kicker": "Mööö, hav hav, kükreme",
-  "title": "Gerçek hayvanlarla, küçük çocuklar için hayvan sesleri",
-  "lede": "“İnek ne der?” çoğumuzun küçük bir çocukla oynadığı ilk oyunlardan biridir. Bir hayvan sesleri uygulaması bu oyunu çiftlik kitabından daha ileri taşıyabilir: gerçek bir inek, gerçek bir “mööö”, bir aslanın kükremesi, oynayan bir yunus ve her seferinde net söylenen bir ad. Nelere bakmanız ve birlikte nasıl oynayabileceğiniz burada.",
+  "title": "Küçük çocuklar için hayvan sesleri: dokun, dinle, adını söyle",
+  "lede": "“İnek ne der?” çoğumuzun küçük bir çocukla oynadığı ilk oyunlardan biridir. Bir hayvan sesleri uygulaması bu oyunu çiftlik kitabından daha ileri taşıyabilir: “mööö” diyen bir inek, kükreyen bir aslan, oynayan bir yunus ve her seferinde net söylenen bir ad. Nelere bakmanız ve birlikte nasıl oynayabileceğiniz burada.",
   "sections": [
     {
       "heading": "Küçük çocuklar hayvan seslerini neden sever?",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Gerçek hayvan sesleri mi, çizgi film sesleri mi?",
+      "heading": "Gerçekçi hayvan sesleri mi, çizgi film sesleri mi?",
       "paragraphs": [
-        "Birçok hayvan uygulaması çizilmiş hayvanlar ve uydurma sesler kullanır. Sevimli olabilirler ama çizgi film bir “miyav”, kanepenizdeki kediye pek benzemez. Küçük çocuklar için gerçek hayvan sesleri arayan veliler genellikle tam tersini ister: gerçek hayvanın gerçek kaydı.",
-        "SonicSnap'te her hayvanın gerçek sesi ve kısa, gerçek bir video klibi vardır; böylece çocuğunuz bir atın kişnerken nasıl hareket ettiğini ya da bir aslanın kükrerken nasıl göründüğünü görür. Ardından samimi bir ses adını söyler. Ses, hareket ve kelime bir arada gelir."
+        "Birçok hayvan uygulaması çizilmiş hayvanlar ve uydurma sesler kullanır. Sevimli olabilirler ama çizgi film bir “miyav”, kanepenizdeki kediye pek benzemez. Küçük çocuklar için gerçekçi hayvan sesleri arayan veliler genellikle tam tersini ister: çocuğun hayvanla karşılaştığında tanıyacağı bir ses.",
+        "SonicSnap'te her hayvanın kendi sesi ve kısa bir video klibi vardır; böylece çocuğunuz bir atın kişnerken nasıl hareket ettiğini ya da bir aslanın kükrerken nasıl göründüğünü görür. Ardından samimi bir ses adını söyler. Ses, hareket ve kelime bir arada gelir."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Küçük çocuklar için iyi bir hayvan sesleri oyunu nasıl olmalı?",
-      "a": "Çizgi film sesleri yerine gerçek hayvan sesleri, hayvanın adını söyleyen bir ses, büyük resimler ve reklamsız bir deneyim arayın. Hayvanın gerçek videosunu gösteren uygulamalar, çocuğunuzun sesi hayvanla eşleştirmesine yardımcı olur."
+      "a": "Çizgi film sesleri yerine gerçekçi hayvan sesleri, hayvanın adını söyleyen bir ses, büyük resimler ve reklamsız bir deneyim arayın. Hayvanın videosunu gösteren uygulamalar, çocuğunuzun sesi hayvanla eşleştirmesine yardımcı olur."
     },
     {
       "q": "Çocuklar hayvan seslerini hangi yaşta öğrenir?",
       "a": "Birçok çocuk hayvan seslerini ikinci yaşında bir yerde, çoğu zaman hayvanın adını söylemeden önce taklit etmeye başlar. Her çocuk farklıdır; sesleri birlikte dinlemek pratik yapmanın eğlenceli bir yoludur."
     },
     {
-      "q": "SonicSnap gerçek hayvan sesleri mi kullanıyor?",
-      "a": "Evet. Her hayvanın gerçek sesi ve kısa, gerçek bir video klibi vardır; net bir ses de adını cihazınızın dilinde söyler."
+      "q": "Çocuğum SonicSnap'te ne duyar ve ne görür?",
+      "a": "Her hayvanın kendi sesi ve kısa bir video klibi vardır; net bir ses de adını cihazınızın dilinde söyler."
     },
     {
       "q": "Hangi hayvanlar ücretsiz?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Gerçek “mööö”yü duyun",
+    "heading": "İneğin “mööö” deyişini duyun",
     "sub": "Ücretsiz indirin; tüm evcil hayvanlar her zaman ücretsiz."
   }
 }

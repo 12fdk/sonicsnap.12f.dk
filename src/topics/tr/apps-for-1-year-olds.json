@@ -36,7 +36,7 @@
         "Bu yaşa uygun: kolay modu olan 3+ bir uygulama değil, 1–2 yaş için yapılmış olmalı.",
         "Her ekranda tek bir büyük resim ve gezinilecek menü yok.",
         "Anında tepki: tek dokunuş, bir şey olur.",
-        "Gerçek şeyler: çocuğun dünyada karşılaşacağı gerçek resimler ve sesler.",
+        "Tanıdık şeyler: gerçekçi resimler ve çocuğun dünyada karşılaşacağı sesler.",
         "Okunacak hiçbir şey yok, kazanılacak ya da kaybedilecek hiçbir şey yok.",
         "Reklam yok, hesap yok, sürpriz satın alma yok.",
         "Net bir son; böylece cihazı bırakmak kolay olur."
@@ -45,7 +45,7 @@
     {
       "heading": "SonicSnap 1–2 yaş için nasıl tasarlandı?",
       "paragraphs": [
-        "SonicSnap en başından bu yaş için tasarlandı. Her ekran tek bir büyük resim gösterir. Çocuğunuz ona dokunur; gerçek bir ses, gerçek bir video klip ve adını söyleyen net, samimi bir ses gelir. İstediği kadar tekrar dokunabilir. Menü, okunacak bir şey ya da puan yoktur.",
+        "SonicSnap en başından bu yaş için tasarlandı. Her ekran tek bir büyük resim gösterir. Çocuğunuz ona dokunur; bir ses, kısa bir video klip ve adını söyleyen net, samimi bir ses gelir. İstediği kadar tekrar dokunabilir. Menü, okunacak bir şey ya da puan yoktur.",
         "Evcil hayvanlar ve çiftlik hayvanlarından araçlara ve enstrümanlara kadar 10 kategoride 137 gündelik şey, 24 dilde. Made for Kids etiketine sahiptir, %100 reklamsızdır ve hesap gerektirmez. Ücretsiz indirin; Evcil Hayvanlar kategorisi her zaman ücretsizdir ve isteğe bağlı tek bir ödeme geri kalanın kilidini açar."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "1 yaşındaki bir çocuk için iyi uygulamalar var mı?",
-      "a": "Evet, basit oldukları sürece: tek büyük resim, tek dokunuş, anında gerçek bir ses ve reklam yok. AAP'nin önerdiği gibi, kısa süreli ve birlikte kullanın."
+      "a": "Evet, basit oldukları sürece: tek büyük resim, tek dokunuş, anında bir ses ve reklam yok. AAP'nin önerdiği gibi, kısa süreli ve birlikte kullanın."
     },
     {
       "q": "18 aylık bir çocuk için en iyi uygulamalar hangileri?",
-      "a": "1–2 yaş için yapılmış, gerçek resimler ve seslerle çalışan, okunacak bir şeyi ve reklamı olmayan basit dokun-dinle uygulamaları. Gördüklerinizi adlandırarak birlikte kullanın."
+      "a": "1–2 yaş için yapılmış, gerçekçi resimler ve seslerle çalışan, okunacak bir şeyi ve reklamı olmayan basit dokun-dinle uygulamaları. Gördüklerinizi adlandırarak birlikte kullanın."
     },
     {
       "q": "1 yaşındaki bir çocuk iPad kullanabilir mi?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "1–2 yaş için yapıldı",
-    "sub": "SonicSnap'i ücretsiz indirin ve gerçek sesleri ve klipleri birlikte, her seferinde bir dokunuşla keşfedin."
+    "sub": "SonicSnap'i ücretsiz indirin ve sesleri ve klipleri birlikte, her seferinde bir dokunuşla keşfedin."
   }
 }

@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Kulkuneuvojen äänet lapsille: sireenit | SonicSnap",
-    "description": "Kulkuneuvojen äänet taaperoille, jotka rakastavat paloautoja, linja-autoja ja lentokoneita: aidot äänet, aidot videonpätkät ja nimi ääneen sanottuna."
+    "description": "Kulkuneuvojen äänet taaperoille, jotka rakastavat paloautoja, linja-autoja ja lentokoneita: äänet, lyhyet videonpätkät ja nimi ääneen sanottuna."
   },
   "kicker": "Tuu-tuu, brum brum",
   "title": "Kulkuneuvojen äänet lapsille, jotka rakastavat kaikkea, missä on pyörät",
-  "lede": "Jotkut taaperot pysähtyvät jokaisen linja-auton kohdalla, osoittavat jokaista lentokonetta ja huudahtavat, kun paloauto ajaa ohi. Jos tämä kuulostaa lapseltasi, kulkuneuvojen äänet ovat ihana tapa ruokkia intohimoa: oikea sireeni, oikea moottori, lyhyt pätkä liikkuvasta ajoneuvosta ja sen nimi selkeästi sanottuna.",
+  "lede": "Jotkut taaperot pysähtyvät jokaisen linja-auton kohdalla, osoittavat jokaista lentokonetta ja huudahtavat, kun paloauto ajaa ohi. Jos tämä kuulostaa lapseltasi, kulkuneuvojen äänet ovat ihana tapa ruokkia intohimoa: sireeni, moottori, lyhyt pätkä liikkuvasta ajoneuvosta ja sen nimi selkeästi sanottuna.",
   "sections": [
     {
       "heading": "Miksi taaperot ovat niin innoissaan kuorma-autoista ja sireeneistä",
@@ -17,7 +17,7 @@
     {
       "heading": "Mitä ajoneuvoja SonicSnapissa on",
       "paragraphs": [
-        "SonicSnapin Ajoneuvot-kategoriassa on 18 kohdetta, ja jokaisella on aito äänensä, aito videonpätkä ja ääneen sanottu nimi:"
+        "SonicSnapin Ajoneuvot-kategoriassa on 18 kohdetta, ja jokaisella on oma äänensä, lyhyt videonpätkä ja ääneen sanottu nimi:"
       ],
       "bullets": [
         "Tiellä: auto, linja-auto, kuorma-auto, moottoripyörä, mopo, kilpa-auto ja polkupyörä.",
@@ -50,15 +50,15 @@
     {
       "heading": "Näin se toimii",
       "paragraphs": [
-        "SonicSnap on iOS-sovellus, Made for Kids ja suunniteltu 1–2-vuotiaille. Lapsesi koskettaa isoa kuvaa, ja ajoneuvo herää eloon aidon äänensä ja videonpätkänsä kanssa, ja ystävällinen ääni sanoo nimen laitteen kielellä 24 kielellä. Hän voi koskettaa uudelleen niin monta kertaa kuin haluaa.",
+        "SonicSnap on iOS-sovellus, Made for Kids ja suunniteltu 1–2-vuotiaille. Lapsesi koskettaa isoa kuvaa, ja ajoneuvo herää eloon äänensä ja videonpätkänsä kanssa, ja ystävällinen ääni sanoo nimen laitteen kielellä 24 kielellä. Hän voi koskettaa uudelleen niin monta kertaa kuin haluaa.",
         "Sovellus on 100 % mainokseton eikä vaadi tiliä. Muutamaa ajoneuvoa voi kokeilla ilmaiseksi, ja kertaostoksena hankittava Koko versio avaa ne kaikki sekä kaikki muut kategoriat."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Ovatko ajoneuvojen äänet aitoja?",
-      "a": "Kyllä. Jokainen SonicSnapin ajoneuvo soittaa aidon äänen, kuten oikean sireenin tai moottorin, yhdessä lyhyen aidon videonpätkän kanssa, ja selkeä ääni sanoo sen nimen."
+      "q": "Mitä lapseni kuulee ja näkee jokaisesta ajoneuvosta?",
+      "a": "Jokainen SonicSnapin ajoneuvo soittaa oman äänensä, kuten sireenin tai moottorin, yhdessä lyhyen videonpätkän kanssa, ja selkeä ääni sanoo sen nimen."
     },
     {
       "q": "Taaperoni on hulluna paloautoihin. Onko se normaalia?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Kuule oikea sireeni",
+    "heading": "Kuule sireeni",
     "sub": "Ilmainen ladata, ja muutamaa ajoneuvoa voi kokeilla heti."
   }
 }

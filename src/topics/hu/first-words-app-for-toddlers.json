@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Első szavak app kicsiknek: nyomd meg, halld, mondd",
-    "description": "Első szavak 1–2 éveseknek: valódi kép, valódi hang és egy tiszta hang, ami kimondja a nevét. Tippek, hogyan nevezzétek meg együtt a dolgokat otthon."
+    "description": "Első szavak 1–2 éveseknek: egy kép, a hozzá tartozó hang és egy tiszta hang, ami kimondja a nevét. Tippek, hogyan nevezzétek meg együtt a dolgokat otthon."
   },
   "kicker": "Első szavak, együtt",
   "title": "Első szavak: app kisgyerekeknek, amely a valódi világot nevezi meg",
-  "lede": "Valahol az első és a második születésnap között elkezdenek megérkezni a szavak. Egy jó első szavak app egy kicsit segíthet: a gyereked megnyom egy kutyás képet, valódi ugatást hall, valódi kutyát lát, és hallja a szót. A nagyobb segítség viszont te vagy, ahogy mellette ülsz, és te is kimondod.",
+  "lede": "Valahol az első és a második születésnap között elkezdenek megérkezni a szavak. Egy jó első szavak app egy kicsit segíthet: a gyereked megnyom egy kutyás képet, hallja ugatni, látja mozogni, és hallja a szót. A nagyobb segítség viszont te vagy, ahogy mellette ülsz, és te is kimondod.",
   "sections": [
     {
       "heading": "Mit kell tudnia egy első szavas appnak",
@@ -14,7 +14,7 @@
         "Amikor appokat hasonlítasz össze, ezeket keresd:"
       ],
       "bullets": [
-        "Valódi képek, nem rajzok, hogy a kutya a képernyőn úgy nézzen ki, mint a kutya a parkban.",
+        "Élethű képek, nem rajzok, hogy a kutya a képernyőn úgy nézzen ki, mint a kutya a parkban.",
         "Tiszta, barátságos hang, amely kimondja a nevet. A szülők az értékelésekben gyakran lepontozzák azokat az appokat, amelyek lejátszanak egy hangot, de a szót sosem mondják ki.",
         "Egy dolog képernyőnként, elég nagy a kis ujjaknak, menük nélkül, amelyekben el lehet tévedni.",
         "Ismétlés bármikor. A kicsik imádják hússzor megnyomni ugyanazt a képet, és éppen ez az ismétlés a lényeg.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Sok szülő azért keres első szavas appot, mert kicsit aggódik. A gyereke 18 hónapos vagy kétéves, még nem mond sok szót, és szeretne otthon tenni valamit.",
         "A gyerekek nagyon különböző korban kezdenek beszélni, és könnyű összehasonlítgatni. Ha viszont aggódsz a gyereked beszéde miatt, beszélj a védőnővel vagy a gyermekorvossal. Ellenőrizhetik a hallást és a fejlődést, és ha kell, logopédushoz irányítanak. Ez a helyes első lépés, és sosem túl korai rákérdezni.",
-        "A SonicSnap nem terápiás app, és nem kezeli a megkésett beszédfejlődést. Ami lehet: egy egyszerű megnevezős játék, amit együtt játszotok. Egy valódi hang, ami megragadja a gyereked figyelmét, egy tiszta szó, és te ott vagy, hogy megismételd és várj a válaszra. A mesekönyvek, az éneklés és a hétköznapi beszélgetés arról, amit éppen csináltok, sokkal többet számítanak, mint bármelyik app."
+        "A SonicSnap nem terápiás app, és nem kezeli a megkésett beszédfejlődést. Ami lehet: egy egyszerű megnevezős játék, amit együtt játszotok. Egy hang, ami megragadja a gyereked figyelmét, egy tiszta szó, és te ott vagy, hogy megismételd és várj a válaszra. A mesekönyvek, az éneklés és a hétköznapi beszélgetés arról, amit éppen csináltok, sokkal többet számítanak, mint bármelyik app."
       ]
     },
     {
       "heading": "Hogyan működik a SonicSnap",
       "paragraphs": [
-        "A SonicSnap iOS-app, Made for Kids, és 1–2 éveseknek készült. A gyereked megnyom egy nagy képet, és hallja a valódi hangot, lát egy valódi videóklipet, és egy barátságos hang kimondja a nevet. Annyiszor nyomhatja meg újra, ahányszor csak akarja.",
+        "A SonicSnap iOS-app, Made for Kids, és 1–2 éveseknek készült. A gyereked megnyom egy nagy képet, és hallja a hangot, lát egy rövid videóklipet, és egy barátságos hang kimondja a nevet. Annyiszor nyomhatja meg újra, ahányszor csak akarja.",
         "A nevek, a hangok és a narráció az eszköz nyelvét követik, 24 nyelven. 100% reklámmentes, és nem kell hozzá fiók. Ingyen letölthető, a Háziállatok kategória örökre ingyenes, és minden más kategóriában is van néhány ingyenes elem. A Teljes verzió egyszeri vásárlás, előfizetés nélkül."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Mi a legjobb első szavas app egy egyévesnek?",
-      "a": "Keress valódi képeket, tiszta hangot, amely minden nevet kimond, egy dolgot képernyőnként és semmi reklámot. Leginkább olyat válassz, amit szívesen használtok együtt, mert a játék közbeni beszélgetés segít a legtöbbet."
+      "a": "Keress élethű képeket, tiszta hangot, amely minden nevet kimond, egy dolgot képernyőnként és semmi reklámot. Leginkább olyat válassz, amit szívesen használtok együtt, mert a játék közbeni beszélgetés segít a legtöbbet."
     },
     {
       "q": "Hány szót mond egy kisgyerek 18 hónaposan?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Az állathangok is első szavaknak számítanak?",
-      "a": "Sok szülő és szakember korai szónak tekinti őket, ha a gyerek valaminek a megnevezésére használja, például a „bú”-t a tehénre. A SonicSnap lejátssza a valódi hangot, aztán kimondja a nevet, így a gyereked mindkettőt hallja."
+      "a": "Sok szülő és szakember korai szónak tekinti őket, ha a gyerek valaminek a megnevezésére használja, például a „bú”-t a tehénre. A SonicSnap lejátssza a hangot, aztán kimondja a nevet, így a gyereked mindkettőt hallja."
     }
   ],
   "cta": {

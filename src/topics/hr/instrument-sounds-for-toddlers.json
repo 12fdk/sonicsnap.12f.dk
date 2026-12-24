@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Glazbeni instrumenti za djecu: pravi zvukovi | SonicSnap",
-    "description": "Glazbeni instrumenti za djecu: čujte pravo violončelo, bubanj ili trubu, pogledajte kako se svira i čujte ime. 14 instrumenata za djecu od 1 do 2 godine."
+    "title": "Glazbeni instrumenti za djecu: zvuk i video | SonicSnap",
+    "description": "Glazbeni instrumenti za djecu: čujte violončelo, bubanj ili trubu, pogledajte kako se svira i čujte ime. 14 instrumenata za djecu od 1 do 2 godine."
   },
   "kicker": "Trzaj, puši, bum",
-  "title": "Glazbeni instrumenti za djecu, odsvirani uživo",
-  "lede": "Zastane li vaš mališan i zagleda se kad netko svira gitaru? Zvukovi instrumenata otvaraju cijeli novi svijet slušanja: duboko brujanje violončela, jasan zvuk trube, tutnjavu bubnja. Evo kako s djetetom od godinu ili dvije istraživati prave glazbene instrumente za djecu, na ekranu i izvan njega.",
+  "title": "Glazbeni instrumenti za djecu: slušaj, gledaj, imenuj",
+  "lede": "Zastane li vaš mališan i zagleda se kad netko svira gitaru? Zvukovi instrumenata otvaraju cijeli novi svijet slušanja: duboko brujanje violončela, jasan zvuk trube, tutnjavu bubnja. Evo kako s djetetom od godinu ili dvije istraživati glazbene instrumente za djecu, na ekranu i izvan njega.",
   "sections": [
     {
-      "heading": "Zašto mališani trebaju čuti prave instrumente",
+      "heading": "Zašto mališani trebaju čuti različite instrumente",
       "paragraphs": [
-        "Mala djeca rođeni su slušatelji. Poskakuju uz glazbu, lupaju po loncima i primijete svaki novi zvuk. Pravi instrumenti daju im još više za otkrivanje: visoko i duboko, glasno i tiho, trzano, puhano i bubnjano.",
+        "Mala djeca rođeni su slušatelji. Poskakuju uz glazbu, lupaju po loncima i primijete svaki novi zvuk. Različiti instrumenti daju im još više za otkrivanje: visoko i duboko, glasno i tiho, trzano, puhano i bubnjano.",
         "To su i lijepe riječi. „Bubanj“, „klavir“ i „gitara“ stvari su koje dijete može vidjeti kod kuće, na glazbenoj igraonici ili na obiteljskom videu. Kad zna njihova imena, ti su trenuci bogatiji."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Zvukovi sa slikama i imenima",
       "paragraphs": [
         "Roditelji često traže zvukove glazbenih instrumenata sa slikama ili s imenima. Mnoge starije aplikacije s instrumentima pokažu nepomičnu fotografiju i puste kratak ton. To je početak, ali izostavlja najbolji dio: vidjeti kako zvuk nastaje.",
-        "U SonicSnapu svaki instrument ima pravi zvuk i pravi video isječak, a prijateljski glas izgovara njegovo ime. Vaše dijete čuje violončelo, vidi ga i čuje riječ „violončelo“, sve jednim dodirom."
+        "U SonicSnapu svaki instrument ima svoj vlastiti zvuk i kratak video isječak, a prijateljski glas izgovara njegovo ime. Vaše dijete čuje violončelo, vidi ga i čuje riječ „violončelo“, sve jednim dodirom."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Kako SonicSnap radi",
       "paragraphs": [
-        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Na ekranu je jedna velika slika i nema izbornika. Vaše dijete dodirne, čuje pravi zvuk, vidi isječak i čuje ime na jeziku vašeg uređaja, na 24 jezika, i može ponovno dodirnuti koliko god puta želi.",
+        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Na ekranu je jedna velika slika i nema izbornika. Vaše dijete dodirne, čuje zvuk, vidi isječak i čuje ime na jeziku vašeg uređaja, na 24 jezika, i može ponovno dodirnuti koliko god puta želi.",
         "Aplikacija je 100% bez reklama, bez računa. Nekoliko instrumenata možete besplatno isprobati, a jednokratna Puna verzija otključava sve, zajedno sa životinjama, vozilima i svime ostalim."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Koje zvukove instrumenata mališani mogu naučiti?",
-      "a": "Počnite s instrumentima jasnih, različitih zvukova, poput bubnja, klavira, trube i gitare. SonicSnap ima 14 instrumenata, od tamburina do tube, svaki s pravim zvukom, pravim isječkom i svojim imenom."
+      "a": "Počnite s instrumentima jasnih, različitih zvukova, poput bubnja, klavira, trube i gitare. SonicSnap ima 14 instrumenata, od tamburina do tube, svaki s vlastitim zvukom, kratkim isječkom i svojim imenom."
     },
     {
-      "q": "Jesu li zvukovi instrumenata prave snimke?",
-      "a": "Da. Svaki instrument pušta pravi zvuk s kratkim pravim video isječkom, pa ga dijete može i vidjeti i čuti."
+      "q": "Što moje dijete čuje i vidi uz svaki instrument?",
+      "a": "Svaki instrument pušta svoj vlastiti zvuk s kratkim video isječkom, pa ga dijete može i vidjeti i čuti."
     },
     {
       "q": "Je li moje dijete od godinu dana premalo za glazbu?",

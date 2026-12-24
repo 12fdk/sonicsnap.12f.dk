@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Képkártyák gyerekeknek, amelyek mozognak | SonicSnap",
-    "description": "Képkártyák gyerekeknek 1–2 éves korig: minden kártya valódi hangot és videóklipet játszik le, és kimondja a szót. Így használd őket magolás nélkül."
+    "description": "Képkártyák gyerekeknek 1–2 éves korig: minden kártya egy hangot és egy rövid videóklipet játszik le, és kimondja a szót. Így használd őket magolás nélkül."
   },
   "kicker": "Kártyák, amelyek mozognak",
   "title": "Képkártyák gyerekeknek, ahol minden kártya életre kel",
-  "lede": "A képkártyák klasszikusok: egy kutya, egy labda, egy busz, és mindegyikhez egy szó. Egy képkártyás app azt adja hozzá, amire a papír nem képes: a valódi hangot és a mozgó képet. Íme, hogyan viszonyulnak egymáshoz a digitális és a papír szókártyák, és hogyan használd bármelyiket egy kisgyerekkel úgy, hogy ne legyen belőle vizsga.",
+  "lede": "A képkártyák klasszikusok: egy kutya, egy labda, egy busz, és mindegyikhez egy szó. Egy képkártyás app azt adja hozzá, amire a papír nem képes: a hangot és a mozgó képet. Íme, hogyan viszonyulnak egymáshoz a digitális és a papír szókártyák, és hogyan használd bármelyiket egy kisgyerekkel úgy, hogy ne legyen belőle vizsga.",
   "sections": [
     {
       "heading": "Papír szókártyák vagy app?",
@@ -17,7 +17,7 @@
     {
       "heading": "Élő kártyák: kép, hang, klip és szó",
       "paragraphs": [
-        "A SonicSnapben minden „kártya” egy nagy kép. Amikor a gyereked megnyomja, hallja a valódi hangot, lát egy valódi videóklipet, és egy barátságos hang kimondja a szót. Aztán annyiszor nyomhatja meg újra, ahányszor csak akarja.",
+        "A SonicSnapben minden „kártya” egy nagy kép. Amikor a gyereked megnyomja, hallja a hangot, lát egy rövid videóklipet, és egy barátságos hang kimondja a szót. Aztán annyiszor nyomhatja meg újra, ahányszor csak akarja.",
         "137 kártya van 10 kategóriában, így a pakli együtt nő a gyereked érdeklődésével:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Rengeteg kártyás app van, némelyikben több száz kártya. Egy egyévesnek a több nem mindig jobb. Egy jó app ilyen:"
       ],
       "bullets": [
-        "Valódi fotók vagy videó rajzok helyett.",
+        "Élethű képek vagy videó rajzok helyett.",
         "Tiszta hang, amely minden szót kimond, így nem kell olvasni.",
         "Egyszerre egy kártya, elég nagy ahhoz, hogy megnyomja, és semmi, ami elterelné a figyelmét.",
         "Se reklám, se fiók, és semmi, amit a gyereked véletlenül megvehetne."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Mi a különbség egy képkártyás app és a nyomtatható kártyák között?",
-      "a": "A nyomtatható kártya olcsó és kézbe vehető, de a hangokat és a szavakat te adod hozzá. Egy olyan app, mint a SonicSnap, lejátssza a valódi hangot, valódi videóklipet mutat és kimondja a szót, így a kártya életre kel."
+      "a": "A nyomtatható kártya olcsó és kézbe vehető, de a hangokat és a szavakat te adod hozzá. Egy olyan app, mint a SonicSnap, lejátssza a hangot, rövid videóklipet mutat és kimondja a szót, így a kártya életre kel."
     },
     {
       "q": "Hány kártya van a SonicSnapben?",

@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Imagier bébé sonore : des images qui bougent et parlent",
-    "description": "Un imagier sonore pour les 1–2 ans : chaque image joue un vrai son, une vraie vidéo et dit le mot. Comment utiliser un imagier sans en faire un exercice."
+    "description": "Un imagier sonore pour les 1–2 ans : chaque image joue un son, une courte vidéo et dit le mot. Comment utiliser un imagier sans en faire un exercice."
   },
   "kicker": "Un imagier qui bouge",
   "title": "Un imagier bébé sonore où chaque image prend vie",
-  "lede": "L'imagier est un classique : un chien, un ballon, un bus, et un mot pour chacun. Un imagier sonore sur tablette ajoute ce que le papier ne peut pas faire : le vrai son et une image qui bouge. Voici comment se comparent l'imagier numérique et les cartes en papier, et comment utiliser l'un ou l'autre avec un tout-petit sans en faire un contrôle.",
+  "lede": "L'imagier est un classique : un chien, un ballon, un bus, et un mot pour chacun. Un imagier sonore sur tablette ajoute ce que le papier ne peut pas faire : le son et une image qui bouge. Voici comment se comparent l'imagier numérique et les cartes en papier, et comment utiliser l'un ou l'autre avec un tout-petit sans en faire un contrôle.",
   "sections": [
     {
       "heading": "Imagier papier ou imagier sur app ?",
@@ -17,7 +17,7 @@
     {
       "heading": "Un imagier vivant : image, son, vidéo et mot",
       "paragraphs": [
-        "Dans SonicSnap, chaque « carte » est une grande image. Quand votre enfant la touche, il entend le vrai son, voit une vraie vidéo et entend une voix chaleureuse dire le mot. Puis il peut la toucher à nouveau, aussi souvent qu'il le veut.",
+        "Dans SonicSnap, chaque « carte » est une grande image. Quand votre enfant la touche, il entend le son, voit une courte vidéo et entend une voix chaleureuse dire le mot. Puis il peut la toucher à nouveau, aussi souvent qu'il le veut.",
         "Il y a 137 cartes dans 10 catégories, de quoi suivre les centres d'intérêt de votre enfant à mesure qu'ils grandissent :"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Il existe beaucoup d'apps de cartes images, certaines avec des centaines de cartes. Plus n'est pas toujours mieux pour un enfant d'un an. Un bon imagier a :"
       ],
       "bullets": [
-        "De vraies photos ou vidéos plutôt que des dessins.",
+        "Des images ou des vidéos réalistes plutôt que des dessins.",
         "Une voix claire qui dit chaque mot, pour qu'il n'y ait rien à lire.",
         "Une seule carte à la fois, assez grande pour être touchée, sans rien d'autre pour distraire.",
         "Pas de pub, pas de compte et rien que votre enfant puisse acheter par accident."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Quelle différence entre un imagier sur app et des cartes à imprimer ?",
-      "a": "Les cartes à imprimer coûtent peu et se manipulent, mais c'est vous qui faites les sons et les mots. Une app comme SonicSnap joue le vrai son, montre une vraie vidéo et dit le mot : la carte prend vie."
+      "a": "Les cartes à imprimer coûtent peu et se manipulent, mais c'est vous qui faites les sons et les mots. Une app comme SonicSnap joue le son, montre une courte vidéo et dit le mot : la carte prend vie."
     },
     {
       "q": "Combien de cartes compte SonicSnap ?",

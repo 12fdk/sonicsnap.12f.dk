@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Állathangok gyerekeknek: valódi hangok | SonicSnap",
-    "description": "Állathangok gyerekeknek, képekkel és videóval: valódi hangok, klipek és a kimondott név. Háziállatok, tanyasi, vad- és tengeri állatok 1–2 éveseknek."
+    "title": "Állathangok gyerekeknek: érintsd és hallgasd | SonicSnap",
+    "description": "Állathangok gyerekeknek, képekkel és videóval: hangok, rövid klipek és a kimondott név. Háziállatok, tanyasi, vad- és tengeri állatok 1–2 éveseknek."
   },
   "kicker": "Bú, vau, grrr",
-  "title": "Állathangok gyerekeknek, valódi állatokkal",
-  "lede": "„Mit mond a tehén?” Ez az egyik első játék, amit egy kisgyerekkel játszunk. Egy állathangos app tovább viheti ezt a játékot, mint a tanyás lapozó: valódi tehén, valódi bú, az oroszlán bömbölése, egy játszó delfin, és minden alkalommal tisztán kimondott név. Íme, mire figyelj, és hogyan játsszátok együtt.",
+  "title": "Állathangok gyerekeknek: érintés, hang, név",
+  "lede": "„Mit mond a tehén?” Ez az egyik első játék, amit egy kisgyerekkel játszunk. Egy állathangos app tovább viheti ezt a játékot, mint a tanyás lapozó: egy bőgő tehén, egy bömbölő oroszlán, egy játszó delfin, és minden alkalommal tisztán kimondott név. Íme, mire figyelj, és hogyan játsszátok együtt.",
   "sections": [
     {
       "heading": "Miért imádják a kicsik az állathangokat",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Valódi állathangok vagy rajzfilmes hangok?",
+      "heading": "Élethű állathangok vagy rajzfilmes hangok?",
       "paragraphs": [
-        "Sok állatos app rajzolt állatokat és kitalált hangokat használ. Lehetnek aranyosak, de egy rajzfilmes „miaú” nem nagyon hasonlít a kanapén fekvő macskára. Azok a szülők, akik valódi állathangokat keresnek képekkel, általában az ellenkezőjét akarják: a valódi állat valódi felvételét.",
-        "A SonicSnapben minden állatnak megvan a valódi hangja és egy rövid valódi videóklipje, így a gyereked látja, hogyan mozog a ló, miközben nyerít, vagy nézi az oroszlánt, ahogy bömböl. Aztán egy barátságos hang kimondja a nevet. Hang, mozgás és szó együtt érkezik."
+        "Sok állatos app rajzolt állatokat és kitalált hangokat használ. Lehetnek aranyosak, de egy rajzfilmes „miaú” nem nagyon hasonlít a kanapén fekvő macskára. Azok a szülők, akik élethű állathangokat keresnek képekkel, általában az ellenkezőjét akarják: olyan hangot, amelyet a gyerek felismer, amikor találkozik az állattal.",
+        "A SonicSnapben minden állatnak megvan a saját hangja és egy rövid videóklipje, így a gyereked látja, hogyan mozog a ló, miközben nyerít, vagy nézi az oroszlánt, ahogy bömböl. Aztán egy barátságos hang kimondja a nevet. Hang, mozgás és szó együtt érkezik."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Melyik egy jó állathangos app kisgyerekeknek?",
-      "a": "Keress valódi állathangokat rajzfilmes hangok helyett, egy hangot, amely kimondja az állat nevét, nagy képeket és semmi reklámot. Azok az appok, amelyek valódi videót mutatnak az állatról, segítenek a gyerekednek összekötni a hangot az állattal."
+      "a": "Keress élethű állathangokat rajzfilmes hangok helyett, egy hangot, amely kimondja az állat nevét, nagy képeket és semmi reklámot. Azok az appok, amelyek videót mutatnak az állatról, segítenek a gyerekednek összekötni a hangot az állattal."
     },
     {
       "q": "Hány évesen tanulják meg a gyerekek az állathangokat?",
       "a": "Sok gyerek valamikor a második életévében kezdi utánozni az állathangokat, gyakran még azelőtt, hogy kimondaná az állat nevét. Minden gyerek más, és a hangok közös játszása vidám gyakorlás."
     },
     {
-      "q": "Valódi állathangokat használ a SonicSnap?",
-      "a": "Igen. Minden állatnak megvan a valódi hangja és egy rövid valódi videóklipje, és egy tiszta hang kimondja a nevét az eszközöd nyelvén."
+      "q": "Mit hall és lát a gyerekem a SonicSnapben?",
+      "a": "Minden állatnak megvan a saját hangja és egy rövid videóklipje, és egy tiszta hang kimondja a nevét az eszközöd nyelvén."
     },
     {
       "q": "Melyik állatok ingyenesek?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Halld a valódi bút",
+    "heading": "Hallgasd, hogyan bőg a tehén",
     "sub": "Ingyen letölthető, és minden háziállat örökre ingyenes."
   }
 }

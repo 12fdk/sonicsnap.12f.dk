@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Djurläten för barn: riktiga ljud i en app | SonicSnap",
-    "description": "En app med djurläten för barn: riktiga djurläten, riktiga videoklipp och namnet uppläst. Husdjur, lantbruksdjur, vilda djur och havsdjur för 1–2 år."
+    "title": "Djurläten för barn: app med ljud och video | SonicSnap",
+    "description": "En app med djurläten för barn: varje djur har ett läte, ett kort videoklipp och namnet uppläst. Husdjur, lantbruksdjur, vilda djur och havsdjur för 1–2 år."
   },
   "kicker": "Mu, vov, rrraah",
-  "title": "Djurläten för barn, med riktiga djur",
-  "lede": "”Vad säger kon?” är en av de första lekarna de flesta av oss leker med ett litet barn. En app med djurläten kan ta leken längre än bondgårdsboken: en riktig ko, ett riktigt mu, ett lejons rytande, en delfin som leker, och namnet tydligt uttalat varje gång. Här är vad du ska titta efter, och hur ni leker leken tillsammans.",
+  "title": "Djurläten för barn: tryck, lyssna och säg namnet",
+  "lede": "”Vad säger kon?” är en av de första lekarna de flesta av oss leker med ett litet barn. En app med djurläten kan ta leken längre än bondgårdsboken: en ko som säger mu, ett lejon som ryter, en delfin som leker, och namnet tydligt uttalat varje gång. Här är vad du ska titta efter, och hur ni leker leken tillsammans.",
   "sections": [
     {
       "heading": "Därför älskar småbarn djurläten",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Riktiga djurläten eller tecknade ljud?",
+      "heading": "Naturtrogna djurläten eller tecknade ljud?",
       "paragraphs": [
-        "Många djurappar använder tecknade djur och påhittade ljud. De kan vara söta, men ett tecknat ”mjau” låter inte mycket som katten i soffan. Föräldrar som letar efter riktiga djurläten för barn vill oftast ha motsatsen: en riktig inspelning av det riktiga djuret.",
-        "I SonicSnap har varje djur sitt riktiga läte och ett kort, riktigt videoklipp, så att ditt barn ser hur en häst rör sig medan den gnäggar, eller ser ett lejon när det ryter. Sedan säger en vänlig röst namnet. Ljud, rörelse och ord kommer tillsammans."
+        "Många djurappar använder tecknade djur och påhittade ljud. De kan vara söta, men ett tecknat ”mjau” låter inte mycket som katten i soffan. Föräldrar som letar efter naturtrogna djurläten för barn vill oftast ha motsatsen: ett läte barnet känner igen när det möter djuret.",
+        "I SonicSnap har varje djur sitt eget läte och ett kort videoklipp, så att ditt barn ser hur en häst rör sig medan den gnäggar, eller ser ett lejon när det ryter. Sedan säger en vänlig röst namnet. Ljud, rörelse och ord kommer tillsammans."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Vilken är en bra app med djurläten för barn?",
-      "a": "Titta efter riktiga djurläten i stället för tecknade ljud, en röst som säger djurets namn, stora bilder och ingen reklam. Appar som visar en riktig video av djuret hjälper ditt barn att koppla ljudet till djuret."
+      "a": "Titta efter naturtrogna djurläten i stället för tecknade ljud, en röst som säger djurets namn, stora bilder och ingen reklam. Appar som visar en video av djuret hjälper ditt barn att koppla ljudet till djuret."
     },
     {
       "q": "I vilken ålder lär sig barn djurläten?",
       "a": "Många barn börjar härma djurläten någon gång under sitt andra levnadsår, ofta innan de säger djurets namn. Alla barn är olika, och att spela lätena tillsammans är ett roligt sätt att öva."
     },
     {
-      "q": "Använder SonicSnap riktiga djurläten?",
-      "a": "Ja. Varje djur har sitt riktiga läte och ett kort, riktigt videoklipp, och en tydlig röst säger namnet på enhetens språk."
+      "q": "Vad hör och ser mitt barn i SonicSnap?",
+      "a": "Varje djur har sitt eget läte och ett kort videoklipp, och en tydlig röst säger namnet på enhetens språk."
     },
     {
       "q": "Vilka djur är gratis?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Hör ett riktigt mu",
+    "heading": "Hör kon säga mu",
     "sub": "Gratis att hämta, och alla husdjur är gratis för alltid."
   }
 }

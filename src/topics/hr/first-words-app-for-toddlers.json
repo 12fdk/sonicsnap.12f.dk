@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Prve riječi bebe: dodirni, čuj, izgovori | SonicSnap",
-    "description": "Aplikacija za prve riječi bebe od 1 do 2 godine: prava slika, pravi zvuk i jasan glas koji izgovara ime. Savjeti kako zajedno imenovati stvari kod kuće."
+    "description": "Aplikacija za prve riječi bebe od 1 do 2 godine: slika, zvuk i jasan glas koji izgovara ime. Savjeti kako zajedno imenovati stvari kod kuće."
   },
   "kicker": "Prve riječi, zajedno",
   "title": "Prve riječi bebe: aplikacija koja imenuje stvarni svijet",
-  "lede": "Negdje između prvog i drugog rođendana počinju stizati riječi. Dobra aplikacija za prve riječi bebe može malo pomoći: vaše dijete dodirne sliku psa, čuje pravi lavež, vidi pravog psa i čuje riječ. No veća pomoć ste vi, dok sjedite pokraj njega i i sami izgovarate riječ.",
+  "lede": "Negdje između prvog i drugog rođendana počinju stizati riječi. Dobra aplikacija za prve riječi bebe može malo pomoći: vaše dijete dodirne sliku psa, čuje ga kako laje, vidi ga kako se kreće i čuje riječ. No veća pomoć ste vi, dok sjedite pokraj njega i i sami izgovarate riječ.",
   "sections": [
     {
       "heading": "Što bi aplikacija za prve riječi trebala raditi",
@@ -14,7 +14,7 @@
         "Kad uspoređujete aplikacije, tražite ovo:"
       ],
       "bullets": [
-        "Prave slike, ne crteže, kako bi pas na ekranu izgledao kao pas u parku.",
+        "Realistične slike, ne crteže, kako bi pas na ekranu izgledao kao pas u parku.",
         "Jasan, prijateljski glas koji izgovara ime. Roditelji u recenzijama često kritiziraju aplikacije koje puste zvuk, ali nikad ne izgovore riječ.",
         "Jedna stvar po ekranu, dovoljno velika za male prstiće, bez izbornika u kojima se može izgubiti.",
         "Ponavljanje na zahtjev. Mališani obožavaju dvadeset puta dodirnuti istu sliku, a upravo je to ponavljanje poanta.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Mnogi roditelji dođu do aplikacija za prve riječi jer su malo zabrinuti. Njihovo dijete ima 18 mjeseci ili dvije godine, još ne govori mnogo riječi, a oni žele nešto raditi kod kuće.",
         "Djeca počinju govoriti u vrlo različitoj dobi i lako je uspoređivati. No ako ste zabrinuti zbog djetetova govora, razgovarajte s pedijatrom ili patronažnom sestrom. Mogu provjeriti sluh i razvoj te vas po potrebi uputiti logopedu. To je pravi prvi korak i nikad nije prerano pitati.",
-        "SonicSnap nije terapijska aplikacija i ne liječi kašnjenje u govoru. Može biti jednostavna igra imenovanja koju igrate zajedno: pravi zvuk koji privuče djetetovu pažnju, jasna riječ i vi uz njega da je ponovite i pričekate odgovor. Čitanje slikovnica, pjevanje i svakodnevni razgovor o onome što radite znače mnogo više od bilo koje aplikacije."
+        "SonicSnap nije terapijska aplikacija i ne liječi kašnjenje u govoru. Može biti jednostavna igra imenovanja koju igrate zajedno: zvuk koji privuče djetetovu pažnju, jasna riječ i vi uz njega da je ponovite i pričekate odgovor. Čitanje slikovnica, pjevanje i svakodnevni razgovor o onome što radite znače mnogo više od bilo koje aplikacije."
       ]
     },
     {
       "heading": "Kako SonicSnap radi",
       "paragraphs": [
-        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Vaše dijete dodirne veliku sliku i čuje pravi zvuk, vidi pravi video isječak i čuje prijateljski glas koji izgovara ime. Može ponovno dodirnuti koliko god puta želi.",
+        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Vaše dijete dodirne veliku sliku i čuje zvuk, vidi kratak video isječak i čuje prijateljski glas koji izgovara ime. Može ponovno dodirnuti koliko god puta želi.",
         "Imena, zvukovi i naracija prate jezik uređaja, na 24 jezika. Aplikacija je 100% bez reklama i bez računa. Besplatna je za preuzimanje, kategorija Kućni ljubimci zauvijek je besplatna, a u svakoj drugoj kategoriji nekoliko je stavki besplatno. Puna verzija jednokratna je kupnja, bez pretplate."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Koja je najbolja aplikacija za prve riječi za dijete od godinu dana?",
-      "a": "Tražite prave slike, jasan glas koji izgovara svako ime, jednu stvar po ekranu i nikakve reklame. Ponajviše odaberite nešto što ćete rado koristiti zajedno, jer najviše pomaže razgovor s djetetom tijekom igre."
+      "a": "Tražite realistične slike, jasan glas koji izgovara svako ime, jednu stvar po ekranu i nikakve reklame. Ponajviše odaberite nešto što ćete rado koristiti zajedno, jer najviše pomaže razgovor s djetetom tijekom igre."
     },
     {
       "q": "Koliko riječi dijete govori s 18 mjeseci?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Računaju li se životinjski zvukovi kao prve riječi?",
-      "a": "Mnogi roditelji i stručnjaci smatraju ih ranim riječima kad ih dijete koristi da nešto imenuje, primjerice „mu“ za kravu. SonicSnap pusti pravi zvuk, a onda izgovori ime, pa dijete čuje oboje."
+      "a": "Mnogi roditelji i stručnjaci smatraju ih ranim riječima kad ih dijete koristi da nešto imenuje, primjerice „mu“ za kravu. SonicSnap pusti zvuk, a onda izgovori ime, pa dijete čuje oboje."
     }
   ],
   "cta": {

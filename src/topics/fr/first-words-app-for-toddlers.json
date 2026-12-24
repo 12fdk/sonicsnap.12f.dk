@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Premiers mots bébé : l'app qui nomme le vrai monde",
-    "description": "Une app de premiers mots pour les 1–2 ans : touchez une vraie image, entendez le vrai son et une voix claire dire le nom. Idées pour nommer ensemble."
+    "description": "Une app de premiers mots pour les 1–2 ans : touchez une image, entendez le son et une voix claire dire le nom. Idées pour nommer ensemble."
   },
   "kicker": "Premiers mots, ensemble",
   "title": "Premiers mots bébé : une app qui nomme le vrai monde",
-  "lede": "Quelque part entre le premier et le deuxième anniversaire, les mots commencent à arriver. Une bonne app de premiers mots peut y contribuer un peu : votre enfant touche la photo d'un chien, entend un vrai aboiement, voit un vrai chien et entend le mot. Mais la plus grande aide, c'est vous, assis à côté de lui, qui le dites aussi.",
+  "lede": "Quelque part entre le premier et le deuxième anniversaire, les mots commencent à arriver. Une bonne app de premiers mots peut y contribuer un peu : votre enfant touche l'image d'un chien, l'entend aboyer, le voit bouger et entend le mot. Mais la plus grande aide, c'est vous, assis à côté de lui, qui le dites aussi.",
   "sections": [
     {
       "heading": "Ce qu'une app de premiers mots doit faire",
@@ -14,7 +14,7 @@
         "Quand vous comparez les apps, regardez ces points :"
       ],
       "bullets": [
-        "De vraies images, pas des dessins animés, pour que le chien à l'écran ressemble au chien du parc.",
+        "Des images réalistes, pas des dessins animés, pour que le chien à l'écran ressemble au chien du parc.",
         "Une voix claire et chaleureuse qui dit le nom. Dans les avis, les parents sanctionnent souvent les apps qui jouent un son sans jamais dire le mot.",
         "Une seule chose par écran, assez grande pour de petits doigts, sans menus où se perdre.",
         "Répéter à volonté. Les tout-petits adorent toucher vingt fois la même image, et c'est justement cette répétition qui compte.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Beaucoup de parents arrivent aux apps de premiers mots parce qu'ils sont un peu inquiets. Leur enfant a 18 mois ou deux ans, il dit encore peu de mots, et ils veulent quelque chose à faire à la maison.",
         "Les enfants commencent à parler à des âges très différents, et il est facile de comparer. Mais si le langage de votre enfant vous inquiète, parlez-en à votre médecin ou à votre pédiatre. Il peut vérifier l'audition et le développement et, si besoin, vous orienter vers un orthophoniste. C'est la bonne première étape, et il n'est jamais trop tôt pour poser la question.",
-        "SonicSnap n'est pas une app d'orthophonie et ne traite pas le retard de langage. Ce qu'elle peut être, c'est un simple jeu de nommer à partager : un vrai son pour capter l'attention de votre enfant, un mot clair, et vous à côté pour le répéter et attendre sa réponse. Lire des livres, chanter et parler au quotidien de ce que vous faites comptent bien plus que n'importe quelle app."
+        "SonicSnap n'est pas une app d'orthophonie et ne traite pas le retard de langage. Ce qu'elle peut être, c'est un simple jeu de nommer à partager : un son pour capter l'attention de votre enfant, un mot clair, et vous à côté pour le répéter et attendre sa réponse. Lire des livres, chanter et parler au quotidien de ce que vous faites comptent bien plus que n'importe quelle app."
       ]
     },
     {
       "heading": "Comment fonctionne SonicSnap",
       "paragraphs": [
-        "SonicSnap est une app iOS, Made for Kids et conçue pour les 1–2 ans. Votre enfant touche une grande image : il entend le vrai son, voit une vraie vidéo et entend une voix chaleureuse dire le nom. Il peut toucher à nouveau autant de fois qu'il veut.",
+        "SonicSnap est une app iOS, Made for Kids et conçue pour les 1–2 ans. Votre enfant touche une grande image : il entend le son, voit une courte vidéo et entend une voix chaleureuse dire le nom. Il peut toucher à nouveau autant de fois qu'il veut.",
         "Les noms, les sons et la narration suivent la langue de l'appareil, en 24 langues. L'app est 100 % sans pub et sans compte. Elle est gratuite à télécharger, la catégorie Animaux de compagnie est gratuite pour toujours, et quelques éléments de chaque autre catégorie sont gratuits. La version complète est un achat unique, sans abonnement."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Quelle est la meilleure app de premiers mots pour un bébé d'un an ?",
-      "a": "Cherchez de vraies images, une voix claire qui dit chaque nom, une seule chose par écran et aucune pub. Surtout, choisissez quelque chose que vous aurez plaisir à utiliser ensemble, car c'est parler avec votre enfant pendant le jeu qui l'aide le plus."
+      "a": "Cherchez des images réalistes, une voix claire qui dit chaque nom, une seule chose par écran et aucune pub. Surtout, choisissez quelque chose que vous aurez plaisir à utiliser ensemble, car c'est parler avec votre enfant pendant le jeu qui l'aide le plus."
     },
     {
       "q": "Combien de mots un enfant dit-il à 18 mois ?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Les cris des animaux comptent-ils comme premiers mots ?",
-      "a": "Beaucoup de parents et de professionnels les comptent comme des premiers mots quand l'enfant les utilise pour nommer quelque chose, comme « meuh » pour une vache. SonicSnap joue le vrai son puis dit le nom, pour que votre enfant entende les deux."
+      "a": "Beaucoup de parents et de professionnels les comptent comme des premiers mots quand l'enfant les utilise pour nommer quelque chose, comme « meuh » pour une vache. SonicSnap joue le son puis dit le nom, pour que votre enfant entende les deux."
     }
   ],
   "cta": {

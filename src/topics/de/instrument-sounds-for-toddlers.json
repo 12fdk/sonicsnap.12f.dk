@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Instrumente-App für Kinder: echte Klänge | SonicSnap",
-    "description": "Musikinstrumente für Kleinkinder: ein echtes Cello, eine Trommel oder Trompete hören, beim Spielen zusehen und den Namen hören. 14 Instrumente, für 1–2."
+    "title": "Instrumente-App für Kinder: hören und sehen | SonicSnap",
+    "description": "Musikinstrumente für Kleinkinder: ein Cello, eine Trommel oder Trompete hören, beim Spielen zusehen und den Namen hören. 14 Instrumente, für 1–2."
   },
   "kicker": "Zupf, tröt, bumm",
-  "title": "Eine Instrumente-App für Kinder, mit echt gespielten Klängen",
-  "lede": "Bleibt dein Kleinkind stehen und staunt, wenn jemand Gitarre spielt? Die Klänge von Musikinstrumenten öffnen kleinen Kindern eine ganz neue Welt des Hörens: das tiefe Brummen eines Cellos, das helle Tröten einer Trompete, das Bumm einer Trommel. Hier liest du, wie du echte Instrumente mit einem ein- oder zweijährigen Kind entdecken kannst, auf dem Bildschirm und daneben.",
+  "title": "Eine Instrumente-App für Kinder: hören, sehen, benennen",
+  "lede": "Bleibt dein Kleinkind stehen und staunt, wenn jemand Gitarre spielt? Die Klänge von Musikinstrumenten öffnen kleinen Kindern eine ganz neue Welt des Hörens: das tiefe Brummen eines Cellos, das helle Tröten einer Trompete, das Bumm einer Trommel. Hier liest du, wie du Instrumente mit einem ein- oder zweijährigen Kind entdecken kannst, auf dem Bildschirm und daneben.",
   "sections": [
     {
-      "heading": "Warum Kleinkinder echte Instrumente hören sollten",
+      "heading": "Warum Kleinkinder verschiedene Instrumente hören sollten",
       "paragraphs": [
-        "Kleine Kinder sind geborene Zuhörer. Sie wippen zur Musik, trommeln auf Töpfen und bemerken jedes neue Geräusch. Echte Instrumente geben ihnen noch mehr zu entdecken: hoch und tief, laut und leise, gezupft, geblasen und getrommelt.",
+        "Kleine Kinder sind geborene Zuhörer. Sie wippen zur Musik, trommeln auf Töpfen und bemerken jedes neue Geräusch. Verschiedene Instrumente geben ihnen noch mehr zu entdecken: hoch und tief, laut und leise, gezupft, geblasen und getrommelt.",
         "Es sind außerdem schöne Wörter. „Trommel“, „Klavier“ und „Gitarre“ sind Dinge, die ein Kind vielleicht zu Hause, im Musikkurs oder in einem Familienvideo sieht. Wenn es ihre Namen kennt, werden diese Momente reicher."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Musikinstrumente-Geräusche mit Bildern und Namen",
       "paragraphs": [
         "Eltern suchen oft nach Instrumenten-Klängen mit Bildern oder mit Namen. Viele ältere Instrumente-Apps zeigen ein Standfoto und spielen einen kurzen Ton. Das ist ein Anfang, lässt aber das Beste weg: zu sehen, wie der Klang entsteht.",
-        "In SonicSnap hat jedes Instrument einen echten Klang und einen echten Videoclip, und eine freundliche Stimme sagt seinen Namen. Dein Kind hört das Cello, sieht es und hört das Wort „Cello“, alles mit einem Tippen."
+        "In SonicSnap hat jedes Instrument seinen eigenen Klang und einen kurzen Videoclip, und eine freundliche Stimme sagt seinen Namen. Dein Kind hört das Cello, sieht es und hört das Wort „Cello“, alles mit einem Tippen."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "So funktioniert SonicSnap",
       "paragraphs": [
-        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Es gibt ein großes Bild pro Bildschirm und keine Menüs. Dein Kind tippt, hört den echten Klang, sieht den Clip und hört den Namen in der Sprache deines Geräts, in 24 Sprachen, und kann so oft erneut tippen, wie es möchte.",
+        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Es gibt ein großes Bild pro Bildschirm und keine Menüs. Dein Kind tippt, hört den Klang, sieht den Clip und hört den Namen in der Sprache deines Geräts, in 24 Sprachen, und kann so oft erneut tippen, wie es möchte.",
         "Die App ist zu 100 % werbefrei und braucht kein Konto. Ein paar Instrumente sind gratis zum Ausprobieren, und eine einmalige volle Version schaltet alle frei, zusammen mit den Tieren, Fahrzeugen und allem anderen."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Welche Instrumenten-Klänge können Kleinkinder lernen?",
-      "a": "Fang mit Instrumenten an, die klar und unterschiedlich klingen, etwa Trommel, Klavier, Trompete und Gitarre. SonicSnap hat 14 Instrumente, vom Tamburin bis zur Tuba, jedes mit echtem Klang, echtem Clip und seinem Namen."
+      "a": "Fang mit Instrumenten an, die klar und unterschiedlich klingen, etwa Trommel, Klavier, Trompete und Gitarre. SonicSnap hat 14 Instrumente, vom Tamburin bis zur Tuba, jedes mit eigenem Klang, kurzem Clip und seinem Namen."
     },
     {
-      "q": "Sind die Instrumenten-Klänge echte Aufnahmen?",
-      "a": "Ja. Jedes Instrument spielt einen echten Klang mit einem kurzen echten Videoclip, sodass dein Kind es sehen und hören kann."
+      "q": "Was hört und sieht mein Kind bei jedem Instrument?",
+      "a": "Jedes Instrument spielt seinen eigenen Klang mit einem kurzen Videoclip, sodass dein Kind es sehen und hören kann."
     },
     {
       "q": "Ist mein Kind mit 1 Jahr zu jung für Musik?",

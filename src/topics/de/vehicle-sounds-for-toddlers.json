@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Fahrzeug-Geräusche für Kinder: Tatütata & Motor | SonicSnap",
-    "description": "Fahrzeug-Geräusche für Kinder, die Feuerwehrautos, Busse und Flugzeuge lieben: echte Töne, echte Clips und der Name laut gesagt. Tipps für Fahrzeugfans."
+    "description": "Fahrzeug-Geräusche für Kinder, die Feuerwehrautos, Busse und Flugzeuge lieben: Töne, kurze Clips und der Name laut gesagt. Tipps für Fahrzeugfans."
   },
   "kicker": "Tatütata, brumm",
   "title": "Fahrzeug-Geräusche für Kinder, die alles mit Rädern lieben",
-  "lede": "Manche Kleinkinder bleiben bei jedem Bus stehen, zeigen auf jedes Flugzeug und rufen laut, wenn ein Feuerwehrauto vorbeifährt. Wenn das dein Kind ist, sind Fahrzeug-Geräusche für Kinder eine schöne Art, diese Leidenschaft zu füttern: die echte Sirene, der echte Motor, ein kurzer Clip vom fahrenden Fahrzeug und sein Name, klar gesprochen.",
+  "lede": "Manche Kleinkinder bleiben bei jedem Bus stehen, zeigen auf jedes Flugzeug und rufen laut, wenn ein Feuerwehrauto vorbeifährt. Wenn das dein Kind ist, sind Fahrzeug-Geräusche für Kinder eine schöne Art, diese Leidenschaft zu füttern: die Sirene, der Motor, ein kurzer Clip vom fahrenden Fahrzeug und sein Name, klar gesprochen.",
   "sections": [
     {
       "heading": "Warum Kleinkinder von Lastwagen und Sirenen so begeistert sind",
@@ -17,7 +17,7 @@
     {
       "heading": "Welche Fahrzeuge es in SonicSnap gibt",
       "paragraphs": [
-        "Die Kategorie Fahrzeuge in SonicSnap hat 18 Elemente, jedes mit seinem echten Geräusch, einem echten Videoclip und dem gesprochenen Namen:"
+        "Die Kategorie Fahrzeuge in SonicSnap hat 18 Elemente, jedes mit seinem eigenen Geräusch, einem kurzen Videoclip und dem gesprochenen Namen:"
       ],
       "bullets": [
         "Auf der Straße: Auto, Bus, Lastwagen, Motorrad, Moped, Rennwagen und Fahrrad.",
@@ -50,15 +50,15 @@
     {
       "heading": "So funktioniert es",
       "paragraphs": [
-        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Dein Kind tippt auf ein großes Bild, und das Fahrzeug erwacht mit seinem echten Geräusch und Clip zum Leben. Eine freundliche Stimme sagt den Namen in der Sprache deines Geräts, in 24 Sprachen. Dein Kind kann so oft erneut tippen, wie es möchte.",
+        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Dein Kind tippt auf ein großes Bild, und das Fahrzeug erwacht mit seinem eigenen Geräusch und Clip zum Leben. Eine freundliche Stimme sagt den Namen in der Sprache deines Geräts, in 24 Sprachen. Dein Kind kann so oft erneut tippen, wie es möchte.",
         "Die App ist zu 100 % werbefrei und braucht kein Konto. Ein paar Fahrzeuge sind gratis zum Ausprobieren, und die einmalige volle Version schaltet alle frei, zusammen mit jeder anderen Kategorie."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Sind die Fahrzeug-Geräusche echt?",
-      "a": "Ja. Jedes Fahrzeug in SonicSnap spielt ein echtes Geräusch, etwa eine echte Sirene oder einen echten Motor, zusammen mit einem kurzen echten Videoclip, und eine klare Stimme sagt seinen Namen."
+      "q": "Was hört und sieht mein Kind bei jedem Fahrzeug?",
+      "a": "Jedes Fahrzeug in SonicSnap spielt sein eigenes Geräusch, etwa eine Sirene oder einen Motor, zusammen mit einem kurzen Videoclip, und eine klare Stimme sagt seinen Namen."
     },
     {
       "q": "Mein Kleinkind ist total verrückt nach Feuerwehrautos. Ist das normal?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Hör die echte Sirene",
+    "heading": "Hör die Sirene",
     "sub": "Kostenlos herunterladen, mit ein paar Fahrzeugen zum sofortigen Ausprobieren."
   }
 }

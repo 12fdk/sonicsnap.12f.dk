@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Kleinkind Lernen — Erste Wörter für Kinder 1–2",
-    "description": "SonicSnap macht die Neugier deines 1–2-Jährigen zu ersten Wörtern: echte Töne, echte Videoclips und eine klare, freundliche Stimme in 24 Sprachen. 100 % werbefrei, ohne Abo, einmaliger Kauf."
+    "description": "SonicSnap macht die Neugier deines 1–2-Jährigen zu ersten Wörtern: Töne, kurze Videoclips und eine klare, freundliche Stimme in 24 Sprachen. 100 % werbefrei, ohne Abo, einmaliger Kauf."
   },
   "nav": {
     "inside": "Inhalt",
@@ -65,19 +65,19 @@
     "slogan_b": "Viele erste Wörter.",
     "word": "1–2",
     "photoAlt": "Ein Welpe, eines der Tiere, die dein Kind hören und benennen kann",
-    "lede": "Die meisten Apps für dieses Alter sind voll von Werbung, Konten und Abo-Angeboten, die nicht für ein Einjähriger gedacht sind. SonicSnap ist das Gegenteil: echte Töne, echte Videoclips und eine klare, freundliche Stimme, die den Namen von allem ausspricht, was dein Kind antippt — Tiere, Fahrzeuge, Instrumente und mehr. Keine Werbung. Kein Konto. Eine kleine Einmalkaufschaltung schaltet alles für immer frei, und du kannst sie mit der ganzen Familie teilen. Sie ist für kleine Hände gemacht, und die Haustier-Kategorie ist immer gratis. Du entscheidest, wann Bildschirmzeit sich lohnt — mit SonicSnap tut sie das wirklich."
+    "lede": "Die meisten Apps für dieses Alter sind voll von Werbung, Konten und Abo-Angeboten, die nicht für ein Einjähriger gedacht sind. SonicSnap ist das Gegenteil: Töne, kurze Videoclips und eine klare, freundliche Stimme, die den Namen von allem ausspricht, was dein Kind antippt — Tiere, Fahrzeuge, Instrumente und mehr. Keine Werbung. Kein Konto. Eine kleine Einmalkaufschaltung schaltet alles für immer frei, und du kannst sie mit der ganzen Familie teilen. Sie ist für kleine Hände gemacht, und die Haustier-Kategorie ist immer gratis. Du entscheidest, wann Bildschirmzeit sich lohnt — mit SonicSnap tut sie das wirklich."
   },
   "features": {
     "heading": "Alles, was eine Erste‑Wörter-App sein sollte",
     "rows": [
       {
-        "title": "Echte Töne, echte Clips",
+        "title": "Töne, Clips und Namen",
         "lines": [
-          "Jedes Tier, Fahrzeug und Instrument spielt seinen echten Ton",
+          "Jedes Tier, Fahrzeug und Instrument spielt seinen eigenen Ton",
           "Eine klare, freundliche Stimme sagt den Namen",
           "Tippen zum erneuten Anhören — so oft du möchtest"
         ],
-        "alt": "Ein Hund, eines der Dinge, die in der App einen echten Ton abspielt"
+        "alt": "Ein Hund, eines der Dinge, die in der App einen Ton abspielen"
       },
       {
         "title": "Zehn Kategorien der Alltagswelt",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Was dein Kleinkind in der App sieht",
-    "note": "Das ist die echte App mit echtem Inhalt.",
+    "note": "So sieht dein Kind die App.",
     "countNote": "Manche Elemente erscheinen in mehr als einer Kategorie, daher ergibt die Summe mehr als die 137 einzelnen.",
     "heading": "In der App",
     "indexAria": "Kategorie auswählen",

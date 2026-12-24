@@ -43,7 +43,7 @@
         "Made for this age: built for ages 1–2, not a 3+ app with an easy mode.",
         "One big picture per screen, and no menus to navigate.",
         "Instant response: one tap, something happens.",
-        "Real things: real pictures and sounds a child will meet in the world.",
+        "Familiar things: lifelike pictures and sounds a child will meet in the world.",
         "Nothing to read, and nothing to win or lose.",
         "No ads, no account and no surprise purchases.",
         "A clear end, so it is easy to put the device down."
@@ -52,7 +52,7 @@
     {
       "heading": "How SonicSnap is built for ages 1–2",
       "paragraphs": [
-        "SonicSnap was designed for this age from the start. Each screen shows one big picture. Your child taps it and gets a real sound, a real video clip and a clear, friendly voice saying the name. They can tap again as often as they like. There are no menus, nothing to read and no score.",
+        "SonicSnap was designed for this age from the start. Each screen shows one big picture. Your child taps it and gets its sound, a short video clip and a clear, friendly voice saying the name. They can tap again as often as they like. There are no menus, nothing to read and no score.",
         "It has 137 everyday things in 10 categories, from pets and farm animals to vehicles and instruments, in 24 languages. It is Made for Kids, 100% ad-free, with no account. Download it free; the Pets category is free forever, and one optional payment unlocks the rest."
       ]
     }
@@ -64,7 +64,7 @@
     },
     {
       "q": "What apps are best for an 18 month old?",
-      "a": "Simple tap-and-hear apps with real pictures and sounds, made for ages 1–2, with nothing to read and no ads. Use them together, naming what you see."
+      "a": "Simple tap-and-hear apps with lifelike pictures and clear sounds, made for ages 1–2, with nothing to read and no ads. Use them together, naming what you see."
     },
     {
       "q": "Can a 1 year old use an iPad?",
@@ -77,6 +77,6 @@
   ],
   "cta": {
     "heading": "Made for ages 1–2",
-    "sub": "Download SonicSnap free and explore real sounds and clips together, one tap at a time."
+    "sub": "Download SonicSnap free and explore sounds and clips together, one tap at a time."
   }
 }

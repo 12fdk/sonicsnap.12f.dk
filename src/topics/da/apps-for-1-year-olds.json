@@ -36,7 +36,7 @@
         "Lavet til alderen: bygget til 1–2 år, ikke en app til 3+ med en nem tilstand.",
         "Ét stort billede pr. skærm og ingen menuer at navigere i.",
         "Øjeblikkelig respons: ét tryk, og der sker noget.",
-        "Rigtige ting: rigtige billeder og lyde, barnet møder i verden.",
+        "Velkendte ting: naturtro billeder og lyde, barnet møder i verden.",
         "Intet at læse og intet at vinde eller tabe.",
         "Ingen reklamer, ingen konto og ingen overraskende køb.",
         "En klar afslutning, så det er let at lægge enheden fra sig."
@@ -45,7 +45,7 @@
     {
       "heading": "Sådan er SonicSnap bygget til 1–2 år",
       "paragraphs": [
-        "SonicSnap er lavet til netop den alder fra starten. Hver skærm viser ét stort billede. Dit barn trykker på det og får en rigtig lyd, et rigtigt videoklip og en klar, venlig stemme, der siger navnet. Barnet kan trykke igen, så tit det vil. Der er ingen menuer, intet at læse og ingen point.",
+        "SonicSnap er lavet til netop den alder fra starten. Hver skærm viser ét stort billede. Dit barn trykker på det og får en lyd, et kort videoklip og en klar, venlig stemme, der siger navnet. Barnet kan trykke igen, så tit det vil. Der er ingen menuer, intet at læse og ingen point.",
         "Den har 137 hverdagsting i 10 kategorier, fra kæledyr og landdyr til køretøjer og instrumenter, på 24 sprog. Den er Made for Kids, 100% reklamefri og uden konto. Hent den gratis; kæledyr-kategorien er gratis for altid, og én valgfri betaling låser resten op."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Findes der en god læringsapp til et barn på 1 år?",
-      "a": "Ja, hvis den er enkel: ét stort billede, ét tryk, en rigtig lyd med det samme og ingen reklamer. Brug den kort og sammen, sådan som AAP foreslår."
+      "a": "Ja, hvis den er enkel: ét stort billede, ét tryk, en lyd med det samme og ingen reklamer. Brug den kort og sammen, sådan som AAP foreslår."
     },
     {
       "q": "Hvilke apps er bedst til et barn på 18 måneder?",
-      "a": "Enkle tryk-og-hør-apps med rigtige billeder og lyde, lavet til 1–2 år, uden noget at læse og uden reklamer. Brug dem sammen, og sig navnet på det, I ser."
+      "a": "Enkle tryk-og-hør-apps med naturtro billeder og lyde, lavet til 1–2 år, uden noget at læse og uden reklamer. Brug dem sammen, og sig navnet på det, I ser."
     },
     {
       "q": "Kan et barn på 1 år bruge en iPad?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Lavet til 1–2 år",
-    "sub": "Hent SonicSnap gratis, og udforsk rigtige lyde og klip sammen, ét tryk ad gangen."
+    "sub": "Hent SonicSnap gratis, og udforsk lyde og klip sammen, ét tryk ad gangen."
   }
 }

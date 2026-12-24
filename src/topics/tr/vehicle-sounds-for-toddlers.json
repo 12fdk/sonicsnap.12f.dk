@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Taşıt Sesleri: Siren ve Motor Sesleri | SonicSnap",
-    "description": "İtfaiye aracı, otobüs ve uçak seven küçükler için taşıt sesleri: gerçek sesler, gerçek video klipler ve sesli söylenen adlar. Taşıt meraklılarına ipuçları."
+    "description": "İtfaiye aracı, otobüs ve uçak seven küçükler için taşıt sesleri: sesler, kısa video klipler ve sesli söylenen adlar. Taşıt meraklılarına ipuçları."
   },
   "kicker": "Dan dun, vınnn",
   "title": "Tekerlekli her şeye bayılan küçükler için taşıt sesleri",
-  "lede": "Bazı küçük çocuklar her otobüste olduğu yerde durur, her uçağı işaret eder ve bir itfaiye aracı geçtiğinde bağırır. Çocuğunuz da böyleyse, taşıt sesleri bu tutkuyu beslemenin güzel bir yoludur: gerçek siren, gerçek motor sesi, aracın hareket ettiği kısa bir klip ve net söylenen adı.",
+  "lede": "Bazı küçük çocuklar her otobüste olduğu yerde durur, her uçağı işaret eder ve bir itfaiye aracı geçtiğinde bağırır. Çocuğunuz da böyleyse, taşıt sesleri bu tutkuyu beslemenin güzel bir yoludur: siren, motor sesi, aracın hareket ettiği kısa bir klip ve net söylenen adı.",
   "sections": [
     {
       "heading": "Küçük çocuklar kamyonlara ve sirenlere neden bu kadar meraklı?",
@@ -17,7 +17,7 @@
     {
       "heading": "SonicSnap'te hangi taşıtlar var?",
       "paragraphs": [
-        "SonicSnap'in Araçlar kategorisinde 18 öğe vardır; her birinin gerçek sesi, gerçek bir video klibi ve söylenen adı vardır:"
+        "SonicSnap'in Araçlar kategorisinde 18 öğe vardır; her birinin kendi sesi, kısa bir video klibi ve söylenen adı vardır:"
       ],
       "bullets": [
         "Yolda: araba, otobüs, kamyon, motosiklet, moped, yarış arabası ve bisiklet.",
@@ -50,15 +50,15 @@
     {
       "heading": "Nasıl çalışır?",
       "paragraphs": [
-        "SonicSnap, 1–2 yaş için tasarlanmış, Made for Kids etiketli bir iOS uygulamasıdır. Çocuğunuz büyük bir resme dokunur; taşıt gerçek sesi ve klibiyle canlanır ve samimi bir ses adını 24 dilde, cihazınızın dilinde söyler. İstediği kadar tekrar dokunabilir.",
+        "SonicSnap, 1–2 yaş için tasarlanmış, Made for Kids etiketli bir iOS uygulamasıdır. Çocuğunuz büyük bir resme dokunur; taşıt sesi ve klibiyle canlanır ve samimi bir ses adını 24 dilde, cihazınızın dilinde söyler. İstediği kadar tekrar dokunabilir.",
         "%100 reklamsızdır ve hesap gerektirmez. Birkaç taşıt ücretsiz denenebilir; tek seferlik Tam Sürüm hepsinin ve diğer tüm kategorilerin kilidini açar."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Taşıt sesleri gerçek mi?",
-      "a": "Evet. SonicSnap'teki her taşıt, gerçek bir siren ya da motor gibi gerçek bir ses çalar, kısa ve gerçek bir video klip gösterir; net bir ses de adını söyler."
+      "q": "Çocuğum her taşıtta ne duyar ve ne görür?",
+      "a": "SonicSnap'teki her taşıt, siren ya da motor gibi kendi sesini çalar, kısa bir video klip gösterir; net bir ses de adını söyler."
     },
     {
       "q": "Çocuğum itfaiye araçlarına bayılıyor. Bu normal mi?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Gerçek sireni duyun",
+    "heading": "Sireni duyun",
     "sub": "Ücretsiz indirin; birkaç taşıtı hemen deneyebilirsiniz."
   }
 }

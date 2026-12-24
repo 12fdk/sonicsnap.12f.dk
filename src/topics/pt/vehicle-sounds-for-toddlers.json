@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Sons de veículos para crianças: sirenes, motores | SonicSnap",
-    "description": "Sons de veículos para crianças que adoram bombeiros, autocarros e aviões: sons e clips de vídeo reais e o nome dito em voz alta. Dicas para pequenos fãs."
+    "description": "Sons de veículos para crianças que adoram bombeiros, autocarros e aviões: sons, pequenos clips de vídeo e o nome dito em voz alta. Dicas para pequenos fãs."
   },
   "kicker": "Ni-nó, vrum",
   "title": "Sons de veículos para crianças que adoram tudo o que tem rodas",
-  "lede": "Há crianças que param a cada autocarro, apontam para cada avião e gritam quando passa um carro dos bombeiros. Se é o caso do seu filho, os sons de veículos para crianças são uma forma deliciosa de alimentar essa paixão: a sirene real, o motor real, um pequeno clip do veículo em movimento e o nome dito com clareza.",
+  "lede": "Há crianças que param a cada autocarro, apontam para cada avião e gritam quando passa um carro dos bombeiros. Se é o caso do seu filho, os sons de veículos para crianças são uma forma deliciosa de alimentar essa paixão: a sirene, o motor, um pequeno clip do veículo em movimento e o nome dito com clareza.",
   "sections": [
     {
       "heading": "Porque é que os pequenos são loucos por camiões e sirenes",
@@ -17,7 +17,7 @@
     {
       "heading": "Que veículos tem o SonicSnap",
       "paragraphs": [
-        "A categoria Veículos do SonicSnap tem 18 itens, cada um com o seu som real, um clip de vídeo real e o nome dito em voz alta:"
+        "A categoria Veículos do SonicSnap tem 18 itens, cada um com o seu próprio som, um pequeno clip de vídeo e o nome dito em voz alta:"
       ],
       "bullets": [
         "Na estrada: carro, autocarro, camião, mota, ciclomotor, carro de corrida e bicicleta.",
@@ -50,15 +50,15 @@
     {
       "heading": "Como funciona",
       "paragraphs": [
-        "O SonicSnap é uma app para iOS, Made for Kids e pensada para crianças de 1–2 anos. O seu filho toca numa imagem grande e o veículo ganha vida com o seu som e clip reais, e uma voz amigável diz o nome na língua do dispositivo, em 24 línguas. Pode tocar outra vez sempre que quiser.",
+        "O SonicSnap é uma app para iOS, Made for Kids e pensada para crianças de 1–2 anos. O seu filho toca numa imagem grande e o veículo ganha vida com o seu som e clip, e uma voz amigável diz o nome na língua do dispositivo, em 24 línguas. Pode tocar outra vez sempre que quiser.",
         "É 100% sem anúncios e sem conta. Alguns veículos são gratuitos para experimentar, e a Versão Completa, com pagamento único, desbloqueia-os todos, juntamente com todas as outras categorias."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Os sons dos veículos são reais?",
-      "a": "Sim. Cada veículo do SonicSnap toca um som real, como uma sirene ou um motor verdadeiro, com um pequeno clip de vídeo real, e uma voz clara diz o seu nome."
+      "q": "O que é que o meu filho ouve e vê em cada veículo?",
+      "a": "Cada veículo do SonicSnap toca o seu próprio som, como uma sirene ou um motor, com um pequeno clip de vídeo, e uma voz clara diz o seu nome."
     },
     {
       "q": "O meu filho é obcecado por carros dos bombeiros. É normal?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Ouça a sirene verdadeira",
+    "heading": "Ouça a sirene",
     "sub": "Gratuita para descarregar, com alguns veículos para experimentar logo à primeira."
   }
 }

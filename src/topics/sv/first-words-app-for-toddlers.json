@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Första orden bebis: tryck, hör och säg | SonicSnap",
-    "description": "En app för första orden för 1–2-åringar: tryck på en riktig bild, hör det riktiga ljudet och en tydlig röst som säger namnet. Tips för att leka med orden."
+    "description": "En app för första orden för 1–2-åringar: tryck på en bild, hör ljudet och en tydlig röst som säger namnet. Tips för att leka med orden."
   },
   "kicker": "Första orden, tillsammans",
   "title": "Första orden för bebis och småbarn: en app som sätter namn på den riktiga världen",
-  "lede": "Någon gång mellan första och andra födelsedagen börjar orden komma. En bra app för de första orden kan hjälpa till lite grann: ditt barn trycker på en bild av en hund, hör ett riktigt skall, ser en riktig hund och hör ordet. Den stora hjälpen är ändå du, som sitter bredvid och säger ordet du också.",
+  "lede": "Någon gång mellan första och andra födelsedagen börjar orden komma. En bra app för de första orden kan hjälpa till lite grann: ditt barn trycker på en bild av en hund, hör den skälla, ser den röra sig och hör ordet. Den stora hjälpen är ändå du, som sitter bredvid och säger ordet du också.",
   "sections": [
     {
       "heading": "Vad en app för första orden ska göra",
@@ -14,7 +14,7 @@
         "När du jämför appar, titta efter det här:"
       ],
       "bullets": [
-        "Riktiga bilder, inte tecknade figurer, så att hunden på skärmen ser ut som hunden i parken.",
+        "Naturtrogna bilder, inte tecknade figurer, så att hunden på skärmen ser ut som hunden i parken.",
         "En tydlig, vänlig röst som säger namnet. I recensioner får appar ofta sämre betyg när de spelar ett ljud men aldrig säger ordet.",
         "En sak per skärm, stor nog för små fingrar, utan menyer att gå vilse i.",
         "Upprepa när barnet vill. Småbarn älskar att trycka på samma bild tjugo gånger, och det är just upprepningen som är poängen.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Många föräldrar hittar appar för första orden för att de är lite oroliga. Barnet är 18 månader eller två år och säger inte så många ord än, och de vill ha något att göra hemma.",
         "Barn börjar prata i väldigt olika åldrar, och det är lätt att jämföra. Men om du är orolig för ditt barns språkutveckling, prata med BVC eller din läkare. De kan kontrollera hörsel och utveckling och vid behov skicka en remiss till logoped. Det är rätt första steg, och det är aldrig för tidigt att fråga.",
-        "SonicSnap är ingen app för talträning och behandlar inte försenat tal. Det den kan vara är en enkel benämningslek ni leker tillsammans: ett riktigt ljud som fångar ditt barns uppmärksamhet, ett tydligt ord och du där för att upprepa det och vänta på ett svar. Att läsa böcker, sjunga och prata om det ni gör i vardagen betyder mycket mer än någon app."
+        "SonicSnap är ingen app för talträning och behandlar inte försenat tal. Det den kan vara är en enkel benämningslek ni leker tillsammans: ett ljud som fångar ditt barns uppmärksamhet, ett tydligt ord och du där för att upprepa det och vänta på ett svar. Att läsa böcker, sjunga och prata om det ni gör i vardagen betyder mycket mer än någon app."
       ]
     },
     {
       "heading": "Så fungerar SonicSnap",
       "paragraphs": [
-        "SonicSnap är en iOS-app, Made for Kids och designad för 1–2 år. Ditt barn trycker på en stor bild och hör det riktiga ljudet, ser ett riktigt videoklipp och hör en vänlig röst säga namnet. Barnet kan trycka igen så många gånger det vill.",
+        "SonicSnap är en iOS-app, Made for Kids och designad för 1–2 år. Ditt barn trycker på en stor bild och hör ljudet, ser ett kort videoklipp och hör en vänlig röst säga namnet. Barnet kan trycka igen så många gånger det vill.",
         "Namnen, ljuden och berättarrösten följer enhetens språk, på 24 språk. Appen är 100% annonsfri och kräver inget konto. Den är gratis att hämta, kategorin Husdjur är gratis för alltid och några saker i varje annan kategori är gratis. Full Version är ett engångsköp, utan prenumeration."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Vilken är den bästa appen för första orden för en 1-åring?",
-      "a": "Titta efter riktiga bilder, en tydlig röst som säger varje namn, en sak per skärm och ingen reklam. Välj framför allt något ni tycker om att använda tillsammans, för det som hjälper mest är att du pratar med ditt barn medan ni leker."
+      "a": "Titta efter naturtrogna bilder, en tydlig röst som säger varje namn, en sak per skärm och ingen reklam. Välj framför allt något ni tycker om att använda tillsammans, för det som hjälper mest är att du pratar med ditt barn medan ni leker."
     },
     {
       "q": "Hur många ord ska ett barn säga vid 18 månader?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Räknas djurläten som första ord?",
-      "a": "Många föräldrar och fackfolk räknar dem som tidiga ord när barnet använder dem för att benämna något, till exempel ”mu” för en ko. SonicSnap spelar det riktiga ljudet och säger sedan namnet, så att ditt barn hör båda."
+      "a": "Många föräldrar och fackfolk räknar dem som tidiga ord när barnet använder dem för att benämna något, till exempel ”mu” för en ko. SonicSnap spelar ljudet och säger sedan namnet, så att ditt barn hör båda."
     }
   ],
   "cta": {

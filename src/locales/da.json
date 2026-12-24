@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Læring til småbørn — Første ord til børn 1–2",
-    "description": "SonicSnap gør dit 1–2 åriges nysgerrighed om til første ord: rigtige lyde, rigtige videoklips og en klar, venlig stemme på 24 sprog. 100% reklamefri, ingen abonnement, engangsbetaling."
+    "description": "SonicSnap gør dit 1–2 åriges nysgerrighed om til første ord: lyde, korte videoklips og en klar, venlig stemme på 24 sprog. 100% reklamefri, ingen abonnement, engangsbetaling."
   },
   "nav": {
     "inside": "Indhold",
@@ -65,19 +65,19 @@
     "slogan_b": "Mange første ord.",
     "word": "1–2",
     "photoAlt": "En valp, ét af de dyr, dit barn kan høre og give navn på",
-    "lede": "De fleste apps til denne alder er fulde af reklamer, konti og abonnementer, der ikke er tilrettelagt til et ét-årigt barn. SonicSnap er det modsatte: rigtige lyde, rigtige videoklips og en klar, venlig stemme, der siger navnet på alt, hvad dit barn trykker på — dyr, køretøjer, instrumenter og meget mere. Ingen reklamer. Ingen konto. Én lille betaling låser alt op for altid, og du kan dele den med hele familien. Den er lavet til små hænder, og kæledyr-kategorien er gratis — altid. Det er dig, der bestemmer, hvornår skærm-tid er det værd — med SonicSnap er det faktisk det."
+    "lede": "De fleste apps til denne alder er fulde af reklamer, konti og abonnementer, der ikke er tilrettelagt til et ét-årigt barn. SonicSnap er det modsatte: lyde, korte videoklips og en klar, venlig stemme, der siger navnet på alt, hvad dit barn trykker på — dyr, køretøjer, instrumenter og meget mere. Ingen reklamer. Ingen konto. Én lille betaling låser alt op for altid, og du kan dele den med hele familien. Den er lavet til små hænder, og kæledyr-kategorien er gratis — altid. Det er dig, der bestemmer, hvornår skærm-tid er det værd — med SonicSnap er det faktisk det."
   },
   "features": {
     "heading": "Alt, hvad en første‑ord-app skal være",
     "rows": [
       {
-        "title": "Rigtige lyde, rigtige klips",
+        "title": "Lyde, klip og navne",
         "lines": [
-          "Hvert dyr, køretøj og instrument spiller sin rigtige lyd",
+          "Hvert dyr, køretøj og instrument spiller sin egen lyd",
           "En klar, venlig stemme siger navnet",
           "Tryk for at høre det igen — så mange gange, du vil"
         ],
-        "alt": "En hund, én af tingene, der giver et ægte lyd i appen"
+        "alt": "En hund, én af tingene, der giver en lyd i appen"
       },
       {
         "title": "Ti kategorier af hverdagens verden",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Hvad dit barn ser i appen",
-    "note": "Dette er den rigtige app med rigtigt indhold.",
+    "note": "Sådan ser appen ud for dit barn.",
     "countNote": "Nogle emner optræder i mere end én kategori, så tallene til sammen ender højere end de 137 unikke.",
     "heading": "Inde i appen",
     "indexAria": "Vælg en kategori",

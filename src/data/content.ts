@@ -39,7 +39,7 @@ export const SHOWCASE_ITEMS: Record<string, string[]> = {
 export const TOTAL_ITEMS = 137;
 
 /* Sound files live in /public/audio/<id>.mp3 (trimmed to ~3s via scripts/export-sounds.py).
-   Only the ids in this set have a real sound; tiles for everything else hide the speaker icon. */
+   Only the ids in this set have a sound; tiles for everything else hide the speaker icon. */
 export const HAS_SOUND: Set<string> = new Set([
   'Phoenix','ambulance','ants','badminton','banjo','basketball','bat','beach','bear','bees','bell',
   'bike','blender','bunny','canary','cat','clarinet','dog','dolphin','dragon','ferret','goat',
