@@ -8,16 +8,19 @@ import '@fontsource/nunito/600.css';
 import '@fontsource/nunito/700.css';
 import '@fontsource/nunito/800.css';
 import '@fontsource/nunito/900.css';
-// CJK + Thai fallbacks so Japanese / Korean / Chinese / Thai names never render as tofu
-import '@fontsource/noto-sans-jp/400.css';
-import '@fontsource/noto-sans-jp/600.css';
-import '@fontsource/noto-sans-jp/900.css';
-import '@fontsource/noto-sans-kr/400.css';
-import '@fontsource/noto-sans-kr/600.css';
-import '@fontsource/noto-sans-kr/900.css';
-import '@fontsource/noto-sans-sc/400.css';
-import '@fontsource/noto-sans-sc/600.css';
-import '@fontsource/noto-sans-sc/900.css';
+// Japanese, Korean and Chinese font rules are ~300 KB of CSS per language, so only the pages in
+// that language load them (as separate files). Elsewhere the few CJK words, such as the
+// language names, use the visitor's system font.
+import jp400 from '@fontsource/noto-sans-jp/400.css?url';
+import jp600 from '@fontsource/noto-sans-jp/600.css?url';
+import jp900 from '@fontsource/noto-sans-jp/900.css?url';
+import kr400 from '@fontsource/noto-sans-kr/400.css?url';
+import kr600 from '@fontsource/noto-sans-kr/600.css?url';
+import kr900 from '@fontsource/noto-sans-kr/900.css?url';
+import sc400 from '@fontsource/noto-sans-sc/400.css?url';
+import sc600 from '@fontsource/noto-sans-sc/600.css?url';
+import sc900 from '@fontsource/noto-sans-sc/900.css?url';
+// Thai fallback so Thai names never render as tofu
 import '@fontsource/noto-sans-thai/400.css';
 import '@fontsource/noto-sans-thai/600.css';
 import '@fontsource/noto-sans-thai/900.css';
@@ -49,6 +52,11 @@ const { title, description, locale, path = '', alternates = LOCALES, jsonLd, ima
 const lang = LANG_MAP[locale] ?? locale;
 const dir = DIR[locale] ?? 'ltr';
 const base = localeBase(locale);
+const CJK_FONTS: Record<string, string[]> = {
+  ja: [jp400, jp600, jp900],
+  ko: [kr400, kr600, kr900],
+  zh: [sc400, sc600, sc900],
+};
 // footer language switcher: the same page in each language when it exists, else that language's home
 const langHrefs: Record<string, string> = Object.fromEntries(
   LOCALES.map((l) => [l, alternates.includes(l) ? localePath(l, path) : localePath(l)])
@@ -68,6 +76,7 @@ const langHrefs: Record<string, string> = Object.fromEntries(
       noindex={noindex}
       jsonLd={jsonLd}
     />
+    {(CJK_FONTS[locale] ?? []).map((href) => <link rel="stylesheet" href={href} />)}
     <link rel="icon" type="image/png" sizes="32x32" href={`/favicon-32.png`} />
     <link rel="icon" type="image/png" sizes="48x48" href={`/favicon-48.png`} />
     <link rel="icon" type="image/png" sizes="64x64" href={`/favicon-64.png`} />
