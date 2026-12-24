@@ -1,5 +1,4 @@
 ---
-import { APP_STORE_URL } from '../data/content';
 import StoreBadge from './StoreBadge.astro';
 import ToyTile from './ToyTile.astro';
 interface Props {
@@ -21,7 +20,7 @@ const HERO_TILES = ['dog', 'cat', 'bunny', 'parrot'];
       </h1>
       <p class="hero-standfirst">{t.hero.standfirst}</p>
       <div class="hero-actions">
-        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} size="md" />
+        <StoreBadge top={t.cta.store_top} bottom={t.cta.store_bottom} label={t.cta.store} placement="hero" size="md" />
       </div>
       {t.cta.rating && (
         <p class="hero-rating">

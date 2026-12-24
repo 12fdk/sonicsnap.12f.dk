@@ -1,0 +1,133 @@
+name: IndexNow
+
+# Tells the IndexNow search engines (Bing, Yandex, Seznam, Naver, Yep) which URLs changed,
+# after each GitHub Pages deploy. Only URLs that are new or have a different <lastmod> than
+# in the sitemap of the last successful submission are sent. Google does not take part.
+#
+# The key is PUBLIC by design (served as /{key}.txt, see public/), so it is no secret.
+#
+# Called from deploy.yml, not triggered by `deployment_status`: that event's token cannot
+# write to the cache, so the snapshot would never be kept and every run would send everything.
+# Same approach as 12fdk/12f.dk; the difference is that the sitemap comes from the build
+# (artifact `sitemap`), and nothing is sent before the live site serves that same sitemap.
+on:
+  workflow_call:
+    inputs:
+      site_url:
+        description: "Root URL of the published site"
+        required: true
+        type: string
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - name: Get the sitemap of this build
+        uses: actions/download-artifact@v8
+        with:
+          name: sitemap
+          path: built
+
+      # Saved again at the end of the job, only if the job succeeds.
+      - name: Restore the last submitted sitemap
+        uses: actions/cache@v6
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            indexnow-
+
+      - name: Submit changed URLs to IndexNow
+        env:
+          INDEXNOW_KEY: b0b687723d7b1c12e407c2dfb52947d1
+          SITE_URL: ${{ inputs.site_url }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, sys, time, urllib.error, urllib.request
+          import xml.etree.ElementTree as ET
+          from urllib.parse import urlparse
+
+          key = os.environ["INDEXNOW_KEY"]
+          site = os.environ["SITE_URL"].rstrip("/") + "/"
+          key_url = f"{site}{key}.txt"
+          NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+          def fetch(url):
+              # Cloudflare answers 403 to the default Python-urllib User-Agent.
+              req = urllib.request.Request(url, headers={
+                  "User-Agent": "indexnow-gha", "Cache-Control": "no-cache"})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  return r.read()
+
+          def urls(xml):
+              """{loc: lastmod} of a <urlset>."""
+              return {u.findtext(f"{NS}loc").strip(): (u.findtext(f"{NS}lastmod") or "").strip()
+                      for u in ET.fromstring(xml).findall(f"{NS}url")}
+
+          def live_urls():
+              index = ET.fromstring(fetch(f"{site}sitemap-index.xml"))
+              out = {}
+              for loc in index.iter(f"{NS}loc"):
+                  out.update(urls(fetch(loc.text.strip())))
+              return out
+
+          current = {}
+          for path in sorted(glob.glob("built/sitemap-[0-9]*.xml")):
+              with open(path, "rb") as f:
+                  current.update(urls(f.read()))
+          if not current:
+              sys.exit("The build has no sitemap URLs.")
+          print(f"Built sitemap: {len(current)} URL(s)")
+
+          snap = ".indexnow/sitemap.json"
+          os.makedirs(".indexnow", exist_ok=True)
+          previous = {}
+          if os.path.exists(snap):
+              with open(snap) as f:
+                  previous = json.load(f)
+          # A URL without lastmod is sent only when it is new: we cannot tell if it changed.
+          changed = sorted(u for u, lm in current.items()
+                           if u not in previous or (lm and previous[u] != lm))
+          if not changed:
+              print("No changed URLs since the last submission.")
+
+          if changed:
+              # The Pages CDN keeps files for up to 10 minutes. Wait until it serves this
+              # build, so the engines never fetch the old version or miss the key file.
+              deadline = time.time() + 12 * 60
+              while True:
+                  try:
+                      if live_urls() == current and fetch(key_url).decode().strip() == key:
+                          break
+                      state = "the live sitemap or key file is not from this build yet"
+                  except (OSError, ET.ParseError) as e:
+                      state = str(e)
+                  if time.time() > deadline:
+                      sys.exit(f"Gave up waiting for the deploy: {state}")
+                  print(f"Waiting: {state}", flush=True)
+                  time.sleep(20)
+
+              print(f"Submitting {len(changed)} URL(s):")
+              print("\n".join(f"  {u}" for u in changed))
+              for i in range(0, len(changed), 10000):  # IndexNow's limit per request
+                  body = json.dumps({"host": urlparse(site).netloc, "key": key,
+                                     "keyLocation": key_url,
+                                     "urlList": changed[i:i + 10000]}).encode()
+                  req = urllib.request.Request(
+                      "https://api.indexnow.org/indexnow", data=body, method="POST",
+                      headers={"Content-Type": "application/json; charset=utf-8",
+                               "User-Agent": "indexnow-gha"})
+                  try:
+                      with urllib.request.urlopen(req, timeout=60) as r:
+                          print(f"IndexNow answered {r.status}")
+                  except urllib.error.HTTPError as e:
+                      # The job fails, the snapshot is not saved, the next deploy tries again.
+                      sys.exit(f"IndexNow answered {e.code}: {e.read().decode(errors='replace')}")
+
+          with open(snap, "w") as f:
+              json.dump(current, f)
+          PY

@@ -1,0 +1,25 @@
+---
+/** Landing page: the most searched-for guides, plus a link to the hub. Direct links from the
+ *  home page are how search engines find the guides in each language. */
+import TopicCards from './TopicCards.astro';
+import { localePath } from '../data/content';
+import { homeTopics } from '../data/topics';
+interface Props {
+  t: Record<string, any>;
+  locale: string;
+}
+const { t, locale } = Astro.props;
+const topics = homeTopics(locale);
+---
+{topics.length > 0 && (
+  <section class="chapter chapter-cream home-guides">
+    <div class="wrap">
+      <header class="home-guides-head">
+        <h2 class="section-title">{t.topics.hubTitle}</h2>
+        <p class="home-guides-intro">{t.topics.hubIntro}</p>
+      </header>
+      <TopicCards topics={topics} locale={locale} t={t} fit />
+      <p class="home-guides-more"><a href={localePath(locale, 'guides/')}>{t.footer.guides}</a></p>
+    </div>
+  </section>
+)}

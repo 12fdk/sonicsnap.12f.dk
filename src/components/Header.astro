@@ -1,6 +1,6 @@
 ---
-import { APP_STORE_URL } from '../data/content';
 import { topicsFor } from '../data/topics';
+import { storeLink } from '../lib/store-link';
 interface Props {
   t: Record<string, any>;
   base: string;
@@ -21,7 +21,7 @@ const hasGuides = topicsFor(locale).length > 0;
       <a class="link" href={`${base}/#questions`}>{t.nav.questions}</a>
       {hasGuides && <a class="link head-nav-guides" href={`${base}/guides/`}>{t.nav.guides}</a>}
     </nav>
-    <a class="button head-cta" href={APP_STORE_URL}>
+    <a class="button head-cta" {...storeLink(Astro.url, 'header')}>
       {t.nav.download}
     </a>
   </div>

@@ -1,5 +1,5 @@
 ---
-import { APP_STORE_URL } from '../data/content';
+import { storeLink } from '../lib/store-link';
 interface Props {
   t: Record<string, any>;
   base: string;
@@ -21,7 +21,7 @@ const { t, base } = Astro.props;
             <li>{l}</li>
           ))}
         </ul>
-        <a class="price-cta cta-free" href={APP_STORE_URL}>{t.cta.store}</a>
+        <a class="price-cta cta-free" {...storeLink(Astro.url, 'pricing-free')}>{t.cta.store}</a>
       </div>
       <div class="price-card card-full">
         <h3 class="price-title">{t.pricing.unlockTitle}</h3>
@@ -31,7 +31,7 @@ const { t, base } = Astro.props;
             <li>{l}</li>
           ))}
         </ul>
-        <a class="price-cta cta-full" href={APP_STORE_URL}>{t.pricing.unlockCta ?? t.cta.store}</a>
+        <a class="price-cta cta-full" {...storeLink(Astro.url, 'pricing-full')}>{t.pricing.unlockCta ?? t.cta.store}</a>
       </div>
     </div>
     <p class="pricing-after">{t.pricing.after}</p>
