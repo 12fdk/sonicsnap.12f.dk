@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Zvuky zvierat pre deti: skutočné zvuky | SonicSnap",
-    "description": "Zvuky zvierat pre deti: skutočné zvuky, skutočné videoklipy a vyslovený názov. Domáce zvieratá, farma, divoké a morské zvieratá, pre deti od 1 do 2 rokov."
+    "title": "Zvuky zvierat pre deti: klepni a počúvaj | SonicSnap",
+    "description": "Zvuky zvierat pre deti: zvuk, krátky videoklip a vyslovený názov. Domáce zvieratá, farma, divoké a morské zvieratá, pre deti od 1 do 2 rokov."
   },
   "kicker": "Bú, hav, vrr",
-  "title": "Zvuky zvierat pre deti, so skutočnými zvieratami",
-  "lede": "„Ako robí kravička?“ je jedna z prvých hier, ktoré s batoľaťom hráme. Aplikácia so zvukmi zvierat pre deti môže túto hru posunúť ďalej ako knižka o farme: skutočná krava, skutočné bú, rev leva, hrajúci sa delfín a zakaždým jasne vyslovený názov. Tu je, čo hľadať a ako sa hrať spolu.",
+  "title": "Zvuky zvierat pre deti: klepnúť, počúvať, pomenovať",
+  "lede": "„Ako robí kravička?“ je jedna z prvých hier, ktoré s batoľaťom hráme. Aplikácia so zvukmi zvierat pre deti môže túto hru posunúť ďalej ako knižka o farme: krava, ktorá bučí, lev, ktorý reve, hrajúci sa delfín a zakaždým jasne vyslovený názov. Tu je, čo hľadať a ako sa hrať spolu.",
   "sections": [
     {
       "heading": "Prečo batoľatá milujú zvuky zvierat",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Skutočné zvuky zvierat, alebo kreslené zvuky?",
+      "heading": "Realistické zvuky zvierat, alebo kreslené zvuky?",
       "paragraphs": [
-        "Mnohé aplikácie so zvieratami používajú kreslené zvieratá a vymyslené zvuky. Môžu byť roztomilé, ale kreslené „mňau“ neznie veľmi ako mačka na vašom gauči. Rodičia, ktorí hľadajú skutočné zvuky zvierat pre deti, zvyčajne chcú opak: skutočnú nahrávku skutočného zvieraťa.",
-        "V SonicSnap má každé zviera svoj skutočný zvuk a krátky skutočný videoklip, takže dieťa vidí, ako sa kôň pohybuje, keď erdží, alebo sleduje leva, keď reve. Potom priateľský hlas povie názov. Zvuk, pohyb a slovo prídu spolu."
+        "Mnohé aplikácie so zvieratami používajú kreslené zvieratá a vymyslené zvuky. Môžu byť roztomilé, ale kreslené „mňau“ neznie veľmi ako mačka na vašom gauči. Rodičia, ktorí hľadajú realistické zvuky zvierat pre deti, zvyčajne chcú opak: zvuk, ktorý dieťa spozná, keď zviera stretne.",
+        "V SonicSnap má každé zviera svoj vlastný zvuk a krátky videoklip, takže dieťa vidí, ako sa kôň pohybuje, keď erdží, alebo sleduje leva, keď reve. Potom priateľský hlas povie názov. Zvuk, pohyb a slovo prídu spolu."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Aká je dobrá aplikácia so zvukmi zvierat pre deti?",
-      "a": "Hľadajte skutočné zvuky zvierat namiesto kreslených zvukov, hlas, ktorý povie názov zvieraťa, veľké obrázky a žiadne reklamy. Aplikácie, ktoré ukážu skutočné video zvieraťa, pomáhajú dieťaťu spojiť zvuk so zvieraťom."
+      "a": "Hľadajte realistické zvuky zvierat namiesto kreslených zvukov, hlas, ktorý povie názov zvieraťa, veľké obrázky a žiadne reklamy. Aplikácie, ktoré ukážu video zvieraťa, pomáhajú dieťaťu spojiť zvuk so zvieraťom."
     },
     {
       "q": "V akom veku sa deti učia zvuky zvierat?",
       "a": "Mnohé deti začnú zvuky zvierat napodobňovať niekedy počas druhého roka, často skôr, ako povedia názov zvieraťa. Každé dieťa je iné a spoločné hranie so zvukmi je zábavný spôsob, ako to trénovať."
     },
     {
-      "q": "Používa SonicSnap skutočné zvuky zvierat?",
-      "a": "Áno. Každé zviera má svoj skutočný zvuk a krátky skutočný videoklip a jasný hlas povie názov v jazyku vášho zariadenia."
+      "q": "Čo moje dieťa v SonicSnap počuje a vidí?",
+      "a": "Každé zviera má svoj vlastný zvuk a krátky videoklip a jasný hlas povie názov v jazyku vášho zariadenia."
     },
     {
       "q": "Ktoré zvieratá sú zadarmo?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Počujte skutočné bú",
+    "heading": "Vypočujte si, ako krava bučí",
     "sub": "Stiahnutie zadarmo a všetky domáce zvieratá zadarmo navždy."
   }
 }

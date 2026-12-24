@@ -43,7 +43,7 @@
   "enName": "Hrvatski",
   "meta": {
     "title": "SonicSnap: Učenje za Mališane — Prve riječi za djecu 1–2",
-    "description": "SonicSnap pretvara znatiželju vašeg djeteta od 1 do 2 godine u prve riječi: pravi zvukovi, pravi video klipovi i jasan, prijatan glas u 24 jezika. 100% bez reklama, bez pretplate, jednokratna kupnja."
+    "description": "SonicSnap pretvara znatiželju vašeg djeteta od 1 do 2 godine u prve riječi: zvukovi, kratki video isječci i jasan, prijatan glas u 24 jezika. 100% bez reklama, bez pretplate, jednokratna kupnja."
   },
   "nav": {
     "inside": "Unutra",
@@ -65,19 +65,19 @@
     "slogan_b": "Mnogo prvih riječi.",
     "word": "1–2",
     "photoAlt": "Štenica, jedno od životinja koje vaš mališan može čuti i poimenuvati",
-    "lede": "Većina aplikacija za ovu dob puna je reklama, računa i pretplata koje nisu stvorene za godišnje dijete. SonicSnap je upravo suprotno: pravi zvukovi, pravi video klipovi i jasan, prijatan glas koji izgovara ime svega što vaše dijete dodirne — životinje, vozila, glazbala i još mnogo toga. Bez reklama. Bez računa. Jedna mala uplata otključava sve, zauvijek, a možete je dijeliti s cijelom obitelji. Stvorena je za mala ručica, a kategorija Kućni ljubimci je besplatna, uvijek. Vi odlučujete kada je ekransko vrijeme vrijedno — s SonicSnapom, stvarno jest."
+    "lede": "Većina aplikacija za ovu dob puna je reklama, računa i pretplata koje nisu stvorene za godišnje dijete. SonicSnap je upravo suprotno: zvukovi, kratki video isječci i jasan, prijatan glas koji izgovara ime svega što vaše dijete dodirne — životinje, vozila, glazbala i još mnogo toga. Bez reklama. Bez računa. Jedna mala uplata otključava sve, zauvijek, a možete je dijeliti s cijelom obitelji. Stvorena je za mala ručica, a kategorija Kućni ljubimci je besplatna, uvijek. Vi odlučujete kada je ekransko vrijeme vrijedno — s SonicSnapom, stvarno jest."
   },
   "features": {
     "heading": "Sve što bi aplikacija prvih riječi trebala biti",
     "rows": [
       {
-        "title": "Pravi zvukovi, pravi klipovi",
+        "title": "Zvukovi, isječci i imena",
         "lines": [
-          "Svaka životinja, svako vozilo i svako glazbalo reproduciraju svoj pravi zvuk",
+          "Svaka životinja, svako vozilo i svako glazbalo reproduciraju svoj vlastiti zvuk",
           "Jasan, prijatan glas izgovara ime",
           "Dodirnite da biste ponovno čuli koliko god puta želite"
         ],
-        "alt": "Pas, jedna od stvari koje u aplikaciji reproducira pravi zvuk"
+        "alt": "Pas, jedna od stvari koje u aplikaciji reproducira zvuk"
       },
       {
         "title": "Deset kategorija svakodnevnog svijeta",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Što vaš mališan vidi u aplikaciji",
-    "note": "Ovo je prava aplikacija, s pravim sadržajem.",
+    "note": "Ovako vaše dijete vidi aplikaciju.",
     "countNote": "Neki elementi pojavljuju se u više od jedne kategorije, zato je zbroj veći od 137 jedinstvenih.",
     "heading": "Unutar aplikacije",
     "indexAria": "Odaberi kategoriju",

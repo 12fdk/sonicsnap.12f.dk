@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Zvukovi vozila za djecu: sirene i motori | SonicSnap",
-    "description": "Zvukovi vozila za djecu koja vole vatrogasna vozila, autobuse i avione: pravi zvukovi, pravi isječci i izgovoreno ime. Savjeti za male ljubitelje vozila."
+    "description": "Zvukovi vozila za djecu koja vole vatrogasna vozila, autobuse i avione: zvukovi, kratki isječci i izgovoreno ime. Savjeti za male ljubitelje vozila."
   },
   "kicker": "Ni-no, brm-brm",
   "title": "Zvukovi vozila za djecu koja vole sve što ima kotače",
-  "lede": "Neki se mališani zaustave pred svakim autobusom, pokazuju svaki avion i viču kad prođe vatrogasno vozilo. Ako je to vaše dijete, zvukovi vozila za djecu divan su način da hranite tu strast: prava sirena, pravi motor, kratak isječak vozila u pokretu i jasno izgovoreno ime.",
+  "lede": "Neki se mališani zaustave pred svakim autobusom, pokazuju svaki avion i viču kad prođe vatrogasno vozilo. Ako je to vaše dijete, zvukovi vozila za djecu divan su način da hranite tu strast: sirena, motor, kratak isječak vozila u pokretu i jasno izgovoreno ime.",
   "sections": [
     {
       "heading": "Zašto su mališani opsjednuti kamionima i sirenama",
@@ -17,7 +17,7 @@
     {
       "heading": "Koja su vozila u SonicSnapu",
       "paragraphs": [
-        "Kategorija Vozila u SonicSnapu ima 18 stavki, svaku s pravim zvukom, pravim video isječkom i izgovorenim imenom:"
+        "Kategorija Vozila u SonicSnapu ima 18 stavki, svaku s vlastitim zvukom, kratkim video isječkom i izgovorenim imenom:"
       ],
       "bullets": [
         "Na cesti: auto, autobus, kamion, motocikl, moped, trkaći auto i bicikl.",
@@ -50,15 +50,15 @@
     {
       "heading": "Kako radi",
       "paragraphs": [
-        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Vaše dijete dodirne veliku sliku i vozilo oživi sa svojim pravim zvukom i isječkom, a prijateljski glas izgovori ime na jeziku vašeg uređaja, na 24 jezika. Može ponovno dodirnuti koliko god puta želi.",
+        "SonicSnap je aplikacija za iOS, Made for Kids, osmišljena za djecu od 1 do 2 godine. Vaše dijete dodirne veliku sliku i vozilo oživi sa svojim zvukom i isječkom, a prijateljski glas izgovori ime na jeziku vašeg uređaja, na 24 jezika. Može ponovno dodirnuti koliko god puta želi.",
         "Aplikacija je 100% bez reklama, bez računa. Nekoliko vozila možete besplatno isprobati, a jednokratna Puna verzija otključava sva, zajedno sa svim ostalim kategorijama."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Jesu li zvukovi vozila pravi?",
-      "a": "Da. Svako vozilo u SonicSnapu pušta pravi zvuk, primjerice pravu sirenu ili motor, uz kratak pravi video isječak, a jasan glas izgovara njegovo ime."
+      "q": "Što moje dijete čuje i vidi uz svako vozilo?",
+      "a": "Svako vozilo u SonicSnapu pušta svoj vlastiti zvuk, primjerice sirenu ili motor, uz kratak video isječak, a jasan glas izgovara njegovo ime."
     },
     {
       "q": "Moje je dijete opsjednuto vatrogasnim vozilima. Je li to normalno?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Čujte pravu sirenu",
+    "heading": "Poslušajte sirenu",
     "sub": "Besplatno za preuzimanje, s nekoliko vozila koja možete odmah isprobati."
   }
 }

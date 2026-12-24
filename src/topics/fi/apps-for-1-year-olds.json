@@ -36,7 +36,7 @@
         "Tehty tälle iälle: suunniteltu 1–2-vuotiaille, ei 3+-sovellus helpolla tilalla.",
         "Yksi iso kuva ruudulla kerrallaan eikä valikoita.",
         "Välitön vaste: yksi kosketus, jotain tapahtuu.",
-        "Aitoja asioita: oikeita kuvia ja ääniä, joita lapsi kohtaa maailmassa.",
+        "Tuttuja asioita: aidonnäköisiä kuvia ja ääniä, joita lapsi kohtaa maailmassa.",
         "Ei mitään luettavaa eikä mitään voitettavaa tai hävittävää.",
         "Ei mainoksia, ei tiliä eikä yllätysostoja.",
         "Selvä loppu, jotta laitteen on helppo laskea käsistä."
@@ -45,7 +45,7 @@
     {
       "heading": "Näin SonicSnap on rakennettu 1–2-vuotiaille",
       "paragraphs": [
-        "SonicSnap suunniteltiin tälle ikäryhmälle alusta asti. Jokaisella ruudulla on yksi iso kuva. Lapsesi koskettaa sitä ja saa aidon äänen, aidon videonpätkän ja selkeän, ystävällisen äänen, joka sanoo nimen. Hän voi koskettaa uudelleen niin monta kertaa kuin haluaa. Valikoita, luettavaa tai pisteitä ei ole.",
+        "SonicSnap suunniteltiin tälle ikäryhmälle alusta asti. Jokaisella ruudulla on yksi iso kuva. Lapsesi koskettaa sitä ja saa äänen, lyhyen videonpätkän ja selkeän, ystävällisen äänen, joka sanoo nimen. Hän voi koskettaa uudelleen niin monta kertaa kuin haluaa. Valikoita, luettavaa tai pisteitä ei ole.",
         "Siinä on 137 arjen asiaa 10 kategoriassa lemmikeistä ja maatilan eläimistä ajoneuvoihin ja soittimiin, 24 kielellä. Se on Made for Kids, 100 % mainokseton eikä vaadi tiliä. Lataa se ilmaiseksi; Lemmikit-kategoria on ikuisesti ilmainen, ja yksi vapaaehtoinen maksu avaa loput."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Onko olemassa hyviä pelejä 1-vuotiaalle?",
-      "a": "On, jos ne ovat yksinkertaisia: yksi iso kuva, yksi kosketus, välitön aito ääni eikä mainoksia. Käyttäkää niitä lyhyesti ja yhdessä, kuten AAP ehdottaa."
+      "a": "On, jos ne ovat yksinkertaisia: yksi iso kuva, yksi kosketus, välitön ääni eikä mainoksia. Käyttäkää niitä lyhyesti ja yhdessä, kuten AAP ehdottaa."
     },
     {
       "q": "Mitkä sovellukset sopivat parhaiten 18 kuukauden ikäiselle?",
-      "a": "Yksinkertaiset ”kosketa ja kuule” -sovellukset, joissa on oikeita kuvia ja ääniä, jotka on tehty 1–2-vuotiaille ja joissa ei ole luettavaa eikä mainoksia. Käyttäkää niitä yhdessä ja nimetkää näkemänne."
+      "a": "Yksinkertaiset ”kosketa ja kuule” -sovellukset, joissa on aidonnäköisiä kuvia ja ääniä, jotka on tehty 1–2-vuotiaille ja joissa ei ole luettavaa eikä mainoksia. Käyttäkää niitä yhdessä ja nimetkää näkemänne."
     },
     {
       "q": "Voiko 1-vuotias käyttää iPadia?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Tehty 1–2-vuotiaille",
-    "sub": "Lataa SonicSnap ilmaiseksi ja tutkikaa aitoja ääniä ja videonpätkiä yhdessä, kosketus kerrallaan."
+    "sub": "Lataa SonicSnap ilmaiseksi ja tutkikaa ääniä ja videonpätkiä yhdessä, kosketus kerrallaan."
   }
 }

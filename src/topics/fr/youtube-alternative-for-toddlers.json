@@ -1,17 +1,17 @@
 {
   "meta": {
-    "title": "Alternative à YouTube pour tout-petits : vraies vidéos",
-    "description": "Une alternative à YouTube pour tout-petits : de vraies vidéos d'animaux et de véhicules que votre enfant choisit en touchant, sans pub ni fil."
+    "title": "Alternative à YouTube pour tout-petits : sans pub",
+    "description": "Une alternative à YouTube pour tout-petits : des vidéos d'animaux et de véhicules que votre enfant choisit en touchant, sans pub ni fil."
   },
   "kicker": "À la place du fil",
-  "title": "Une alternative à YouTube pour les tout-petits qui adorent les vrais animaux et les vrais sons",
-  "lede": "Beaucoup de familles commencent avec des vidéos de cris d'animaux ou de premiers mots sur YouTube. Les tout-petits adorent les vraies vaches, les vrais trains et les vrais bruits. Ce que les parents aiment moins, ce sont les pubs, la vidéo suivante qui s'enchaîne, et la dérive d'une vidéo calme à la ferme vers quelque chose de bruyant. Voici ce qu'il faut chercher dans une alternative à YouTube pour les tout-petits.",
+  "title": "Une alternative à YouTube pour les tout-petits qui adorent les animaux et leurs sons",
+  "lede": "Beaucoup de familles commencent avec des vidéos de cris d'animaux ou de premiers mots sur YouTube. Les tout-petits adorent les vaches, les trains et les bruits. Ce que les parents aiment moins, ce sont les pubs, la vidéo suivante qui s'enchaîne, et la dérive d'une vidéo calme à la ferme vers quelque chose de bruyant. Voici ce qu'il faut chercher dans une alternative à YouTube pour les tout-petits.",
   "sections": [
     {
       "heading": "Ce que les tout-petits trouvent dans ces vidéos",
       "paragraphs": [
-        "On comprend facilement pourquoi les vidéos de « bruits des animaux pour enfants » ont tant de succès. Un enfant d'un an est fasciné par le réel : la façon dont un cheval bouge, le bruit d'un camion de pompiers, un dauphin qui saute hors de l'eau. De vraies images et de vrais sons retiennent son attention bien mieux qu'un discours sur le sujet.",
-        "Le but n'est donc pas d'y renoncer. Il s'agit de garder le bon côté, les vraies vidéos et les vrais sons, et de laisser de côté ce qui n'a rien à faire entre les mains d'un tout-petit."
+        "On comprend facilement pourquoi les vidéos de « bruits des animaux pour enfants » ont tant de succès. Un enfant d'un an est fasciné par le réel : la façon dont un cheval bouge, le bruit d'un camion de pompiers, un dauphin qui saute hors de l'eau. Des images animées et des sons retiennent son attention bien mieux qu'un discours sur le sujet.",
+        "Le but n'est donc pas d'y renoncer. Il s'agit de garder le bon côté, les vidéos et les sons, et de laisser de côté ce qui n'a rien à faire entre les mains d'un tout-petit."
       ]
     },
     {
@@ -32,7 +32,7 @@
         "Pour un enfant de 1–2 ans, la meilleure alternative est un petit espace fermé, avec une limite claire. Cherchez :"
       ],
       "bullets": [
-        "De vraies vidéos et de vrais sons, pas des dessins animés.",
+        "Des vidéos et des sons réalistes, pas des dessins animés.",
         "L'enfant choisit ce qu'il voit en touchant : il participe, il ne fait pas que regarder.",
         "Un mot qui va avec : une voix qui dit le nom, pour que la vidéo devienne un mot à répéter ensemble.",
         "Aucune pub, et aucun lien qui fait sortir de l'app.",
@@ -42,7 +42,7 @@
     {
       "heading": "Où se situe SonicSnap",
       "paragraphs": [
-        "SonicSnap propose 137 vraies vidéos avec de vrais sons : animaux de compagnie, animaux de la ferme, animaux sauvages, animaux de la mer, véhicules, instruments, lieux, sport, objets du quotidien et quelques créatures fantastiques. Votre enfant touche une grande image, voit la vidéo, entend le son, puis une voix claire et chaleureuse dit le nom, dans l'une des 24 langues, selon la langue de l'appareil.",
+        "SonicSnap propose 137 courtes vidéos avec des sons : animaux de compagnie, animaux de la ferme, animaux sauvages, animaux de la mer, véhicules, instruments, lieux, sport, objets du quotidien et quelques créatures fantastiques. Votre enfant touche une grande image, voit la vidéo, entend le son, puis une voix claire et chaleureuse dit le nom, dans l'une des 24 langues, selon la langue de l'appareil.",
         "L'app est un ensemble d'images, pas un fil. Une seule chose par écran et aucun menu à explorer, donc aucune liste de vidéos recommandées à faire défiler. Votre enfant choisit ce qu'il touche, et peut toucher la même image aussi souvent qu'il le veut.",
         "Elle est 100 % sans pub et Made for Kids, sans compte. Elle est gratuite à télécharger, avec la catégorie Animaux de compagnie gratuite pour toujours, et la version complète est un achat unique, sans abonnement."
       ]
@@ -57,7 +57,7 @@
   "faq": [
     {
       "q": "Quelle alternative sûre à YouTube pour les tout-petits ?",
-      "a": "Pour les 1–2 ans, une app fermée, sans pub, avec du contenu réel et un ensemble clair de choses à explorer fonctionne bien. SonicSnap en est une : de vraies vidéos et de vrais sons que votre enfant choisit en touchant, sans pub et sans compte."
+      "a": "Pour les 1–2 ans, une app fermée, sans pub, avec du contenu simple et un ensemble clair de choses à explorer fonctionne bien. SonicSnap en est une : de courtes vidéos et des sons que votre enfant choisit en touchant, sans pub et sans compte."
     },
     {
       "q": "YouTube Kids convient-il à un enfant d'un an ?",
@@ -65,7 +65,7 @@
     },
     {
       "q": "Existe-t-il des vidéos de cris d'animaux sans pub ?",
-      "a": "Oui. SonicSnap propose de vraies vidéos d'animaux avec leurs vrais cris et leur nom prononcé, 100 % sans pub. La catégorie Animaux de compagnie est gratuite pour toujours."
+      "a": "Oui. SonicSnap propose de courtes vidéos d'animaux avec leurs cris et leur nom prononcé, 100 % sans pub. La catégorie Animaux de compagnie est gratuite pour toujours."
     },
     {
       "q": "Comment empêcher mon tout-petit d'enchaîner les vidéos ?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "De vraies vidéos. Pas de fil.",
-    "sub": "Téléchargez SonicSnap gratuitement et laissez votre tout-petit découvrir de vrais animaux, véhicules et sons, un toucher à la fois."
+    "heading": "De courtes vidéos. Pas de fil.",
+    "sub": "Téléchargez SonicSnap gratuitement et laissez votre tout-petit découvrir des animaux, des véhicules et des sons, un toucher à la fois."
   }
 }

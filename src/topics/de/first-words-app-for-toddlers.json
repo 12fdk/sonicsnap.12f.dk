@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Erste Wörter fürs Baby: Lern-App fürs Kleinkind | SonicSnap",
-    "description": "Erste Wörter für Baby und Kleinkind von 1–2: ein echtes Bild antippen, den echten Ton hören und den Namen klar gesprochen. Tipps fürs gemeinsame Benennen."
+    "description": "Erste Wörter für Baby und Kleinkind von 1–2: ein Bild antippen, den Ton hören und den Namen klar gesprochen. Tipps fürs gemeinsame Benennen."
   },
   "kicker": "Erste Wörter, gemeinsam",
   "title": "Erste Wörter fürs Baby und Kleinkind: eine App, die die echte Welt benennt",
-  "lede": "Irgendwo zwischen dem ersten und dem zweiten Geburtstag kommen die ersten Wörter. Eine gute App für erste Wörter kann dabei ein kleines bisschen helfen: Dein Kind tippt auf das Bild eines Hundes, hört ein echtes Bellen, sieht einen echten Hund und hört das Wort. Die größere Hilfe bist aber du, wenn du daneben sitzt und es mitsprichst.",
+  "lede": "Irgendwo zwischen dem ersten und dem zweiten Geburtstag kommen die ersten Wörter. Eine gute App für erste Wörter kann dabei ein kleines bisschen helfen: Dein Kind tippt auf das Bild eines Hundes, hört ihn bellen, sieht, wie er sich bewegt, und hört das Wort. Die größere Hilfe bist aber du, wenn du daneben sitzt und es mitsprichst.",
   "sections": [
     {
       "heading": "Was eine Erste-Wörter-App können sollte",
@@ -14,7 +14,7 @@
         "Wenn du Apps vergleichst, achte auf diese Punkte:"
       ],
       "bullets": [
-        "Echte Bilder statt Zeichentrick, damit der Hund auf dem Bildschirm aussieht wie der Hund im Park.",
+        "Naturgetreue Bilder statt Zeichentrick, damit der Hund auf dem Bildschirm aussieht wie der Hund im Park.",
         "Eine klare, freundliche Stimme, die den Namen sagt. In Bewertungen ziehen Eltern oft Punkte ab, wenn eine App nur ein Geräusch abspielt, aber nie das Wort sagt.",
         "Eine Sache pro Bildschirm, groß genug für kleine Finger, ohne Menüs, in denen man sich verirrt.",
         "Wiederholen, so oft man will. Kleinkinder tippen gern zwanzigmal auf dasselbe Bild, und genau diese Wiederholung ist der Sinn der Sache.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Viele Eltern stoßen auf Erste-Wörter-Apps, weil sie sich ein bisschen Sorgen machen. Ihr Kind ist 18 Monate oder zwei Jahre alt, sagt noch nicht viele Wörter, und sie möchten zu Hause etwas tun.",
         "Kinder fangen in sehr unterschiedlichem Alter an zu sprechen, und man vergleicht schnell. Wenn du dir aber Sorgen um die Sprache deines Kindes machst, sprich mit deiner Kinderärztin oder deinem Kinderarzt. Dort können Gehör und Entwicklung geprüft werden, und wenn nötig bekommt ihr eine Überweisung zur Logopädie. Das ist der richtige erste Schritt, und es ist nie zu früh, nachzufragen.",
-        "SonicSnap ist keine Therapie-App und behandelt keine Sprachverzögerung. Was es sein kann, ist ein einfaches Benennspiel, das ihr zusammen spielt: ein echtes Geräusch, das die Aufmerksamkeit deines Kindes weckt, ein klares Wort, und du daneben, um es zu wiederholen und auf eine Antwort zu warten. Bücher vorlesen, singen und im Alltag erzählen, was ihr gerade macht, sind viel wichtiger als jede App."
+        "SonicSnap ist keine Therapie-App und behandelt keine Sprachverzögerung. Was es sein kann, ist ein einfaches Benennspiel, das ihr zusammen spielt: ein Geräusch, das die Aufmerksamkeit deines Kindes weckt, ein klares Wort, und du daneben, um es zu wiederholen und auf eine Antwort zu warten. Bücher vorlesen, singen und im Alltag erzählen, was ihr gerade macht, sind viel wichtiger als jede App."
       ]
     },
     {
       "heading": "So funktioniert SonicSnap",
       "paragraphs": [
-        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Dein Kind tippt auf ein großes Bild, hört den echten Ton, sieht einen echten Videoclip und hört eine freundliche Stimme, die den Namen sagt. Es kann so oft erneut tippen, wie es möchte.",
+        "SonicSnap ist eine iOS-App, Made for Kids und für Kinder von 1–2 Jahren gestaltet. Dein Kind tippt auf ein großes Bild, hört den Ton, sieht einen kurzen Videoclip und hört eine freundliche Stimme, die den Namen sagt. Es kann so oft erneut tippen, wie es möchte.",
         "Namen, Töne und Erzählung folgen der Sprache des Geräts, in 24 Sprachen. Die App ist zu 100 % werbefrei und braucht kein Konto. Sie ist kostenlos zum Herunterladen, die Kategorie Haustiere ist für immer gratis, und in jeder anderen Kategorie sind ein paar Elemente gratis. Die volle Version ist ein Einmalkauf, ohne Abo."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Was ist die beste Lern-App für ein Kleinkind mit einem Jahr?",
-      "a": "Achte auf echte Bilder, eine klare Stimme, die jeden Namen sagt, eine Sache pro Bildschirm und keine Werbung. Vor allem: Wähle etwas, das ihr gern gemeinsam nutzt, denn das Reden mit deinem Kind beim Spielen hilft am meisten."
+      "a": "Achte auf naturgetreue Bilder, eine klare Stimme, die jeden Namen sagt, eine Sache pro Bildschirm und keine Werbung. Vor allem: Wähle etwas, das ihr gern gemeinsam nutzt, denn das Reden mit deinem Kind beim Spielen hilft am meisten."
     },
     {
       "q": "Wie viele Wörter sollte ein Kleinkind mit 18 Monaten sagen?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Zählen Tiergeräusche als erste Wörter?",
-      "a": "Viele Eltern und Fachleute zählen sie als frühe Wörter, wenn ein Kind sie benutzt, um etwas zu benennen, zum Beispiel „muh“ für eine Kuh. SonicSnap spielt das echte Geräusch und sagt dann den Namen, sodass dein Kind beides hört."
+      "a": "Viele Eltern und Fachleute zählen sie als frühe Wörter, wenn ein Kind sie benutzt, um etwas zu benennen, zum Beispiel „muh“ für eine Kuh. SonicSnap spielt das Geräusch und sagt dann den Namen, sodass dein Kind beides hört."
     }
   ],
   "cta": {

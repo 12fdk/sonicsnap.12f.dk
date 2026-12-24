@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Slikovne kartice za djecu koje oživljavaju | SonicSnap",
-    "description": "Slikovne kartice za djecu od 1 do 2 godine: svaka kartica pušta pravi zvuk i pravi video isječak te izgovara riječ. Kako ih koristiti bez ispitivanja."
+    "description": "Slikovne kartice za djecu od 1 do 2 godine: svaka kartica pušta zvuk i kratak video isječak te izgovara riječ. Kako ih koristiti bez ispitivanja."
   },
   "kicker": "Kartice koje se miču",
   "title": "Slikovne kartice za djecu, gdje svaka kartica oživi",
-  "lede": "Slikovne kartice su klasika: pas, lopta, autobus i uz svaku riječ. Aplikacija s karticama dodaje ono što papir ne može: pravi zvuk i sliku u pokretu. Evo kako se digitalne i papirnate kartice uspoređuju i kako koristiti jedne ili druge s mališanom, a da to ne postane ispit.",
+  "lede": "Slikovne kartice su klasika: pas, lopta, autobus i uz svaku riječ. Aplikacija s karticama dodaje ono što papir ne može: zvuk i sliku u pokretu. Evo kako se digitalne i papirnate kartice uspoređuju i kako koristiti jedne ili druge s mališanom, a da to ne postane ispit.",
   "sections": [
     {
       "heading": "Papirnate kartice ili aplikacija?",
@@ -17,7 +17,7 @@
     {
       "heading": "Žive kartice: slika, zvuk, isječak i riječ",
       "paragraphs": [
-        "U SonicSnapu svaka je „kartica“ jedna velika slika. Kad je dijete dodirne, čuje pravi zvuk, vidi pravi video isječak i čuje prijateljski glas koji izgovara riječ. Onda je može ponovno dodirnuti koliko god puta želi.",
+        "U SonicSnapu svaka je „kartica“ jedna velika slika. Kad je dijete dodirne, čuje zvuk, vidi kratak video isječak i čuje prijateljski glas koji izgovara riječ. Onda je može ponovno dodirnuti koliko god puta želi.",
         "Ima 137 kartica u 10 kategorija, pa komplet raste s interesima vašeg djeteta:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Aplikacija s karticama ima mnogo, neke imaju stotine kartica. Za jednogodišnjaka više nije uvijek bolje. Dobra aplikacija ima:"
       ],
       "bullets": [
-        "Prave fotografije ili video umjesto crteža.",
+        "Realistične slike ili video umjesto crteža.",
         "Jasan glas koji izgovara svaku riječ, pa nije potrebno čitanje.",
         "Jednu karticu odjednom, dovoljno veliku za dodir, bez ičega što odvlači pažnju.",
         "Bez reklama, bez računa i bez ičega što bi dijete moglo slučajno kupiti."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Koja je razlika između aplikacije s karticama i kartica za ispis?",
-      "a": "Kartice za ispis jeftine su i opipljive, ali zvukove i riječi dajete vi. Aplikacija poput SonicSnapa pušta pravi zvuk, prikazuje pravi video isječak i izgovara riječ, pa kartica oživi."
+      "a": "Kartice za ispis jeftine su i opipljive, ali zvukove i riječi dajete vi. Aplikacija poput SonicSnapa pušta zvuk, prikazuje kratak video isječak i izgovara riječ, pa kartica oživi."
     },
     {
       "q": "Koliko kartica ima SonicSnap?",

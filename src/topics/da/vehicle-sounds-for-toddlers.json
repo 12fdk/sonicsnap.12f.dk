@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Lyde for børn: sirener, motorer og biler | SonicSnap",
-    "description": "Billyde og lyde af køretøjer for børn, der elsker brandbiler, busser og fly: rigtige lyde, rigtige klip og navnet sagt højt. Tips til bilglade småbørn."
+    "description": "Billyde og lyde af køretøjer for børn, der elsker brandbiler, busser og fly: lyde, korte klip og navnet sagt højt. Tips til bilglade småbørn."
   },
   "kicker": "Baba, brum",
   "title": "Lyde for børn, der elsker alt med hjul",
-  "lede": "Nogle småbørn stopper op ved hver eneste bus, peger på hvert fly og råber højt, når en brandbil kører forbi. Hvis det lyder som dit barn, er lyde af køretøjer en dejlig måde at fodre passionen på: den rigtige sirene, den rigtige motor, et kort klip af køretøjet i bevægelse og navnet sagt tydeligt.",
+  "lede": "Nogle småbørn stopper op ved hver eneste bus, peger på hvert fly og råber højt, når en brandbil kører forbi. Hvis det lyder som dit barn, er lyde af køretøjer en dejlig måde at fodre passionen på: sirenen, motoren, et kort klip af køretøjet i bevægelse og navnet sagt tydeligt.",
   "sections": [
     {
       "heading": "Hvorfor småbørn er vilde med lastbiler og sirener",
@@ -17,7 +17,7 @@
     {
       "heading": "Hvilke køretøjer er der i SonicSnap",
       "paragraphs": [
-        "Køretøjer-kategorien i SonicSnap har 18 ting, hver med sin rigtige lyd, et rigtigt videoklip og det talte navn:"
+        "Køretøjer-kategorien i SonicSnap har 18 ting, hver med sin egen lyd, et kort videoklip og det talte navn:"
       ],
       "bullets": [
         "På vejen: bil, bus, lastbil, motorcykel, knallert, racerbil og cykel.",
@@ -50,15 +50,15 @@
     {
       "heading": "Sådan fungerer det",
       "paragraphs": [
-        "SonicSnap er en iOS-app, Made for Kids og lavet til børn på 1–2 år. Dit barn trykker på et stort billede, og køretøjet bliver levende med sin rigtige lyd og sit klip, og en venlig stemme siger navnet på din enheds sprog, på 24 sprog. Barnet kan trykke igen, så tit det vil.",
+        "SonicSnap er en iOS-app, Made for Kids og lavet til børn på 1–2 år. Dit barn trykker på et stort billede, og køretøjet bliver levende med sin egen lyd og sit klip, og en venlig stemme siger navnet på din enheds sprog, på 24 sprog. Barnet kan trykke igen, så tit det vil.",
         "Appen er 100% reklamefri og uden konto. Et par køretøjer er gratis at prøve, og den fulde udgave med engangsbetaling låser dem alle op, sammen med alle de andre kategorier."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Er lydene af køretøjerne rigtige?",
-      "a": "Ja. Hvert køretøj i SonicSnap spiller en rigtig lyd, fx en rigtig sirene eller motor, sammen med et kort, rigtigt videoklip, og en klar stemme siger navnet."
+      "q": "Hvad hører og ser mit barn ved hvert køretøj?",
+      "a": "Hvert køretøj i SonicSnap spiller sin egen lyd, fx en sirene eller en motor, sammen med et kort videoklip, og en klar stemme siger navnet."
     },
     {
       "q": "Mit barn er helt vildt med brandbiler. Er det normalt?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Hør den rigtige sirene",
+    "heading": "Hør sirenen",
     "sub": "Gratis at hente, med et par køretøjer, I kan prøve med det samme."
   }
 }

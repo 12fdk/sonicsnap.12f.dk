@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Dyrelyde for børn: app med rigtige dyrelyde | SonicSnap",
-    "description": "En dyrelyde-app for småbørn med rigtige dyrelyde, rigtige videoklip og navnet sagt højt. Kæledyr, landdyr, vilde dyr og havdyr, lavet til 1–2 år."
+    "title": "Dyrelyde for børn: app med lyd og video | SonicSnap",
+    "description": "En dyrelyde-app for småbørn: hvert dyr har en lyd, et kort videoklip og sit navn sagt højt. Kæledyr, landdyr, vilde dyr og havdyr, lavet til 1–2 år."
   },
   "kicker": "Muh, vov, brøl",
-  "title": "Dyrelyde for børn: en app med rigtige dyr",
-  "lede": "„Hvad siger koen?“ er en af de første lege, de fleste af os leger med et lille barn. En app med dyrelyde for børn kan tage legen videre end bondegårdsbogen: en rigtig ko, et rigtigt muh, en løves brøl, en delfin, der leger, og navnet sagt tydeligt hver gang. Her kan du læse, hvad du skal kigge efter, og hvordan I leger det sammen.",
+  "title": "Dyrelyde for børn: tryk, lyt og sig navnet",
+  "lede": "„Hvad siger koen?“ er en af de første lege, de fleste af os leger med et lille barn. En app med dyrelyde for børn kan tage legen videre end bondegårdsbogen: en ko, der siger muh, en løve, der brøler, en delfin, der leger, og navnet sagt tydeligt hver gang. Her kan du læse, hvad du skal kigge efter, og hvordan I leger det sammen.",
   "sections": [
     {
       "heading": "Hvorfor småbørn elsker dyrelyde",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Rigtige dyrelyde eller tegnefilmslyde?",
+      "heading": "Naturtro dyrelyde eller tegnefilmslyde?",
       "paragraphs": [
-        "Mange dyre-apps bruger tegnede dyr og opfundne lyde. Det kan være sødt, men et tegnefilms-„miav“ lyder ikke meget som katten i jeres sofa. Forældre, der leder efter rigtige dyrelyde for småbørn, vil som regel have det modsatte: en rigtig optagelse af det rigtige dyr.",
-        "I SonicSnap har hvert dyr sin rigtige lyd og et kort, rigtigt videoklip, så dit barn ser, hvordan en hest bevæger sig, mens den vrinsker, eller ser en løve brøle. Derefter siger en venlig stemme navnet. Lyd, bevægelse og ord kommer sammen."
+        "Mange dyre-apps bruger tegnede dyr og opfundne lyde. Det kan være sødt, men et tegnefilms-„miav“ lyder ikke meget som katten i jeres sofa. Forældre, der leder efter naturtro dyrelyde for småbørn, vil som regel have det modsatte: en lyd, barnet kan genkende, når det møder dyret.",
+        "I SonicSnap har hvert dyr sin egen lyd og et kort videoklip, så dit barn ser, hvordan en hest bevæger sig, mens den vrinsker, eller ser en løve brøle. Derefter siger en venlig stemme navnet. Lyd, bevægelse og ord kommer sammen."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Hvad er en god dyrelyde-app for småbørn?",
-      "a": "Kig efter rigtige dyrelyde frem for tegnefilmslyde, en stemme, der siger dyrets navn, store billeder og ingen reklamer. Apps, der viser en rigtig video af dyret, hjælper dit barn med at forbinde lyden med dyret."
+      "a": "Kig efter naturtro dyrelyde frem for tegnefilmslyde, en stemme, der siger dyrets navn, store billeder og ingen reklamer. Apps, der viser en video af dyret, hjælper dit barn med at forbinde lyden med dyret."
     },
     {
       "q": "Hvornår lærer småbørn dyrelyde?",
       "a": "Mange børn begynder at efterligne dyrelyde et sted i deres andet leveår, ofte før de siger dyrets navn. Alle børn er forskellige, og at lytte til lydene sammen er en sjov måde at øve på."
     },
     {
-      "q": "Bruger SonicSnap rigtige dyrelyde?",
-      "a": "Ja. Hvert dyr har sin rigtige lyd og et kort, rigtigt videoklip, og en klar stemme siger navnet på din enheds sprog."
+      "q": "Hvad hører og ser mit barn i SonicSnap?",
+      "a": "Hvert dyr har sin egen lyd og et kort videoklip, og en klar stemme siger navnet på din enheds sprog."
     },
     {
       "q": "Hvilke dyr er gratis?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Hør det rigtige muh",
+    "heading": "Hør koen sige muh",
     "sub": "Gratis at hente, og alle kæledyr er gratis for altid."
   }
 }

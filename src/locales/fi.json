@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Taapero Oppiminen — Ensimmäiset sanat vauvalle 1–2",
-    "description": "SonicSnap muuntaa 1–2-vuotiaan uteliaisuuden ensimmäisiksi sanoiksi: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä 24 kielellä. 100 % mainokseton, ei tilauksia, kerran maksat."
+    "description": "SonicSnap muuntaa 1–2-vuotiaan uteliaisuuden ensimmäisiksi sanoiksi: ääniä, lyhyitä videonpätkiä ja selkeää ystävällistä ääntä 24 kielellä. 100 % mainokseton, ei tilauksia, kerran maksat."
   },
   "nav": {
     "inside": "Sisältö",
@@ -65,19 +65,19 @@
     "slogan_b": "Paljon ensimmäisiä sanoja.",
     "word": "1–2",
     "photoAlt": "Pennu, yksi eläimistä, jonka taaperosi voi kuulla ja nimetä",
-    "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: aitoja ääniä, aitoja videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
+    "lede": "Tämän ikäisten sovellukset ovat yleensä täynnä mainoksia, tilejä ja tilauksia, joita ei ole suunniteltu vauvalle. SonicSnap on vastakkainen: ääniä, lyhyitä videonpätkiä ja selkeää ystävällistä ääntä, joka sanoo nimen kaikelle, mitä lapsesi koskettaa – eläimet, ajoneuvot, soittimet ja paljon muuta. Ei mainoksia. Ei tileä. Yksi pieni maksu avaa kaiken, ikuisesti, ja voit jakaa sen koko perheelle. Se on suunniteltu pienille käsille, ja Lemmikit-kategoria on aina ilmainen. Sinä päätät, milloin näytönkäyttö on sen arvoista – SonicSnapin kanssa se todella on."
   },
   "features": {
     "heading": "Kaikki, minkä ensimmäisten sanojen sovelluksen tulisi olla",
     "rows": [
       {
-        "title": "Aitoja ääniä, aitoja pätkiä",
+        "title": "Äänet, videot ja nimet",
         "lines": [
-          "Jokainen eläin, ajoneuvo ja soittimus soittaa oman aidon äänensä",
+          "Jokainen eläin, ajoneuvo ja soittimus soittaa oman äänensä",
           "Selkeä, ystävällinen ääni sanoo nimen",
           "Kosketa kuulla uudelleen haluamasi monta kertaa"
         ],
-        "alt": "Koira, yksi asioista, jotka toistaa oikean äänen sovelluksessa"
+        "alt": "Koira, yksi asioista, joista kuuluu ääni sovelluksessa"
       },
       {
         "title": "Kymmenen arjen maailman kategoriaa",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Mitä taapero näkee sovelluksessa",
-    "note": "Tämä on todellinen sovellus, todellisella sisällöllä.",
+    "note": "Tältä sovellus näyttää lapsesi silmin.",
     "countNote": "Jotkut kohteet esiintyvät useammassakin kategoriassa, joten luvut yhdessä ovat enemmän kuin 137 ainutlaatuista.",
     "heading": "Sovelluksessa",
     "indexAria": "Valitse kategoria",

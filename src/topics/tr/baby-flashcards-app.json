@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Bebek Zeka Kartları: Hareket Eden, Konuşan Kartlar",
-    "description": "1–2 yaş için bebek zeka kartları uygulaması: her kart gerçek bir ses ve gerçek bir video klip oynatır ve kelimeyi söyler. Kartları ders yapmadan kullanın."
+    "description": "1–2 yaş için bebek zeka kartları uygulaması: her kart bir ses ve kısa bir video klip oynatır ve kelimeyi söyler. Kartları ders yapmadan kullanın."
   },
   "kicker": "Hareket eden kartlar",
   "title": "Her kartın canlandığı bir bebek zeka kartları uygulaması",
-  "lede": "Resimli kartlar bir klasiktir: bir köpek, bir top, bir otobüs ve her birinin kelimesi. Bir zeka kartları uygulaması, kâğıdın yapamadığını ekler: gerçek sesi ve hareket eden bir resmi. Dijital ve kâğıt kartların nasıl karşılaştırıldığı ve ikisini de küçük bir çocukla sınava dönüştürmeden nasıl kullanabileceğiniz burada.",
+  "lede": "Resimli kartlar bir klasiktir: bir köpek, bir top, bir otobüs ve her birinin kelimesi. Bir zeka kartları uygulaması, kâğıdın yapamadığını ekler: sesi ve hareket eden bir resmi. Dijital ve kâğıt kartların nasıl karşılaştırıldığı ve ikisini de küçük bir çocukla sınava dönüştürmeden nasıl kullanabileceğiniz burada.",
   "sections": [
     {
       "heading": "Kâğıt kartlar mı, kart uygulaması mı?",
@@ -17,7 +17,7 @@
     {
       "heading": "Canlı kartlar: resim, ses, klip ve kelime",
       "paragraphs": [
-        "SonicSnap'te her “kart” tek bir büyük resimdir. Çocuğunuz ona dokunduğunda gerçek sesi duyar, gerçek bir video klip görür ve kelimeyi söyleyen samimi bir ses işitir. Sonra istediği kadar tekrar dokunabilir.",
+        "SonicSnap'te her “kart” tek bir büyük resimdir. Çocuğunuz ona dokunduğunda sesi duyar, kısa bir video klip görür ve kelimeyi söyleyen samimi bir ses işitir. Sonra istediği kadar tekrar dokunabilir.",
         "10 kategoride 137 kart var; böylece set, çocuğunuzun ilgi alanlarıyla birlikte büyür:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Bazıları yüzlerce kartla gelen çok sayıda kart uygulaması var. Bir yaşındaki bir çocuk için daha fazlası her zaman daha iyi değildir. İyi bir uygulamada şunlar olur:"
       ],
       "bullets": [
-        "Çizimler yerine gerçek fotoğraflar ya da video.",
+        "Çizimler yerine gerçekçi resimler ya da video.",
         "Her kelimeyi söyleyen net bir ses; böylece okuma gerekmez.",
         "Aynı anda tek kart, dokunmaya yetecek kadar büyük, dikkat dağıtacak başka bir şey yok.",
         "Reklam yok, hesap yok ve çocuğunuzun yanlışlıkla satın alabileceği hiçbir şey yok."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Kart uygulaması ile yazdırılabilir kartlar arasındaki fark nedir?",
-      "a": "Yazdırılabilir kartlar ucuzdur ve elle tutulur, ama sesleri ve kelimeleri siz sağlarsınız. SonicSnap gibi bir uygulama gerçek sesi çalar, gerçek bir video klip gösterir ve kelimeyi söyler; böylece kart canlanır."
+      "a": "Yazdırılabilir kartlar ucuzdur ve elle tutulur, ama sesleri ve kelimeleri siz sağlarsınız. SonicSnap gibi bir uygulama sesi çalar, kısa bir video klip gösterir ve kelimeyi söyler; böylece kart canlanır."
     },
     {
       "q": "SonicSnap'te kaç kart var?",

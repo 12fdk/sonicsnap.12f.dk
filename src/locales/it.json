@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Apprendimento Bimbi — Prime parole per bimbi 1–2",
-    "description": "SonicSnap trasforma la curiosità del tuo bimbo di 1–2 anni nelle prime parole: suoni reali, clip video reali e una voce chiara e amichevole in 24 lingue. 100% senza pubblicità, nessun abbonamento, sblocco una tantum."
+    "description": "SonicSnap trasforma la curiosità del tuo bimbo di 1–2 anni nelle prime parole: suoni, brevi clip video e una voce chiara e amichevole in 24 lingue. 100% senza pubblicità, nessun abbonamento, sblocco una tantum."
   },
   "nav": {
     "inside": "Dentro",
@@ -65,19 +65,19 @@
     "slogan_b": "Tante prime parole.",
     "word": "1–2",
     "photoAlt": "Un cucciolo, uno degli animali che il tuo bimbo può sentire e nominare",
-    "lede": "La maggior parte delle app per questa età è piena di pubblicità, account e abbonamenti non pensati per un bimbo di un anno. SonicSnap è l'opposto: suoni reali, clip video reali e una voce chiara e amichevole che dice il nome di tutto ciò su cui il tuo bambino preme — animali, veicoli, strumenti e altro. Nessuna pubblicità. Nessun account. Un piccolo pagamento una tantum sblocca tutto, per sempre, e puoi condividerlo con tutta la famiglia. È pensato per manine piccole, e la categoria Animali domestici è gratis, sempre. Decidi tu quando il tempo davanti allo schermo vale la pena — con SonicSnap, vale davvero."
+    "lede": "La maggior parte delle app per questa età è piena di pubblicità, account e abbonamenti non pensati per un bimbo di un anno. SonicSnap è l'opposto: suoni, brevi clip video e una voce chiara e amichevole che dice il nome di tutto ciò su cui il tuo bambino preme — animali, veicoli, strumenti e altro. Nessuna pubblicità. Nessun account. Un piccolo pagamento una tantum sblocca tutto, per sempre, e puoi condividerlo con tutta la famiglia. È pensato per manine piccole, e la categoria Animali domestici è gratis, sempre. Decidi tu quando il tempo davanti allo schermo vale la pena — con SonicSnap, vale davvero."
   },
   "features": {
     "heading": "Tutto ciò che un'app di prime parole dovrebbe essere",
     "rows": [
       {
-        "title": "Suoni reali, clip reali",
+        "title": "Suoni, clip e nomi",
         "lines": [
-          "Ogni animale, veicolo e strumento riproduce il suo suono reale",
+          "Ogni animale, veicolo e strumento riproduce il proprio suono",
           "Una voce chiara e amichevole dice il nome",
           "Tocca per riascoltarlo quante volte vuoi"
         ],
-        "alt": "Un cane, una delle cose che riproduce un suono reale nell'app"
+        "alt": "Un cane, una delle cose che riproduce un suono nell'app"
       },
       {
         "title": "Dieci categorie del mondo di tutti i giorni",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Quello che il tuo bimbo vede nell'app",
-    "note": "Questa è l'app vera, con contenuti reali.",
+    "note": "Ecco l'app come la vede il tuo bambino.",
     "countNote": "Alcuni elementi compaiono in più di una categoria, per questo i numeri totali superano i 137 unici.",
     "heading": "Nell'app",
     "indexAria": "Scegli una categoria",

@@ -36,7 +36,7 @@
         "Ennek a kornak készült: 1–2 éveseknek tervezve, nem egy 3+ app könnyített móddal.",
         "Egy nagy kép képernyőnként, menük nélkül.",
         "Azonnali reakció: egy érintés, és történik valami.",
-        "Valódi dolgok: valódi képek és hangok, amelyekkel a gyerek a világban találkozik.",
+        "Ismerős dolgok: élethű képek és hangok, amelyekkel a gyerek a világban találkozik.",
         "Semmi olvasnivaló, és semmi, amit meg lehet nyerni vagy el lehet veszíteni.",
         "Se reklám, se fiók, se meglepetésvásárlás.",
         "Egyértelmű vég, hogy könnyű legyen letenni az eszközt."
@@ -45,7 +45,7 @@
     {
       "heading": "Hogyan készült a SonicSnap 1–2 éveseknek",
       "paragraphs": [
-        "A SonicSnapet kezdettől erre a korra tervezték. Minden képernyőn egy nagy kép van. A gyereked megnyomja, és valódi hangot, valódi videóklipet kap, egy tiszta, barátságos hang pedig kimondja a nevet. Annyiszor nyomhatja meg újra, ahányszor csak akarja. Nincsenek menük, nincs olvasnivaló, és nincs pontszám.",
+        "A SonicSnapet kezdettől erre a korra tervezték. Minden képernyőn egy nagy kép van. A gyereked megnyomja, és hangot, rövid videóklipet kap, egy tiszta, barátságos hang pedig kimondja a nevet. Annyiszor nyomhatja meg újra, ahányszor csak akarja. Nincsenek menük, nincs olvasnivaló, és nincs pontszám.",
         "137 hétköznapi dolog van benne 10 kategóriában, a háziállatoktól és tanyasi állatoktól a járművekig és hangszerekig, 24 nyelven. Made for Kids, 100% reklámmentes, fiók nélkül. Töltsd le ingyen; a Háziállatok kategória örökre ingyenes, a többit pedig egyetlen, nem kötelező fizetés oldja fel."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Vannak jó appok egy egyévesnek?",
-      "a": "Igen, ha egyszerűek: egy nagy kép, egy érintés, azonnali valódi hang, és semmi reklám. Röviden és együtt használjátok, ahogy az AAP javasolja."
+      "a": "Igen, ha egyszerűek: egy nagy kép, egy érintés, azonnali hang, és semmi reklám. Röviden és együtt használjátok, ahogy az AAP javasolja."
     },
     {
       "q": "Milyen appok a legjobbak egy 18 hónaposnak?",
-      "a": "Egyszerű „nyomd meg és halld” appok valódi képekkel és hangokkal, 1–2 éveseknek tervezve, olvasnivaló és reklám nélkül. Használjátok együtt, és nevezzétek meg, amit láttok."
+      "a": "Egyszerű „nyomd meg és halld” appok élethű képekkel és hangokkal, 1–2 éveseknek tervezve, olvasnivaló és reklám nélkül. Használjátok együtt, és nevezzétek meg, amit láttok."
     },
     {
       "q": "Használhat iPadet egy egyéves?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "1–2 éveseknek készült",
-    "sub": "Töltsd le ingyen a SonicSnapet, és fedezzétek fel együtt a valódi hangokat és klipeket, érintésről érintésre."
+    "sub": "Töltsd le ingyen a SonicSnapet, és fedezzétek fel együtt a hangokat és klipeket, érintésről érintésre."
   }
 }

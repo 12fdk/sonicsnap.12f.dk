@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Kuvakortit lapsille, jotka liikkuvat ja puhuvat",
-    "description": "Kuvakortit 1–2-vuotiaille sovelluksessa: jokainen kortti soittaa aidon äänen ja videonpätkän ja sanoo sanan. Näin käytät kuvakortteja ilman kuulustelua."
+    "description": "Kuvakortit 1–2-vuotiaille sovelluksessa: jokainen kortti soittaa äänen ja lyhyen videonpätkän ja sanoo sanan. Näin käytät kuvakortteja ilman kuulustelua."
   },
   "kicker": "Kuvakortit, jotka liikkuvat",
   "title": "Kuvakortit vauvalle ja taaperolle: jokainen kortti herää eloon",
-  "lede": "Kuvakortit ovat klassikko: koira, pallo, linja-auto ja jokaiselle oma sana. Kuvakorttisovellus lisää sen, mihin paperi ei pysty: aidon äänen ja liikkuvan kuvan. Tässä vertaillaan digitaalisia ja paperisia kuvakortteja ja kerrotaan, miten kumpaakin voi käyttää taaperon kanssa niin, ettei siitä tule koetta.",
+  "lede": "Kuvakortit ovat klassikko: koira, pallo, linja-auto ja jokaiselle oma sana. Kuvakorttisovellus lisää sen, mihin paperi ei pysty: äänen ja liikkuvan kuvan. Tässä vertaillaan digitaalisia ja paperisia kuvakortteja ja kerrotaan, miten kumpaakin voi käyttää taaperon kanssa niin, ettei siitä tule koetta.",
   "sections": [
     {
       "heading": "Paperiset kuvakortit vai kuvakorttisovellus?",
@@ -17,7 +17,7 @@
     {
       "heading": "Elävät kuvakortit: kuva, ääni, videonpätkä ja sana",
       "paragraphs": [
-        "SonicSnapissa jokainen ”kortti” on yksi iso kuva. Kun lapsesi koskettaa sitä, hän kuulee aidon äänen, näkee aidon videonpätkän ja kuulee ystävällisen äänen sanovan sanan. Sitten hän voi koskettaa sitä uudelleen niin monta kertaa kuin haluaa.",
+        "SonicSnapissa jokainen ”kortti” on yksi iso kuva. Kun lapsesi koskettaa sitä, hän kuulee äänen, näkee lyhyen videonpätkän ja kuulee ystävällisen äänen sanovan sanan. Sitten hän voi koskettaa sitä uudelleen niin monta kertaa kuin haluaa.",
         "Kortteja on 137 kymmenessä kategoriassa, joten kokoelma kasvaa lapsesi kiinnostuksen mukana:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Kuvakorttisovelluksia on paljon, joissakin satoja kortteja. Enemmän ei aina ole parempi yksivuotiaalle. Hyvässä sovelluksessa on:"
       ],
       "bullets": [
-        "Aidot valokuvat tai video piirrosten sijaan.",
+        "Aidonnäköiset kuvat tai video piirrosten sijaan.",
         "Selkeä ääni, joka sanoo jokaisen sanan, joten lukutaitoa ei tarvita.",
         "Yksi kortti kerrallaan, tarpeeksi iso kosketettavaksi, eikä mitään muuta häiritsemässä.",
         "Ei mainoksia, ei tiliä eikä mitään, mitä lapsesi voisi ostaa vahingossa."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Mitä eroa on kuvakorttisovelluksella ja tulostettavilla kuvakorteilla?",
-      "a": "Tulostettavat kortit ovat edullisia ja konkreettisia, mutta äänet ja sanat tulevat sinulta. SonicSnapin kaltainen sovellus soittaa aidon äänen, näyttää aidon videonpätkän ja sanoo sanan, joten kortti herää eloon."
+      "a": "Tulostettavat kortit ovat edullisia ja konkreettisia, mutta äänet ja sanat tulevat sinulta. SonicSnapin kaltainen sovellus soittaa äänen, näyttää lyhyen videonpätkän ja sanoo sanan, joten kortti herää eloon."
     },
     {
       "q": "Montako kuvakorttia SonicSnapissa on?",

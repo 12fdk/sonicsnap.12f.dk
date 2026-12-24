@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "První slova dítěte: klepnout, slyšet, říct | SonicSnap",
-    "description": "Aplikace na první slova dítěte ve věku 1–2 let: skutečný obrázek, skutečný zvuk a jasný hlas, který řekne název. Tipy, jak spolu doma pojmenovávat svět."
+    "description": "Aplikace na první slova dítěte ve věku 1–2 let: obrázek, zvuk a jasný hlas, který řekne název. Tipy, jak spolu doma pojmenovávat svět."
   },
   "kicker": "První slova, společně",
   "title": "První slova dítěte: aplikace, která pojmenovává skutečný svět",
-  "lede": "Někdy mezi prvními a druhými narozeninami začnou přicházet slova. Dobrá aplikace na první slova dítěte může trochu pomoct: vaše dítě klepne na obrázek psa, uslyší skutečné štěkání, uvidí skutečného psa a uslyší slovo. Větší pomocí jste ale vy, když sedíte vedle něj a slovo říkáte také.",
+  "lede": "Někdy mezi prvními a druhými narozeninami začnou přicházet slova. Dobrá aplikace na první slova dítěte může trochu pomoct: vaše dítě klepne na obrázek psa, uslyší ho štěkat, uvidí ho v pohybu a uslyší slovo. Větší pomocí jste ale vy, když sedíte vedle něj a slovo říkáte také.",
   "sections": [
     {
       "heading": "Co by měla umět aplikace na první slova",
@@ -14,7 +14,7 @@
         "Při srovnávání aplikací hledejte tohle:"
       ],
       "bullets": [
-        "Skutečné obrázky, ne kreslené, aby pes na obrazovce vypadal jako pes v parku.",
+        "Realistické obrázky, ne kreslené, aby pes na obrazovce vypadal jako pes v parku.",
         "Jasný, přátelský hlas, který řekne název. Rodiče v recenzích často strhávají body aplikacím, které přehrají zvuk, ale nikdy neřeknou slovo.",
         "Jedna věc na obrazovce, dost velká pro malé prstíky, bez nabídek, ve kterých se dá ztratit.",
         "Opakování na přání. Batolata milují klepat na stejný obrázek dvacetkrát a právě o to opakování jde.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Mnoho rodičů přichází k aplikacím na první slova, protože si trochu dělají starosti. Jejich dítěti je 18 měsíců nebo dva roky, zatím neříká mnoho slov a oni chtějí doma něco dělat.",
         "Vývoj řeči u dětí probíhá velmi různě a je snadné srovnávat. Pokud si ale o řeč svého dítěte děláte starosti, promluvte si s pediatrem. Může zkontrolovat sluch a vývoj a v případě potřeby vás odeslat k logopedovi. To je ten správný první krok a nikdy není příliš brzy se zeptat.",
-        "SonicSnap není logopedická aplikace a opožděný vývoj řeči neléčí. Může ale být jednoduchou hrou na pojmenovávání, kterou hrajete spolu: skutečný zvuk, který upoutá pozornost dítěte, jasné slovo a vy, kdo ho zopakuje a počká na odpověď. Čtení knížek, zpívání a každodenní povídání o tom, co zrovna děláte, znamenají mnohem víc než jakákoli aplikace."
+        "SonicSnap není logopedická aplikace a opožděný vývoj řeči neléčí. Může ale být jednoduchou hrou na pojmenovávání, kterou hrajete spolu: zvuk, který upoutá pozornost dítěte, jasné slovo a vy, kdo ho zopakuje a počká na odpověď. Čtení knížek, zpívání a každodenní povídání o tom, co zrovna děláte, znamenají mnohem víc než jakákoli aplikace."
       ]
     },
     {
       "heading": "Jak SonicSnap funguje",
       "paragraphs": [
-        "SonicSnap je aplikace pro iOS, Made for Kids a navržená pro děti ve věku 1–2 let. Vaše dítě klepne na velký obrázek a uslyší skutečný zvuk, uvidí skutečný videoklip a uslyší přátelský hlas, který řekne název. Klepnout může znovu, kolikrát chce.",
+        "SonicSnap je aplikace pro iOS, Made for Kids a navržená pro děti ve věku 1–2 let. Vaše dítě klepne na velký obrázek a uslyší zvuk, uvidí krátký videoklip a uslyší přátelský hlas, který řekne název. Klepnout může znovu, kolikrát chce.",
         "Názvy, zvuky i vyprávění se řídí jazykem zařízení, ve 24 jazycích. Je 100 % bez reklam a bez účtu. Stažení je zdarma, kategorie Domácí zvířata je navždy zdarma a několik položek v každé další kategorii je také zdarma. Plná verze je jednorázový nákup, bez předplatného."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Jaká je nejlepší aplikace na první slova pro roční dítě?",
-      "a": "Hledejte skutečné obrázky, jasný hlas, který řekne každý název, jednu věc na obrazovce a žádné reklamy. Především ale vyberte něco, co vás bude bavit používat spolu, protože povídání s dítětem při hře pomáhá nejvíc."
+      "a": "Hledejte realistické obrázky, jasný hlas, který řekne každý název, jednu věc na obrazovce a žádné reklamy. Především ale vyberte něco, co vás bude bavit používat spolu, protože povídání s dítětem při hře pomáhá nejvíc."
     },
     {
       "q": "Kolik slov by mělo říkat dítě v 18 měsících?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Počítají se zvuky zvířat jako první slova?",
-      "a": "Mnoho rodičů i odborníků je počítá mezi raná slova, když je dítě používá k pojmenování něčeho, třeba „bú“ pro krávu. SonicSnap přehraje skutečný zvuk a potom řekne název, takže dítě uslyší obojí."
+      "a": "Mnoho rodičů i odborníků je počítá mezi raná slova, když je dítě používá k pojmenování něčeho, třeba „bú“ pro krávu. SonicSnap přehraje zvuk a potom řekne název, takže dítě uslyší obojí."
     }
   ],
   "cta": {

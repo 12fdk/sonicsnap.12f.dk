@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Karty obrazkowe dla dzieci, które się ruszają | SonicSnap",
-    "description": "Karty obrazkowe dla dzieci 1–2 lat w aplikacji: każda karta odtwarza prawdziwy dźwięk i klip wideo i mówi słowo. Jak korzystać z kart bez musztry."
+    "description": "Karty obrazkowe dla dzieci 1–2 lat w aplikacji: każda karta odtwarza dźwięk i krótki klip wideo i mówi słowo. Jak korzystać z kart bez musztry."
   },
   "kicker": "Karty, które się ruszają",
   "title": "Karty obrazkowe dla dzieci w aplikacji, w której każda karta ożywa",
-  "lede": "Karty z obrazkami to klasyka: pies, piłka, autobus i słowo do każdego z nich. Aplikacja z kartami obrazkowymi dodaje to, czego papier nie potrafi: prawdziwy dźwięk i ruchomy obraz. Oto porównanie kart cyfrowych i papierowych oraz sposób, by korzystać z jednych i drugich z maluchem, nie zamieniając tego w sprawdzian.",
+  "lede": "Karty z obrazkami to klasyka: pies, piłka, autobus i słowo do każdego z nich. Aplikacja z kartami obrazkowymi dodaje to, czego papier nie potrafi: dźwięk i ruchomy obraz. Oto porównanie kart cyfrowych i papierowych oraz sposób, by korzystać z jednych i drugich z maluchem, nie zamieniając tego w sprawdzian.",
   "sections": [
     {
       "heading": "Papierowe karty czy aplikacja z kartami?",
@@ -17,7 +17,7 @@
     {
       "heading": "Żywe karty: obrazek, dźwięk, klip i słowo",
       "paragraphs": [
-        "W SonicSnap każda „karta” to jeden duży obrazek. Gdy dziecko go dotknie, słyszy prawdziwy dźwięk, widzi prawdziwy klip wideo i słyszy przyjazny głos, który mówi słowo. Potem może dotknąć znowu, tyle razy, ile chce.",
+        "W SonicSnap każda „karta” to jeden duży obrazek. Gdy dziecko go dotknie, słyszy dźwięk, widzi krótki klip wideo i słyszy przyjazny głos, który mówi słowo. Potem może dotknąć znowu, tyle razy, ile chce.",
         "Jest 137 kart w 10 kategoriach, więc zestaw rośnie razem z zainteresowaniami dziecka:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Aplikacji z kartami jest mnóstwo, niektóre mają setki kart. Dla roczniaka więcej nie zawsze znaczy lepiej. Dobra aplikacja ma:"
       ],
       "bullets": [
-        "Prawdziwe zdjęcia lub wideo zamiast rysunków.",
+        "Realistyczne obrazy lub wideo zamiast rysunków.",
         "Wyraźny głos, który mówi każde słowo, więc nie trzeba czytać.",
         "Jedną kartę naraz, wystarczająco dużą, by ją dotknąć, i nic więcej, co rozprasza.",
         "Brak reklam, brak konta i nic, co dziecko mogłoby kupić przypadkiem."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Czym różni się aplikacja z kartami od kart do wydruku?",
-      "a": "Karty do wydruku są tanie i można je wziąć do ręki, ale dźwięki i słowa musisz zapewnić sam. Aplikacja taka jak SonicSnap odtwarza prawdziwy dźwięk, pokazuje prawdziwy klip wideo i mówi słowo, więc karta ożywa."
+      "a": "Karty do wydruku są tanie i można je wziąć do ręki, ale dźwięki i słowa musisz zapewnić sam. Aplikacja taka jak SonicSnap odtwarza dźwięk, pokazuje krótki klip wideo i mówi słowo, więc karta ożywa."
     },
     {
       "q": "Ile kart ma SonicSnap?",

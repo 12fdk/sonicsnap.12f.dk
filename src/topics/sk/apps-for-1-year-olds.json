@@ -36,7 +36,7 @@
         "Pre tento vek: postavená pre deti vo veku 1–2 roky, nie aplikácia od 3 rokov s ľahkým režimom.",
         "Jeden veľký obrázok na obrazovke a žiadne ponuky.",
         "Okamžitá reakcia: jedno klepnutie, niečo sa stane.",
-        "Skutočné veci: skutočné obrázky a zvuky, ktoré dieťa stretne vo svete.",
+        "Známe veci: realistické obrázky a zvuky, ktoré dieťa stretne vo svete.",
         "Nič na čítanie a nič na vyhranie či prehranie.",
         "Žiadne reklamy, žiadny účet a žiadne nečakané nákupy.",
         "Jasný koniec, aby sa zariadenie dalo ľahko odložiť."
@@ -45,7 +45,7 @@
     {
       "heading": "Ako je SonicSnap postavený pre vek 1–2 roky",
       "paragraphs": [
-        "SonicSnap bol od začiatku navrhnutý pre tento vek. Každá obrazovka ukazuje jeden veľký obrázok. Dieťa naň klepne a dostane skutočný zvuk, skutočný videoklip a jasný, priateľský hlas, ktorý povie názov. Klepnúť môže znova, koľkokrát chce. Nie sú tu ponuky, nič na čítanie a žiadne skóre.",
+        "SonicSnap bol od začiatku navrhnutý pre tento vek. Každá obrazovka ukazuje jeden veľký obrázok. Dieťa naň klepne a dostane zvuk, krátky videoklip a jasný, priateľský hlas, ktorý povie názov. Klepnúť môže znova, koľkokrát chce. Nie sú tu ponuky, nič na čítanie a žiadne skóre.",
         "Má 137 každodenných vecí v 10 kategóriách, od domácich zvierat a zvierat na farme po dopravné prostriedky a hudobné nástroje, v 24 jazykoch. Je Made for Kids, 100 % bez reklám, bez účtu. Stiahnite si ju zadarmo; kategória Domáce zvieratá je zadarmo navždy a jedna dobrovoľná platba odomkne zvyšok."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Existujú dobré aplikácie pre ročné dieťa?",
-      "a": "Áno, ak sú jednoduché: jeden veľký obrázok, jedno klepnutie, okamžitý skutočný zvuk a žiadne reklamy. Používajte ich krátko a spolu, ako odporúča AAP."
+      "a": "Áno, ak sú jednoduché: jeden veľký obrázok, jedno klepnutie, okamžitý zvuk a žiadne reklamy. Používajte ich krátko a spolu, ako odporúča AAP."
     },
     {
       "q": "Aké aplikácie sú najlepšie pre 18-mesačné dieťa?",
-      "a": "Jednoduché aplikácie typu klepni a počúvaj so skutočnými obrázkami a zvukmi, určené pre deti vo veku 1–2 roky, bez čítania a bez reklám. Používajte ich spolu a pomenúvajte, čo vidíte."
+      "a": "Jednoduché aplikácie typu klepni a počúvaj s realistickými obrázkami a zvukmi, určené pre deti vo veku 1–2 roky, bez čítania a bez reklám. Používajte ich spolu a pomenúvajte, čo vidíte."
     },
     {
       "q": "Môže ročné dieťa používať iPad?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Pre deti vo veku 1–2 roky",
-    "sub": "Stiahnite si SonicSnap zadarmo a objavujte skutočné zvuky a klipy spolu, klepnutie po klepnutí."
+    "sub": "Stiahnite si SonicSnap zadarmo a objavujte zvuky a klipy spolu, klepnutie po klepnutí."
   }
 }

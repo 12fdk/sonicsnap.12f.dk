@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Primeiras palavras do bebé: tocar, ouvir, dizer | SonicSnap",
-    "description": "Uma app de primeiras palavras para bebés de 1–2 anos: toque numa imagem real, ouça o som real e uma voz clara a dizer o nome. Dicas para nomear em casa."
+    "description": "Uma app de primeiras palavras para bebés de 1–2 anos: toque numa imagem, ouça o som e uma voz clara a dizer o nome. Dicas para nomear em casa."
   },
   "kicker": "Primeiras palavras, juntos",
   "title": "Primeiras palavras do bebé: uma app que dá nome ao mundo real",
-  "lede": "Algures entre o primeiro e o segundo aniversário, as palavras começam a chegar. Uma boa app de primeiras palavras para o bebé pode ajudar um pouco: o seu filho toca na imagem de um cão, ouve um latido verdadeiro, vê um cão verdadeiro e ouve a palavra. A ajuda maior, porém, é a sua, sentado ao lado dele a dizer a palavra também.",
+  "lede": "Algures entre o primeiro e o segundo aniversário, as palavras começam a chegar. Uma boa app de primeiras palavras para o bebé pode ajudar um pouco: o seu filho toca na imagem de um cão, ouve-o ladrar, vê-o mexer-se e ouve a palavra. A ajuda maior, porém, é a sua, sentado ao lado dele a dizer a palavra também.",
   "sections": [
     {
       "heading": "O que deve fazer uma app de primeiras palavras",
@@ -14,7 +14,7 @@
         "Ao comparar apps, procure isto:"
       ],
       "bullets": [
-        "Imagens reais, não desenhos animados, para que o cão no ecrã se pareça com o cão do parque.",
+        "Imagens realistas, não desenhos animados, para que o cão no ecrã se pareça com o cão do parque.",
         "Uma voz clara e amigável que diz o nome. Nas avaliações, os pais costumam penalizar apps que tocam um som mas nunca dizem a palavra.",
         "Uma coisa por ecrã, grande o suficiente para dedos pequenos, sem menus onde se perder.",
         "Repetir sempre que quiser. Os pequenos adoram tocar na mesma imagem vinte vezes, e é precisamente essa repetição que conta.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Muitos pais chegam às apps de primeiras palavras porque estão um pouco preocupados. O filho tem 18 meses ou dois anos, ainda não diz muitas palavras, e querem fazer alguma coisa em casa.",
         "O desenvolvimento da linguagem infantil varia muito de criança para criança, e é fácil comparar. Mas, se está preocupado com a fala do seu filho, fale com o médico de família ou com o pediatra. Podem avaliar a audição e o desenvolvimento e, se for preciso, encaminhá-lo para um terapeuta da fala. Esse é o primeiro passo certo, e nunca é cedo demais para perguntar.",
-        "O SonicSnap não é uma app de terapia da fala e não trata atrasos na fala. O que pode ser é um jogo simples de dar nomes, jogado em conjunto: um som real para captar a atenção do seu filho, uma palavra clara, e o pai ou a mãe ali para a repetir e esperar pela resposta. Ler livros, cantar e conversar no dia a dia sobre o que estão a fazer contam muito mais do que qualquer app."
+        "O SonicSnap não é uma app de terapia da fala e não trata atrasos na fala. O que pode ser é um jogo simples de dar nomes, jogado em conjunto: um som para captar a atenção do seu filho, uma palavra clara, e o pai ou a mãe ali para a repetir e esperar pela resposta. Ler livros, cantar e conversar no dia a dia sobre o que estão a fazer contam muito mais do que qualquer app."
       ]
     },
     {
       "heading": "Como funciona o SonicSnap",
       "paragraphs": [
-        "O SonicSnap é uma app para iOS, Made for Kids e pensada para crianças de 1–2 anos. O seu filho toca numa imagem grande e ouve o som real, vê um clip de vídeo real e ouve uma voz amigável a dizer o nome. Pode tocar outra vez sempre que quiser.",
+        "O SonicSnap é uma app para iOS, Made for Kids e pensada para crianças de 1–2 anos. O seu filho toca numa imagem grande e ouve o som, vê um pequeno clip de vídeo e ouve uma voz amigável a dizer o nome. Pode tocar outra vez sempre que quiser.",
         "Os nomes, os sons e a narração seguem a língua do dispositivo, em 24 línguas. É 100% sem anúncios e sem conta. É gratuita para descarregar, a categoria Animais de Estimação é gratuita para sempre e alguns itens de cada uma das outras categorias também são gratuitos. A Versão Completa é um pagamento único, sem subscrição."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "Qual é a melhor app de primeiras palavras para um bebé de 1 ano?",
-      "a": "Procure imagens reais, uma voz clara que diga cada nome, uma coisa por ecrã e nenhum anúncio. Acima de tudo, escolha algo que goste de usar com o seu filho, porque conversar com ele enquanto brincam é o que mais ajuda."
+      "a": "Procure imagens realistas, uma voz clara que diga cada nome, uma coisa por ecrã e nenhum anúncio. Acima de tudo, escolha algo que goste de usar com o seu filho, porque conversar com ele enquanto brincam é o que mais ajuda."
     },
     {
       "q": "Quantas palavras deve dizer uma criança aos 18 meses?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Os sons dos animais contam como primeiras palavras?",
-      "a": "Muitos pais e profissionais contam-nos como primeiras palavras quando a criança os usa para dar nome a algo, como «mu» para uma vaca. O SonicSnap toca o som real e depois diz o nome, por isso o seu filho ouve as duas coisas."
+      "a": "Muitos pais e profissionais contam-nos como primeiras palavras quando a criança os usa para dar nome a algo, como «mu» para uma vaca. O SonicSnap toca o som e depois diz o nome, por isso o seu filho ouve as duas coisas."
     }
   ],
   "cta": {

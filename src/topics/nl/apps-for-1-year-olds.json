@@ -36,7 +36,7 @@
         "Gemaakt voor deze leeftijd: gebouwd voor 1–2 jaar, geen app voor 3+ met een makkelijke stand.",
         "Eén groot plaatje per scherm, en geen menu's.",
         "Directe reactie: één tik, en er gebeurt iets.",
-        "Echte dingen: echte plaatjes en geluiden die een kind in de wereld tegenkomt.",
+        "Vertrouwde dingen: natuurgetrouwe plaatjes en geluiden die een kind in de wereld tegenkomt.",
         "Niets om te lezen, niets om te winnen of te verliezen.",
         "Geen reclame, geen account en geen onverwachte aankopen.",
         "Een duidelijk einde, zodat je het apparaat makkelijk weglegt."
@@ -45,7 +45,7 @@
     {
       "heading": "Hoe SonicSnap gebouwd is voor 1–2 jaar",
       "paragraphs": [
-        "SonicSnap is vanaf het begin ontworpen voor deze leeftijd. Elk scherm toont één groot plaatje. Je kind tikt erop en krijgt een echt geluid, een echte videoclip en een heldere, vriendelijke stem die de naam zegt. Het kan zo vaak opnieuw tikken als het wil. Er zijn geen menu's, er is niets te lezen en er is geen score.",
+        "SonicSnap is vanaf het begin ontworpen voor deze leeftijd. Elk scherm toont één groot plaatje. Je kind tikt erop en krijgt een geluid, een korte videoclip en een heldere, vriendelijke stem die de naam zegt. Het kan zo vaak opnieuw tikken als het wil. Er zijn geen menu's, er is niets te lezen en er is geen score.",
         "De app heeft 137 alledaagse dingen in 10 categorieën, van huisdieren en boerderijdieren tot voertuigen en instrumenten, in 24 talen. Hij is Made for Kids, 100% reclamevrij en zonder account. Download hem gratis; de categorie Huisdieren is gratis voor altijd, en één optionele betaling ontgrendelt de rest."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Zijn er goede apps voor een 1-jarige?",
-      "a": "Ja, als ze eenvoudig zijn: één groot plaatje, één tik, meteen een echt geluid, en geen reclame. Gebruik ze kort en samen, zoals de AAP aanraadt."
+      "a": "Ja, als ze eenvoudig zijn: één groot plaatje, één tik, meteen een geluid, en geen reclame. Gebruik ze kort en samen, zoals de AAP aanraadt."
     },
     {
       "q": "Welke apps zijn het best voor een kind van 18 maanden?",
-      "a": "Simpele tik-en-hoor-apps met echte plaatjes en geluiden, gemaakt voor 1–2 jaar, met niets om te lezen en zonder reclame. Gebruik ze samen en benoem wat jullie zien."
+      "a": "Simpele tik-en-hoor-apps met natuurgetrouwe plaatjes en geluiden, gemaakt voor 1–2 jaar, met niets om te lezen en zonder reclame. Gebruik ze samen en benoem wat jullie zien."
     },
     {
       "q": "Kan een kind van 1 jaar een iPad gebruiken?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Gemaakt voor 1–2 jaar",
-    "sub": "Download SonicSnap gratis en ontdek samen echte geluiden en clips, tik voor tik."
+    "sub": "Download SonicSnap gratis en ontdek samen geluiden en clips, tik voor tik."
   }
 }

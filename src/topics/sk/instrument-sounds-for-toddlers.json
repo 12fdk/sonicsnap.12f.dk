@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Hudobné nástroje pre deti: skutočné zvuky | SonicSnap",
-    "description": "Hudobné nástroje pre deti: skutočné violončelo, bubon či trúbka, video, ako sa na nich hrá, a vyslovený názov. 14 nástrojov pre deti od 1 do 2 rokov."
+    "title": "Hudobné nástroje pre deti: zvuky a videá | SonicSnap",
+    "description": "Hudobné nástroje pre deti: violončelo, bubon či trúbka, video, ako sa na nich hrá, a vyslovený názov. 14 nástrojov pre deti od 1 do 2 rokov."
   },
   "kicker": "Brnk, tú, bum",
-  "title": "Hudobné nástroje pre deti, zahrané naozaj",
-  "lede": "Zastaví sa vaše batoľa a pozerá, keď niekto hrá na gitare? Zvuky hudobných nástrojov otvárajú celý nový svet počúvania: hlboké bzučanie violončela, jasný tón trúbky, dunenie bubna. Tu je, ako objavovať skutočné hudobné nástroje pre deti s ročným či dvojročným dieťaťom, na obrazovke aj mimo nej.",
+  "title": "Hudobné nástroje pre deti: počúvať, pozerať, pomenovať",
+  "lede": "Zastaví sa vaše batoľa a pozerá, keď niekto hrá na gitare? Zvuky hudobných nástrojov otvárajú celý nový svet počúvania: hlboké bzučanie violončela, jasný tón trúbky, dunenie bubna. Tu je, ako objavovať hudobné nástroje pre deti s ročným či dvojročným dieťaťom, na obrazovke aj mimo nej.",
   "sections": [
     {
-      "heading": "Prečo nechať batoľatá počuť skutočné nástroje",
+      "heading": "Prečo nechať batoľatá počuť rôzne nástroje",
       "paragraphs": [
-        "Malé deti sú prirodzení poslucháči. Hopkajú do rytmu hudby, búchajú do hrncov a všimnú si každý nový zvuk. Skutočné nástroje im dajú ešte viac na objavovanie: vysoké a hlboké, hlasné a tiché, brnkané, fúkané a bubnované.",
+        "Malé deti sú prirodzení poslucháči. Hopkajú do rytmu hudby, búchajú do hrncov a všimnú si každý nový zvuk. Rôzne nástroje im dajú ešte viac na objavovanie: vysoké a hlboké, hlasné a tiché, brnkané, fúkané a bubnované.",
         "Sú to aj krásne slová. „Bubon“, „klavír“ a „gitara“ sú veci, ktoré dieťa môže vidieť doma, na hudobnom krúžku alebo na rodinnom videu. Keď pozná ich názvy, tieto chvíle sú bohatšie."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Zvuky s obrázkami a názvami",
       "paragraphs": [
         "Rodičia často hľadajú zvuky hudobných nástrojov s obrázkami alebo s názvami. Mnohé staršie aplikácie ukážu statickú fotku a zahrajú krátky tón. To je začiatok, ale chýba to najlepšie: vidieť, ako zvuk vzniká.",
-        "V SonicSnap má každý nástroj skutočný zvuk a skutočný videoklip a priateľský hlas povie jeho názov. Vaše dieťa počuje violončelo, vidí ho a počuje slovo „violončelo“, a to všetko jedným klepnutím."
+        "V SonicSnap má každý nástroj svoj vlastný zvuk a krátky videoklip a priateľský hlas povie jeho názov. Vaše dieťa počuje violončelo, vidí ho a počuje slovo „violončelo“, a to všetko jedným klepnutím."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Ako SonicSnap funguje",
       "paragraphs": [
-        "SonicSnap je aplikácia pre iOS, Made for Kids a navrhnutá pre deti vo veku 1–2 roky. Na obrazovke je jeden veľký obrázok a žiadne ponuky. Vaše dieťa klepne, počuje skutočný zvuk, vidí klip a počuje názov v jazyku vášho zariadenia, v 24 jazykoch, a klepnúť môže znova, koľkokrát chce.",
+        "SonicSnap je aplikácia pre iOS, Made for Kids a navrhnutá pre deti vo veku 1–2 roky. Na obrazovke je jeden veľký obrázok a žiadne ponuky. Vaše dieťa klepne, počuje zvuk, vidí klip a počuje názov v jazyku vášho zariadenia, v 24 jazykoch, a klepnúť môže znova, koľkokrát chce.",
         "Je 100 % bez reklám a bez účtu. Niekoľko nástrojov si môžete vyskúšať zadarmo a jednorazová Plná verzia odomkne všetky, spolu so zvieratami, dopravnými prostriedkami a všetkým ostatným."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Aké zvuky nástrojov sa môžu batoľatá naučiť?",
-      "a": "Začnite nástrojmi s jasnými, odlišnými zvukmi, ako je bubon, klavír, trúbka a gitara. SonicSnap má 14 nástrojov, od tamburíny po tubu, každý so skutočným zvukom, skutočným klipom a svojím názvom."
+      "a": "Začnite nástrojmi s jasnými, odlišnými zvukmi, ako je bubon, klavír, trúbka a gitara. SonicSnap má 14 nástrojov, od tamburíny po tubu, každý s vlastným zvukom, krátkym klipom a svojím názvom."
     },
     {
-      "q": "Sú zvuky nástrojov skutočné nahrávky?",
-      "a": "Áno. Každý nástroj prehrá skutočný zvuk s krátkym skutočným videoklipom, takže ho dieťa môže vidieť aj počuť."
+      "q": "Čo moje dieťa pri každom nástroji počuje a vidí?",
+      "a": "Každý nástroj prehrá svoj vlastný zvuk s krátkym videoklipom, takže ho dieťa môže vidieť aj počuť."
     },
     {
       "q": "Nie je moje ročné dieťa na hudbu príliš malé?",

@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Flashcard bambini in italiano: carte che parlano",
-    "description": "Flashcard per bambini di 1–2 anni: ogni carta fa sentire un suono vero, mostra una clip vera e dice la parola. Come usarle senza interrogazioni."
+    "description": "Flashcard per bambini di 1–2 anni: ogni carta fa sentire un suono, mostra una breve clip e dice la parola. Come usarle senza interrogazioni."
   },
   "kicker": "Flashcard che si muovono",
   "title": "Flashcard per bambini in italiano, dove ogni carta prende vita",
-  "lede": "Le carte illustrate sono un classico: un cane, una palla, un autobus, e una parola per ciascuno. Un'app di flashcard per bambini aggiunge quello che la carta non può fare: il suono vero e un'immagine che si muove. Ecco come si confrontano flashcard digitali e di carta, e come usarle con un bimbo piccolo senza trasformarle in un'interrogazione.",
+  "lede": "Le carte illustrate sono un classico: un cane, una palla, un autobus, e una parola per ciascuno. Un'app di flashcard per bambini aggiunge quello che la carta non può fare: il suono e un'immagine che si muove. Ecco come si confrontano flashcard digitali e di carta, e come usarle con un bimbo piccolo senza trasformarle in un'interrogazione.",
   "sections": [
     {
       "heading": "Flashcard di carta o app di flashcard?",
@@ -17,7 +17,7 @@
     {
       "heading": "Flashcard vive: immagine, suono, clip e parola",
       "paragraphs": [
-        "In SonicSnap ogni «carta» è un'immagine grande. Quando il bimbo la tocca, sente il suono vero, vede una clip video vera e ascolta una voce amichevole che dice la parola, in italiano o nella lingua del dispositivo. Poi può toccarla di nuovo, tutte le volte che vuole.",
+        "In SonicSnap ogni «carta» è un'immagine grande. Quando il bimbo la tocca, sente il suono, vede una breve clip video e ascolta una voce amichevole che dice la parola, in italiano o nella lingua del dispositivo. Poi può toccarla di nuovo, tutte le volte che vuole.",
         "Ci sono 137 carte in 10 categorie, così il mazzo cresce con gli interessi del tuo bambino:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Ci sono tante app di flashcard, alcune con centinaia di carte. Di più non è sempre meglio per un bimbo di un anno. Una buona app ha:"
       ],
       "bullets": [
-        "Foto o video veri invece di disegni.",
+        "Immagini o video realistici invece di disegni.",
         "Una voce chiara che dice ogni parola, così non serve leggere.",
         "Una carta alla volta, grande abbastanza da toccare, senza nient'altro che distragga.",
         "Niente pubblicità, niente account e niente che il bambino possa comprare per sbaglio."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Che differenza c'è tra un'app di flashcard e le flashcard da stampare?",
-      "a": "Le carte da stampare sono economiche e si toccano con mano, ma i suoni e le parole li metti tu. Un'app come SonicSnap fa sentire il suono vero, mostra una clip video vera e dice la parola, così la carta prende vita."
+      "a": "Le carte da stampare sono economiche e si toccano con mano, ma i suoni e le parole li metti tu. Un'app come SonicSnap fa sentire il suono, mostra una breve clip video e dice la parola, così la carta prende vita."
     },
     {
       "q": "Quante flashcard ha SonicSnap?",

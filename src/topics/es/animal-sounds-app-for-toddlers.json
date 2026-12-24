@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Sonidos de animales para niños: animales reales",
-    "description": "Sonidos de animales para niños: sonidos reales, vídeos reales y el nombre en voz alta. Mascotas, granja, salvajes y del mar, para 1–2 años."
+    "title": "Sonidos de animales para niños: toca y escucha",
+    "description": "Sonidos de animales para niños: cada uno con su sonido, un vídeo breve y el nombre en voz alta. Mascotas, granja, salvajes y del mar, para 1–2 años."
   },
   "kicker": "Muu, guau, grrr",
-  "title": "Sonidos de animales para niños, con animales de verdad",
-  "lede": "«¿Cómo hace la vaca?» es uno de los primeros juegos que casi todos compartimos con un peque. Una app de sonidos de animales para niños puede llevar ese juego más allá del libro de la granja: una vaca real, un muu real, el rugido de un león, un delfín jugando y el nombre dicho con claridad cada vez. Esto es lo que conviene buscar, y cómo jugar juntos.",
+  "title": "Sonidos de animales para niños: toca, escucha y nombra",
+  "lede": "«¿Cómo hace la vaca?» es uno de los primeros juegos que casi todos compartimos con un peque. Una app de sonidos de animales para niños puede llevar ese juego más allá del libro de la granja: una vaca que hace muu, un león que ruge, un delfín jugando y el nombre dicho con claridad cada vez. Esto es lo que conviene buscar, y cómo jugar juntos.",
   "sections": [
     {
       "heading": "Por qué a los peques les encantan los sonidos de animales",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "¿Sonidos reales o ruidos de dibujos animados?",
+      "heading": "¿Sonidos realistas o ruidos de dibujos animados?",
       "paragraphs": [
-        "Muchas apps de animales usan animales dibujados y ruidos inventados. Pueden ser monas, pero un «miau» de dibujos se parece poco al gato de tu sofá. Los padres que buscan sonidos de animales reales para niños suelen querer lo contrario: una grabación de verdad del animal de verdad.",
-        "En SonicSnap cada animal tiene su sonido real y un breve vídeo real, así que tu peque ve cómo se mueve un caballo mientras relincha, o mira a un león mientras ruge. Después, una voz amable dice el nombre. Sonido, movimiento y palabra llegan juntos."
+        "Muchas apps de animales usan animales dibujados y ruidos inventados. Pueden ser monas, pero un «miau» de dibujos se parece poco al gato de tu sofá. Los padres que buscan sonidos de animales realistas para niños suelen querer lo contrario: un sonido que su hijo reconozca cuando se encuentre con el animal.",
+        "En SonicSnap cada animal tiene su propio sonido y un breve vídeo, así que tu peque ve cómo se mueve un caballo mientras relincha, o mira a un león mientras ruge. Después, una voz amable dice el nombre. Sonido, movimiento y palabra llegan juntos."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "¿Cuál es una buena app de sonidos de animales para niños?",
-      "a": "Busca sonidos reales de animales en lugar de ruidos de dibujos, una voz que diga el nombre del animal, imágenes grandes y ningún anuncio. Las apps que muestran un vídeo real del animal ayudan a tu peque a relacionar el sonido con el animal."
+      "a": "Busca sonidos de animales realistas en lugar de ruidos de dibujos, una voz que diga el nombre del animal, imágenes grandes y ningún anuncio. Las apps que muestran un vídeo del animal ayudan a tu peque a relacionar el sonido con el animal."
     },
     {
       "q": "¿A qué edad aprenden los niños los sonidos de los animales?",
       "a": "Muchos niños empiezan a imitar sonidos de animales en algún momento de su segundo año, a menudo antes de decir el nombre del animal. Cada niño es distinto, y jugar juntos con los sonidos es una forma divertida de practicar."
     },
     {
-      "q": "¿SonicSnap usa sonidos reales de animales?",
-      "a": "Sí. Cada animal tiene su sonido real y un breve vídeo real, y una voz clara dice el nombre en el idioma de tu dispositivo."
+      "q": "¿Qué oye y ve mi hijo en SonicSnap?",
+      "a": "Cada animal tiene su propio sonido y un breve vídeo, y una voz clara dice el nombre en el idioma de tu dispositivo."
     },
     {
       "q": "¿Qué animales son gratis?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Escucha el muu de verdad",
+    "heading": "Escucha a la vaca hacer muu",
     "sub": "Gratis para descargar, con todas las mascotas gratis para siempre."
   }
 }

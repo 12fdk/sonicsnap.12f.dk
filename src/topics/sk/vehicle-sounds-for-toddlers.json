@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Zvuky dopravných prostriedkov pre deti | SonicSnap",
-    "description": "Zvuky dopravných prostriedkov pre deti, ktoré milujú hasičské autá, autobusy a lietadlá: skutočné zvuky, videoklipy a vyslovený názov. Tipy na hry."
+    "description": "Zvuky dopravných prostriedkov pre deti, ktoré milujú hasičské autá, autobusy a lietadlá: zvuky, krátke videoklipy a vyslovený názov. Tipy na hry."
   },
   "kicker": "Tú-tú, brmm",
   "title": "Zvuky dopravných prostriedkov pre deti, ktoré milujú všetko na kolesách",
-  "lede": "Niektoré batoľatá sa zastavia pri každom autobuse, ukazujú na každé lietadlo a kričia, keď ide okolo hasičské auto. Ak je to aj vaše dieťa, zvuky dopravných prostriedkov sú krásny spôsob, ako túto vášeň živiť: skutočná siréna, skutočný motor, krátky klip idúceho vozidla a jasne vyslovený názov.",
+  "lede": "Niektoré batoľatá sa zastavia pri každom autobuse, ukazujú na každé lietadlo a kričia, keď ide okolo hasičské auto. Ak je to aj vaše dieťa, zvuky dopravných prostriedkov sú krásny spôsob, ako túto vášeň živiť: siréna, motor, krátky klip idúceho vozidla a jasne vyslovený názov.",
   "sections": [
     {
       "heading": "Prečo sú batoľatá posadnuté autami a sirénami",
@@ -17,7 +17,7 @@
     {
       "heading": "Ktoré dopravné prostriedky sú v SonicSnap",
       "paragraphs": [
-        "Kategória Dopravné prostriedky v SonicSnap má 18 položiek, každú so skutočným zvukom, skutočným videoklipom a vysloveným názvom:"
+        "Kategória Dopravné prostriedky v SonicSnap má 18 položiek, každú s vlastným zvukom, krátkym videoklipom a vysloveným názvom:"
       ],
       "bullets": [
         "Na ceste: auto, autobus, nákladné auto, motorka, moped, pretekárske auto a bicykel.",
@@ -50,15 +50,15 @@
     {
       "heading": "Ako to funguje",
       "paragraphs": [
-        "SonicSnap je aplikácia pre iOS, Made for Kids a navrhnutá pre deti vo veku 1–2 roky. Vaše dieťa klepne na veľký obrázok a vozidlo ožije so skutočným zvukom a klipom, a priateľský hlas povie názov v jazyku vášho zariadenia, v 24 jazykoch. Klepnúť môže znova, koľkokrát chce.",
+        "SonicSnap je aplikácia pre iOS, Made for Kids a navrhnutá pre deti vo veku 1–2 roky. Vaše dieťa klepne na veľký obrázok a vozidlo ožije so svojím zvukom a klipom, a priateľský hlas povie názov v jazyku vášho zariadenia, v 24 jazykoch. Klepnúť môže znova, koľkokrát chce.",
         "Je 100 % bez reklám a bez účtu. Niekoľko dopravných prostriedkov si môžete vyskúšať zadarmo a jednorazová Plná verzia odomkne všetky, spolu so všetkými ostatnými kategóriami."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Sú zvuky dopravných prostriedkov skutočné?",
-      "a": "Áno. Každý dopravný prostriedok v SonicSnap prehrá skutočný zvuk, napríklad skutočnú sirénu alebo motor, spolu s krátkym skutočným videoklipom, a jasný hlas povie jeho názov."
+      "q": "Čo moje dieťa pri každom dopravnom prostriedku počuje a vidí?",
+      "a": "Každý dopravný prostriedok v SonicSnap prehrá svoj vlastný zvuk, napríklad sirénu alebo motor, spolu s krátkym videoklipom, a jasný hlas povie jeho názov."
     },
     {
       "q": "Moje dieťa je posadnuté hasičskými autami. Je to normálne?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Počujte skutočnú sirénu",
+    "heading": "Vypočujte si sirénu",
     "sub": "Stiahnutie zadarmo a niekoľko dopravných prostriedkov na vyskúšanie hneď."
   }
 }

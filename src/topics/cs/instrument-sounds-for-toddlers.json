@@ -1,16 +1,16 @@
 {
   "meta": {
-    "title": "Hudební nástroje pro děti: skutečné zvuky | SonicSnap",
+    "title": "Hudební nástroje pro děti: zvuky a videa | SonicSnap",
     "description": "Hudební nástroje pro děti: poslechněte si violoncello, bubny nebo trubku, podívejte se, jak se na ně hraje, a slyšte název. 14 nástrojů pro 1–2 roky."
   },
   "kicker": "Brnk, tú, bum",
-  "title": "Hudební nástroje pro děti, zahrané doopravdy",
-  "lede": "Zastaví se vaše batole a kouká, když někdo hraje na kytaru? Zvuky hudebních nástrojů otevírají dětem celý nový svět poslechu: hluboké vrnění violoncella, jasné troubení trubky, dunění bubnu. Tady je, jak objevovat skutečné hudební nástroje s ročním nebo dvouletým dítětem, na obrazovce i mimo ni.",
+  "title": "Hudební nástroje pro děti: poslouchat, dívat se, pojmenovat",
+  "lede": "Zastaví se vaše batole a kouká, když někdo hraje na kytaru? Zvuky hudebních nástrojů otevírají dětem celý nový svět poslechu: hluboké vrnění violoncella, jasné troubení trubky, dunění bubnu. Tady je, jak objevovat hudební nástroje s ročním nebo dvouletým dítětem, na obrazovce i mimo ni.",
   "sections": [
     {
-      "heading": "Proč nechat batolata poslouchat skutečné nástroje",
+      "heading": "Proč nechat batolata poslouchat různé nástroje",
       "paragraphs": [
-        "Malé děti jsou přirození posluchači. Pohupují se do rytmu, bouchají do hrnců a všimnou si každého nového zvuku. Skutečné nástroje jim dávají víc, čeho si všímat: vysoko a nízko, nahlas a potichu, drnkání, foukání a bubnování.",
+        "Malé děti jsou přirození posluchači. Pohupují se do rytmu, bouchají do hrnců a všimnou si každého nového zvuku. Různé nástroje jim dávají víc, čeho si všímat: vysoko a nízko, nahlas a potichu, drnkání, foukání a bubnování.",
         "Je to také krásná sada slov. „Bubny“, „klavír“ a „kytara“ jsou věci, které dítě může vidět doma, na hudebních hodinách nebo v rodinném videu. Když zná jejich názvy, jsou ty chvíle bohatší."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Zvuky s obrázky a názvy",
       "paragraphs": [
         "Rodiče často hledají zvuky hudebních nástrojů s obrázky nebo s názvy. Mnoho starších aplikací s nástroji ukáže statickou fotku a přehraje krátký tón. To je začátek, ale chybí v tom to nejlepší: vidět, jak zvuk vzniká.",
-        "V SonicSnapu má každý nástroj skutečný zvuk a skutečný videoklip a přátelský hlas řekne jeho název. Dítě uslyší violoncello, uvidí ho a uslyší slovo „violoncello“, a to všechno po jednom klepnutí."
+        "V SonicSnapu má každý nástroj svůj vlastní zvuk a krátký videoklip a přátelský hlas řekne jeho název. Dítě uslyší violoncello, uvidí ho a uslyší slovo „violoncello“, a to všechno po jednom klepnutí."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Jak SonicSnap funguje",
       "paragraphs": [
-        "SonicSnap je aplikace pro iOS, Made for Kids a navržená pro děti ve věku 1–2 let. Na každé obrazovce je jeden velký obrázek a žádné nabídky. Dítě klepne, uslyší skutečný zvuk, uvidí klip a uslyší název v jazyce zařízení, ve 24 jazycích, a klepnout může znovu, kolikrát chce.",
+        "SonicSnap je aplikace pro iOS, Made for Kids a navržená pro děti ve věku 1–2 let. Na každé obrazovce je jeden velký obrázek a žádné nabídky. Dítě klepne, uslyší zvuk, uvidí klip a uslyší název v jazyce zařízení, ve 24 jazycích, a klepnout může znovu, kolikrát chce.",
         "Je 100 % bez reklam a bez účtu. Několik nástrojů si můžete vyzkoušet zdarma a jednorázová Plná verze odemkne všechny, spolu se zvířaty, dopravními prostředky a vším ostatním."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Jaké zvuky nástrojů se batolata můžou naučit?",
-      "a": "Začněte nástroji s jasnými, odlišnými zvuky, jako je buben, klavír, trubka a kytara. SonicSnap má 14 nástrojů, od tamburíny po tubu, každý se skutečným zvukem, skutečným klipem a názvem."
+      "a": "Začněte nástroji s jasnými, odlišnými zvuky, jako je buben, klavír, trubka a kytara. SonicSnap má 14 nástrojů, od tamburíny po tubu, každý s vlastním zvukem, krátkým klipem a názvem."
     },
     {
-      "q": "Jsou zvuky nástrojů skutečné nahrávky?",
-      "a": "Ano. Každý nástroj přehraje skutečný zvuk s krátkým skutečným videoklipem, takže ho dítě může vidět i slyšet."
+      "q": "Co moje dítě u každého nástroje slyší a vidí?",
+      "a": "Každý nástroj přehraje svůj vlastní zvuk s krátkým videoklipem, takže ho dítě může vidět i slyšet."
     },
     {
       "q": "Není moje roční dítě na hudbu moc malé?",

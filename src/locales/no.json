@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Småbarn Læring — Første ord for barn 1–2",
-    "description": "SonicSnap gjør nysgjerrigheten til ditt 1–2 årige til første ord: ekte lyder, ekte videoklipp og en klar, vennlig stemme på 24 språk. 100 % reklamefritt, ingen abonnement, engangsløsning."
+    "description": "SonicSnap gjør nysgjerrigheten til ditt 1–2 årige til første ord: lyder, korte videoklipp og en klar, vennlig stemme på 24 språk. 100 % reklamefritt, ingen abonnement, engangsløsning."
   },
   "nav": {
     "inside": "Innhold",
@@ -65,19 +65,19 @@
     "slogan_b": "Mange første ord.",
     "word": "1–2",
     "photoAlt": "En valp, ett av dyrene småbarnet ditt kan høre og navngi",
-    "lede": "Mesteparten av apper for denne alderen er full av annonser, konti og abonnement som ikke er laget for ettåringer. SonicSnap er motsatte: ekte lyder, ekte videoklipp og en klar, vennlig stemme som sier navnet på alt barnet ditt trykker på – dyr, kjøretøy, instrumenter og mer. Ingen annonser. Ingen konto. En liten engangsbetaling låser opp alt, for alltid, og du kan dele den med hele familien. Den er laget for små hender, og kategorien Husdyr er gratis – alltid. Du bestemmer selv når skjermid er verdt det – med SonicSnap er det det faktisk."
+    "lede": "Mesteparten av apper for denne alderen er full av annonser, konti og abonnement som ikke er laget for ettåringer. SonicSnap er motsatte: lyder, korte videoklipp og en klar, vennlig stemme som sier navnet på alt barnet ditt trykker på – dyr, kjøretøy, instrumenter og mer. Ingen annonser. Ingen konto. En liten engangsbetaling låser opp alt, for alltid, og du kan dele den med hele familien. Den er laget for små hender, og kategorien Husdyr er gratis – alltid. Du bestemmer selv når skjermid er verdt det – med SonicSnap er det det faktisk."
   },
   "features": {
     "heading": "Alt et første‑ord-app burde være",
     "rows": [
       {
-        "title": "Ekte lyder, ekte klipp",
+        "title": "Lyder, klipp og navn",
         "lines": [
-          "Hvert dyr, kjøretøy og instrument spiller sin ekte lyd",
+          "Hvert dyr, kjøretøy og instrument spiller sin egen lyd",
           "En klar, vennlig stemme sier navnet",
           "Trykk for å høre det på nytt så mange ganger du vil"
         ],
-        "alt": "En hund, én av tingene som spiller av en ekte lyd i appen"
+        "alt": "En hund, én av tingene som spiller av en lyd i appen"
       },
       {
         "title": "Ti kategorier fra hverdagsverdenen",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Det småbarnet ditt ser i appen",
-    "note": "Dette er den ekte appen, med ekte innhold.",
+    "note": "Slik ser appen ut for barnet ditt.",
     "countNote": "Noen elementer finnes i mer enn én kategori, derfor blir summen høyere enn de 137 unike.",
     "heading": "I appen",
     "indexAria": "Velg en kategori",

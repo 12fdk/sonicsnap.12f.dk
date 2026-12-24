@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Kisgyerek Tanulás — Első szavak 1–2 éveseknek",
-    "description": "A SonicSnap a 1–2 éves gyermek kíváncsiságát alakítja át első szavakká: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang 24 nyelven. 100% reklámentes, előfizetés nélkül, egyszeri feloldás."
+    "description": "A SonicSnap a 1–2 éves gyermek kíváncsiságát alakítja át első szavakká: hangok, rövid videóklipek és egy tiszta, barátságos hang 24 nyelven. 100% reklámentes, előfizetés nélkül, egyszeri feloldás."
   },
   "nav": {
     "inside": "Belül",
@@ -65,19 +65,19 @@
     "slogan_b": "Sok első szó.",
     "word": "1–2",
     "photoAlt": "Egy kiskutya, az egyik állat, amelyet a kisgyereked hallhat és elnevezhet",
-    "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: valódi hangok, valódi videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
+    "lede": "Az ennyi évesek legtöbb alkalmazása tele van reklámokkal, fiókokkal és előfizetésekkel, amelyek nem egyéveseknek lettek tervezve. A SonicSnap éppen az ellenkezője: hangok, rövid videóklipek és egy tiszta, barátságos hang, amely kimondja mindazt, amire a gyermeked nyom – állatok, járművek, hangszerek és többek. Nincs reklám. Nincs fiók. Egy kis egyszeri díj mindent felold, örökre, és megoszthatod az egész családdal. Kicsi kezekre készült, és az Háziállatok kategória mindig ingyenes. Te döntöd el, amikor éri meg a képernyőidő – a SonicSnap-vel valóban megéri."
   },
   "features": {
     "heading": "Minden, aminek egy első‑szavak alkalmazásnak lennie kell",
     "rows": [
       {
-        "title": "Valódi hangok, valódi klippek",
+        "title": "Hangok, klipek és nevek",
         "lines": [
-          "Minden állat, jármű és hangszár valódi hangját szólaltatja meg",
+          "Minden állat, jármű és hangszer a saját hangját szólaltatja meg",
           "Egy tiszta, barátságos hang kimondja a nevet",
           "Nyomd meg, hogy újra hallgasd, akárhányszor is akarod"
         ],
-        "alt": "Egy kutya, az egyik dolog, amely az alkalmazásban valódi hangot ad"
+        "alt": "Egy kutya, az egyik dolog, amely az alkalmazásban hangot ad"
       },
       {
         "title": "Tíz hétköznapi világ kategóriája",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "Ami a csecsemődnek az alkalmazásban jelenik meg",
-    "note": "Ez a valós alkalmazás, valós tartalommal.",
+    "note": "Így látja az alkalmazást a gyermeked.",
     "countNote": "Egyes elemek több kategóriában is szerepelnek, ezért az összes több, mint a 137 egyedi.",
     "heading": "Az alkalmazásból",
     "indexAria": "Válassz kategóriát",

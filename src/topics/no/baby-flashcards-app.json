@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Bildekort for barn som beveger seg og snakker",
-    "description": "Bildekort for barn på 1–2 år i en app: hvert kort spiller en ekte lyd og et ekte videoklipp og sier ordet. Slik bruker du bildekort uten pugging."
+    "description": "Bildekort for barn på 1–2 år i en app: hvert kort spiller en lyd og et kort videoklipp og sier ordet. Slik bruker du bildekort uten pugging."
   },
   "kicker": "Bildekort som beveger seg",
   "title": "Bildekort for barn, der hvert kort våkner til liv",
-  "lede": "Bildekort er en klassiker: en hund, en ball, en buss og et ord til hver. En app med bildekort legger til det papir ikke kan: den ekte lyden og et bilde som beveger seg. Her er hvordan digitale bildekort og papirkort står seg mot hverandre, og hvordan du bruker dem med et lite barn uten at det blir en prøve.",
+  "lede": "Bildekort er en klassiker: en hund, en ball, en buss og et ord til hver. En app med bildekort legger til det papir ikke kan: lyden og et bilde som beveger seg. Her er hvordan digitale bildekort og papirkort står seg mot hverandre, og hvordan du bruker dem med et lite barn uten at det blir en prøve.",
   "sections": [
     {
       "heading": "Bildekort på papir eller i en app?",
@@ -17,7 +17,7 @@
     {
       "heading": "Levende bildekort: bilde, lyd, klipp og ord",
       "paragraphs": [
-        "I SonicSnap er hvert «kort» ett stort bilde. Når barnet trykker på det, hører det den ekte lyden, ser et ekte videoklipp og hører en vennlig stemme si ordet. Så kan det trykke igjen, så mange ganger det vil.",
+        "I SonicSnap er hvert «kort» ett stort bilde. Når barnet trykker på det, hører det lyden, ser et kort videoklipp og hører en vennlig stemme si ordet. Så kan det trykke igjen, så mange ganger det vil.",
         "Det er 137 kort i 10 kategorier, så samlingen vokser med barnets interesser:"
       ],
       "bullets": [
@@ -48,7 +48,7 @@
         "Det finnes mange apper med bildekort, noen med hundrevis av kort. Mer er ikke alltid bedre for en ettåring. En god app har:"
       ],
       "bullets": [
-        "Ekte bilder eller video i stedet for tegninger.",
+        "Naturtro bilder eller video i stedet for tegninger.",
         "En klar stemme som sier hvert ord, så det ikke trengs noen lesing.",
         "Ett kort om gangen, stort nok til å trykke på, uten noe annet som forstyrrer.",
         "Ingen reklame, ingen konto og ingenting barnet kan kjøpe ved et uhell."
@@ -68,7 +68,7 @@
     },
     {
       "q": "Hva er forskjellen på en app med bildekort og bildekort til utskrift?",
-      "a": "Kort til utskrift er billige og håndfaste, men du står for lydene og ordene. En app som SonicSnap spiller den ekte lyden, viser et ekte videoklipp og sier ordet, så kortet våkner til liv."
+      "a": "Kort til utskrift er billige og håndfaste, men du står for lydene og ordene. En app som SonicSnap spiller lyden, viser et kort videoklipp og sier ordet, så kortet våkner til liv."
     },
     {
       "q": "Hvor mange bildekort har SonicSnap?",

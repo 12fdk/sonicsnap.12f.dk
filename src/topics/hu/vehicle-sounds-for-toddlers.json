@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Jármű hangok gyerekeknek: szirénák, motorok | SonicSnap",
-    "description": "Jármű hangok gyerekeknek, akik imádják a tűzoltóautót, a buszt és a repülőt: valódi hangok, valódi klipek és a kimondott név. Tippek járműrajongóknak."
+    "description": "Jármű hangok gyerekeknek, akik imádják a tűzoltóautót, a buszt és a repülőt: hangok, rövid klipek és a kimondott név. Tippek járműrajongóknak."
   },
   "kicker": "Ni-nó, brrrm",
   "title": "Jármű hangok gyerekeknek, akik imádnak mindent, aminek kereke van",
-  "lede": "Vannak kicsik, akik megállnak minden busznál, mutogatnak minden repülőre, és felkiáltanak, ha elmegy mellettük egy tűzoltóautó. Ha a te gyereked is ilyen, a jármű hangok gyerekeknek remek módja, hogy tápláld ezt a szenvedélyt: a valódi sziréna, a valódi motor, egy rövid klip a mozgó járműről, és a tisztán kimondott neve.",
+  "lede": "Vannak kicsik, akik megállnak minden busznál, mutogatnak minden repülőre, és felkiáltanak, ha elmegy mellettük egy tűzoltóautó. Ha a te gyereked is ilyen, a jármű hangok gyerekeknek remek módja, hogy tápláld ezt a szenvedélyt: a sziréna, a motor, egy rövid klip a mozgó járműről, és a tisztán kimondott neve.",
   "sections": [
     {
       "heading": "Miért rajonganak a kicsik a teherautókért és a szirénákért",
@@ -17,7 +17,7 @@
     {
       "heading": "Milyen járművek vannak a SonicSnapben",
       "paragraphs": [
-        "A SonicSnap Járművek kategóriájában 18 elem van, mindegyik valódi hanggal, valódi videóklippel és kimondott névvel:"
+        "A SonicSnap Járművek kategóriájában 18 elem van, mindegyik saját hanggal, rövid videóklippel és kimondott névvel:"
       ],
       "bullets": [
         "Az úton: autó, busz, teherautó, motor, robogó, versenyautó és bicikli.",
@@ -50,15 +50,15 @@
     {
       "heading": "Hogyan működik",
       "paragraphs": [
-        "A SonicSnap iOS-app, Made for Kids, és 1–2 éveseknek készült. A gyereked megnyom egy nagy képet, és a jármű életre kel a valódi hangjával és klipjével, egy barátságos hang pedig kimondja a nevét az eszközöd nyelvén, 24 nyelven. Annyiszor nyomhatja meg újra, ahányszor csak akarja.",
+        "A SonicSnap iOS-app, Made for Kids, és 1–2 éveseknek készült. A gyereked megnyom egy nagy képet, és a jármű életre kel a hangjával és klipjével, egy barátságos hang pedig kimondja a nevét az eszközöd nyelvén, 24 nyelven. Annyiszor nyomhatja meg újra, ahányszor csak akarja.",
         "100% reklámmentes, fiók nélkül. Néhány jármű ingyen kipróbálható, az egyszeri Teljes verzió pedig mindet feloldja, az összes többi kategóriával együtt."
       ]
     }
   ],
   "faq": [
     {
-      "q": "Valódiak a jármű hangok?",
-      "a": "Igen. A SonicSnapben minden jármű valódi hangot játszik le, például valódi szirénát vagy motort, egy rövid valódi videóklippel együtt, és egy tiszta hang kimondja a nevét."
+      "q": "Mit hall és lát a gyerekem az egyes járműveknél?",
+      "a": "A SonicSnapben minden jármű a saját hangját játssza le, például szirénát vagy motort, egy rövid videóklippel együtt, és egy tiszta hang kimondja a nevét."
     },
     {
       "q": "A gyerekem megszállottja a tűzoltóautóknak. Ez normális?",
@@ -74,7 +74,7 @@
     }
   ],
   "cta": {
-    "heading": "Halld a valódi szirénát",
+    "heading": "Hallgasd a szirénát",
     "sub": "Ingyen letölthető, néhány járművel, amit azonnal kipróbálhattok."
   }
 }

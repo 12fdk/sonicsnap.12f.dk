@@ -4,13 +4,13 @@
     "description": "Instrumenty dla dzieci z nazwami: posłuchaj wiolonczeli, bębnów czy trąbki, zobacz, jak się na nich gra, usłysz nazwę. 14 instrumentów, wiek 1–2."
   },
   "kicker": "Brzdęk, tru-tu, bum",
-  "title": "Instrumenty dla dzieci: nazwy i dźwięki, zagrane naprawdę",
-  "lede": "Czy Twój maluch zatrzymuje się i patrzy, gdy ktoś gra na gitarze? Dźwięki instrumentów muzycznych otwierają przed dziećmi cały nowy świat słuchania: głęboki pomruk wiolonczeli, jasne „tru-tu” trąbki, „bum” bębna. Oto, jak odkrywać prawdziwe instrumenty z rocznym lub dwuletnim dzieckiem, na ekranie i poza nim.",
+  "title": "Instrumenty dla dzieci: nazwy i dźwięki, słuchaj i oglądaj",
+  "lede": "Czy Twój maluch zatrzymuje się i patrzy, gdy ktoś gra na gitarze? Dźwięki instrumentów muzycznych otwierają przed dziećmi cały nowy świat słuchania: głęboki pomruk wiolonczeli, jasne „tru-tu” trąbki, „bum” bębna. Oto, jak odkrywać instrumenty z rocznym lub dwuletnim dzieckiem, na ekranie i poza nim.",
   "sections": [
     {
-      "heading": "Dlaczego warto, by maluchy słyszały prawdziwe instrumenty",
+      "heading": "Dlaczego warto, by maluchy słyszały różne instrumenty",
       "paragraphs": [
-        "Małe dzieci są urodzonymi słuchaczami. Podskakują do muzyki, walą w garnki i zauważają każdy nowy dźwięk. Prawdziwe instrumenty dają im więcej do odkrycia: wysoko i nisko, głośno i cicho, szarpane, dęte i bębnione.",
+        "Małe dzieci są urodzonymi słuchaczami. Podskakują do muzyki, walą w garnki i zauważają każdy nowy dźwięk. Różne instrumenty dają im więcej do odkrycia: wysoko i nisko, głośno i cicho, szarpane, dęte i bębnione.",
         "To także piękny zestaw słów. „Bębny”, „pianino” i „gitara” to rzeczy, które dziecko może zobaczyć w domu, na zajęciach muzycznych albo na rodzinnym filmiku. Znajomość ich nazw sprawia, że te chwile są bogatsze."
       ]
     },
@@ -18,7 +18,7 @@
       "heading": "Dźwięki z obrazkami i nazwami",
       "paragraphs": [
         "Rodzice często szukają instrumentów dla dzieci z obrazkami albo z nazwami. Wiele starszych aplikacji z instrumentami pokazuje nieruchome zdjęcie i odtwarza krótką nutę. To jakiś początek, ale pomija najlepszą część: zobaczenie, jak powstaje dźwięk.",
-        "W SonicSnap każdy instrument ma prawdziwy dźwięk i prawdziwy klip wideo, a przyjazny głos mówi jego nazwę. Dziecko słyszy wiolonczelę, widzi ją i słyszy słowo „wiolonczela”, a wszystko po jednym dotknięciu."
+        "W SonicSnap każdy instrument ma swój własny dźwięk i krótki klip wideo, a przyjazny głos mówi jego nazwę. Dziecko słyszy wiolonczelę, widzi ją i słyszy słowo „wiolonczela”, a wszystko po jednym dotknięciu."
       ]
     },
     {
@@ -48,7 +48,7 @@
     {
       "heading": "Jak działa SonicSnap",
       "paragraphs": [
-        "SonicSnap to aplikacja na iOS, Made for Kids, zaprojektowana dla dzieci w wieku 1–2 lat. Na każdym ekranie jest jeden duży obrazek i nie ma menu. Dziecko dotyka, słyszy prawdziwy dźwięk, widzi klip i słyszy nazwę w języku urządzenia, w 24 językach, i może dotykać ponownie tyle razy, ile chce.",
+        "SonicSnap to aplikacja na iOS, Made for Kids, zaprojektowana dla dzieci w wieku 1–2 lat. Na każdym ekranie jest jeden duży obrazek i nie ma menu. Dziecko dotyka, słyszy dźwięk, widzi klip i słyszy nazwę w języku urządzenia, w 24 językach, i może dotykać ponownie tyle razy, ile chce.",
         "Aplikacja jest w 100% bez reklam i bez konta. Kilka instrumentów można wypróbować za darmo, a jednorazowa Wersja pełna odblokowuje wszystkie, razem ze zwierzętami, pojazdami i całą resztą."
       ]
     }
@@ -56,11 +56,11 @@
   "faq": [
     {
       "q": "Jakie dźwięki instrumentów mogą poznać maluchy?",
-      "a": "Zacznij od instrumentów o wyraźnych, różnych dźwiękach, takich jak bęben, pianino, trąbka i gitara. SonicSnap ma 14 instrumentów, od tamburynu po tubę, każdy z prawdziwym dźwiękiem, prawdziwym klipem i nazwą."
+      "a": "Zacznij od instrumentów o wyraźnych, różnych dźwiękach, takich jak bęben, pianino, trąbka i gitara. SonicSnap ma 14 instrumentów, od tamburynu po tubę, każdy z własnym dźwiękiem, krótkim klipem i nazwą."
     },
     {
-      "q": "Czy dźwięki instrumentów to prawdziwe nagrania?",
-      "a": "Tak. Każdy instrument odtwarza prawdziwy dźwięk z krótkim, prawdziwym klipem wideo, więc dziecko może go zarówno zobaczyć, jak i usłyszeć."
+      "q": "Co moje dziecko słyszy i widzi przy każdym instrumencie?",
+      "a": "Każdy instrument odtwarza swój własny dźwięk z krótkim klipem wideo, więc dziecko może go zarówno zobaczyć, jak i usłyszeć."
     },
     {
       "q": "Czy roczne dziecko jest za małe na muzykę?",

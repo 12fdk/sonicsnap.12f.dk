@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Dierengeluiden voor kinderen: echte dieren | SonicSnap",
-    "description": "Een dierengeluiden app voor peuters met echte dierengeluiden, echte videoclips en de naam hardop. Huisdieren, boerderij-, wilde en zeedieren, voor 1–2."
+    "title": "Dierengeluiden voor kinderen: tik en luister | SonicSnap",
+    "description": "Een dierengeluiden app voor peuters: bij elk dier een geluid, een korte videoclip en de naam. Huisdieren, boerderij-, wilde en zeedieren, voor 1–2."
   },
   "kicker": "Boe, woef, grrr",
-  "title": "Dierengeluiden voor kinderen: een app met echte dieren",
-  "lede": "„Wat zegt de koe?” is een van de eerste spelletjes die bijna iedereen met een peuter speelt. Een app met dierengeluiden voor kinderen kan dat spelletje verder brengen dan het boerderijboekje: een echte koe, een echt boe, het gebrul van een leeuw, een spelende dolfijn, en elke keer de naam, duidelijk uitgesproken. Hier lees je waar je op let en hoe je het samen speelt.",
+  "title": "Dierengeluiden voor kinderen: tikken, luisteren, benoemen",
+  "lede": "„Wat zegt de koe?” is een van de eerste spelletjes die bijna iedereen met een peuter speelt. Een app met dierengeluiden voor kinderen kan dat spelletje verder brengen dan het boerderijboekje: een koe die boe zegt, een leeuw die brult, een spelende dolfijn, en elke keer de naam, duidelijk uitgesproken. Hier lees je waar je op let en hoe je het samen speelt.",
   "sections": [
     {
       "heading": "Waarom peuters dol zijn op dierengeluiden",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Echte dierengeluiden of tekenfilmgeluidjes?",
+      "heading": "Natuurgetrouwe dierengeluiden of tekenfilmgeluidjes?",
       "paragraphs": [
-        "Veel dieren-apps gebruiken getekende dieren en verzonnen geluidjes. Dat kan schattig zijn, maar een tekenfilm-„miauw” klinkt niet echt als de kat op jullie bank. Ouders die zoeken naar echte dierengeluiden voor peuters, willen meestal het tegenovergestelde: een echte opname van het echte dier.",
-        "In SonicSnap heeft elk dier zijn echte geluid en een korte echte videoclip, zodat je kind ziet hoe een paard beweegt terwijl het hinnikt, of kijkt naar een leeuw die brult. Daarna zegt een vriendelijke stem de naam. Geluid, beweging en woord komen samen."
+        "Veel dieren-apps gebruiken getekende dieren en verzonnen geluidjes. Dat kan schattig zijn, maar een tekenfilm-„miauw” klinkt niet echt als de kat op jullie bank. Ouders die zoeken naar natuurgetrouwe dierengeluiden voor peuters, willen meestal het tegenovergestelde: een geluid dat hun kind herkent als het het dier tegenkomt.",
+        "In SonicSnap heeft elk dier zijn eigen geluid en een korte videoclip, zodat je kind ziet hoe een paard beweegt terwijl het hinnikt, of kijkt naar een leeuw die brult. Daarna zegt een vriendelijke stem de naam. Geluid, beweging en woord komen samen."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Wat is een goede dierengeluiden app voor peuters?",
-      "a": "Let op echte dierengeluiden in plaats van tekenfilmgeluidjes, een stem die de naam van het dier zegt, grote plaatjes en geen reclame. Apps die een echte video van het dier laten zien, helpen je kind het geluid aan het dier te koppelen."
+      "a": "Let op natuurgetrouwe dierengeluiden in plaats van tekenfilmgeluidjes, een stem die de naam van het dier zegt, grote plaatjes en geen reclame. Apps die een video van het dier laten zien, helpen je kind het geluid aan het dier te koppelen."
     },
     {
       "q": "Op welke leeftijd leren peuters dierengeluiden?",
       "a": "Veel kinderen beginnen ergens in hun tweede levensjaar dierengeluiden na te doen, vaak nog voordat ze de naam van het dier zeggen. Elk kind is anders, en de geluiden samen afspelen is een leuke manier om te oefenen."
     },
     {
-      "q": "Gebruikt SonicSnap echte dierengeluiden?",
-      "a": "Ja. Elk dier heeft zijn echte geluid en een korte echte videoclip, en een heldere stem zegt de naam in de taal van je apparaat."
+      "q": "Wat hoort en ziet mijn kind in SonicSnap?",
+      "a": "Elk dier heeft zijn eigen geluid en een korte videoclip, en een heldere stem zegt de naam in de taal van je apparaat."
     },
     {
       "q": "Welke dieren zijn gratis?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Hoor het echte boe",
+    "heading": "Hoor de koe boe zeggen",
     "sub": "Gratis te downloaden, en elk huisdier is gratis voor altijd."
   }
 }

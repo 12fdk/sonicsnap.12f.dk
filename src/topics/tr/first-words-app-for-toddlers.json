@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "İlk Kelimelerim Uygulaması: Dokun, Dinle, Söyle",
-    "description": "1–2 yaş için ilk kelimelerim uygulaması: gerçek bir resme dokunun, gerçek sesi ve adını söyleyen net bir sesi duyun. Evde birlikte adlandırma ipuçları."
+    "description": "1–2 yaş için ilk kelimelerim uygulaması: bir resme dokunun, sesini ve adını söyleyen net bir sesi duyun. Evde birlikte adlandırma ipuçları."
   },
   "kicker": "İlk kelimeler, birlikte",
   "title": "Gerçek dünyayı adlandıran bir ilk kelimelerim uygulaması",
-  "lede": "Birinci ve ikinci yaş günü arasında bir yerde kelimeler gelmeye başlar. İyi bir ilk kelimeler uygulaması bu süreçte küçük bir katkı sunabilir: çocuğunuz bir köpek resmine dokunur, gerçek bir havlama duyar, gerçek bir köpek görür ve kelimeyi işitir. Asıl büyük katkı ise sizsiniz: yanında oturup kelimeyi siz de söylediğinizde.",
+  "lede": "Birinci ve ikinci yaş günü arasında bir yerde kelimeler gelmeye başlar. İyi bir ilk kelimeler uygulaması bu süreçte küçük bir katkı sunabilir: çocuğunuz bir köpek resmine dokunur, havladığını duyar, hareket ettiğini görür ve kelimeyi işitir. Asıl büyük katkı ise sizsiniz: yanında oturup kelimeyi siz de söylediğinizde.",
   "sections": [
     {
       "heading": "Bir ilk kelimeler uygulaması ne yapmalı?",
@@ -14,7 +14,7 @@
         "Uygulamaları karşılaştırırken şunlara bakın:"
       ],
       "bullets": [
-        "Çizgi film değil gerçek resimler; böylece ekrandaki köpek parktaki köpeğe benzer.",
+        "Çizgi film değil gerçekçi resimler; böylece ekrandaki köpek parktaki köpeğe benzer.",
         "Adı söyleyen net ve samimi bir ses. Veliler, ses çalıp kelimeyi hiç söylemeyen uygulamalara yorumlarda sık sık düşük puan veriyor.",
         "Her ekranda tek bir şey, küçük parmaklar için yeterince büyük, kaybolunacak menü yok.",
         "İstediği kadar tekrar. Küçük çocuklar aynı resme yirmi kez dokunmayı sever ve asıl fayda da bu tekrardadır.",
@@ -47,13 +47,13 @@
       "paragraphs": [
         "Birçok veli ilk kelimeler uygulamalarına biraz endişeli olduğu için gelir. Çocukları 18 aylık ya da iki yaşındadır, henüz pek kelime söylemiyordur ve evde yapabilecekleri bir şey ararlar.",
         "Çocuklar konuşmaya çok farklı yaşlarda başlar ve karşılaştırma yapmak kolaydır. Ancak çocuğunuzun konuşmasından endişe ediyorsanız çocuk doktorunuzla konuşun. Doktorunuz işitmeyi ve gelişimi kontrol edebilir, gerekirse sizi bir dil ve konuşma terapistine yönlendirebilir. Doğru ilk adım budur ve sormak için hiçbir zaman erken değildir.",
-        "SonicSnap bir konuşma terapisi uygulaması değildir ve konuşma gecikmesini tedavi etmez. Olabileceği şey, birlikte oynadığınız basit bir adlandırma oyunudur: çocuğunuzun dikkatini çeken gerçek bir ses, net bir kelime ve kelimeyi tekrarlayıp cevabını bekleyen siz. Kitap okumak, şarkı söylemek ve ne yaptığınız hakkında gün içinde sohbet etmek her uygulamadan çok daha önemlidir."
+        "SonicSnap bir konuşma terapisi uygulaması değildir ve konuşma gecikmesini tedavi etmez. Olabileceği şey, birlikte oynadığınız basit bir adlandırma oyunudur: çocuğunuzun dikkatini çeken bir ses, net bir kelime ve kelimeyi tekrarlayıp cevabını bekleyen siz. Kitap okumak, şarkı söylemek ve ne yaptığınız hakkında gün içinde sohbet etmek her uygulamadan çok daha önemlidir."
       ]
     },
     {
       "heading": "SonicSnap nasıl çalışır?",
       "paragraphs": [
-        "SonicSnap, 1–2 yaş için tasarlanmış, Made for Kids etiketli bir iOS uygulamasıdır. Çocuğunuz büyük bir resme dokunur; gerçek sesi duyar, gerçek bir video klip görür ve adını söyleyen samimi bir ses işitir. İstediği kadar tekrar dokunabilir.",
+        "SonicSnap, 1–2 yaş için tasarlanmış, Made for Kids etiketli bir iOS uygulamasıdır. Çocuğunuz büyük bir resme dokunur; sesi duyar, kısa bir video klip görür ve adını söyleyen samimi bir ses işitir. İstediği kadar tekrar dokunabilir.",
         "İsimler, sesler ve anlatım 24 dilde cihaz dilini takip eder. %100 reklamsızdır ve hesap gerektirmez. Ücretsiz indirilebilir, Evcil Hayvanlar kategorisi her zaman ücretsizdir ve diğer her kategoride de birkaç öğe ücretsizdir. Tam Sürüm tek seferlik bir satın almadır, abonelik yoktur."
       ]
     }
@@ -61,7 +61,7 @@
   "faq": [
     {
       "q": "1 yaşındaki bir çocuk için en iyi ilk kelimeler uygulaması hangisi?",
-      "a": "Gerçek resimler, her adı söyleyen net bir ses, her ekranda tek bir şey ve reklamsız bir deneyim arayın. Her şeyden önce birlikte kullanmaktan keyif alacağınız bir uygulama seçin; çünkü oynarken çocuğunuzla konuşmak en çok yardımcı olan şeydir."
+      "a": "Gerçekçi resimler, her adı söyleyen net bir ses, her ekranda tek bir şey ve reklamsız bir deneyim arayın. Her şeyden önce birlikte kullanmaktan keyif alacağınız bir uygulama seçin; çünkü oynarken çocuğunuzla konuşmak en çok yardımcı olan şeydir."
     },
     {
       "q": "18 aylık bir çocuk kaç kelime söylemeli?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Hayvan sesleri ilk kelime sayılır mı?",
-      "a": "Birçok veli ve uzman, çocuk bir şeyi adlandırmak için kullandığında, örneğin inek için “mööö” dediğinde, bunları erken kelimeler olarak sayar. SonicSnap önce gerçek sesi çalar, sonra adı söyler; böylece çocuğunuz ikisini de duyar."
+      "a": "Birçok veli ve uzman, çocuk bir şeyi adlandırmak için kullandığında, örneğin inek için “mööö” dediğinde, bunları erken kelimeler olarak sayar. SonicSnap önce sesi çalar, sonra adı söyler; böylece çocuğunuz ikisini de duyar."
     }
   ],
   "cta": {

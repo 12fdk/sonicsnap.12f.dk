@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Bruits des animaux pour enfants : de vrais animaux",
-    "description": "Les bruits des animaux pour enfants : vrais cris, vraies vidéos et le nom dit à voix haute. Compagnie, ferme, sauvages et mer, pour les 1–2 ans."
+    "title": "Bruits des animaux pour enfants : sons et vidéos",
+    "description": "Les bruits des animaux pour enfants : leurs cris, de courtes vidéos et le nom dit à voix haute. Compagnie, ferme, sauvages et mer, pour les 1–2 ans."
   },
   "kicker": "Meuh, ouaf, rrraaah",
-  "title": "Les bruits des animaux pour enfants, avec de vrais animaux",
-  "lede": "« Que fait la vache ? » est l'un des tout premiers jeux qu'on partage avec un tout-petit. Une app de bruits des animaux pour enfants peut aller plus loin que l'imagier de la ferme : une vraie vache, un vrai meuh, le rugissement d'un lion, un dauphin qui joue, et le nom dit clairement à chaque fois. Voici ce qu'il faut regarder, et comment y jouer ensemble.",
+  "title": "Les bruits des animaux pour enfants : toucher, écouter, nommer",
+  "lede": "« Que fait la vache ? » est l'un des tout premiers jeux qu'on partage avec un tout-petit. Une app de bruits des animaux pour enfants peut aller plus loin que l'imagier de la ferme : une vache qui fait meuh, un lion qui rugit, un dauphin qui joue, et le nom dit clairement à chaque fois. Voici ce qu'il faut regarder, et comment y jouer ensemble.",
   "sections": [
     {
       "heading": "Pourquoi les tout-petits adorent les cris des animaux",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "De vrais cris d'animaux, ou des bruits de dessin animé ?",
+      "heading": "Des cris d'animaux réalistes, ou des bruits de dessin animé ?",
       "paragraphs": [
-        "Beaucoup d'apps d'animaux utilisent des animaux dessinés et des bruits inventés. C'est parfois mignon, mais un « miaou » de dessin animé ressemble peu au chat sur votre canapé. Les parents qui cherchent de vrais sons des animaux pour leur enfant veulent souvent l'inverse : un véritable enregistrement du véritable animal.",
-        "Dans SonicSnap, chaque animal a son vrai cri et une courte vraie vidéo : votre enfant voit comment le cheval bouge pendant qu'il hennit, ou regarde le lion rugir. Puis une voix chaleureuse dit le nom. Le son, le mouvement et le mot arrivent ensemble."
+        "Beaucoup d'apps d'animaux utilisent des animaux dessinés et des bruits inventés. C'est parfois mignon, mais un « miaou » de dessin animé ressemble peu au chat sur votre canapé. Les parents qui cherchent des sons d'animaux réalistes pour leur enfant veulent souvent l'inverse : un son que l'enfant reconnaîtra quand il rencontrera l'animal.",
+        "Dans SonicSnap, chaque animal a son propre cri et une courte vidéo : votre enfant voit comment le cheval bouge pendant qu'il hennit, ou regarde le lion rugir. Puis une voix chaleureuse dit le nom. Le son, le mouvement et le mot arrivent ensemble."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Quelle est une bonne app de bruits des animaux pour enfants ?",
-      "a": "Cherchez de vrais cris d'animaux plutôt que des bruits de dessin animé, une voix qui dit le nom de l'animal, de grandes images et aucune pub. Les apps qui montrent une vraie vidéo de l'animal aident votre enfant à relier le son à l'animal."
+      "a": "Cherchez des cris d'animaux réalistes plutôt que des bruits de dessin animé, une voix qui dit le nom de l'animal, de grandes images et aucune pub. Les apps qui montrent une vidéo de l'animal aident votre enfant à relier le son à l'animal."
     },
     {
       "q": "À quel âge les enfants apprennent-ils les cris des animaux ?",
       "a": "Beaucoup d'enfants commencent à imiter les cris des animaux pendant leur deuxième année, souvent avant de dire le nom de l'animal. Chaque enfant est différent, et jouer aux cris ensemble est une façon amusante de s'exercer."
     },
     {
-      "q": "SonicSnap utilise-t-elle de vrais cris d'animaux ?",
-      "a": "Oui. Chaque animal a son vrai cri et une courte vraie vidéo, et une voix claire dit le nom dans la langue de votre appareil."
+      "q": "Qu'est-ce que mon enfant entend et voit dans SonicSnap ?",
+      "a": "Chaque animal a son propre cri et une courte vidéo, et une voix claire dit le nom dans la langue de votre appareil."
     },
     {
       "q": "Quels animaux sont gratuits ?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Entendez le vrai meuh",
+    "heading": "Écoutez la vache faire meuh",
     "sub": "Gratuite à télécharger, avec tous les animaux de compagnie gratuits pour toujours."
   }
 }

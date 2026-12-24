@@ -43,7 +43,7 @@
   "enName": "Português",
   "meta": {
     "title": "SonicSnap: Aprender Infantil — As primeiras palavras para bebés de 1–2",
-    "description": "O SonicSnap transforma a curiosidade do seu filho de 1–2 anos em primeiras palavras: sons reais, clips em vídeo reais e uma voz clara e amigável em 24 línguas. 100% sem anúncios, sem subscrição, desbloqueio único."
+    "description": "O SonicSnap transforma a curiosidade do seu filho de 1–2 anos em primeiras palavras: sons, pequenos clips em vídeo e uma voz clara e amigável em 24 línguas. 100% sem anúncios, sem subscrição, desbloqueio único."
   },
   "nav": {
     "inside": "Dentro",
@@ -65,19 +65,19 @@
     "slogan_b": "Muitas primeiras palavras.",
     "word": "1–2",
     "photoAlt": "Um cachorro, um dos animais que o seu filho pode ouvir e nomear",
-    "lede": "A maioria das apps para esta idade está cheia de anúncios, contas e subscrições que não foram feitas para um bebé de um ano. O SonicSnap é o oposto: sons reais, clips em vídeo reais e uma voz clara e amigável que diz o nome de tudo o que o seu filho tocar — animais, veículos, instrumentos e mais. Sem anúncios. Sem conta. Um pequeno pagamento desbloqueia tudo, para sempre, e pode partilhá-lo com a família toda. Foi feito para mãos pequenas, e a categoria Animais é gratuita, sempre. É você que decide quando o tempo de ecrã vale a pena — com o SonicSnap, realmente vale."
+    "lede": "A maioria das apps para esta idade está cheia de anúncios, contas e subscrições que não foram feitas para um bebé de um ano. O SonicSnap é o oposto: sons, pequenos clips em vídeo e uma voz clara e amigável que diz o nome de tudo o que o seu filho tocar — animais, veículos, instrumentos e mais. Sem anúncios. Sem conta. Um pequeno pagamento desbloqueia tudo, para sempre, e pode partilhá-lo com a família toda. Foi feito para mãos pequenas, e a categoria Animais é gratuita, sempre. É você que decide quando o tempo de ecrã vale a pena — com o SonicSnap, realmente vale."
   },
   "features": {
     "heading": "Tudo o que uma app de primeiras palavras deveria ser",
     "rows": [
       {
-        "title": "Sons reais, clips reais",
+        "title": "Sons, clips e nomes",
         "lines": [
-          "Cada animal, veículo e instrumento toca o seu som real",
+          "Cada animal, veículo e instrumento toca o seu próprio som",
           "Uma voz clara e amigável diz o nome",
           "Toque para ouvir novamente quantas vezes quiser"
         ],
-        "alt": "Um cão, uma das coisas que reproduz um som real na app"
+        "alt": "Um cão, uma das coisas que reproduz um som na app"
       },
       {
         "title": "Dez categorias do mundo do dia a dia",
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "O que o seu filho vê na app",
-    "note": "Esta é a app real, com conteúdo real.",
+    "note": "É assim que o seu filho vê a app.",
     "countNote": "Alguns itens aparecem em mais de uma categoria, por isso os totais somam mais que os 137 únicos.",
     "heading": "Dentro do app",
     "indexAria": "Escolha uma categoria",

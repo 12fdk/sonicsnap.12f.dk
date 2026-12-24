@@ -36,7 +36,7 @@
         "Für dieses Alter gemacht: für 1–2 Jahre gebaut, keine App ab 3 mit einem leichten Modus.",
         "Ein großes Bild pro Bildschirm und keine Menüs.",
         "Sofortige Reaktion: ein Tippen, und etwas passiert.",
-        "Echte Dinge: echte Bilder und Geräusche, denen ein Kind in der Welt begegnet.",
+        "Vertraute Dinge: naturgetreue Bilder und Geräusche, denen ein Kind in der Welt begegnet.",
         "Nichts zu lesen, nichts zu gewinnen oder zu verlieren.",
         "Keine Werbung, kein Konto und keine Überraschungskäufe.",
         "Ein klares Ende, damit es leicht ist, das Gerät wegzulegen."
@@ -45,7 +45,7 @@
     {
       "heading": "Wie SonicSnap für 1–2 Jahre gebaut ist",
       "paragraphs": [
-        "SonicSnap wurde von Anfang an für dieses Alter gestaltet. Jeder Bildschirm zeigt ein großes Bild. Dein Kind tippt darauf und bekommt einen echten Ton, einen echten Videoclip und eine klare, freundliche Stimme, die den Namen sagt. Es kann so oft erneut tippen, wie es möchte. Es gibt keine Menüs, nichts zu lesen und keine Punkte.",
+        "SonicSnap wurde von Anfang an für dieses Alter gestaltet. Jeder Bildschirm zeigt ein großes Bild. Dein Kind tippt darauf und bekommt einen Ton, einen kurzen Videoclip und eine klare, freundliche Stimme, die den Namen sagt. Es kann so oft erneut tippen, wie es möchte. Es gibt keine Menüs, nichts zu lesen und keine Punkte.",
         "Die App hat 137 Alltagsdinge in 10 Kategorien, von Haustieren und Bauernhoftieren bis zu Fahrzeugen und Instrumenten, in 24 Sprachen. Sie ist Made for Kids, zu 100 % werbefrei und ohne Konto. Lade sie kostenlos herunter; die Kategorie Haustiere ist für immer gratis, und eine optionale Zahlung schaltet den Rest frei."
       ]
     }
@@ -53,11 +53,11 @@
   "faq": [
     {
       "q": "Gibt es gute Apps für Kinder ab 1 Jahr?",
-      "a": "Ja, wenn sie einfach sind: ein großes Bild, ein Tippen, sofort ein echtes Geräusch und keine Werbung. Nutzt sie kurz und gemeinsam, wie die AAP rät."
+      "a": "Ja, wenn sie einfach sind: ein großes Bild, ein Tippen, sofort ein Geräusch und keine Werbung. Nutzt sie kurz und gemeinsam, wie die AAP rät."
     },
     {
       "q": "Welche Apps sind am besten für ein Kind mit 18 Monaten?",
-      "a": "Einfache „Tippen und Hören“-Apps mit echten Bildern und Geräuschen, für 1–2 Jahre gemacht, mit nichts zu lesen und ohne Werbung. Nutzt sie gemeinsam und benennt, was ihr seht."
+      "a": "Einfache „Tippen und Hören“-Apps mit naturgetreuen Bildern und Geräuschen, für 1–2 Jahre gemacht, mit nichts zu lesen und ohne Werbung. Nutzt sie gemeinsam und benennt, was ihr seht."
     },
     {
       "q": "Kann ein Kind mit 1 Jahr ein iPad benutzen?",
@@ -70,6 +70,6 @@
   ],
   "cta": {
     "heading": "Gemacht für 1–2 Jahre",
-    "sub": "Lade SonicSnap kostenlos herunter und entdeckt echte Geräusche und Clips gemeinsam, ein Tippen nach dem anderen."
+    "sub": "Lade SonicSnap kostenlos herunter und entdeckt Geräusche und Clips gemeinsam, ein Tippen nach dem anderen."
   }
 }

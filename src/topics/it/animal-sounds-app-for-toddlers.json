@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Versi degli animali per bambini: animali veri",
-    "description": "I versi degli animali per bambini: suoni veri, clip video vere e il nome detto ad alta voce. Domestici, fattoria, selvatici e mare, per 1–2 anni."
+    "title": "Versi degli animali per bambini: tocca e ascolta",
+    "description": "I versi degli animali per bambini: versi, brevi clip video e il nome detto ad alta voce. Domestici, fattoria, selvatici e mare, per 1–2 anni."
   },
   "kicker": "Muu, bau, roar",
-  "title": "I versi degli animali per bambini, con animali veri",
-  "lede": "«Come fa la mucca?» è uno dei primi giochi che quasi tutti facciamo con un bimbo piccolo. Un'app con i versi degli animali per bambini può portare quel gioco oltre il libro della fattoria: una mucca vera, un muu vero, il ruggito di un leone, un delfino che gioca, e il nome detto chiaramente ogni volta. Ecco cosa cercare, e come giocarci insieme.",
+  "title": "I versi degli animali per bambini: tocca, ascolta e nomina",
+  "lede": "«Come fa la mucca?» è uno dei primi giochi che quasi tutti facciamo con un bimbo piccolo. Un'app con i versi degli animali per bambini può portare quel gioco oltre il libro della fattoria: una mucca che fa muu, un leone che ruggisce, un delfino che gioca, e il nome detto chiaramente ogni volta. Ecco cosa cercare, e come giocarci insieme.",
   "sections": [
     {
       "heading": "Perché i bambini piccoli adorano i versi degli animali",
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "heading": "Versi veri o rumori da cartone animato?",
+      "heading": "Versi realistici o rumori da cartone animato?",
       "paragraphs": [
-        "Molte app di animali usano animali disegnati e rumori inventati. Possono essere carine, ma un «miao» da cartone somiglia poco al gatto sul tuo divano. I genitori che cercano suoni degli animali veri per bambini di solito vogliono l'opposto: una vera registrazione del vero animale.",
-        "In SonicSnap ogni animale ha il suo verso vero e una breve clip video vera, così il bimbo vede come si muove un cavallo mentre nitrisce, o guarda un leone mentre ruggisce. Poi una voce amichevole dice il nome. Suono, movimento e parola arrivano insieme."
+        "Molte app di animali usano animali disegnati e rumori inventati. Possono essere carine, ma un «miao» da cartone somiglia poco al gatto sul tuo divano. I genitori che cercano suoni degli animali realistici per bambini di solito vogliono l'opposto: un verso che il bambino riconoscerà quando incontrerà l'animale.",
+        "In SonicSnap ogni animale ha il suo verso e una breve clip video, così il bimbo vede come si muove un cavallo mentre nitrisce, o guarda un leone mentre ruggisce. Poi una voce amichevole dice il nome. Suono, movimento e parola arrivano insieme."
       ]
     },
     {
@@ -57,15 +57,15 @@
   "faq": [
     {
       "q": "Qual è una buona app con i versi degli animali per bambini piccoli?",
-      "a": "Cerca versi veri degli animali invece di rumori da cartone animato, una voce che dice il nome dell'animale, immagini grandi e niente pubblicità. Le app che mostrano un video vero dell'animale aiutano il bimbo a collegare il suono all'animale."
+      "a": "Cerca versi realistici degli animali invece di rumori da cartone animato, una voce che dice il nome dell'animale, immagini grandi e niente pubblicità. Le app che mostrano un video dell'animale aiutano il bimbo a collegare il suono all'animale."
     },
     {
       "q": "A che età i bambini imparano i versi degli animali?",
       "a": "Molti bambini iniziano a imitare i versi degli animali durante il secondo anno, spesso prima di dire il nome dell'animale. Ogni bambino è diverso, e giocare insieme con i versi è un modo divertente per esercitarsi."
     },
     {
-      "q": "SonicSnap usa versi veri degli animali?",
-      "a": "Sì. Ogni animale ha il suo verso vero e una breve clip video vera, e una voce chiara dice il nome nella lingua del tuo dispositivo."
+      "q": "Cosa sente e vede il mio bambino in SonicSnap?",
+      "a": "Ogni animale ha il suo verso e una breve clip video, e una voce chiara dice il nome nella lingua del tuo dispositivo."
     },
     {
       "q": "Quali animali sono gratis?",
@@ -73,7 +73,7 @@
     }
   ],
   "cta": {
-    "heading": "Ascolta il muu vero",
+    "heading": "Ascolta la mucca che fa muu",
     "sub": "Si scarica gratis, con tutti gli animali domestici gratis per sempre."
   }
 }

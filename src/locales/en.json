@@ -43,7 +43,7 @@
   "enName": "English",
   "meta": {
     "title": "SonicSnap: Toddler Learning — First Words for Kids 1–2",
-    "description": "SonicSnap turns your 1–2 year old's curiosity into first words: real sounds, real video clips and a clear friendly voice in 24 languages. 100% ad-free, no subscription, one-time unlock."
+    "description": "SonicSnap turns your 1–2 year old's curiosity into first words: sounds, short video clips and a clear friendly voice in 24 languages. 100% ad-free, no subscription, one-time unlock."
   },
   "nav": {
     "inside": "Inside",
@@ -65,15 +65,15 @@
     "slogan_b": "A lot of first words.",
     "word": "1–2",
     "photoAlt": "A puppy, one of the animals your toddler can hear and name",
-    "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: real sounds, real video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
+    "lede": "Most apps for this age are full of ads, accounts and subscriptions that are not made for a one-year-old. SonicSnap is the opposite: sounds, short video clips and a clear, friendly voice that says the name of everything your child taps — animals, vehicles, instruments and more. No ads. No account. One small payment unlocks everything, forever, and you can share it with the whole family. It is made for tiny hands, and the Pets category is free, always. You decide when screen time is worth it — with SonicSnap, it actually is."
   },
   "features": {
     "heading": "Everything a first‑words app should be",
     "rows": [
       {
-        "title": "Real sounds, real clips",
+        "title": "Sounds, clips and names",
         "lines": [
-          "Every animal, vehicle and instrument plays its real sound",
+          "Every animal, vehicle and instrument plays its own sound",
           "A clear, friendly voice says the name",
           "Tap to hear it again as many times as you like"
         ],
@@ -102,7 +102,7 @@
   },
   "showcase": {
     "stageAlt": "What your toddler sees in the app",
-    "note": "This is the real app, with real content.",
+    "note": "This is the app as your child sees it.",
     "heading": "Inside the app",
     "indexAria": "Choose a category",
     "free": "Free",
