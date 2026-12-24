@@ -1,0 +1,11 @@
+---
+// Animal sounds page per language: /<lang>/animal-sounds/, only where src/animal-sounds/<lang>.json exists.
+import AnimalSounds from '../../components/AnimalSounds.astro';
+import { ANIMALS_LOCALES } from '../../data/animals';
+
+export function getStaticPaths() {
+  return ANIMALS_LOCALES.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+---
+<AnimalSounds locale={lang!} />

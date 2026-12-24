@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Dyrelyde: tryk og hør {count} dyr | SonicSnap",
+    "description": "Tryk på et dyr og hør dets lyd: ko, får, løve, and, ugle og mange flere. {count} dyrelyde, gratis i browseren, og en gætteleg for de mindste."
+  },
+  "kicker": "Muh, mæh, brøl",
+  "title": "Dyrelyde: tryk og lyt",
+  "lede": "Tryk på et billede, og hør dyret. {count} kæledyr, bondegårdsdyr, vilde dyr og havdyr, gratis og uden reklamer.",
+  "jump": "Hop til en gruppe",
+  "groups": {
+    "pets": "Kæledyr",
+    "farm": "Dyr på bondegården",
+    "wild": "Vilde dyr",
+    "sea": "Dyr i og ved vandet"
+  },
+  "guess": {
+    "nav": "Gæt et dyr",
+    "title": "Gæt et dyr",
+    "intro": "Afspil en lyd, og find det dyr, der laver den. Prøv at sige lyden sammen, før I trykker.",
+    "start": "Afspil en lyd",
+    "again": "Hør den igen",
+    "next": "Næste dyr",
+    "ask": "Hvilket dyr er det?",
+    "wrong": "Ikke helt. Du valgte: {name}. Lyt igen, og prøv et andet dyr.",
+    "right": "Ja! {says}."
+  },
+  "facts": "Godt at vide om dyrelyde",
+  "faq": [
+    {
+      "q": "Hvad siger ræven?",
+      "a": "Ræven gør og bjæffer lidt som en lille hund. Mest kendt er det hæse skrig om vinteren, når rævene leder efter en mage. Vi har ikke en rævelyd, vi stoler på, så ræven er ikke med på siden."
+    },
+    {
+      "q": "Hvilken lyd laver en giraf?",
+      "a": "Giraffer er næsten altid stille. De pruster og grynter, ungerne kan bræge, og optagelser fra zoologiske haver har fanget giraffer, der nynner om natten."
+    },
+    {
+      "q": "Hvad siger elefanten?",
+      "a": "Elefanten trompeter: Den puster luft gennem snablen. Den kan også rumle så dybt, at mennesker ikke kan høre det hele."
+    },
+    {
+      "q": "Hvad hedder dyrenes lyde på dansk?",
+      "a": "Hunden gør, katten miaver, koen brøler, fåret bræger, hesten vrinsker, grisen grynter, hanen galer, anden rapper, og løven brøler."
+    },
+    {
+      "q": "Hvilke dyrelyde er gode at starte med for små børn?",
+      "a": "Start med dyr, barnet møder eller kender fra bøger: hund, kat, ko, får og and. „Muh“ og „mæh“ er korte og lette at efterligne, så mange børn siger dem før dyrets navn."
+    },
+    {
+      "q": "Hvorfor kan jeg ikke høre lyden på min telefon?",
+      "a": "Skru op for lyden, og tjek, at telefonen ikke står på lydløs. Siden virker i browseren på telefon, tablet og computer, og du skal ikke installere noget."
+    }
+  ],
+  "cta": {
+    "heading": "Flere lyde i appen",
+    "sub": "SonicSnap til iPhone og iPad: reklamefri, Kæledyr er altid gratis, og én betaling låser resten op."
+  },
+  "teaser": {
+    "title": "Hør {count} dyrelyde",
+    "sub": "Tryk på koen, løven eller uglen, og lyt. Gratis, lige her i browseren.",
+    "action": "Åbn dyrelydene"
+  },
+  "animals": {
+    "dog": { "name": "Hund", "says": "Hunden siger vov", "fact": "Hunde gør for at hilse, advare og invitere til leg." },
+    "cat": { "name": "Kat", "says": "Katten siger miav", "fact": "Voksne katte miaver sjældent til hinanden. De gør det mest til mennesker." },
+    "parrot": { "name": "Papegøje", "says": "Papegøjen skræpper", "fact": "Papegøjer kan efterligne andre lyde, også ord." },
+    "mouse": { "name": "Mus", "says": "Musen siger pip", "fact": "Mus piber også så højt oppe, at mennesker ikke kan høre det." },
+    "cow": { "name": "Ko", "says": "Koen siger muh", "fact": "Koen og kalven kender hinandens stemmer." },
+    "sheep": { "name": "Får", "says": "Fåret siger mæh" },
+    "lamb": { "name": "Lam", "says": "Lammet siger mæ", "fact": "Lammet og moderen finder hinanden på stemmen." },
+    "pig": { "name": "Gris", "says": "Grisen siger øf", "fact": "Grise har flere slags grynt. Soen grynter i en fast rytme, når smågrisene skal die." },
+    "horse": { "name": "Hest", "says": "Hesten vrinsker", "fact": "Hesten vrinsker højt, så andre heste kan høre den langt væk." },
+    "goat": { "name": "Ged", "says": "Geden siger mæh" },
+    "rooster": { "name": "Hane", "says": "Hanen siger kykeliky", "fact": "Hanen galer ofte før solopgang. Dens indre ur fortæller, at morgenen er på vej." },
+    "chick": { "name": "Kylling", "says": "Kyllingen siger pip", "fact": "Kyllinger begynder at pippe, mens de stadig er inde i ægget." },
+    "duck": { "name": "And", "says": "Anden siger rap", "fact": "Hos gråænder er det hunnen, der rapper højt." },
+    "goose": { "name": "Gås", "says": "Gåsen skræpper", "fact": "Gæs kalder på hinanden, mens de flyver, så flokken bliver samlet." },
+    "turkey": { "name": "Kalkun", "says": "Kalkunen pludrer", "fact": "Det er hannen, der laver den boblende lyd." },
+    "peacock": { "name": "Påfugl", "says": "Påfuglen skriger" },
+    "lion": { "name": "Løve", "says": "Løven brøler", "fact": "Man kan høre en løve brøle op til 8 kilometer væk." },
+    "tiger": { "name": "Tiger", "says": "Tigeren brøler" },
+    "elephant": { "name": "Elefant", "says": "Elefanten trompeter" },
+    "bear": { "name": "Bjørn", "says": "Bjørnen brummer" },
+    "polarbear": { "name": "Isbjørn", "says": "Isbjørnen brummer", "fact": "Isbjørneunger nynner, mens de drikker mælk." },
+    "gorilla": { "name": "Gorilla", "says": "Gorillaen grynter" },
+    "camel": { "name": "Kamel", "says": "Kamelen brøler" },
+    "moose": { "name": "Elg", "says": "Elgen brøler" },
+    "crocodile": { "name": "Krokodille", "says": "Krokodillen knurrer", "fact": "Krokodilleunger kalder inde fra ægget, når de er klar til at komme ud." },
+    "snake": { "name": "Slange", "says": "Slangen hvæser", "fact": "Slangen hvæser for at sige: Bliv væk fra mig." },
+    "frog": { "name": "Frø", "says": "Frøen siger kvæk", "fact": "Det er mest hannerne, der kvækker, når de leder efter en mage." },
+    "owl": { "name": "Ugle", "says": "Uglen siger uhuu", "fact": "Ikke alle ugler tuder. Slørugler skriger." },
+    "eagle": { "name": "Ørn", "says": "Ørnen kalder", "fact": "Ørnens kald er tyndere og lysere, end de fleste tror." },
+    "pigeon": { "name": "Due", "says": "Duen kurrer" },
+    "nightingale": { "name": "Nattergal", "says": "Nattergalen synger", "fact": "Nattergalen synger både om natten og om dagen." },
+    "robin": { "name": "Rødhals", "says": "Rødhalsen synger", "fact": "Rødhalsen synger også om vinteren, når de fleste fugle er stille." },
+    "cricket": { "name": "Fårekylling", "says": "Fårekyllingen synger", "fact": "Fårekyllinger laver lyden ved at gnide vingerne mod hinanden." },
+    "bee": { "name": "Bi", "says": "Bien siger bzz", "fact": "Lyden kommer fra vingerne, som slår omkring 200 gange i sekundet." },
+    "whale": { "name": "Hval", "says": "Hvalen synger", "fact": "Pukkelhvaler synger lange sange, der kan høres langt væk under vandet." },
+    "dolphin": { "name": "Delfin", "says": "Delfinen klikker", "fact": "Delfiner klikker og lytter efter ekkoet for at finde fisk." },
+    "penguin": { "name": "Pingvin", "says": "Pingvinen skryder", "fact": "Pingvinpar kender hinanden på stemmen, selv i en stor koloni." },
+    "walrus": { "name": "Hvalros", "says": "Hvalrossen brummer" },
+    "swan": { "name": "Svane", "says": "Svanen trompeterer" },
+    "flamingo": { "name": "Flamingo", "says": "Flamingoen skræpper", "fact": "Flamingoer lyder meget som gæs." }
+  }
+}

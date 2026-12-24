@@ -6,6 +6,8 @@ const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer
 
 /** The guide links on every home page: a change here changes all home pages. */
 const HOME_GUIDES = 'src/components/HomeGuides.astro';
+/** The text of the animal sounds page, one file per language. */
+const ANIMALS = 'src/animal-sounds';
 
 /** Map: repo file → ISO date of the last commit that touched it. */
 function contentDates() {
@@ -16,7 +18,7 @@ function contentDates() {
     }
     const root = git('rev-parse', '--show-toplevel').trim();
     // newest first, so the first date seen for a file is its last change
-    const log = git('-C', root, 'log', '--format=@%ct', '--name-only', '--', 'src/topics', 'src/locales', HOME_GUIDES);
+    const log = git('-C', root, 'log', '--format=@%ct', '--name-only', '--', 'src/topics', 'src/locales', ANIMALS, HOME_GUIDES);
     let date;
     for (const line of log.split('\n')) {
       if (line.startsWith('@')) date = new Date(Number(line.slice(1)) * 1000).toISOString();
@@ -48,6 +50,7 @@ export function lastmodFromGit(locales) {
         .sort()
         .at(-1);
     }
+    if (page === 'animal-sounds') return dates.get(`${ANIMALS}/${lang}.json`);
     return dates.get(`src/topics/${lang}/${page}.json`);
   };
 }

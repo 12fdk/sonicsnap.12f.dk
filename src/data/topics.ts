@@ -33,7 +33,7 @@ export interface Topic {
 }
 
 /** Slugs that would collide with other routes. */
-export const RESERVED_SLUGS = new Set(['guides', 'img', 'audio', 'launch', '_astro', ...LOCALES]);
+export const RESERVED_SLUGS = new Set(['guides', 'animal-sounds', 'img', 'audio', 'launch', '_astro', ...LOCALES]);
 
 const files = import.meta.glob<Record<string, any>>('../topics/*/*.json', { eager: true, import: 'default' });
 

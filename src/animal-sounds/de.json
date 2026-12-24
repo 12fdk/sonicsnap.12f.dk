@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "title": "Tiergeräusche anhören: {count} Tiere | SonicSnap",
+    "description": "Tiergeräusche anhören: Tippe auf Kuh, Schaf, Löwe, Ente oder Eule und hör, wie sie klingen. {count} Tierstimmen, gratis im Browser, mit Tiere-raten-Spiel."
+  },
+  "kicker": "Muh, mäh, brüll",
+  "title": "Tiergeräusche zum Anhören",
+  "lede": "Tippe auf ein Bild und hör das Tier. {count} Haustiere, Bauernhoftiere, Wildtiere und Meerestiere, kostenlos und ohne Werbung.",
+  "jump": "Zu einer Gruppe springen",
+  "groups": {
+    "pets": "Haustiere",
+    "farm": "Tiere auf dem Bauernhof",
+    "wild": "Wilde Tiere",
+    "sea": "Tiere im und am Wasser"
+  },
+  "guess": {
+    "nav": "Tiere raten",
+    "title": "Welches Tier ist das?",
+    "intro": "Spielt ein Geräusch ab und findet das passende Tier. Macht es zusammen nach, bevor ihr tippt.",
+    "start": "Geräusch abspielen",
+    "again": "Noch mal hören",
+    "next": "Nächstes Tier",
+    "ask": "Welches Tier macht so?",
+    "wrong": "Noch nicht. Du hast gewählt: {name}. Hör noch mal hin und probier ein anderes Tier.",
+    "right": "Ja! {says}."
+  },
+  "facts": "Gut zu wissen über Tierstimmen",
+  "faq": [
+    {
+      "q": "Wie macht der Fuchs?",
+      "a": "Der Fuchs bellt und keckert, ein bisschen wie ein kleiner Hund. Bekannt ist sein heiserer Schrei in Winternächten, wenn Füchse einen Partner suchen. Wir haben kein Fuchsgeräusch, dem wir trauen, deshalb fehlt er hier."
+    },
+    {
+      "q": "Welches Geräusch macht eine Giraffe?",
+      "a": "Giraffen sind meistens still. Sie schnauben und grunzen, Kälber können blöken, und Aufnahmen aus Zoos haben Giraffen beim nächtlichen Summen eingefangen."
+    },
+    {
+      "q": "Wie macht das Reh?",
+      "a": "Ein erschrecktes Reh bellt, kurz und heiser. Viele halten das für einen Hund. Kitze fiepen, wenn sie ihre Mutter rufen. Das laute Röhren im Herbst kommt vom Rothirsch."
+    },
+    {
+      "q": "Wie heißen die Tierlaute auf Deutsch?",
+      "a": "Der Hund bellt, die Katze miaut, die Kuh muht, das Schaf blökt, die Ziege meckert, das Pferd wiehert, das Schwein grunzt, der Hahn kräht, die Ente quakt und der Löwe brüllt."
+    },
+    {
+      "q": "Mit welchen Tiergeräuschen fangen Kleinkinder am besten an?",
+      "a": "Mit Tieren, die dein Kind trifft oder aus Büchern kennt: Hund, Katze, Kuh, Schaf und Ente. „Muh“ und „mäh“ sind kurz und leicht nachzumachen. Viele Kinder sagen sie vor dem Namen des Tiers."
+    },
+    {
+      "q": "Warum höre ich auf dem Handy nichts?",
+      "a": "Dreh die Lautstärke auf und prüfe, ob das Handy stumm geschaltet ist. Die Seite läuft im Browser auf Handy, Tablet und Computer, du musst nichts installieren."
+    }
+  ],
+  "cta": {
+    "heading": "Mehr Geräusche in der App",
+    "sub": "SonicSnap für iPhone und iPad: werbefrei, Haustiere sind immer gratis, und eine einzige Zahlung schaltet den Rest frei."
+  },
+  "teaser": {
+    "title": "{count} Tiergeräusche anhören",
+    "sub": "Tippe auf Kuh, Löwe oder Eule und hör zu. Kostenlos, direkt hier im Browser.",
+    "action": "Zu den Tiergeräuschen"
+  },
+  "animals": {
+    "dog": { "name": "Hund", "says": "Der Hund macht wau", "fact": "Hunde bellen, um zu grüßen, zu warnen und zum Spielen einzuladen." },
+    "cat": { "name": "Katze", "says": "Die Katze macht miau", "fact": "Erwachsene Katzen miauen einander selten an. Meistens reden sie so mit Menschen." },
+    "parrot": { "name": "Papagei", "says": "Der Papagei krächzt", "fact": "Papageien können andere Geräusche nachmachen, sogar Wörter." },
+    "mouse": { "name": "Maus", "says": "Die Maus macht piep", "fact": "Mäuse piepsen auch so hoch, dass Menschen es nicht hören." },
+    "cow": { "name": "Kuh", "says": "Die Kuh macht muh", "fact": "Kuh und Kalb erkennen sich an der Stimme." },
+    "sheep": { "name": "Schaf", "says": "Das Schaf macht mäh" },
+    "lamb": { "name": "Lamm", "says": "Das Lamm macht mäh", "fact": "Lamm und Mutter finden sich über die Stimme." },
+    "pig": { "name": "Schwein", "says": "Das Schwein macht grunz", "fact": "Schweine grunzen verschieden. Die Sau grunzt in festem Takt, wenn die Ferkel trinken sollen." },
+    "horse": { "name": "Pferd", "says": "Das Pferd wiehert", "fact": "Das Wiehern ist laut, damit andere Pferde es auch von Weitem hören." },
+    "goat": { "name": "Ziege", "says": "Die Ziege macht meck" },
+    "rooster": { "name": "Hahn", "says": "Der Hahn macht kikeriki", "fact": "Hähne krähen oft schon vor Sonnenaufgang. Ihre innere Uhr sagt ihnen, dass der Morgen kommt." },
+    "chick": { "name": "Küken", "says": "Das Küken macht piep", "fact": "Küken fangen schon im Ei an zu piepsen." },
+    "duck": { "name": "Ente", "says": "Die Ente macht quak", "fact": "Bei Stockenten quakt das Weibchen laut." },
+    "goose": { "name": "Gans", "says": "Die Gans schnattert", "fact": "Gänse rufen sich im Flug zu, damit der Schwarm zusammenbleibt." },
+    "turkey": { "name": "Truthahn", "says": "Der Truthahn kollert", "fact": "Vor allem die Männchen kollern." },
+    "peacock": { "name": "Pfau", "says": "Der Pfau schreit" },
+    "lion": { "name": "Löwe", "says": "Der Löwe brüllt", "fact": "Einen brüllenden Löwen hört man bis zu 8 Kilometer weit." },
+    "tiger": { "name": "Tiger", "says": "Der Tiger brüllt" },
+    "elephant": { "name": "Elefant", "says": "Der Elefant trompetet", "fact": "Elefanten brummen auch so tief, dass Menschen es nicht ganz hören." },
+    "bear": { "name": "Bär", "says": "Der Bär brummt" },
+    "polarbear": { "name": "Eisbär", "says": "Der Eisbär brummt", "fact": "Eisbärenbabys summen, wenn sie Milch trinken." },
+    "gorilla": { "name": "Gorilla", "says": "Der Gorilla grunzt" },
+    "camel": { "name": "Kamel", "says": "Das Kamel brüllt" },
+    "moose": { "name": "Elch", "says": "Der Elch röhrt" },
+    "crocodile": { "name": "Krokodil", "says": "Das Krokodil knurrt", "fact": "Krokodilbabys rufen schon im Ei, wenn sie schlüpfen wollen." },
+    "snake": { "name": "Schlange", "says": "Die Schlange macht zisch", "fact": "Zischen heißt: Bleib weg von mir." },
+    "frog": { "name": "Frosch", "says": "Der Frosch macht quak", "fact": "Meistens quaken die Männchen, um ein Weibchen anzulocken." },
+    "owl": { "name": "Eule", "says": "Die Eule macht uhu", "fact": "Nicht alle Eulen rufen so. Die Schleiereule kreischt." },
+    "eagle": { "name": "Adler", "says": "Der Adler ruft", "fact": "Der Ruf ist dünner und höher, als die meisten denken." },
+    "pigeon": { "name": "Taube", "says": "Die Taube gurrt" },
+    "nightingale": { "name": "Nachtigall", "says": "Die Nachtigall singt", "fact": "Nachtigallen singen nachts und auch am Tag." },
+    "robin": { "name": "Rotkehlchen", "says": "Das Rotkehlchen singt", "fact": "Rotkehlchen singen auch im Winter, wenn die meisten Vögel still sind." },
+    "cricket": { "name": "Grille", "says": "Die Grille zirpt", "fact": "Grillen zirpen, indem sie die Flügel aneinanderreiben." },
+    "bee": { "name": "Biene", "says": "Die Biene macht summ", "fact": "Das Summen kommt von den Flügeln. Sie schlagen etwa 200-mal in der Sekunde." },
+    "whale": { "name": "Wal", "says": "Der Wal singt", "fact": "Buckelwale singen lange Lieder, die unter Wasser weit zu hören sind." },
+    "dolphin": { "name": "Delfin", "says": "Der Delfin klickt", "fact": "Delfine klicken und lauschen auf das Echo, um Fische zu finden." },
+    "penguin": { "name": "Pinguin", "says": "Der Pinguin ruft", "fact": "Pinguinpaare erkennen sich an der Stimme, sogar in einer großen Kolonie." },
+    "walrus": { "name": "Walross", "says": "Das Walross brummt" },
+    "swan": { "name": "Schwan", "says": "Der Schwan trompetet" },
+    "flamingo": { "name": "Flamingo", "says": "Der Flamingo schnattert", "fact": "Flamingos klingen fast wie Gänse." }
+  }
+}

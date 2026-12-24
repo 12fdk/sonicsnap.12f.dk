@@ -1,10 +1,11 @@
 ---
 /** ToyTile: a big tappable picture tile that plays a sound on tap (the app's core gesture).
  *  - A solid "edge" shape sits under the face so it reads as a toy (no box-shadow — lint bans it).
- *  - Tap plays /audio/<id>.mp3 via the shared WebAudio pool (src/lib/sound.ts) + a tiny pop scale.
+ *  - Tap plays /audio/<id>.mp3 (or `audio`) via the shared WebAudio pool (src/lib/sound.ts) + a tiny pop scale.
  *  - A speaker icon overlay signals "tap to hear"; tiles without a sound hide it (no dead button).
  *  - `data-ui` exempts it from the inspect gate (it's UI, not content). */
 import { HAS_SOUND } from '../data/content';
+import { tFor } from '../data/i18n';
 
 interface Props {
   id: string;             // sound id == image id (dog, cat, ambulance, ...)
@@ -13,17 +14,22 @@ interface Props {
   base: string;
   eager?: boolean;
   big?: boolean;
+  audio?: string;         // sound URL, when it is not /audio/<id>.mp3
+  note?: string;          // a second line under the word ("The cow says moo")
 }
 
-const { id, label, src, base, eager = false, big = false } = Astro.props;
-const sound = HAS_SOUND.has(id);
-const audio = sound ? `/audio/${id}.mp3` : '';
+const { id, label, src, base, eager = false, big = false, note } = Astro.props;
+const audio = Astro.props.audio ?? (HAS_SOUND.has(id) ? `/audio/${id}.mp3` : '');
+const sound = audio !== '';
+const name = note ? `${label}. ${note}` : label;
+// the locale comes from the link prefix ('' = English), so callers need no extra prop
+const hint = tFor(base.slice(1) || 'en').tapToHear;
 ---
 <button
   class={`toptile ${big ? 'toptile-big' : ''} ${sound ? 'toptile-sound' : ''}`}
   data-ui
-  data-sound={sound ? audio : ''}
-  aria-label={sound ? `${label} — ${'tap to hear'}` : label}
+  data-sound={sound ? audio : undefined}
+  aria-label={sound ? `${name} — ${hint}` : name}
 >
   <span class="toptile-face">
     <img
@@ -32,7 +38,7 @@ const audio = sound ? `/audio/${id}.mp3` : '';
       width="400"
       height="400"
       loading={eager ? 'eager' : 'lazy'}
-      {eager ? 'fetchpriority="high"' : ''}
+      fetchpriority={eager ? 'high' : undefined}
       decoding="async"
     />
     {sound && (
@@ -46,4 +52,5 @@ const audio = sound ? `/audio/${id}.mp3` : '';
     )}
   </span>
   <span class="toptile-word">{(label ?? '').toString().replace(/\S/, (c) => c.toUpperCase())}</span>
+  {note && <span class="toptile-note">{note}</span>}
 </button>

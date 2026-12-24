@@ -16,6 +16,7 @@ const lastmod = lastmodFromGit(LOCALES);
 //   /<lang>/              other landings        src/pages/[lang]/index.astro
 //   /guides/, /<lang>/guides/                   src/pages/guides.astro, [lang]/guides.astro
 //   /<slug>/, /<lang>/<slug>/   topic pages     src/pages/[slug].astro, [lang]/[slug].astro
+//   /animal-sounds/, /<lang>/animal-sounds/     src/pages/animal-sounds.astro, [lang]/animal-sounds.astro
 //   /en/                  → / (old English URL, kept as a redirect)
 // https://astro.build/config
 export default defineConfig({

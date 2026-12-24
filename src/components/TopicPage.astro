@@ -8,6 +8,7 @@ import InlineCta from './InlineCta.astro';
 import StoreBadge from './StoreBadge.astro';
 import Faq from './Faq.astro';
 import TopicCards from './TopicCards.astro';
+import AnimalSoundsLink from './AnimalSoundsLink.astro';
 import Cta from './Cta.astro';
 import { LANG_MAP, localeBase, localePath, localeUrl } from '../data/content';
 import { tFor } from '../data/i18n';
@@ -98,6 +99,7 @@ const jsonLd = graph(
             {i === ctaAfter && <InlineCta t={t} />}
           </Fragment>
         ))}
+        {topic.slug === 'animal-sounds-app-for-toddlers' && <AnimalSoundsLink locale={locale} />}
         {sections.length === 0 && <InlineCta t={t} />}
       </article>
       {sections.length > 1 && (

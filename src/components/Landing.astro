@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Hero from './Hero.astro';
 import Features from './Features.astro';
 import Showcase from './Showcase.astro';
+import AnimalSoundsLink from './AnimalSoundsLink.astro';
 import Pricing from './Pricing.astro';
 import ProofBand from './ProofBand.astro';
 import Faq from './Faq.astro';
@@ -59,6 +60,7 @@ const cleanLd = JSON.stringify(
   <Hero t={t} base={base} />
   <Features t={t} base={base} />
   <Showcase t={t} base={base} />
+  <AnimalSoundsLink locale={code} chapter />
   <Pricing t={t} base={base} />
   <ProofBand t={t} base={base} />
   <Faq t={t} base={base} />

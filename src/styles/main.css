@@ -28,3 +28,4 @@
 
 /* content pages: guides hub, topic pages and future sub pages */
 @import './components/page.css';
+@import './components/animal-sounds.css';
